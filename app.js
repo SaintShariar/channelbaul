@@ -140,6 +140,7 @@ const state = {
   channel: [],
   engagement: null,
   feedMeta: null,
+  ownMedia: {},
   shortsLoops: 1,
   overlay: null,
   deviceDraft: null,
@@ -325,6 +326,8 @@ function feedClip(item) {
     !!item.own ||
     /channel\s*baul/i.test(sourceName) ||
     /baul_international/i.test(String(item.author || sourceName));
+  // Only Channel Baul / @baul_international Instagram — skip third-party IG.
+  if (isIg && !own) return null;
   const topic = String(item.topic || (own ? "own" : "global"));
   const tags = Array.isArray(item.tags) ? item.tags.map(String) : [];
   const cannabis = own
@@ -350,7 +353,7 @@ function feedClip(item) {
   return {
     id: String(item.id || `${media.platform}-${media.id}`).replace(/[^\w:-]/g, "-"),
     title,
-    channel: own && isIg ? "Channel Baul · Instagram" : sourceName,
+    channel: own && isIg ? "baul_international" : sourceName,
     views,
     age: ago(Date.parse(item.published)),
     length: vertical ? "Short" : articleOnly ? "Article" : "",
@@ -381,8 +384,35 @@ function engRow(clipOrId) {
   return map[id] || map[id.replace(/^yt-/, "yt:")] || map[id.replace(/^yt:/, "yt-")] || null;
 }
 
+function ownMediaKey(clip) {
+  if (!clip) return "";
+  if (clip.platform === "youtube") {
+    const id = ytIdFromFeed({ id: clip.id, url: clip.media?.url }) || String(clip.media?.id || "");
+    return id ? `yt:${id}` : "";
+  }
+  if (clip.platform === "instagram") {
+    const id = String(clip.media?.id || clip.id || "").replace(/^ig[:-]?/i, "");
+    return id ? `ig:${id}` : "";
+  }
+  return "";
+}
+
+function localSrcFor(clip) {
+  const key = ownMediaKey(clip);
+  const file = key && state.ownMedia[key];
+  return file ? `media/own/${file}` : "";
+}
+
+function withLocalSrc(clip) {
+  if (!clip) return null;
+  if (!(clip.own || clip.source === "channel")) return clip;
+  const src = localSrcFor(clip);
+  return src ? { ...clip, src } : clip;
+}
+
 function decorateClip(clip) {
   if (!clip) return null;
+  clip = withLocalSrc(clip);
   const e = engRow(clip);
   if (!e) return clip;
   return {
@@ -557,17 +587,80 @@ function newsClips() {
   return allClips().filter((c) => c.source === "news" || c.category === "News");
 }
 
+/** Cannabis / hemp / psychedelic / legalization news for the Shorts lane (USA, BD, global). */
+function isShortsCannabisNews(clip) {
+  if (!clip || clip.own || clip.source === "channel" || clip.source === "upload" || clip.source === "link") {
+    return false;
+  }
+  if (isCannabisClip(clip) || isLegalizationBreaking(clip)) return true;
+  const topic = String(clip.topic || "");
+  if (/^(cannabis|hemp|psychedelics|legalization|red_states)$/i.test(topic)) return true;
+  if ((clip.tags || []).some((t) => /cannabis|hemp|psychedelic|legalization|breaking/i.test(String(t)))) {
+    return true;
+  }
+  return false;
+}
+
+function shortsGeoBoost(clip) {
+  const blob = [clip.title, clip.topic, clip.channel, ...(clip.tags || [])].join(" ");
+  let n = 0;
+  if (BREAKING_GEO_USA_RE.test(blob)) n += 3;
+  if (BREAKING_GEO_BD_RE.test(blob)) n += 3;
+  if (BREAKING_GEO_OTHER_RE.test(blob)) n += 1;
+  return n;
+}
+
+function isPlayableShort(clip) {
+  if (!clip) return false;
+  if (clip.src) return true;
+  // Own IG embeds OK in Shorts (brand chrome hidden in UI); local src preferred when present.
+  if (clip.media && clip.media.platform && clip.media.platform !== "article") return true;
+  return false;
+}
+
+function isShortsArticleCard(clip) {
+  return !!(clip && isShortsCannabisNews(clip) && (clip.article || clip.media?.platform === "article") && clip.href);
+}
+
+function shortsEligible(clip) {
+  if (!clip) return false;
+  if (clip.source === "sample") return false;
+  const own = !!(clip.own || clip.source === "channel");
+  if (own) {
+    // Own Channel Baul + own IG embeds: vertical shorts / youtube / instagram reels.
+    if (clip.platform === "instagram") return isPlayableShort(clip);
+    return isPlayableShort(clip) && (clip.vertical || clip.platform === "youtube");
+  }
+  if (isShortsCannabisNews(clip)) {
+    return isPlayableShort(clip) || isShortsArticleCard(clip);
+  }
+  // User uploads / pasted vertical links
+  return !!(clip.vertical && isPlayableShort(clip));
+}
+
 function shortsItems() {
-  const verts = allClips().filter((c) => c.vertical);
-  // Prefer own Channel Baul + Instagram shorts first in the doom-scroll.
-  return verts.sort((a, b) => {
-    const ao = a.own || a.source === "channel" ? 1 : 0;
-    const bo = b.own || b.source === "channel" ? 1 : 0;
-    if (bo !== ao) return bo - ao;
-    const ai = a.platform === "instagram" ? 1 : 0;
-    const bi = b.platform === "instagram" ? 1 : 0;
-    return bi - ai;
-  });
+  const pool = allClips().filter(shortsEligible);
+  const own = pool.filter((c) => c.own || c.source === "channel" || c.source === "upload");
+  const news = pool
+    .filter((c) => isShortsCannabisNews(c))
+    .sort((a, b) => {
+      const va = a.vertical || a.media?.platform === "youtube" ? 1 : 0;
+      const vb = b.vertical || b.media?.platform === "youtube" ? 1 : 0;
+      if (vb !== va) return vb - va;
+      return shortsGeoBoost(b) - shortsGeoBoost(a);
+    });
+  // 1:1 Shorts feel: interleave own Channel Baul with hemp/marijuana/psychedelic news.
+  const mixed = [];
+  const max = Math.max(own.length, news.length);
+  for (let i = 0; i < max; i++) {
+    if (i < own.length) mixed.push(own[i]);
+    if (i < news.length) mixed.push(news[i]);
+  }
+  // Append any leftover eligible (e.g. pasted vertical links)
+  for (const c of pool) {
+    if (!mixed.includes(c)) mixed.push(c);
+  }
+  return mixed;
 }
 
 function isMine(clip) {
@@ -787,6 +880,7 @@ function render() {
   applyTone();
   measureBar();
   wireShorts();
+  wireFeaturedAutoplay();
   updateHash(active);
 }
 
@@ -887,8 +981,10 @@ function home() {
       <div class="home-layout">
         <article class="feature${ownFeatured ? " is-own" : ""}">
           <p class="kicker">${ownFeatured ? "Channel Baul · Featured" : "Front page"}</p>
+          <div class="feature-player player ${featured.vertical ? "tall" : ""}" data-feature-id="${esc(featured.id)}">
+            ${featurePoster(featured)}
+          </div>
           <button class="feature-hit" type="button" data-open="${esc(featured.id)}">
-            ${thumb(featured)}
             <h1>${esc(featured.title)}</h1>
           </button>
           <p class="byline">${meta(featured, { views: !isNewsClip(featured) })}</p>
@@ -1026,12 +1122,32 @@ function browse() {
     </main>`;
 }
 
+function featurePoster(clip) {
+  if (clip.src) return localVideoHtml(clip.src, { autoplay: false, title: clip.title });
+  if (clip.thumb) return `<img src="${esc(clip.thumb)}" alt="" loading="lazy" /><span class="short-play">▶</span>`;
+  return thumb(clip);
+}
+
+function featureLiveHtml(clip) {
+  if (clip.src) return localVideoHtml(clip.src, { autoplay: true, title: clip.title });
+  if (clip.media) return mediaHtml(clip.media, { autoplay: true, title: clip.title });
+  return featurePoster(clip);
+}
+
 function player(clip) {
-  if (clip.source === "upload") {
-    return `<div class="player ${clip.vertical ? "tall" : ""}"><video src="${esc(clip.src)}" controls playsinline preload="metadata"></video></div>`;
+  if (clip.src || clip.source === "upload") {
+    return `<div class="player ${clip.vertical ? "tall" : ""}">${localVideoHtml(clip.src, {
+      autoplay: true,
+      loop: !!clip.vertical,
+      controls: true,
+      title: clip.title,
+    })}</div>`;
   }
   if (clip.media) {
-    return `<div class="player ${clip.vertical ? "tall" : ""}">${mediaHtml(clip.media, { title: clip.title })}</div>`;
+    return `<div class="player ${clip.vertical ? "tall" : ""}">${mediaHtml(clip.media, {
+      autoplay: true,
+      title: clip.title,
+    })}</div>`;
   }
   return `
     <button class="stage ${state.playing ? "is-on" : ""}" type="button" data-play>
@@ -1086,29 +1202,79 @@ function watch(clip) {
 
 /* ---------- shorts ---------- */
 
+/** Shorts caption handle — never show Instagram brand word. */
+function shortHandle(clip) {
+  if (clip.platform === "instagram" || /instagram/i.test(String(clip.channel || ""))) {
+    if (clip.own || clip.source === "channel") return "baul_international";
+    const raw = String(clip.channel || "baul_international")
+      .replace(/instagram/gi, "")
+      .replace(/[·•|_-]+/g, " ")
+      .trim();
+    return handle(raw || "baul_international");
+  }
+  if (clip.own || clip.source === "channel") return "ChannelBaul420";
+  return handle(clip.channel);
+}
+
+function shortTopicPill(clip) {
+  // Never surface PLATFORMS.instagram / "Instagram" on Shorts chrome.
+  if (clip.platform === "instagram") return clip.own || clip.source === "channel" ? "Channel Baul" : "";
+  if (clip.own || clip.source === "channel") return "Channel Baul";
+  if (isCannabisClip(clip) || /cannabis|hemp|marijuana|weed|ganja/i.test(String(clip.topic || clip.title || ""))) {
+    return String(clip.topic || "Cannabis").replace(/_/g, " ");
+  }
+  if (/psychedelic/i.test(String(clip.topic || clip.title || ""))) return "Psychedelics";
+  if (clip.breaking || String(clip.topic || "") === "legalization") return "Legalization";
+  if (clip.article) return "News";
+  const plat = PLATFORMS[clip.platform];
+  if (plat && !/instagram/i.test(plat)) return "";
+  return "";
+}
+
 function shortPoster(clip) {
+  if (isShortsArticleCard(clip)) {
+    return `<div class="short-article" style="${clip.thumb ? `background-image:url('${esc(clip.thumb)}')` : ""}">
+      <div class="short-article-inner">
+        <span class="pill">${esc(shortTopicPill(clip) || "News")}</span>
+        <h2>${esc(clip.title)}</h2>
+        <p>${esc(clip.channel)}</p>
+        <a class="btn" href="${esc(clip.href)}" target="_blank" rel="noopener">Open story</a>
+      </div>
+    </div>`;
+  }
   if (clip.src) return `<video src="${esc(clip.src)}" muted loop playsinline preload="metadata" data-own></video>`;
-  if (clip.thumb) return `<img src="${esc(clip.thumb)}" alt="" loading="lazy" /><span class="short-play">▶</span>`;
-  return `<span class="short-placeholder"><b>${esc(clip.category)}</b><span class="short-play">▶</span></span>`;
+  if (clip.thumb) return `<img src="${esc(clip.thumb)}" alt="" loading="lazy" />`;
+  return `<span class="short-placeholder"></span>`;
+}
+
+function shortLiveHtml(clip) {
+  if (isShortsArticleCard(clip)) return shortPoster(clip);
+  if (clip.src) return localVideoHtml(clip.src, { autoplay: true, loop: true, title: clip.title });
+  if (clip.media) return mediaHtml(clip.media, { autoplay: true, title: clip.title });
+  return shortPoster(clip);
 }
 
 function shortCard(clip, key) {
   const liked = !!state.likes[clip.id];
   const reposted = isReposted("clip", clip.id);
   const comments = commentTotal(clip.id);
+  const pill = shortTopicPill(clip);
+  const who = shortHandle(clip);
   const avatar =
-    clip.source === "channel" ? `<img src="logo-small.jpg" alt="" />` : `<span>${esc(clip.channel.slice(0, 1))}</span>`;
+    clip.source === "channel" || clip.own || clip.platform === "instagram"
+      ? `<img src="logo-small.jpg" alt="" />`
+      : `<span>${esc(String(who || "?").slice(0, 1))}</span>`;
   return `
-    <section class="short" data-short="${esc(clip.id)}" data-key="${key}">
+    <section class="short${isShortsArticleCard(clip) ? " is-article" : ""}" data-short="${esc(clip.id)}" data-key="${key}">
       <div class="short-frame">
         <div class="short-media">${shortPoster(clip)}</div>
         <div class="short-info">
-          <strong>@${esc(handle(clip.channel))}</strong>
+          <strong>@${esc(who)}</strong>
           <p>${esc(clip.title)}</p>
-          <span class="pill">${esc(clip.source === "sample" ? clip.category : PLATFORMS[clip.platform])}</span>
+          ${pill ? `<span class="pill">${esc(pill)}</span>` : ""}
         </div>
         <div class="rail">
-          <button type="button" class="rail-avatar" data-open="${esc(clip.id)}" aria-label="Open ${esc(clip.channel)}">${avatar}</button>
+          <button type="button" class="rail-avatar" data-open="${esc(clip.id)}" aria-label="Open @${esc(who)}">${avatar}</button>
           <button type="button" class="${liked ? "is-on" : ""}" data-like-clip="${esc(clip.id)}" aria-pressed="${liked}"><b>♥</b><span data-n>${fmtNum(likeCount(clip))}</span></button>
           <button type="button" data-comments-clip="${esc(clip.id)}"><b>✎</b><span data-c>${comments}</span></button>
           <button type="button" class="${reposted ? "is-on" : ""}" data-repost-clip="${esc(clip.id)}" aria-pressed="${reposted}"><b>↻</b><span data-n>${fmtNum(repostCount(clip))}</span></button>
@@ -1155,14 +1321,54 @@ function setShortLive(el, on) {
   const clip = clipById(el.dataset.short);
   const slot = el.querySelector(".short-media");
   if (!clip || !slot) return;
+  if (isShortsArticleCard(clip)) {
+    if (on) maybeExtendShorts(el);
+    return;
+  }
   const own = slot.querySelector("video[data-own]");
-  if (own) {
-    if (on) own.play().catch(() => {});
-    else own.pause();
-  } else if (clip.media) {
-    slot.innerHTML = on ? mediaHtml(clip.media, { autoplay: true, title: clip.title }) : shortPoster(clip);
+  if (own && clip.src) {
+    if (on) {
+      own.muted = true;
+      own.play().catch(() => {});
+    } else own.pause();
+  } else {
+    slot.innerHTML = on ? shortLiveHtml(clip) : shortPoster(clip);
   }
   if (on) maybeExtendShorts(el);
+}
+
+let featuredObserver;
+
+function wireFeaturedAutoplay() {
+  featuredObserver?.disconnect();
+  featuredObserver = null;
+  const slot = app.querySelector("[data-feature-id]");
+  if (!slot) return;
+  const clip = clipById(slot.dataset.featureId);
+  if (!clip) return;
+  featuredObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((e) => {
+        const on = e.isIntersecting && e.intersectionRatio >= 0.45;
+        const live = slot.classList.contains("is-live");
+        if (on === live) {
+          if (on) {
+            const v = slot.querySelector("video[data-own]");
+            if (v) {
+              v.muted = true;
+              v.play().catch(() => {});
+            }
+          }
+          return;
+        }
+        slot.classList.toggle("is-live", on);
+        if (on) slot.innerHTML = featureLiveHtml(clip);
+        else slot.innerHTML = featurePoster(clip);
+      });
+    },
+    { threshold: [0, 0.45, 1] },
+  );
+  featuredObserver.observe(slot);
 }
 
 function maybeExtendShorts(el) {
@@ -1931,6 +2137,19 @@ async function loadEngagement() {
   }
 }
 
+async function loadOwnMedia() {
+  state.ownMedia = {};
+  try {
+    const res = await fetch("media/own/manifest.json", { cache: "no-cache" });
+    if (!res.ok) return;
+    const data = await res.json();
+    const files = data && typeof data.files === "object" ? data.files : data;
+    if (files && typeof files === "object") state.ownMedia = files;
+  } catch {
+    state.ownMedia = {};
+  }
+}
+
 async function loadChannel() {
   state.channel = [];
   state.feedMeta = null;
@@ -1980,8 +2199,8 @@ window.addEventListener("hashchange", () => {
 
 readHash();
 render();
-const ready = Promise.all([loadEngagement(), loadChannel(), loadUploads()]).then(() => {
-  // Re-apply engagement after feed load (engagement may resolve first or second).
+const ready = Promise.all([loadOwnMedia(), loadEngagement(), loadChannel(), loadUploads()]).then(() => {
+  // Re-apply engagement + local own media after feed load.
   state.channel = state.channel.map(decorateClip).filter(Boolean);
   seedCommentsFromEngagement();
   const feed = app.querySelector("[data-shorts]");
