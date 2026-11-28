@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T22:10:44Z",
- "mode": "full",
+ "generated": "2026-11-28T22:29:47Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:C7Ddus9lhRM",
@@ -1822,7 +1822,7 @@
    "breaking": false
   },
   {
-   "id": "rss:924062571291",
+   "id": "rss:14231251221",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1849,7 +1849,7 @@
    "breaking": true
   },
   {
-   "id": "rss:168663129395",
+   "id": "rss:899845669460",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1875,7 +1875,7 @@
    "breaking": true
   },
   {
-   "id": "rss:291714012189",
+   "id": "rss:443312389122",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -1901,7 +1901,7 @@
    "breaking": true
   },
   {
-   "id": "rss:400301380051",
+   "id": "rss:571418852223",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1953,7 +1953,7 @@
    "breaking": true
   },
   {
-   "id": "rss:916718452917",
+   "id": "rss:360300035026",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1979,7 +1979,7 @@
    "breaking": true
   },
   {
-   "id": "rss:133738155256",
+   "id": "rss:327813775127",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2005,7 +2005,7 @@
    "breaking": true
   },
   {
-   "id": "rss:414113818128",
+   "id": "rss:839212632744",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2031,7 +2031,7 @@
    "breaking": true
   },
   {
-   "id": "rss:920085191874",
+   "id": "rss:607372104360",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2056,7 +2056,7 @@
    "breaking": true
   },
   {
-   "id": "rss:951242035178",
+   "id": "rss:484966342305",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2081,7 +2081,7 @@
    "breaking": true
   },
   {
-   "id": "rss:411353591424",
+   "id": "rss:608145363950",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2107,7 +2107,7 @@
    "breaking": true
   },
   {
-   "id": "rss:968403575878",
+   "id": "rss:843839887140",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2132,7 +2132,7 @@
    "breaking": true
   },
   {
-   "id": "rss:98953806898",
+   "id": "rss:569127574061",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2157,7 +2157,7 @@
    "breaking": true
   },
   {
-   "id": "rss:141029926058",
+   "id": "rss:155512650873",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2182,7 +2182,7 @@
    "breaking": true
   },
   {
-   "id": "rss:355071521666",
+   "id": "rss:914959335228",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2207,7 +2207,7 @@
    "breaking": true
   },
   {
-   "id": "rss:427892093684",
+   "id": "rss:573543205214",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2232,7 +2232,7 @@
    "breaking": true
   },
   {
-   "id": "rss:138253264841",
+   "id": "rss:199654935863",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2257,7 +2257,7 @@
    "breaking": true
   },
   {
-   "id": "rss:707325781321",
+   "id": "rss:261282570275",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2282,7 +2282,7 @@
    "breaking": true
   },
   {
-   "id": "rss:415805759090",
+   "id": "rss:463713793642",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2307,7 +2307,7 @@
    "breaking": true
   },
   {
-   "id": "rss:450386835138",
+   "id": "rss:3805491656",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2333,7 +2333,7 @@
    "breaking": true
   },
   {
-   "id": "rss:968744074489",
+   "id": "rss:32251565077",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2384,7 +2384,7 @@
    "breaking": true
   },
   {
-   "id": "rss:902776635331",
+   "id": "rss:836297079035",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2409,7 +2409,7 @@
    "breaking": true
   },
   {
-   "id": "rss:333878793652",
+   "id": "rss:317012790619",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2434,7 +2434,7 @@
    "breaking": true
   },
   {
-   "id": "rss:244639654865",
+   "id": "rss:357840346908",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2460,7 +2460,7 @@
    "breaking": true
   },
   {
-   "id": "rss:646320287133",
+   "id": "rss:953745380737",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2485,7 +2485,7 @@
    "breaking": true
   },
   {
-   "id": "rss:606964901896",
+   "id": "rss:921638020419",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2511,7 +2511,7 @@
    "breaking": true
   },
   {
-   "id": "rss:494709176577",
+   "id": "rss:871035233157",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2536,7 +2536,7 @@
    "breaking": true
   },
   {
-   "id": "rss:946639115592",
+   "id": "rss:40594974367",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2586,7 +2586,7 @@
    "breaking": true
   },
   {
-   "id": "rss:162813916779",
+   "id": "rss:194635402951",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2634,7 +2634,7 @@
    "breaking": true
   },
   {
-   "id": "rss:882924361527",
+   "id": "rss:840013223867",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2669,7 +2669,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 951,
+   "views": 952,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2683,7 +2683,7 @@
    "breaking": true
   },
   {
-   "id": "rss:720583252100",
+   "id": "rss:99441326348",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2707,7 +2707,7 @@
    "breaking": true
   },
   {
-   "id": "rss:156509955004",
+   "id": "rss:748263303874",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2755,7 +2755,7 @@
    "breaking": true
   },
   {
-   "id": "rss:83173225275",
+   "id": "rss:797341409570",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2778,7 +2778,7 @@
    "breaking": false
   },
   {
-   "id": "rss:369247879331",
+   "id": "rss:72228125736",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2801,7 +2801,7 @@
    "breaking": false
   },
   {
-   "id": "rss:480628192473",
+   "id": "rss:322112767169",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2824,7 +2824,7 @@
    "breaking": false
   },
   {
-   "id": "rss:26985858224",
+   "id": "rss:614582053817",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2847,7 +2847,7 @@
    "breaking": false
   },
   {
-   "id": "rss:458398770951",
+   "id": "rss:792538956275",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2870,7 +2870,7 @@
    "breaking": false
   },
   {
-   "id": "rss:523438656591",
+   "id": "rss:540245022589",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2894,7 +2894,7 @@
    "breaking": true
   },
   {
-   "id": "rss:84588750030",
+   "id": "rss:232933735122",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2918,7 +2918,7 @@
    "breaking": true
   },
   {
-   "id": "rss:161546530254",
+   "id": "rss:682242148395",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2942,7 +2942,7 @@
    "breaking": true
   },
   {
-   "id": "rss:805897539461",
+   "id": "rss:234909055017",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2966,7 +2966,7 @@
    "breaking": true
   },
   {
-   "id": "rss:737416804140",
+   "id": "rss:245025897680",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2990,7 +2990,7 @@
    "breaking": true
   },
   {
-   "id": "rss:932137800283",
+   "id": "rss:811854222470",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3014,7 +3014,7 @@
    "breaking": true
   },
   {
-   "id": "rss:367584928338",
+   "id": "rss:949059038213",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3038,7 +3038,7 @@
    "breaking": true
   },
   {
-   "id": "rss:68100036463",
+   "id": "rss:81925371653",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3062,7 +3062,7 @@
    "breaking": true
   },
   {
-   "id": "rss:861103159204",
+   "id": "rss:245598650996",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3086,7 +3086,7 @@
    "breaking": true
   },
   {
-   "id": "rss:361624898299",
+   "id": "rss:344299109944",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3110,7 +3110,7 @@
    "breaking": true
   },
   {
-   "id": "rss:564718529807",
+   "id": "rss:364516157360",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3134,7 +3134,7 @@
    "breaking": true
   },
   {
-   "id": "rss:545454080013",
+   "id": "rss:762817369484",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3288,7 +3288,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/DjpuJsVGBmI",
    "thumbnail": "https://i1.ytimg.com/vi/DjpuJsVGBmI/hqdefault.jpg",
    "published": "2026-11-26T10:00:23+00:00",
-   "views": 49,
+   "views": 52,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3350,7 +3350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:908581445514",
+   "id": "rss:957782838373",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
