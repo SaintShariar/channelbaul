@@ -9,12 +9,8 @@ Usage (Windows):
   py -3 scripts/download_own_media.py --youtube-only
   py -3 scripts/download_own_media.py --instagram-only
 
-Requires: yt-dlp  (py -3 -m pip install -U yt-dlp)
-Optional: ffmpeg on PATH for merges.
-
-GitHub Pages soft limit: keep committed files small. Files larger than MAX_COMMIT_MB
-are kept locally for playback testing but listed as skipped in the commit note;
-re-run and host oversized files on R2/Cloudflare later, or enable Git LFS.
+Requires:
+  py -3 -m pip install -U yt-dlp imageio-ffmpeg
 """
 from __future__ import annotations
 
@@ -34,19 +30,27 @@ IG_OWN = ROOT / "instagram-own.json"
 VIDEOS = ROOT / "videos.json"
 
 FEATURED_YT = "TdL6AnpOwBM"
-YT_CHANNEL = "UCHz7evqeeg1xGkS-h-AFkKA"
 MAX_COMMIT_MB = 28
-MAX_HEIGHT = 720
-# Prefer a single progressive file (no ffmpeg merge). Fall back to best ≤720p.
-FORMAT = (
-    f"b[ext=mp4][height<= {MAX_HEIGHT}][filesize<35M]/"
-    f"b[height<= {MAX_HEIGHT}][filesize<35M]/"
-    f"b[ext=mp4][height<= {MAX_HEIGHT}]/"
-    f"b[height<= {MAX_HEIGHT}]/best"
-).replace(" ", "")
+MAX_HEIGHT = 480
+# YouTube rarely offers progressive MP4 now — merge A/V with ffmpeg.
+FORMAT = f"bv*[height<={MAX_HEIGHT}][ext=mp4]+ba[ext=m4a]/bv*[height<={MAX_HEIGHT}]+ba/b[height<={MAX_HEIGHT}]/best"
+
+
+def find_ffmpeg() -> str | None:
+    try:
+        import imageio_ffmpeg  # type: ignore
+
+        exe = imageio_ffmpeg.get_ffmpeg_exe()
+        if exe and Path(exe).exists():
+            return exe
+    except Exception:  # noqa: BLE001
+        pass
+    matches = list((ROOT / "tools" / "ffmpeg").glob("**/ffmpeg.exe")) if (ROOT / "tools" / "ffmpeg").exists() else []
+    return str(matches[0]) if matches else None
 
 
 def run_yt_dlp(url: str, out_tmpl: str) -> int:
+    ffmpeg = find_ffmpeg()
     cmd = [
         sys.executable,
         "-m",
@@ -55,14 +59,18 @@ def run_yt_dlp(url: str, out_tmpl: str) -> int:
         "--no-warnings",
         "-f",
         FORMAT,
-        "--remux-video",
+        "--merge-output-format",
         "mp4",
         "-o",
         out_tmpl,
         "--restrict-filenames",
         url,
     ]
-    print(" ", " ".join(cmd[-6:]), "…")
+    if ffmpeg:
+        cmd[4:4] = ["--ffmpeg-location", str(Path(ffmpeg).parent)]
+    else:
+        print("  WARN: ffmpeg missing — py -3 -m pip install imageio-ffmpeg", file=sys.stderr)
+    print(f"  yt-dlp {url}")
     try:
         return subprocess.call(cmd)
     except FileNotFoundError:
@@ -77,7 +85,6 @@ def load_json(path: Path):
 
 
 def own_youtube_targets(limit: int) -> list[tuple[str, str, str]]:
-    """Return list of (key, url, note). Featured first, then recent shorts, then longer."""
     items: list[tuple[str, str, str, int]] = []
     feed = load_json(FEED) or {}
     for it in feed.get("items") or []:
@@ -91,7 +98,6 @@ def own_youtube_targets(limit: int) -> list[tuple[str, str, str]]:
         vert = 1 if it.get("vertical") else 0
         items.append((f"yt:{vid}", f"https://www.youtube.com/watch?v={vid}", str(it.get("title") or vid), vert))
 
-    # Fallback to videos.json
     if not items:
         data = load_json(VIDEOS) or {}
         for v in data.get("videos") or []:
@@ -101,7 +107,6 @@ def own_youtube_targets(limit: int) -> list[tuple[str, str, str]]:
             vert = 1 if v.get("short") else 0
             items.append((f"yt:{vid}", f"https://www.youtube.com/watch?v={vid}", str(v.get("title") or vid), vert))
 
-    # Dedupe preserving order
     seen = set()
     uniq = []
     for row in items:
@@ -129,7 +134,6 @@ def own_instagram_targets(limit: int) -> list[tuple[str, str, str]]:
         out.append((f"ig:{code}", url, f"IG {code}"))
         if len(out) >= limit:
             break
-    # Also from feed own IG
     if len(out) < limit:
         feed = load_json(FEED) or {}
         seen = {k for k, _, _ in out}
@@ -152,13 +156,11 @@ def own_instagram_targets(limit: int) -> list[tuple[str, str, str]]:
 
 
 def pick_downloaded(stem: str) -> Path | None:
-    for ext in (".mp4", ".webm", ".mkv", ".m4a"):
+    for ext in (".mp4", ".webm", ".mkv"):
         p = OUT / f"{stem}{ext}"
         if p.exists() and p.stat().st_size > 1000:
             return p
-    # yt-dlp may add id suffix; glob
-    matches = sorted(OUT.glob(f"{stem}.*"))
-    for p in matches:
+    for p in sorted(OUT.glob(f"{stem}.*")):
         if p.suffix.lower() in {".mp4", ".webm", ".mkv"} and p.stat().st_size > 1000:
             return p
     return None
@@ -194,13 +196,16 @@ def write_manifest(files: dict[str, str]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Download own Channel Baul media")
-    parser.add_argument("--limit", type=int, default=14, help="Max YouTube own videos (featured+shorts first)")
-    parser.add_argument("--ig-limit", type=int, default=6, help="Max Instagram own reels to try")
+    parser.add_argument("--limit", type=int, default=14, help="Max YouTube own videos")
+    parser.add_argument("--ig-limit", type=int, default=6, help="Max Instagram own reels")
     parser.add_argument("--youtube-only", action="store_true")
     parser.add_argument("--instagram-only", action="store_true")
     args = parser.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)
+    ff = find_ffmpeg()
+    print(f"ffmpeg: {ff or 'MISSING'}")
+
     targets: list[tuple[str, str, str]] = []
     if not args.instagram_only:
         targets.extend(own_youtube_targets(args.limit))
@@ -208,10 +213,10 @@ def main() -> int:
         targets.extend(own_instagram_targets(args.ig_limit))
 
     if not targets:
-        print("No own targets found in feed.json / videos.json / instagram-own.json")
+        print("No own targets found")
         return 1
 
-    print(f"Targets: {len(targets)} (own only; news embeds untouched)")
+    print(f"Targets: {len(targets)} (own only; hemp/news embeds untouched)")
     files: dict[str, str] = {}
     if MANIFEST.exists():
         try:
@@ -232,9 +237,9 @@ def main() -> int:
 
     write_manifest(files)
     total = sum((OUT / name).stat().st_size for name in files.values() if (OUT / name).exists())
-    print(f"Total local bytes: {total / (1024 * 1024):.1f} MB across {len(files)} files")
+    print(f"Total local: {total / (1024 * 1024):.1f} MB across {len(files)} files")
     if oversized:
-        print("Over commit soft cap — keep local / host on R2 later, YT embed remains fallback:")
+        print("Over soft commit cap — prefer R2 later; embed remains fallback:")
         for line in oversized:
             print(" ", line)
     return 0

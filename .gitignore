@@ -5,4 +5,9 @@ scripts/__pycache__/
 __pycache__/
 # Oversized own downloads — host on R2/Cloudflare later; YT/IG embed is fallback
 media/own/large/
+tools/ffmpeg/
+media/own/*.part
+media/own/*.ytdl
+media/own/*.f*.mp4
+media/own/*.f*.m4a
 

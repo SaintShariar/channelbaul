@@ -104,6 +104,10 @@ const SECTION_TONE = { home: "dark", videos: "light", shorts: "dark", wall: "lig
 const FILTERS = ["All", "Channel Baul", "News", "Shorts", "Links", "Mine", "Wild", "Music", "Sports", "Life"];
 const MAX_UPLOAD = 200 * 1024 * 1024;
 const YT_CHANNEL = "https://www.youtube.com/@ChannelBaul420";
+const IG_CHANNEL = "https://www.instagram.com/baul_international/";
+const LOGO_SRC = "logo-small.jpg";
+const IG_MARK = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#E1306C"/><rect x="6.2" y="6.2" width="11.6" height="11.6" rx="3.4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="16.3" cy="7.8" r="0.9" fill="#fff"/></svg>`;
+const YT_MARK = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#FF0033"/><path fill="#fff" d="M10 8.1v7.8l6.4-3.9z"/></svg>`;
 const NEWS_SOURCE_RE = /news|vox|al jazeera|democracy now|guardian|last\s*week|dw\b|bbc|cnn|intercept|middle east eye|mondoweiss/i;
 const CANNABIS_TOPIC_RE = /^(cannabis|hemp|psychedelics|legalization|red_states)$/i;
 /** Weed/hemp or psychedelic substance markers for Breaking legalization filter. */
@@ -293,7 +297,7 @@ function channelClip(v) {
 }
 
 function ytIdFromFeed(item) {
-  const fromId = String(item.id || "").match(/^yt:([\w-]{11})$/);
+  const fromId = String(item.id || "").match(/^yt[:-]([\w-]{11})$/);
   if (fromId) return fromId[1];
   const fromUrl = String(item.url || "").match(/(?:v=|shorts\/|embed\/|youtu\.be\/)([\w-]{11})/);
   return fromUrl ? fromUrl[1] : "";
@@ -624,12 +628,13 @@ function isShortsArticleCard(clip) {
 
 function shortsEligible(clip) {
   if (!clip) return false;
-  if (clip.source === "sample") return false;
+  // Samples are ok as a fail-soft Shorts placeholder until feed loads.
+  if (clip.source === "sample") return !!clip.vertical;
   const own = !!(clip.own || clip.source === "channel");
   if (own) {
-    // Own Channel Baul + own IG embeds: vertical shorts / youtube / instagram reels.
-    if (clip.platform === "instagram") return isPlayableShort(clip);
-    return isPlayableShort(clip) && (clip.vertical || clip.platform === "youtube");
+    // Own Channel Baul: vertical / Shorts only (keep feed light so Home/Shorts never stall).
+    if (clip.platform === "instagram") return !!clip.src;
+    return !!(clip.vertical && isPlayableShort(clip));
   }
   if (isShortsCannabisNews(clip)) {
     return isPlayableShort(clip) || isShortsArticleCard(clip);
@@ -638,9 +643,11 @@ function shortsEligible(clip) {
   return !!(clip.vertical && isPlayableShort(clip));
 }
 
+const SHORTS_PAGE = 24;
+
 function shortsItems() {
   const pool = allClips().filter(shortsEligible);
-  const own = pool.filter((c) => c.own || c.source === "channel" || c.source === "upload");
+  const own = pool.filter((c) => c.own || c.source === "channel" || c.source === "upload" || c.source === "sample");
   const news = pool
     .filter((c) => isShortsCannabisNews(c))
     .sort((a, b) => {
@@ -656,11 +663,11 @@ function shortsItems() {
     if (i < own.length) mixed.push(own[i]);
     if (i < news.length) mixed.push(news[i]);
   }
-  // Append any leftover eligible (e.g. pasted vertical links)
   for (const c of pool) {
     if (!mixed.includes(c)) mixed.push(c);
   }
-  return mixed;
+  // Cap each loop — maybeExtendShorts repeats this page for infinite scroll.
+  return mixed.slice(0, SHORTS_PAGE);
 }
 
 function isMine(clip) {
@@ -681,10 +688,47 @@ function repostCount(clip) {
 
 /* ---------- view pieces ---------- */
 
+function ytIdOf(clip) {
+  if (!clip) return "";
+  const mid = clip.media && clip.media.platform === "youtube" ? String(clip.media.id || "") : "";
+  if (/^[\w-]{11}$/.test(mid)) return mid;
+  const fromId = String(clip.id || "").match(/^yt[:-]([\w-]{11})$/);
+  if (fromId) return fromId[1];
+  const fromUrl = String(clip.media?.url || clip.href || "").match(/(?:v=|shorts\/|embed\/|youtu\.be\/)([\w-]{11})/);
+  return fromUrl ? fromUrl[1] : "";
+}
+
+/** Landing/shorts still. YouTube: hqdefault → mqdefault → logo. Others: stored https thumb → logo. */
+function thumbImgTag(clip) {
+  const yid = ytIdOf(clip);
+  if (yid) {
+    const hq = `https://i.ytimg.com/vi/${yid}/hqdefault.jpg`;
+    const mq = `https://i.ytimg.com/vi/${yid}/mqdefault.jpg`;
+    return `<img src="${esc(hq)}" alt="" loading="eager" decoding="async" data-fb="${esc(mq)}|${LOGO_SRC}" />`;
+  }
+  const stored = typeof clip?.thumb === "string" && /^https:\/\//i.test(clip.thumb) ? clip.thumb : "";
+  if (stored) return `<img src="${esc(stored)}" alt="" loading="eager" decoding="async" data-fb="${LOGO_SRC}" />`;
+  return `<img src="${LOGO_SRC}" alt="" class="is-logo" loading="eager" decoding="async" />`;
+}
+
+function advanceThumb(img) {
+  if (!(img instanceof HTMLImageElement)) return;
+  const raw = img.getAttribute("data-fb");
+  if (!raw) return;
+  const next = raw.split("|").filter(Boolean);
+  const src = next.shift();
+  if (!src) {
+    img.removeAttribute("data-fb");
+    return;
+  }
+  if (next.length) img.setAttribute("data-fb", next.join("|"));
+  else img.removeAttribute("data-fb");
+  if (/logo-small\.jpg/.test(src)) img.classList.add("is-logo");
+  img.src = src;
+}
+
 function thumb(clip, extra = "") {
-  let img = "";
-  if (clip.thumb) img = `<img src="${esc(clip.thumb)}" alt="" loading="lazy" />`;
-  else if (clip.src) img = `<video src="${esc(clip.src)}#t=0.5" muted preload="metadata" playsinline></video>`;
+  const img = thumbImgTag(clip);
   const badge = clip.source === "sample" ? clip.category : PLATFORMS[clip.platform];
   return `<span class="thumb ${extra}">${img}<b>${esc(badge)}</b><i>Play</i>${
     clip.length ? `<em>${esc(clip.length)}</em>` : ""
@@ -846,6 +890,23 @@ function tickerClips() {
 
 function render() {
   const active = state.activeId ? clipById(state.activeId) : null;
+  let body = "";
+  try {
+    if (state.section === "home") body = ticker() + home();
+    else if (state.section === "videos" && !active) body = browse();
+    else if (state.section === "videos" && active) body = watch(active);
+    else if (state.section === "shorts") body = shorts();
+    else if (state.section === "wall") body = wall();
+  } catch (err) {
+    console.error("Channelbaul render section failed", err);
+    state.section = "home";
+    try {
+      body = ticker() + home();
+    } catch (err2) {
+      console.error("Channelbaul home fallback failed", err2);
+      body = `<main class="home base"><p class="empty">CHANNELBAUL — tap Home. Feed will retry.</p></main>`;
+    }
+  }
   app.innerHTML = `
     <header class="bar base">
       <button class="logo" data-go="home" type="button" aria-label="Channelbaul home">
@@ -866,11 +927,7 @@ function render() {
         <button type="submit" class="btn">Search</button>
       </form>
     </header>
-    ${state.section === "home" ? ticker() + home() : ""}
-    ${state.section === "videos" && !active ? browse() : ""}
-    ${state.section === "videos" && active ? watch(active) : ""}
-    ${state.section === "shorts" ? shorts() : ""}
-    ${state.section === "wall" ? wall() : ""}
+    ${body}
     ${
       state.section === "shorts"
         ? ""
@@ -879,8 +936,12 @@ function render() {
   `;
   applyTone();
   measureBar();
-  wireShorts();
-  wireFeaturedAutoplay();
+  try {
+    wireShorts();
+    wireFeaturedAutoplay();
+  } catch (err) {
+    console.error("Channelbaul wire failed", err);
+  }
   updateHash(active);
 }
 
@@ -968,7 +1029,10 @@ function home() {
   const flat = rest.filter((c) => !c.vertical);
   const tall = rest
     .filter((c) => c.vertical)
-    .sort((a, b) => Number(b.platform === "instagram") - Number(a.platform === "instagram"));
+    .sort((a, b) => {
+      const pic = (c) => (ytIdOf(c) || /^https:\/\//.test(String(c.thumb || "")) ? 1 : 0);
+      return pic(b) - pic(a);
+    });
   const cannabisBand = flat.filter((c) => isCannabisClip(c));
   const news = newsClips().filter((c) => c !== featured && !c.vertical && isLatinEnglishTitle(c.title));
   const risePool = cannabisBand.length ? cannabisBand : news.length ? news : flat;
@@ -1122,21 +1186,28 @@ function browse() {
     </main>`;
 }
 
+function safeLocalVideo(src, opts) {
+  try {
+    if (typeof localVideoHtml === "function") return localVideoHtml(src, opts);
+  } catch {
+    /* fall through */
+  }
+  return `<video src="${esc(src)}" playsinline muted ${opts?.autoplay ? "autoplay" : "controls"} data-own></video>`;
+}
+
 function featurePoster(clip) {
-  if (clip.src) return localVideoHtml(clip.src, { autoplay: false, title: clip.title });
-  if (clip.thumb) return `<img src="${esc(clip.thumb)}" alt="" loading="lazy" /><span class="short-play">▶</span>`;
-  return thumb(clip);
+  return `${thumbImgTag(clip)}<span class="short-play">▶</span>`;
 }
 
 function featureLiveHtml(clip) {
-  if (clip.src) return localVideoHtml(clip.src, { autoplay: true, title: clip.title });
+  if (clip.src) return safeLocalVideo(clip.src, { autoplay: true, title: clip.title });
   if (clip.media) return mediaHtml(clip.media, { autoplay: true, title: clip.title });
   return featurePoster(clip);
 }
 
 function player(clip) {
   if (clip.src || clip.source === "upload") {
-    return `<div class="player ${clip.vertical ? "tall" : ""}">${localVideoHtml(clip.src, {
+    return `<div class="player ${clip.vertical ? "tall" : ""}">${safeLocalVideo(clip.src, {
       autoplay: true,
       loop: !!clip.vertical,
       controls: true,
@@ -1231,9 +1302,15 @@ function shortTopicPill(clip) {
   return "";
 }
 
+function channelBrandLinks() {
+  return `<div class="short-brands"><a href="${IG_CHANNEL}" target="_blank" rel="noopener" aria-label="Instagram baul_international">${IG_MARK}</a><a href="${YT_CHANNEL}" target="_blank" rel="noopener" aria-label="YouTube Channel Baul">${YT_MARK}</a></div>`;
+}
+
 function shortPoster(clip) {
   if (isShortsArticleCard(clip)) {
-    return `<div class="short-article" style="${clip.thumb ? `background-image:url('${esc(clip.thumb)}')` : ""}">
+    const bg = typeof clip.thumb === "string" && clip.thumb.startsWith("https://") ? clip.thumb : "";
+    return `<div class="short-article" style="${bg ? `background-image:url('${esc(bg)}')` : ""}">
+      ${bg ? "" : thumbImgTag(clip)}
       <div class="short-article-inner">
         <span class="pill">${esc(shortTopicPill(clip) || "News")}</span>
         <h2>${esc(clip.title)}</h2>
@@ -1242,16 +1319,13 @@ function shortPoster(clip) {
       </div>
     </div>`;
   }
-  if (clip.src) return `<video src="${esc(clip.src)}" muted loop playsinline preload="metadata" data-own></video>`;
-  if (clip.thumb) return `<img src="${esc(clip.thumb)}" alt="" loading="lazy" />`;
-  return `<span class="short-placeholder"></span>`;
+  return thumbImgTag(clip);
 }
 
-function shortLiveHtml(clip) {
-  if (isShortsArticleCard(clip)) return shortPoster(clip);
-  if (clip.src) return localVideoHtml(clip.src, { autoplay: true, loop: true, title: clip.title });
-  if (clip.media) return mediaHtml(clip.media, { autoplay: true, title: clip.title });
-  return shortPoster(clip);
+function shortPlayerHtml(clip, autoplay) {
+  if (clip.src) return safeLocalVideo(clip.src, { autoplay, loop: true, title: clip.title });
+  if (clip.media && clip.media.platform !== "article") return mediaHtml(clip.media, { autoplay, title: clip.title });
+  return "";
 }
 
 function shortCard(clip, key) {
@@ -1262,19 +1336,19 @@ function shortCard(clip, key) {
   const who = shortHandle(clip);
   const avatar =
     clip.source === "channel" || clip.own || clip.platform === "instagram"
-      ? `<img src="logo-small.jpg" alt="" />`
+      ? `<img src="${LOGO_SRC}" alt="" />`
       : `<span>${esc(String(who || "?").slice(0, 1))}</span>`;
   return `
-    <section class="short${isShortsArticleCard(clip) ? " is-article" : ""}" data-short="${esc(clip.id)}" data-key="${key}">
+    <section class="short${isShortsArticleCard(clip) ? " is-article" : ""}" data-short="${esc(clip.id)}" data-key="${key}" data-role="poster">
       <div class="short-frame">
         <div class="short-media">${shortPoster(clip)}</div>
         <div class="short-info">
-          <strong>@${esc(who)}</strong>
+          ${channelBrandLinks()}
           <p>${esc(clip.title)}</p>
           ${pill ? `<span class="pill">${esc(pill)}</span>` : ""}
         </div>
         <div class="rail">
-          <button type="button" class="rail-avatar" data-open="${esc(clip.id)}" aria-label="Open @${esc(who)}">${avatar}</button>
+          <button type="button" class="rail-avatar" data-open="${esc(clip.id)}" aria-label="Open clip">${avatar}</button>
           <button type="button" class="${liked ? "is-on" : ""}" data-like-clip="${esc(clip.id)}" aria-pressed="${liked}"><b>♥</b><span data-n>${fmtNum(likeCount(clip))}</span></button>
           <button type="button" data-comments-clip="${esc(clip.id)}"><b>✎</b><span data-c>${comments}</span></button>
           <button type="button" class="${reposted ? "is-on" : ""}" data-repost-clip="${esc(clip.id)}" aria-pressed="${reposted}"><b>↻</b><span data-n>${fmtNum(repostCount(clip))}</span></button>
@@ -1291,50 +1365,143 @@ function shortsLoop(loop) {
 }
 
 function shorts() {
+  const items = shortsItems();
+  if (!items.length) {
+    return `<main class="shorts base" data-shorts tabindex="-1" aria-label="Shorts feed"><section class="short" data-role="poster"><div class="short-frame"><div class="short-media">${thumbImgTag({})}</div><div class="short-info">${channelBrandLinks()}<p>Shorts will show Channel Baul and cannabis news here.</p></div></div></section></main>`;
+  }
   let html = "";
   for (let loop = 0; loop < state.shortsLoops; loop++) html += shortsLoop(loop);
   return `<main class="shorts base" data-shorts tabindex="-1" aria-label="Shorts feed">${html}</main>`;
 }
 
-let shortsObserver;
+let shortsScrollRaf = 0;
+let shortsPlayTimer = 0;
+
+function shortSlides(feed) {
+  return feed ? feed.querySelectorAll(".short") : [];
+}
+
+function shortIndexAt(feed) {
+  const slides = shortSlides(feed);
+  const box = feed.getBoundingClientRect();
+  const mid = box.top + box.height * 0.5;
+  let index = 0;
+  let best = Infinity;
+  for (let i = 0; i < slides.length; i++) {
+    const r = slides[i].getBoundingClientRect();
+    const d = Math.abs(r.top + r.height * 0.5 - mid);
+    if (d < best) {
+      best = d;
+      index = i;
+    }
+  }
+  return { slides, index };
+}
+
+function unloadShort(el) {
+  if (!el || el.dataset.role === "poster") return;
+  const clip = clipById(el.dataset.short);
+  const slot = el.querySelector(".short-media");
+  const video = slot?.querySelector("video");
+  if (video) {
+    try {
+      video.pause();
+    } catch {
+      /* already gone */
+    }
+  }
+  el.dataset.role = "poster";
+  el.classList.remove("is-live", "is-buffering");
+  if (clip && slot) slot.innerHTML = shortPoster(clip);
+}
+
+function mountShort(el, role) {
+  if (!el || el.dataset.role === role) return;
+  const clip = clipById(el.dataset.short);
+  const slot = el.querySelector(".short-media");
+  if (!clip || !slot || isShortsArticleCard(clip)) {
+    if (el) el.dataset.role = "poster";
+    return;
+  }
+  if (role === "play" && el.dataset.role === "preload") {
+    const video = slot.querySelector("video");
+    if (video) {
+      el.dataset.role = "play";
+      el.classList.add("is-live", "is-buffering");
+      video.muted = true;
+      const done = () => el.classList.remove("is-buffering");
+      video.addEventListener("loadeddata", done, { once: true });
+      video.addEventListener("canplay", done, { once: true });
+      const pending = video.play();
+      if (pending && typeof pending.then === "function") pending.then(done).catch(() => {});
+      return;
+    }
+  }
+  const autoplay = role === "play";
+  const media = shortPlayerHtml(clip, autoplay);
+  el.dataset.role = media ? role : "poster";
+  el.classList.toggle("is-live", !!media && autoplay);
+  el.classList.toggle("is-buffering", !!media && autoplay);
+  const spin = autoplay && media ? `<span class="short-spin" aria-hidden="true"></span>` : "";
+  slot.innerHTML = `${shortPoster(clip)}${spin}${media}`;
+  const node = slot.querySelector("video, iframe");
+  if (!node) return;
+  const done = () => el.classList.remove("is-buffering");
+  node.addEventListener("loadeddata", done, { once: true });
+  node.addEventListener("canplay", done, { once: true });
+  node.addEventListener("load", done, { once: true });
+  if (node.tagName === "VIDEO" && autoplay) {
+    node.muted = true;
+    const pending = node.play();
+    if (pending && typeof pending.then === "function") pending.then(done).catch(() => {});
+  }
+}
+
+function releaseDriftingEmbeds(feed) {
+  const { slides, index } = shortIndexAt(feed);
+  const active = slides[index];
+  const top = active ? active.getBoundingClientRect().top - feed.getBoundingClientRect().top : 0;
+  const drifting = Math.abs(top) > 12;
+  for (let i = 0; i < slides.length; i++) {
+    const keep = !drifting && (i === index || i === index + 1);
+    if (!keep) unloadShort(slides[i]);
+  }
+  if (active && index >= slides.length - 3) maybeExtendShorts(active);
+}
+
+function scheduleShortsPlay(feed) {
+  clearTimeout(shortsPlayTimer);
+  shortsPlayTimer = setTimeout(() => {
+    if (!feed.isConnected) return;
+    const { slides, index } = shortIndexAt(feed);
+    for (let i = 0; i < slides.length; i++) {
+      if (i === index) mountShort(slides[i], "play");
+      else if (i === index + 1) mountShort(slides[i], "preload");
+      else unloadShort(slides[i]);
+    }
+  }, 180);
+}
+
+function onShortsScroll(event) {
+  const feed = event.currentTarget;
+  if (shortsScrollRaf) return;
+  shortsScrollRaf = requestAnimationFrame(() => {
+    shortsScrollRaf = 0;
+    releaseDriftingEmbeds(feed);
+    scheduleShortsPlay(feed);
+  });
+}
 
 function wireShorts() {
-  shortsObserver?.disconnect();
-  shortsObserver = null;
   const feed = app.querySelector("[data-shorts]");
   if (!feed) return;
-  shortsObserver = new IntersectionObserver(
-    (entries) => entries.forEach((e) => setShortLive(e.target, e.isIntersecting && e.intersectionRatio >= 0.6)),
-    { root: feed, threshold: [0, 0.6, 1] },
-  );
-  feed.querySelectorAll(".short").forEach((el) => shortsObserver.observe(el));
+  feed.addEventListener("scroll", onShortsScroll, { passive: true });
   if (state.startShort) {
     const target = feed.querySelector(`[data-short="${CSS.escape(state.startShort)}"]`);
     state.startShort = null;
     if (target) feed.scrollTop = target.offsetTop;
   }
-}
-
-function setShortLive(el, on) {
-  if (el.classList.contains("is-live") === on) return;
-  el.classList.toggle("is-live", on);
-  const clip = clipById(el.dataset.short);
-  const slot = el.querySelector(".short-media");
-  if (!clip || !slot) return;
-  if (isShortsArticleCard(clip)) {
-    if (on) maybeExtendShorts(el);
-    return;
-  }
-  const own = slot.querySelector("video[data-own]");
-  if (own && clip.src) {
-    if (on) {
-      own.muted = true;
-      own.play().catch(() => {});
-    } else own.pause();
-  } else {
-    slot.innerHTML = on ? shortLiveHtml(clip) : shortPoster(clip);
-  }
-  if (on) maybeExtendShorts(el);
+  scheduleShortsPlay(feed);
 }
 
 let featuredObserver;
@@ -1351,19 +1518,34 @@ function wireFeaturedAutoplay() {
       entries.forEach((e) => {
         const on = e.isIntersecting && e.intersectionRatio >= 0.45;
         const live = slot.classList.contains("is-live");
-        if (on === live) {
-          if (on) {
-            const v = slot.querySelector("video[data-own]");
-            if (v) {
-              v.muted = true;
-              v.play().catch(() => {});
-            }
-          }
+        if (on === live) return;
+        slot.classList.toggle("is-live", on);
+        if (!on) {
+          slot.querySelectorAll("iframe, video").forEach((node) => node.remove());
+          if (!slot.querySelector("img")) slot.innerHTML = featurePoster(clip);
           return;
         }
-        slot.classList.toggle("is-live", on);
-        if (on) slot.innerHTML = featureLiveHtml(clip);
-        else slot.innerHTML = featurePoster(clip);
+        if (!slot.querySelector("img")) slot.innerHTML = featurePoster(clip);
+        if (!slot.querySelector("iframe, video")) {
+          slot.insertAdjacentHTML("beforeend", featureLiveHtml(clip));
+          const frame = slot.querySelector("iframe");
+          if (frame) {
+            frame.style.opacity = "0";
+            frame.addEventListener(
+              "load",
+              () => {
+                frame.style.opacity = "1";
+              },
+              { once: true },
+            );
+          }
+        }
+        const v = slot.querySelector("video");
+        if (v) {
+          v.muted = true;
+          const pending = v.play();
+          if (pending && typeof pending.catch === "function") pending.catch(() => {});
+        }
       });
     },
     { threshold: [0, 0.45, 1] },
@@ -1373,19 +1555,17 @@ function wireFeaturedAutoplay() {
 
 function maybeExtendShorts(el) {
   const feed = el.parentElement;
+  if (!feed) return;
   const all = feed.querySelectorAll(".short");
   const index = Array.prototype.indexOf.call(all, el);
   if (index < all.length - 3 || state.shortsLoops >= 40) return;
-  const before = all.length;
   feed.insertAdjacentHTML("beforeend", shortsLoop(state.shortsLoops));
   state.shortsLoops += 1;
-  const added = feed.querySelectorAll(".short");
-  for (let i = before; i < added.length; i++) shortsObserver?.observe(added[i]);
 }
 
 function stepShorts(dir) {
   const feed = app.querySelector("[data-shorts]");
-  if (feed) feed.scrollBy({ top: dir * feed.clientHeight, behavior: "smooth" });
+  if (feed) feed.scrollBy({ top: dir * feed.clientHeight, behavior: "auto" });
 }
 
 /* ---------- wall ---------- */
@@ -2125,9 +2305,25 @@ function readHash() {
   }
 }
 
+function fetchJson(url, ms = 8000) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  return fetch(url, { cache: "no-cache", signal: ctrl.signal }).finally(() => clearTimeout(timer));
+}
+
+function safeRender() {
+  try {
+    render();
+  } catch (err) {
+    console.error(err);
+    if (!app) return;
+    app.innerHTML = `<header class="bar base"><button class="logo" type="button" data-go="home"><span>CHANNELBAUL</span></button></header><main class="home base"><p class="empty">Channelbaul is up.</p></main>`;
+  }
+}
+
 async function loadEngagement() {
   try {
-    const res = await fetch("engagement.json", { cache: "no-cache" });
+    const res = await fetchJson("engagement.json");
     if (!res.ok) return;
     state.engagement = await res.json();
     seedCommentsFromEngagement();
@@ -2140,7 +2336,7 @@ async function loadEngagement() {
 async function loadOwnMedia() {
   state.ownMedia = {};
   try {
-    const res = await fetch("media/own/manifest.json", { cache: "no-cache" });
+    const res = await fetchJson("media/own/manifest.json");
     if (!res.ok) return;
     const data = await res.json();
     const files = data && typeof data.files === "object" ? data.files : data;
@@ -2154,7 +2350,7 @@ async function loadChannel() {
   state.channel = [];
   state.feedMeta = null;
   try {
-    const feedRes = await fetch("feed.json", { cache: "no-cache" });
+    const feedRes = await fetchJson("feed.json");
     if (feedRes.ok) {
       const data = await feedRes.json();
       const items = Array.isArray(data.items) ? data.items : [];
@@ -2169,7 +2365,7 @@ async function loadChannel() {
     /* fall through to videos.json */
   }
   try {
-    const res = await fetch("videos.json", { cache: "no-cache" });
+    const res = await fetchJson("videos.json");
     if (!res.ok) return;
     const data = await res.json();
     state.channel = (Array.isArray(data.videos) ? data.videos : [])
@@ -2183,7 +2379,10 @@ async function loadChannel() {
 
 async function loadUploads() {
   try {
-    const records = await uploadsDb.all();
+    const records = await Promise.race([
+      uploadsDb.all(),
+      new Promise((_, reject) => setTimeout(() => reject(new Error("uploads")), 4000)),
+    ]);
     state.uploads = records
       .sort((a, b) => b.addedAt - a.addedAt)
       .map((rec) => uploadClip(rec, URL.createObjectURL(rec.blob)));
@@ -2194,18 +2393,56 @@ async function loadUploads() {
 
 window.addEventListener("hashchange", () => {
   readHash();
-  render();
+  safeRender();
 });
 
-readHash();
-render();
-const ready = Promise.all([loadOwnMedia(), loadEngagement(), loadChannel(), loadUploads()]).then(() => {
+function refreshAfterData() {
   // Re-apply engagement + local own media after feed load.
   state.channel = state.channel.map(decorateClip).filter(Boolean);
-  seedCommentsFromEngagement();
+  try {
+    seedCommentsFromEngagement();
+  } catch {
+    /* comments optional */
+  }
   const feed = app.querySelector("[data-shorts]");
   const top = feed ? feed.scrollTop : 0;
-  render();
+  safeRender();
   const again = app.querySelector("[data-shorts]");
   if (again) again.scrollTop = top;
+}
+
+document.addEventListener(
+  "error",
+  (event) => {
+    if (event.target instanceof HTMLImageElement) advanceThumb(event.target);
+  },
+  true,
+);
+document.addEventListener(
+  "load",
+  (event) => {
+    const img = event.target;
+    if (!(img instanceof HTMLImageElement) || !img.hasAttribute("data-fb")) return;
+    if (/ytimg\.com/i.test(img.currentSrc || img.src) && img.naturalWidth > 0 && img.naturalWidth <= 120) {
+      advanceThumb(img);
+    }
+  },
+  true,
+);
+
+readHash();
+safeRender();
+// Progressive boot: paint Home/Shorts as soon as feed is ready — never wait on huge engagement.json.
+loadOwnMedia().catch(() => {}).finally(() => {
+  loadChannel()
+    .catch(() => {})
+    .finally(() => {
+      refreshAfterData();
+      loadEngagement()
+        .catch(() => {})
+        .finally(refreshAfterData);
+      loadUploads()
+        .catch(() => {})
+        .finally(refreshAfterData);
+    });
 });

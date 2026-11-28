@@ -1,5 +1,14 @@
 {
-  "generated": "2026-11-28T22:30:00Z",
-  "note": "Own Channel Baul / baul_international only. Prefer local src; else YouTube/IG embed. Re-run: py -3 scripts/download_own_media.py",
-  "files": {}
+  "generated": "2026-11-28T22:49:52Z",
+  "note": "Own Channel Baul / baul_international only. Prefer local src; else embed.",
+  "files": {
+    "yt:TdL6AnpOwBM": "yt-TdL6AnpOwBM.mp4",
+    "yt:C7Ddus9lhRM": "yt-C7Ddus9lhRM.mp4",
+    "yt:r6-4LNuFCJA": "yt-r6-4LNuFCJA.mp4",
+    "yt:kX3asMeSA8Y": "yt-kX3asMeSA8Y.mp4",
+    "yt:gsIz9jNVf7w": "yt-gsIz9jNVf7w.mp4",
+    "yt:uK5aA4yNFa8": "yt-uK5aA4yNFa8.mp4",
+    "ig:DflnMdyRy_-": "ig-DflnMdyRy_-.mp4",
+    "ig:DfiqgXElEfT": "ig-DfiqgXElEfT.mp4"
+  }
 }

@@ -397,7 +397,7 @@ body.has-overlay #app {
   display: block;
   overflow: hidden;
   aspect-ratio: 16 / 9;
-  background: repeating-linear-gradient(-45deg, #141400, #141400 12px, #1c1c00 12px, #1c1c00 24px);
+  background: #111;
   border: 2px solid var(--edge);
 }
 
@@ -408,11 +408,47 @@ body.has-overlay #app {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  background: #000;
+  background: #111;
+}
+
+.thumb img.is-logo,
+.feature-player img.is-logo,
+.short-media img.is-logo {
+  object-fit: contain;
+  padding: 16%;
+  background: #111;
 }
 
 .thumb.vert {
   aspect-ratio: 9 / 16;
+}
+
+.tall .thumb,
+.card .thumb,
+.rise .thumb {
+  background-color: #111;
+  background-image: url("logo-small.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 42%;
+}
+
+.tall .thumb {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  min-height: 240px;
+}
+
+.card .thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 120px;
+}
+
+.rise .thumb {
+  width: 108px;
+  min-height: 72px;
+  flex: none;
 }
 
 .thumb i,
@@ -517,10 +553,13 @@ body.has-overlay #app {
 }
 
 .feature-player img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+  background: #111;
 }
 
 .feature-player .short-play {
@@ -961,6 +1000,12 @@ body.has-overlay #app {
 
 /* ---------- shorts (TikTok / YT Shorts 1:1) ---------- */
 
+body:has(.shorts),
+body:has(.shorts) #app {
+  overflow: hidden;
+  height: 100%;
+}
+
 body:has(.shorts) .bar {
   background: rgba(0, 0, 0, 0.72);
   border-bottom-color: rgba(255, 255, 255, 0.12);
@@ -968,9 +1013,12 @@ body:has(.shorts) .bar {
 
 .shorts {
   height: calc(100dvh - var(--bar-h));
-  overflow-y: auto;
+  overflow-y: scroll;
   scroll-snap-type: y mandatory;
+  scroll-behavior: auto;
   overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
   background: #000;
   color: #fff;
@@ -987,10 +1035,11 @@ body:has(.shorts) .bar {
 .short {
   height: 100%;
   scroll-snap-align: start;
-  scroll-snap-stop: always;
+  scroll-snap-stop: normal;
   display: block;
   padding: 0;
   position: relative;
+  touch-action: pan-y;
 }
 
 .short-frame {
@@ -1003,6 +1052,53 @@ body:has(.shorts) .bar {
   border: 0;
   box-shadow: none;
   overflow: hidden;
+}
+
+.short-media iframe,
+.short-media video {
+  pointer-events: none;
+}
+
+.short-spin {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 4;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  animation: shortspin 0.7s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes shortspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.short-brands {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  pointer-events: auto;
+  margin: 0 0 8px;
+}
+
+.short-brands a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  pointer-events: auto;
+}
+
+.short-brands svg {
+  width: 32px;
+  height: 32px;
+  display: block;
 }
 
 .short-media,
