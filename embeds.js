@@ -142,7 +142,16 @@ function mediaHtml(media, { autoplay = false, title = "Video" } = {}) {
   }
   const src = embedSrc(media, autoplay);
   if (!src) return "";
-  return `<iframe src="${escapeHtml(src)}" title="${escapeHtml(title)}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  return `<iframe src="${escapeHtml(src)}" title="${escapeHtml(title)}" loading="${autoplay ? "eager" : "lazy"}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+}
+
+/** Local self-hosted file playback (own Channel Baul / IG downloads). */
+function localVideoHtml(src, { autoplay = false, loop = autoplay, controls = !autoplay, title = "Video" } = {}) {
+  const attrs = ["playsinline", `preload="${autoplay ? "auto" : "metadata"}"`, "data-own"];
+  if (autoplay) attrs.push("autoplay", "muted");
+  if (loop) attrs.push("loop");
+  if (controls) attrs.push("controls");
+  return `<video src="${escapeHtml(src)}" title="${escapeHtml(title)}" ${attrs.join(" ")}></video>`;
 }
 
 function thumbFor(media) {
