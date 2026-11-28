@@ -315,8 +315,16 @@ function feedClip(item) {
     }
   }
   if (!media) return null;
-  const sourceName = String(item.source || item.author || PLATFORMS[media.platform] || "Feed");
-  const own = !!item.own || /channel\s*baul/i.test(sourceName);
+  const isIg = media.platform === "instagram" || item.platform === "instagram";
+  const sourceName = String(
+    isIg
+      ? item.author || item.source || "baul_international"
+      : item.source || item.author || PLATFORMS[media.platform] || "Feed",
+  );
+  const own =
+    !!item.own ||
+    /channel\s*baul/i.test(sourceName) ||
+    /baul_international/i.test(String(item.author || sourceName));
   const topic = String(item.topic || (own ? "own" : "global"));
   const tags = Array.isArray(item.tags) ? item.tags.map(String) : [];
   const cannabis = own
@@ -333,14 +341,19 @@ function feedClip(item) {
         ? ""
         : thumbFor(media);
   const views = typeof item.views === "number" ? `${fmtNum(item.views)} view${item.views === 1 ? "" : "s"}` : "";
-  const title = String(item.title || (articleOnly ? "Article" : "Video")).trim();
+  let title = String(item.title || (articleOnly ? "Article" : "Video")).trim();
+  if (isIg && (!title || /^Instagram (reel|post)\b/i.test(title))) {
+    title = `@${String(item.author || "baul_international").replace(/^@/, "")}`;
+  }
+  const vertical = !!(media.vertical || item.vertical || (isIg && item.ig_kind === "reel"));
+  if (isIg && media) media.vertical = vertical;
   return {
     id: String(item.id || `${media.platform}-${media.id}`).replace(/[^\w:-]/g, "-"),
     title,
-    channel: sourceName,
+    channel: own && isIg ? "Channel Baul · Instagram" : sourceName,
     views,
     age: ago(Date.parse(item.published)),
-    length: media.vertical ? "Short" : articleOnly ? "Article" : "",
+    length: vertical ? "Short" : articleOnly ? "Article" : "",
     category: own ? "Channel Baul" : cannabis ? topic : isNews ? "News" : topic,
     topic,
     tags,
@@ -355,7 +368,7 @@ function feedClip(item) {
     platform: media.platform,
     media,
     thumb,
-    vertical: !!media.vertical,
+    vertical,
     baseLikes: (typeof item.score === "number" ? item.score : 0) + (hashCode(String(item.id)) % 50),
     baseReposts: 1 + (hashCode(String(item.id)) % 25),
   };
@@ -510,7 +523,9 @@ function uploadClip(rec, url) {
 }
 
 function allClips() {
-  return [...state.uploads, ...state.links.map(linkClip).filter(Boolean), ...state.channel, ...SAMPLE_CLIPS];
+  const live = [...state.uploads, ...state.links.map(linkClip).filter(Boolean), ...state.channel];
+  // Only fall back to sample clips when the feed has not loaded yet.
+  return live.length ? live : SAMPLE_CLIPS;
 }
 
 function clipById(id) {
@@ -544,7 +559,15 @@ function newsClips() {
 
 function shortsItems() {
   const verts = allClips().filter((c) => c.vertical);
-  return verts.length ? verts : SAMPLE_CLIPS;
+  // Prefer own Channel Baul + Instagram shorts first in the doom-scroll.
+  return verts.sort((a, b) => {
+    const ao = a.own || a.source === "channel" ? 1 : 0;
+    const bo = b.own || b.source === "channel" ? 1 : 0;
+    if (bo !== ao) return bo - ao;
+    const ai = a.platform === "instagram" ? 1 : 0;
+    const bi = b.platform === "instagram" ? 1 : 0;
+    return bi - ai;
+  });
 }
 
 function isMine(clip) {
@@ -758,7 +781,7 @@ function render() {
     ${
       state.section === "shorts"
         ? ""
-        : `<footer class="site-foot inv"><span>CHANNELBAUL.COM</span><a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a></footer>`
+        : `<footer class="site-foot inv"><span>CHANNELBAUL.COM</span><a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a><a href="https://www.instagram.com/baul_international/" target="_blank" rel="noopener">Instagram @baul_international</a></footer>`
     }
   `;
   applyTone();
@@ -823,18 +846,35 @@ function card(clip, opts = {}) {
     </article>`;
 }
 
-function home() {
-  const clips = sortedHomeClips(allClips().filter((c) => c.own || isLatinEnglishTitle(c.title)));
-  const featured =
+/** Prefer Channel Baul "Ghanja/Ganja interview" as the home featured clip. */
+const PREFERRED_FEATURED_IDS = ["yt:TdL6AnpOwBM", "yt-TdL6AnpOwBM"];
+const PREFERRED_FEATURED_TITLE_RE = /\b(ghanja|ganja)\b.*\binterview\b|\binterview\b.*\b(ghanja|ganja)\b/i;
+
+function pickFeaturedClip(clips) {
+  const byId = clips.find((c) => PREFERRED_FEATURED_IDS.includes(c.id));
+  if (byId) return byId;
+  const byTitle = clips.find(
+    (c) => (c.own || c.source === "channel") && PREFERRED_FEATURED_TITLE_RE.test(String(c.title || "")),
+  );
+  if (byTitle) return byTitle;
+  return (
     clips.find((c) => (c.source === "channel" || c.own) && !c.vertical) ||
     clips.find((c) => c.own) ||
     clips.find((c) => isCannabisClip(c) && !c.vertical) ||
     clips.find((c) => !c.vertical) ||
-    clips[0];
+    clips[0]
+  );
+}
+
+function home() {
+  const clips = sortedHomeClips(allClips().filter((c) => c.own || isLatinEnglishTitle(c.title)));
+  const featured = pickFeaturedClip(clips);
   if (!featured) return `<main class="home base"><p class="empty">No clips yet.</p></main>`;
   const rest = clips.filter((c) => c !== featured);
   const flat = rest.filter((c) => !c.vertical);
-  const tall = rest.filter((c) => c.vertical);
+  const tall = rest
+    .filter((c) => c.vertical)
+    .sort((a, b) => Number(b.platform === "instagram") - Number(a.platform === "instagram"));
   const cannabisBand = flat.filter((c) => isCannabisClip(c));
   const news = newsClips().filter((c) => c !== featured && !c.vertical && isLatinEnglishTitle(c.title));
   const risePool = cannabisBand.length ? cannabisBand : news.length ? news : flat;
@@ -934,7 +974,7 @@ function browse() {
           state.channel.length
             ? `${state.channel.length} feed clips${state.feedMeta ? ` · updated ${esc(state.feedMeta)}` : ""}`
             : "Clips and links"
-        } · @ChannelBaul420</span>
+        } · @ChannelBaul420 · Instagram @baul_international</span>
       </div>
       <a class="btn" href="${YT_CHANNEL}" target="_blank" rel="noopener">Subscribe</a>
       <button type="button" class="btn ghost" data-upload="link">Add a video</button>
