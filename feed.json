@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:30:59Z",
+ "generated": "2026-11-27T18:50:59Z",
  "mode": "full",
  "items": [
   {
@@ -61,7 +61,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 94,
+   "views": 66,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -84,7 +84,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/kX3asMeSA8Y",
    "thumbnail": "https://i4.ytimg.com/vi/kX3asMeSA8Y/hqdefault.jpg",
    "published": "2026-11-25T23:09:38+00:00",
-   "views": 5,
+   "views": 4,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -202,7 +202,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/SdXrqSDNgdQ",
    "thumbnail": "https://i4.ytimg.com/vi/SdXrqSDNgdQ/hqdefault.jpg",
    "published": "2026-11-21T18:08:24+00:00",
-   "views": 11,
+   "views": 10,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -1318,60 +1318,34 @@
    "breaking": false
   },
   {
-   "id": "rss:133520062615",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Minnesota Will Allow Continued Hemp THC Product Sales Even If Federal Ban Takes Effect, Top Cannabis Official Says",
-   "url": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 14:02:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:754931022743",
+   "id": "rss:967629713943",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
    "own": false,
-   "title": "The Hemp Ban Comes for Weed Seeds December 11. A Breeder Warns It Could Limit Which Strains You Can Grow.",
-   "url": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "title": "Washington Is About to Ban Most Hemp THC. Some States Will Keep Selling It Anyway.",
+   "url": "https://hightimes.com/news/hemp-ban-states-keep-selling-thc-december-11/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-states-keep-selling-thc-december-11",
    "embed": "",
    "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 19:18:02 +0000",
+   "published": "Sun, 22 Nov 2026 14:09:00 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "High Times",
-   "permalink": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "permalink": "https://hightimes.com/news/hemp-ban-states-keep-selling-thc-december-11/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-states-keep-selling-thc-december-11",
    "lang": "en",
    "tags": [
     "cannabis",
     "hemp",
+    "usa",
     "breaking",
     "legalization"
    ],
    "breaking": true
   },
   {
-   "id": "rss:106049107021",
+   "id": "rss:439856263569",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -1397,7 +1371,7 @@
    "breaking": true
   },
   {
-   "id": "rss:840173384475",
+   "id": "rss:691713421019",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1423,6 +1397,32 @@
    "breaking": true
   },
   {
+   "id": "rss:430275586544",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "South Carolina Health Officials Promise To Address Senator’s Medical Marijuana Access Concerns Within 30 Days",
+   "url": "https://www.marijuanamoment.net/south-carolina-health-officials-promise-to-address-senators-medical-marijuana-access-concerns-within-30-days/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 25 Nov 2026 12:24:21 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/south-carolina-health-officials-promise-to-address-senators-medical-marijuana-access-concerns-within-30-days/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:sLW0nbXDY30",
    "platform": "youtube",
    "source": "High Times",
@@ -1433,7 +1433,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sLW0nbXDY30",
    "thumbnail": "https://i4.ytimg.com/vi/sLW0nbXDY30/hqdefault.jpg",
    "published": "2026-11-20T21:00:38+00:00",
-   "views": 8975,
+   "views": 8834,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -1449,7 +1449,7 @@
    "breaking": true
   },
   {
-   "id": "rss:523599867392",
+   "id": "rss:837984235647",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1475,7 +1475,7 @@
    "breaking": true
   },
   {
-   "id": "rss:803636800731",
+   "id": "rss:746367804431",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1501,7 +1501,7 @@
    "breaking": true
   },
   {
-   "id": "rss:736073002804",
+   "id": "rss:130039471203",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1527,7 +1527,7 @@
    "breaking": true
   },
   {
-   "id": "rss:490459783590",
+   "id": "rss:570832280072",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1552,7 +1552,7 @@
    "breaking": true
   },
   {
-   "id": "rss:817222301973",
+   "id": "rss:43777602302",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1577,7 +1577,7 @@
    "breaking": true
   },
   {
-   "id": "rss:295595205568",
+   "id": "rss:827013274529",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -1603,7 +1603,7 @@
    "breaking": true
   },
   {
-   "id": "rss:134978472163",
+   "id": "rss:863504459273",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1628,7 +1628,7 @@
    "breaking": true
   },
   {
-   "id": "rss:255061584983",
+   "id": "rss:2606823389",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -1653,7 +1653,7 @@
    "breaking": true
   },
   {
-   "id": "rss:979284154332",
+   "id": "rss:852834452627",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1678,7 +1678,7 @@
    "breaking": true
   },
   {
-   "id": "rss:227285826666",
+   "id": "rss:180558383868",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1703,7 +1703,7 @@
    "breaking": true
   },
   {
-   "id": "rss:266697502091",
+   "id": "rss:429141207585",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1728,7 +1728,7 @@
    "breaking": true
   },
   {
-   "id": "rss:870686053410",
+   "id": "rss:19385571836",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1753,7 +1753,7 @@
    "breaking": true
   },
   {
-   "id": "rss:198226555494",
+   "id": "rss:342744125941",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1778,7 +1778,7 @@
    "breaking": true
   },
   {
-   "id": "rss:896659920320",
+   "id": "rss:388565872182",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1803,7 +1803,7 @@
    "breaking": true
   },
   {
-   "id": "rss:423217256674",
+   "id": "rss:701622691570",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -1829,7 +1829,7 @@
    "breaking": true
   },
   {
-   "id": "rss:842689239957",
+   "id": "rss:36003927111",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -1880,7 +1880,7 @@
    "breaking": true
   },
   {
-   "id": "rss:303241460365",
+   "id": "rss:233294044386",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1905,7 +1905,7 @@
    "breaking": true
   },
   {
-   "id": "rss:289776564173",
+   "id": "rss:637452986947",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1930,7 +1930,7 @@
    "breaking": true
   },
   {
-   "id": "rss:373143266048",
+   "id": "rss:595675900022",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1956,7 +1956,7 @@
    "breaking": true
   },
   {
-   "id": "rss:656857720155",
+   "id": "rss:583323615194",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1981,7 +1981,7 @@
    "breaking": true
   },
   {
-   "id": "rss:258207105967",
+   "id": "rss:117601186016",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2007,7 +2007,7 @@
    "breaking": true
   },
   {
-   "id": "rss:266830310454",
+   "id": "rss:906653282443",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2032,7 +2032,7 @@
    "breaking": true
   },
   {
-   "id": "rss:126492874865",
+   "id": "rss:951461133245",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2082,128 +2082,7 @@
    "breaking": true
   },
   {
-   "id": "rss:554764094022",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "One Grower Lit His Weed Plants From Below. He Says Under-Canopy Lighting Boosted Yields 30%.",
-   "url": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:HjOiPP3D3iM",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Inside Barcelona’s Terps Army Cannabis Club | Cloud Atlas EP 16 | High Times",
-   "url": "https://www.youtube.com/shorts/HjOiPP3D3iM",
-   "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
-   "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
-   "published": "2026-11-28T14:00:11+00:00",
-   "views": 103,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:272455353671",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Massachusetts Keeps Legal Cannabis, Rejects Question 8",
-   "url": "https://cannabisnow.com/massachusetts-keeps-legal-cannabis-rejects-question-8/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/massachusetts-keeps-legal-cannabis-rejects-question-8/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:w5ApTKoAfH8",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Higher Times with Kyle Kushman: Cannabis Drying Tips | Episode 6 ft. JT Barnett | High Times",
-   "url": "https://www.youtube.com/watch?v=w5ApTKoAfH8",
-   "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
-   "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
-   "published": "2026-11-27T21:00:00+00:00",
-   "views": 873,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:656688454030",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Colombia’s Top Court Backs Rastafari Church’s Right to Use Cannabis as a Sacrament",
-   "url": "https://hightimes.com/news/colombia-rastafari-cannabis-sacrament-court/?utm_source=rss&utm_medium=rss&utm_campaign=colombia-rastafari-cannabis-sacrament-court",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 18:59:18 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/colombia-rastafari-cannabis-sacrament-court/?utm_source=rss&utm_medium=rss&utm_campaign=colombia-rastafari-cannabis-sacrament-court",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:741825739713",
+   "id": "rss:927785307952",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2237,7 +2116,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
    "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
    "published": "2026-11-26T21:00:32+00:00",
-   "views": 1834,
+   "views": 1544,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2251,122 +2130,7 @@
    "breaking": true
   },
   {
-   "id": "rss:461690168951",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Speaking more than one language isn’t just about keeping your mind sharp — scientists found it tracks with staying physically healthier too",
-   "url": "https://www.psypost.org/speaking-more-than-one-language-isnt-just-about-keeping-your-mind-sharp-scientists-found-it-tracks-with-staying-physically-healthier-too/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 17:00:31 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/speaking-more-than-one-language-isnt-just-about-keeping-your-mind-sharp-scientists-found-it-tracks-with-staying-physically-healthier-too/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:611597776457",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Evening carbohydrates linked to slightly longer sleep in toddlers",
-   "url": "https://www.psypost.org/evening-carbohydrates-linked-to-slightly-longer-sleep-in-toddlers/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 17:00:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/evening-carbohydrates-linked-to-slightly-longer-sleep-in-toddlers/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:510693197655",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Calming kids with screens creates a developmental feedback loop for most families",
-   "url": "https://www.psypost.org/calming-kids-with-screens-creates-a-developmental-feedback-loop-for-most-familie/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 15:00:27 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/calming-kids-with-screens-creates-a-developmental-feedback-loop-for-most-familie/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:129928192486",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Pain is most closely tied to how healthy people feel, while anxiety and depression are most closely tied to happiness",
-   "url": "https://www.psypost.org/pain-is-most-closely-tied-to-how-healthy-people-feel-while-anxiety-and-depression-are-most-closely-tied-to-happiness/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 15:00:03 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/pain-is-most-closely-tied-to-how-healthy-people-feel-while-anxiety-and-depression-are-most-closely-tied-to-happiness/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:836186665942",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says killing you with kindness isn’t about winning everyone’s approval — it tracks with something far more candid",
-   "url": "https://www.psypost.org/psychology-says-killing-you-with-kindness-isnt-about-winning-everyones-approval-it-tracks-with-something-far-more-candid/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 14:00:03 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-killing-you-with-kindness-isnt-about-winning-everyones-approval-it-tracks-with-something-far-more-candid/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:471216780143",
+   "id": "rss:910112624135",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2390,7 +2154,53 @@
    "breaking": true
   },
   {
-   "id": "rss:596143068119",
+   "id": "rss:165017288851",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Sociologists found strict atheists aren’t the ones pairing science with ghosts and jinxes—that link appears in people straddling two worlds you’d expect to clash",
+   "url": "https://www.psypost.org/sociologists-found-strict-atheists-arent-the-ones-pairing-science-with-ghosts-and-jinxes-that-link-appears-in-people-straddling-two-worlds-youd-expect-to-clash/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 17:00:21 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/sociologists-found-strict-atheists-arent-the-ones-pairing-science-with-ghosts-and-jinxes-that-link-appears-in-people-straddling-two-worlds-youd-expect-to-clash/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:472239102408",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Testing the “Love Island effect”: Midseason body pressure predicts dieting, exercise, and cosmetic desires",
+   "url": "https://www.psypost.org/testing-the-love-island-effect-midseason-body-pressure-predicts-dieting-exercise-and-cosmetic-desires/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 15:00:14 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/testing-the-love-island-effect-midseason-body-pressure-predicts-dieting-exercise-and-cosmetic-desires/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:107651667534",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2414,7 +2224,100 @@
    "breaking": true
   },
   {
-   "id": "rss:543554189676",
+   "id": "rss:632480335993",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "I Breed Weed for a Living. A New Federal Law Could Cut Off the Seeds I Need to Create New Strains.",
+   "url": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 25 Nov 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:817186746036",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "How narcissistic employees manipulate their way to the top",
+   "url": "https://www.psypost.org/how-narcissistic-employees-manipulate-their-way-to-the-top/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 14:00:11 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/how-narcissistic-employees-manipulate-their-way-to-the-top/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:301922309451",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Even mild ADHD symptoms in adolescence are linked to later antisocial and criminal behavior, twin study finds",
+   "url": "https://www.psypost.org/even-mild-adhd-symptoms-in-adolescence-are-linked-to-later-antisocial-and-criminal-behavior-twin-study-finds/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 13:00:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/even-mild-adhd-symptoms-in-adolescence-are-linked-to-later-antisocial-and-criminal-behavior-twin-study-finds/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:507049443841",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psilocybin-assisted therapy linked to reduced drinking and higher odds of abstinence",
+   "url": "https://www.psypost.org/psilocybin-assisted-therapy-linked-to-reduced-drinking-and-higher-odds-of-abstinence/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 13:00:55 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psilocybin-assisted-therapy-linked-to-reduced-drinking-and-higher-odds-of-abstinence/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:651507004447",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2438,7 +2341,7 @@
    "breaking": true
   },
   {
-   "id": "rss:226143261833",
+   "id": "rss:401398874392",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2462,7 +2365,7 @@
    "breaking": true
   },
   {
-   "id": "rss:484093818535",
+   "id": "rss:165303415458",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2486,7 +2389,7 @@
    "breaking": true
   },
   {
-   "id": "rss:393219574383",
+   "id": "rss:334376660179",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2510,7 +2413,7 @@
    "breaking": true
   },
   {
-   "id": "rss:924419792138",
+   "id": "rss:739529678767",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2534,7 +2437,7 @@
    "breaking": true
   },
   {
-   "id": "rss:406450717609",
+   "id": "rss:905574469535",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2558,7 +2461,7 @@
    "breaking": true
   },
   {
-   "id": "rss:702325198781",
+   "id": "rss:563172168588",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2582,7 +2485,7 @@
    "breaking": true
   },
   {
-   "id": "rss:258650903227",
+   "id": "rss:38954928089",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2606,7 +2509,7 @@
    "breaking": true
   },
   {
-   "id": "rss:17859606484",
+   "id": "rss:176253960340",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2630,7 +2533,7 @@
    "breaking": true
   },
   {
-   "id": "rss:738615046455",
+   "id": "rss:164848230976",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2664,7 +2567,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/U-DlQpHCopg",
    "thumbnail": "https://i2.ytimg.com/vi/U-DlQpHCopg/hqdefault.jpg",
    "published": "2026-11-26T10:00:40+00:00",
-   "views": 58,
+   "views": 41,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2688,7 +2591,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/5Uf4rvWWiP4",
    "thumbnail": "https://i2.ytimg.com/vi/5Uf4rvWWiP4/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 39,
+   "views": 27,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2712,7 +2615,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9Df6gQTMmps",
    "thumbnail": "https://i2.ytimg.com/vi/9Df6gQTMmps/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 81,
+   "views": 67,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2736,7 +2639,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FJi6-A5ju-Q",
    "thumbnail": "https://i3.ytimg.com/vi/FJi6-A5ju-Q/hqdefault.jpg",
    "published": "2026-11-26T10:00:31+00:00",
-   "views": 105,
+   "views": 55,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2760,7 +2663,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/t7RJwVoUmHA",
    "thumbnail": "https://i1.ytimg.com/vi/t7RJwVoUmHA/hqdefault.jpg",
    "published": "2026-11-26T10:00:29+00:00",
-   "views": 55,
+   "views": 48,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2784,7 +2687,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/DjpuJsVGBmI",
    "thumbnail": "https://i1.ytimg.com/vi/DjpuJsVGBmI/hqdefault.jpg",
    "published": "2026-11-26T10:00:23+00:00",
-   "views": 49,
+   "views": 39,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2808,7 +2711,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/NGE2aCPdHRM",
    "thumbnail": "https://i3.ytimg.com/vi/NGE2aCPdHRM/hqdefault.jpg",
    "published": "2026-11-26T10:00:21+00:00",
-   "views": 44,
+   "views": 32,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2832,7 +2735,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/TUhqRuxPjH4",
    "thumbnail": "https://i1.ytimg.com/vi/TUhqRuxPjH4/hqdefault.jpg",
    "published": "2026-11-26T10:00:19+00:00",
-   "views": 18,
+   "views": 12,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2846,7 +2749,7 @@
    "breaking": true
   },
   {
-   "id": "rss:93223073372",
+   "id": "rss:692959262412",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2881,7 +2784,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/ZPAH8JBkX_A",
    "thumbnail": "https://i3.ytimg.com/vi/ZPAH8JBkX_A/hqdefault.jpg",
    "published": "2026-11-24T21:00:24+00:00",
-   "views": 506,
+   "views": 476,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2895,7 +2798,7 @@
    "breaking": true
   },
   {
-   "id": "rss:392578562082",
+   "id": "rss:615142136763",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2919,7 +2822,7 @@
    "breaking": true
   },
   {
-   "id": "rss:556772011661",
+   "id": "rss:772917052207",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2943,7 +2846,7 @@
    "breaking": true
   },
   {
-   "id": "rss:473549177314",
+   "id": "rss:381349114484",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2967,7 +2870,7 @@
    "breaking": true
   },
   {
-   "id": "rss:70581388671",
+   "id": "rss:207717572781",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3001,7 +2904,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/_ol0gbZ1TIs",
    "thumbnail": "https://i4.ytimg.com/vi/_ol0gbZ1TIs/hqdefault.jpg",
    "published": "2026-11-24T18:33:04+00:00",
-   "views": 280,
+   "views": 243,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3025,7 +2928,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9rp3Z2Tt67k",
    "thumbnail": "https://i2.ytimg.com/vi/9rp3Z2Tt67k/hqdefault.jpg",
    "published": "2026-11-23T21:00:37+00:00",
-   "views": 430,
+   "views": 418,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3039,7 +2942,7 @@
    "breaking": true
   },
   {
-   "id": "rss:591869985053",
+   "id": "rss:848944261787",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3063,7 +2966,7 @@
    "breaking": true
   },
   {
-   "id": "rss:74769997210",
+   "id": "rss:716823705392",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3087,7 +2990,7 @@
    "breaking": true
   },
   {
-   "id": "rss:494338632098",
+   "id": "rss:726446712657",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3111,7 +3014,7 @@
    "breaking": true
   },
   {
-   "id": "rss:847111568470",
+   "id": "rss:367741608283",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3135,7 +3038,7 @@
    "breaking": true
   },
   {
-   "id": "rss:740941215374",
+   "id": "rss:296326324130",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3170,7 +3073,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/_IBkRHLvF5w",
    "thumbnail": "https://i4.ytimg.com/vi/_IBkRHLvF5w/hqdefault.jpg",
    "published": "2026-11-23T16:51:32+00:00",
-   "views": 332,
+   "views": 328,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3194,7 +3097,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/XMsHUhDY_-k",
    "thumbnail": "https://i1.ytimg.com/vi/XMsHUhDY_-k/hqdefault.jpg",
    "published": "2026-11-22T21:00:30+00:00",
-   "views": 1608,
+   "views": 1589,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3208,7 +3111,7 @@
    "breaking": true
   },
   {
-   "id": "rss:824481334485",
+   "id": "rss:409722513541",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3232,7 +3135,7 @@
    "breaking": true
   },
   {
-   "id": "rss:461910685913",
+   "id": "rss:108271751986",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3256,7 +3159,7 @@
    "breaking": true
   },
   {
-   "id": "rss:748115886073",
+   "id": "rss:957693641520",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3290,7 +3193,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/D2khyR8KYbw",
    "thumbnail": "https://i1.ytimg.com/vi/D2khyR8KYbw/hqdefault.jpg",
    "published": "2026-11-21T21:00:12+00:00",
-   "views": 1536,
+   "views": 1507,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3304,7 +3207,7 @@
    "breaking": true
   },
   {
-   "id": "rss:377530489786",
+   "id": "rss:758716850544",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3323,6 +3226,54 @@
    "lang": "en",
    "tags": [
     "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:535255870518",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Here’s the Pitch! ConBud Yankee Stadium Delivers Cannabis and Justice to the Bronx",
+   "url": "https://cannabisnow.com/conbud-yankee-stadium-bronx-dispensary/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 21 Nov 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/conbud-yankee-stadium-bronx-dispensary/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:114837085783",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Make Every Day a Holiday: A Guide to the Holiday H-Bar Lineup",
+   "url": "https://hightimes.com/sponsored/holiday-h-bar-vape-lineup-guide/?utm_source=rss&utm_medium=rss&utm_campaign=holiday-h-bar-vape-lineup-guide",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 20 Nov 2026 15:55:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/sponsored/holiday-h-bar-vape-lineup-guide/?utm_source=rss&utm_medium=rss&utm_campaign=holiday-h-bar-vape-lineup-guide",
+   "lang": "en",
+   "tags": [
+    "cannabis",
     "breaking"
    ],
    "breaking": true
@@ -3362,7 +3313,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/3xCWaRAAjd0",
    "thumbnail": "https://i4.ytimg.com/vi/3xCWaRAAjd0/hqdefault.jpg",
    "published": "2026-11-19T21:00:11+00:00",
-   "views": 1256,
+   "views": 1237,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3376,7 +3327,7 @@
    "breaking": true
   },
   {
-   "id": "rss:769872637181",
+   "id": "rss:751512926322",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3395,6 +3346,55 @@
    "lang": "en",
    "tags": [
     "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:609354547819",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "Pennsylvania: Senate Flip Provides Pathway for Adult-Use Legalization",
+   "url": "https://norml.org/blog/2026/11/09/pennsylvania-senate-flip-provides-pathway-for-adult-use-legalization/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 09 Nov 2026 15:08:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/11/09/pennsylvania-senate-flip-provides-pathway-for-adult-use-legalization/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:986246794617",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "Kenyan Drug Rehabilitation Cannot Leave Harm Reduction Behind",
+   "url": "https://www.talkingdrugs.org/kenyan-drug-rehabilitation-cannot-leave-harm-reduction-behind/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 21 Nov 2026 09:22:51 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/kenyan-drug-rehabilitation-cannot-leave-harm-reduction-behind/",
+   "lang": "en",
+   "tags": [
+    "legalization",
     "breaking"
    ],
    "breaking": true

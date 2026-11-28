@@ -134,10 +134,11 @@ const state = {
   invert: store.get("cb.invert", false),
   posts: store.get("cb.posts", null) || seedPosts(),
   likes: store.get("cb.likes", {}),
-  clipComments: store.get("cb.clipComments", {}),
+  clipComments: store.get("cb.clipComments", null),
   links: store.get("cb.links", []),
   uploads: [],
   channel: [],
+  engagement: null,
   feedMeta: null,
   shortsLoops: 1,
   overlay: null,
@@ -261,7 +262,7 @@ function handle(name) {
 function persist() {
   store.set("cb.posts", state.posts);
   store.set("cb.likes", state.likes);
-  store.set("cb.clipComments", state.clipComments);
+  if (state.clipComments) store.set("cb.clipComments", state.clipComments);
   store.set("cb.links", state.links);
 }
 
@@ -358,6 +359,115 @@ function feedClip(item) {
     baseLikes: (typeof item.score === "number" ? item.score : 0) + (hashCode(String(item.id)) % 50),
     baseReposts: 1 + (hashCode(String(item.id)) % 25),
   };
+}
+
+function engRow(clipOrId) {
+  const id = typeof clipOrId === "string" ? clipOrId : clipOrId?.id;
+  if (!id || !state.engagement?.clips) return null;
+  const map = state.engagement.clips;
+  return map[id] || map[id.replace(/^yt-/, "yt:")] || map[id.replace(/^yt:/, "yt-")] || null;
+}
+
+function decorateClip(clip) {
+  if (!clip) return null;
+  const e = engRow(clip);
+  if (!e) return clip;
+  return {
+    ...clip,
+    views: `${fmtNum(e.views)} view${e.views === 1 ? "" : "s"}`,
+    viewCount: e.views,
+    baseLikes: e.likes,
+    baseReposts: e.reposts ?? clip.baseReposts,
+  };
+}
+
+function commentTotal(clipId) {
+  const list = state.clipComments?.[clipId] || state.clipComments?.[clipId?.replace?.(/^yt-/, "yt:")] || [];
+  return list.reduce((n, c) => n + 1 + ((c.replies && c.replies.length) || 0), 0);
+}
+
+function seedCommentsFromEngagement() {
+  if (state.clipComments && typeof state.clipComments === "object" && Object.keys(state.clipComments).length) {
+    return;
+  }
+  const map = state.engagement?.clips || {};
+  const out = {};
+  for (const [id, row] of Object.entries(map)) {
+    out[id] = (row.comments || []).map((c) => ({
+      id: c.id,
+      author: c.author,
+      handle: c.handle,
+      city: c.city,
+      country: c.country,
+      nationality: c.nationality,
+      text: c.text,
+      createdAt: c.createdAt,
+      likes: c.likes || 0,
+      replies: (c.replies || []).map((r) => ({
+        id: r.id,
+        author: r.author,
+        handle: r.handle,
+        city: r.city,
+        country: r.country,
+        nationality: r.nationality,
+        text: r.text,
+        createdAt: r.createdAt,
+        likes: r.likes || 0,
+        replyTo: r.replyTo || c.author,
+      })),
+    }));
+  }
+  state.clipComments = out;
+  store.set("cb.clipComments", out);
+}
+
+function commentsFor(clipId) {
+  if (!state.clipComments || !clipId) return [];
+  return (
+    state.clipComments[clipId] ||
+    state.clipComments[String(clipId).replace(/^yt-/, "yt:")] ||
+    state.clipComments[String(clipId).replace(/^yt:/, "yt-")] ||
+    []
+  );
+}
+
+function commentsKey(clipId) {
+  if (!state.clipComments || !clipId) return clipId;
+  if (state.clipComments[clipId]) return clipId;
+  const a = String(clipId).replace(/^yt-/, "yt:");
+  if (state.clipComments[a]) return a;
+  const b = String(clipId).replace(/^yt:/, "yt-");
+  if (state.clipComments[b]) return b;
+  return clipId;
+}
+
+function commentMeta(c) {
+  const place = [c.city, c.country].filter(Boolean).join(", ");
+  const bits = [place, c.nationality].filter(Boolean);
+  return bits.length ? `<em class="c-meta">${esc(bits.join(" · "))}</em>` : "";
+}
+
+function renderCommentThread(list) {
+  if (!list.length) return `<li class="muted">No comments yet.</li>`;
+  return list
+    .map((c) => {
+      const reps = (c.replies || [])
+        .map(
+          (r) => `
+        <li class="reply">
+          <div class="c-head"><strong>${esc(r.author)}</strong>${commentMeta(r)}</div>
+          <p>${r.replyTo ? `<span class="reply-to">@${esc(handle(r.replyTo))}</span> ` : ""}${esc(r.text)}</p>
+        </li>`,
+        )
+        .join("");
+      return `
+      <li>
+        <div class="c-head"><strong>${esc(c.author)}</strong>${commentMeta(c)}</div>
+        <p>${esc(c.text)}</p>
+        ${reps ? `<ul class="replies">${reps}</ul>` : ""}
+      </li>`;
+    })
+    .join("");
 }
 
 function linkClip(link) {
@@ -945,7 +1055,7 @@ function shortPoster(clip) {
 function shortCard(clip, key) {
   const liked = !!state.likes[clip.id];
   const reposted = isReposted("clip", clip.id);
-  const comments = (state.clipComments[clip.id] || []).length;
+  const comments = commentTotal(clip.id);
   const avatar =
     clip.source === "channel" ? `<img src="logo-small.jpg" alt="" />` : `<span>${esc(clip.channel.slice(0, 1))}</span>`;
   return `
@@ -1179,16 +1289,13 @@ function repostSheet(target) {
 
 function commentsSheet(clipId) {
   const clip = clipById(clipId);
-  const list = state.clipComments[clipId] || [];
+  const list = commentsFor(clipId);
+  const total = commentTotal(clipId);
   return `
     <form class="sheet base" data-clip-comment="${esc(clipId)}" role="dialog" aria-modal="true" aria-label="Comments">
-      <header><h2>Comments · ${list.length}</h2><button type="button" class="x" data-close aria-label="Close">✕</button></header>
+      <header><h2>Comments · ${total}</h2><button type="button" class="x" data-close aria-label="Close">✕</button></header>
       <p class="muted">${esc(clip ? clip.title : "")}</p>
-      <ul class="comments">${
-        list.length
-          ? list.map((c) => `<li><strong>${esc(c.author)}</strong> ${esc(c.text)}</li>`).join("")
-          : `<li class="muted">No comments yet.</li>`
-      }</ul>
+      <ul class="comments">${renderCommentThread(list)}</ul>
       <div class="row"><input name="comment" maxlength="500" placeholder="Write a comment…" aria-label="Comment" data-autofocus /><button type="submit" class="btn">Post</button></div>
     </form>`;
 }
@@ -1301,7 +1408,7 @@ function syncClipButtons(id) {
     b.querySelector("[data-n]").textContent = fmtNum(repostCount(clip));
   });
   document.querySelectorAll(`[data-comments-clip="${sel}"] [data-c]`).forEach((s) => {
-    s.textContent = (state.clipComments[id] || []).length;
+    s.textContent = commentTotal(id);
   });
 }
 
@@ -1684,7 +1791,10 @@ document.addEventListener("submit", (event) => {
     const id = form.dataset.clipComment;
     const text = new FormData(form).get("comment").toString().trim();
     if (!text) return;
-    state.clipComments[id] = [...(state.clipComments[id] || []), { id: uid("c"), author: "You", text }];
+    state.clipComments ||= {};
+    const key = commentsKey(id);
+    const prev = commentsFor(id);
+    state.clipComments[key] = [...prev, { id: uid("c"), author: "You", text, replies: [] }];
     persist();
     renderOverlay();
     return syncClipButtons(id);
@@ -1769,6 +1879,18 @@ function readHash() {
   }
 }
 
+async function loadEngagement() {
+  try {
+    const res = await fetch("engagement.json", { cache: "no-cache" });
+    if (!res.ok) return;
+    state.engagement = await res.json();
+    seedCommentsFromEngagement();
+  } catch {
+    state.engagement = null;
+    if (!state.clipComments) state.clipComments = {};
+  }
+}
+
 async function loadChannel() {
   state.channel = [];
   state.feedMeta = null;
@@ -1777,7 +1899,7 @@ async function loadChannel() {
     if (feedRes.ok) {
       const data = await feedRes.json();
       const items = Array.isArray(data.items) ? data.items : [];
-      state.channel = sortedHomeClips(items.map(feedClip).filter(Boolean));
+      state.channel = sortedHomeClips(items.map(feedClip).map(decorateClip).filter(Boolean));
       if (data.generated) {
         const t = Date.parse(data.generated);
         state.feedMeta = Number.isFinite(t) ? ago(t) : "";
@@ -1791,7 +1913,10 @@ async function loadChannel() {
     const res = await fetch("videos.json", { cache: "no-cache" });
     if (!res.ok) return;
     const data = await res.json();
-    state.channel = (Array.isArray(data.videos) ? data.videos : []).map(channelClip).filter(Boolean);
+    state.channel = (Array.isArray(data.videos) ? data.videos : [])
+      .map(channelClip)
+      .map(decorateClip)
+      .filter(Boolean);
   } catch {
     state.channel = [];
   }
@@ -1815,7 +1940,10 @@ window.addEventListener("hashchange", () => {
 
 readHash();
 render();
-const ready = Promise.all([loadChannel(), loadUploads()]).then(() => {
+const ready = Promise.all([loadEngagement(), loadChannel(), loadUploads()]).then(() => {
+  // Re-apply engagement after feed load (engagement may resolve first or second).
+  state.channel = state.channel.map(decorateClip).filter(Boolean);
+  seedCommentsFromEngagement();
   const feed = app.querySelector("[data-shorts]");
   const top = feed ? feed.scrollTop : 0;
   render();
