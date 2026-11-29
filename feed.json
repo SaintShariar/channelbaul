@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T16:56:33Z",
- "mode": "breaking",
+ "generated": "2026-11-29T17:47:44Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:C7Ddus9lhRM",
@@ -61,7 +61,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 103,
+   "views": 132,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -84,7 +84,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/kX3asMeSA8Y",
    "thumbnail": "https://i4.ytimg.com/vi/kX3asMeSA8Y/hqdefault.jpg",
    "published": "2026-11-25T23:09:38+00:00",
-   "views": 5,
+   "views": 6,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -109,7 +109,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/AZw-o2POXuU",
    "thumbnail": "https://i2.ytimg.com/vi/AZw-o2POXuU/hqdefault.jpg",
    "published": "2026-11-25T23:00:13+00:00",
-   "views": 0,
+   "views": 1,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -202,7 +202,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/SdXrqSDNgdQ",
    "thumbnail": "https://i4.ytimg.com/vi/SdXrqSDNgdQ/hqdefault.jpg",
    "published": "2026-11-21T18:08:24+00:00",
-   "views": 11,
+   "views": 17,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -1822,34 +1822,7 @@
    "breaking": false
   },
   {
-   "id": "rss:102055615503",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Minnesota Will Allow Continued Hemp THC Product Sales Even If Federal Ban Takes Effect, Top Cannabis Official Says",
-   "url": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 14:02:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:675403628379",
+   "id": "rss:673031966764",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1875,7 +1848,7 @@
    "breaking": true
   },
   {
-   "id": "rss:261925317244",
+   "id": "rss:69403799305",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -1895,32 +1868,6 @@
    "tags": [
     "legalization",
     "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:562299219482",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Anti-Hemp GOP Senators Float ‘Carveouts’ For Veterans And Seniors To Keep Legal Access As Compromise To Outright Ban",
-   "url": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 14:22:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
     "red_states",
     "breaking"
    ],
@@ -1953,7 +1900,7 @@
    "breaking": true
   },
   {
-   "id": "rss:361239216016",
+   "id": "rss:776824179631",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1979,7 +1926,7 @@
    "breaking": true
   },
   {
-   "id": "rss:317868724378",
+   "id": "rss:4336105809",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2005,109 +1952,7 @@
    "breaking": true
   },
   {
-   "id": "rss:711844186438",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "What Terps USA’s Trademark Dispute With The University Of Maryland Means For Cannabis Branding (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/what-terps-usas-trademark-dispute-with-the-university-of-maryland-means-for-cannabis-branding-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 15:15:09 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/what-terps-usas-trademark-dispute-with-the-university-of-maryland-means-for-cannabis-branding-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:204113293523",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Legalizing Marijuana In Wisconsin Is Essential—But It’s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 29 Nov 2026 15:16:17 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:645358150032",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Bipartisan New Hampshire Lawmakers File Marijuana Legalization And Psychedelics Bill Requests For 2027",
-   "url": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 13:35:51 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:423344857923",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Court blocks DEA medical cannabis restrictions (Newsletter: November 27, 2026)",
-   "url": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 11:12:46 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:221555277111",
+   "id": "rss:496748266664",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2133,32 +1978,7 @@
    "breaking": true
   },
   {
-   "id": "rss:584926224791",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Firefighter Suing City For Medical Marijuana Rights Wins Key Court Victory (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/firefighter-suing-city-for-medical-marijuana-rights-wins-key-court-victory-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 26 Nov 2026 13:36:07 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/firefighter-suing-city-for-medical-marijuana-rights-wins-key-court-victory-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:79657738395",
+   "id": "rss:888667538586",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2183,32 +2003,7 @@
    "breaking": true
   },
   {
-   "id": "rss:344841096119",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Federal Court Pauses DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
-   "url": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 23:47:50 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:877984865646",
+   "id": "rss:993334708929",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2233,57 +2028,7 @@
    "breaking": true
   },
   {
-   "id": "rss:865702700798",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "If DEA Wants Medical Marijuana Operators To Get Serious Under Rescheduling, It Should Go First (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/if-dea-wants-medical-marijuana-operators-to-get-serious-under-rescheduling-it-should-go-first-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 18:10:22 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/if-dea-wants-medical-marijuana-operators-to-get-serious-under-rescheduling-it-should-go-first-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:631020846841",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Marijuana Companies File New Briefs In Challenges To DEA’s Rescheduling Restrictions",
-   "url": "https://www.marijuanamoment.net/marijuana-companies-file-new-briefs-in-challenges-to-deas-rescheduling-restrictions/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 16:14:36 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/marijuana-companies-file-new-briefs-in-challenges-to-deas-rescheduling-restrictions/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:434005025992",
+   "id": "rss:817922685844",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2308,7 +2053,7 @@
    "breaking": true
   },
   {
-   "id": "rss:467047663820",
+   "id": "rss:592576479860",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2334,7 +2079,7 @@
    "breaking": true
   },
   {
-   "id": "rss:6559650420",
+   "id": "rss:737847373062",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2385,7 +2130,7 @@
    "breaking": true
   },
   {
-   "id": "rss:61945936783",
+   "id": "rss:478956608470",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2410,7 +2155,7 @@
    "breaking": true
   },
   {
-   "id": "rss:782524607573",
+   "id": "rss:455344146544",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2435,7 +2180,7 @@
    "breaking": true
   },
   {
-   "id": "rss:714237334412",
+   "id": "rss:513587259990",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2461,7 +2206,7 @@
    "breaking": true
   },
   {
-   "id": "rss:355457474850",
+   "id": "rss:367419522410",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2486,7 +2231,7 @@
    "breaking": true
   },
   {
-   "id": "rss:211324490969",
+   "id": "rss:833070036073",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2512,7 +2257,7 @@
    "breaking": true
   },
   {
-   "id": "rss:434539247140",
+   "id": "rss:11269702548",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2537,7 +2282,7 @@
    "breaking": true
   },
   {
-   "id": "rss:818724913152",
+   "id": "rss:860572258309",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2587,7 +2332,7 @@
    "breaking": true
   },
   {
-   "id": "rss:110873407479",
+   "id": "rss:768583585084",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2611,7 +2356,7 @@
    "breaking": true
   },
   {
-   "id": "rss:770215950133",
+   "id": "rss:917240702928",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2635,7 +2380,7 @@
    "breaking": true
   },
   {
-   "id": "rss:748405940304",
+   "id": "rss:508999214613",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2683,7 +2428,7 @@
    "breaking": true
   },
   {
-   "id": "rss:973682138354",
+   "id": "rss:475441328737",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2718,7 +2463,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 1098,
+   "views": 1100,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2732,7 +2477,7 @@
    "breaking": true
   },
   {
-   "id": "rss:801138812404",
+   "id": "rss:578096735138",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2756,7 +2501,30 @@
    "breaking": true
   },
   {
-   "id": "rss:507888820187",
+   "id": "rss:277263119849",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "People who have dark personalities feel less outrage at shady brands — but psychologists found it came with a colder way of hitting back",
+   "url": "https://www.psypost.org/people-who-have-dark-personalities-feel-less-outrage-at-shady-brands-but-psychologists-found-it-came-with-a-colder-way-of-hitting-back/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 17:00:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/people-who-have-dark-personalities-feel-less-outrage-at-shady-brands-but-psychologists-found-it-came-with-a-colder-way-of-hitting-back/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:223303035734",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2779,7 +2547,7 @@
    "breaking": false
   },
   {
-   "id": "rss:666643803389",
+   "id": "rss:780721335982",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2802,7 +2570,7 @@
    "breaking": false
   },
   {
-   "id": "rss:548726398699",
+   "id": "rss:371822709840",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2825,7 +2593,7 @@
    "breaking": false
   },
   {
-   "id": "rss:178071520038",
+   "id": "rss:926262537179",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2848,30 +2616,7 @@
    "breaking": false
   },
   {
-   "id": "rss:139636407035",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says people who volunteer for reality dating shows aren’t begging for reassurance — they actually tended to worry less about romantic rejection",
-   "url": "https://www.psypost.org/psychology-says-people-who-volunteer-for-reality-dating-shows-arent-begging-for-reassurance-they-actually-tended-to-worry-less-about-romantic-rejection/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 29 Nov 2026 11:00:09 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-people-who-volunteer-for-reality-dating-shows-arent-begging-for-reassurance-they-actually-tended-to-worry-less-about-romantic-rejection/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:158057998512",
+   "id": "rss:196210099505",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2905,7 +2650,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
    "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
    "published": "2026-11-26T21:00:32+00:00",
-   "views": 1984,
+   "views": 1985,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2919,7 +2664,7 @@
    "breaking": true
   },
   {
-   "id": "rss:131383515252",
+   "id": "rss:712694149498",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2943,7 +2688,7 @@
    "breaking": true
   },
   {
-   "id": "rss:256174283841",
+   "id": "rss:12676304656",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2967,7 +2712,7 @@
    "breaking": true
   },
   {
-   "id": "rss:941813075730",
+   "id": "rss:303853181517",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2991,7 +2736,7 @@
    "breaking": true
   },
   {
-   "id": "rss:887669663191",
+   "id": "rss:774459921110",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3015,7 +2760,7 @@
    "breaking": true
   },
   {
-   "id": "rss:316464951964",
+   "id": "rss:820235154001",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3039,7 +2784,7 @@
    "breaking": true
   },
   {
-   "id": "rss:693649690255",
+   "id": "rss:646714499392",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3063,7 +2808,7 @@
    "breaking": true
   },
   {
-   "id": "rss:383264630586",
+   "id": "rss:825543616998",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3087,7 +2832,7 @@
    "breaking": true
   },
   {
-   "id": "rss:628239696786",
+   "id": "rss:795403623458",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3111,7 +2856,7 @@
    "breaking": true
   },
   {
-   "id": "rss:83723262788",
+   "id": "rss:489247557317",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3135,7 +2880,7 @@
    "breaking": true
   },
   {
-   "id": "rss:974955048499",
+   "id": "rss:600565334767",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3159,7 +2904,7 @@
    "breaking": true
   },
   {
-   "id": "rss:326829474188",
+   "id": "rss:365915845666",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3183,7 +2928,7 @@
    "breaking": true
   },
   {
-   "id": "rss:217266589415",
+   "id": "rss:644724256145",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3289,7 +3034,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FJi6-A5ju-Q",
    "thumbnail": "https://i3.ytimg.com/vi/FJi6-A5ju-Q/hqdefault.jpg",
    "published": "2026-11-26T10:00:31+00:00",
-   "views": 172,
+   "views": 174,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3394,6 +3139,247 @@
    "lang": "en",
    "tags": [
     "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:294978676543",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Oregon Cannabis Extracts Recalled for Pesticides Despite Passing Initial Compliance Testing",
+   "url": "https://ganjapreneur.com/oregon-cannabis-extracts-recalled-for-pesticides-despite-passing-initial-compliance-testing/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 25 Nov 2026 15:22:59 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/oregon-cannabis-extracts-recalled-for-pesticides-despite-passing-initial-compliance-testing/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:ZPAH8JBkX_A",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Offset Reveals His Biggest Smoke Session Pet Peeve | Spitfire with Shirley Ju",
+   "url": "https://www.youtube.com/watch?v=ZPAH8JBkX_A",
+   "embed": "https://www.youtube-nocookie.com/embed/ZPAH8JBkX_A",
+   "thumbnail": "https://i3.ytimg.com/vi/ZPAH8JBkX_A/hqdefault.jpg",
+   "published": "2026-11-24T21:00:24+00:00",
+   "views": 524,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:80867506208",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "A Landmark Weed Ruling Came Out of This City. Somehow, It Still Bans GTA.",
+   "url": "https://hightimes.com/culture/rosario-argentina-gta-ban-weed/?utm_source=rss&utm_medium=rss&utm_campaign=rosario-argentina-gta-ban-weed",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 18:46:38 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/rosario-argentina-gta-ban-weed/?utm_source=rss&utm_medium=rss&utm_campaign=rosario-argentina-gta-ban-weed",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:428280946712",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Okay, But…Where Did Your Crystals Actually Come From?",
+   "url": "https://doubleblindmag.com/okay-but-where-did-your-crystals-actually-come-from/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 25 Nov 2026 13:33:29 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/okay-but-where-did-your-crystals-actually-come-from/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:640621503362",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "9 Infused Thanksgiving Recipes From the High Times Archive",
+   "url": "https://hightimes.com/edibles/cooking/danksgiving-menu-infused-thanksgiving-recipes/?utm_source=rss&utm_medium=rss&utm_campaign=danksgiving-menu-infused-thanksgiving-recipes",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/edibles/cooking/danksgiving-menu-infused-thanksgiving-recipes/?utm_source=rss&utm_medium=rss&utm_campaign=danksgiving-menu-infused-thanksgiving-recipes",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:529351814457",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Cannabis Avengers",
+   "url": "https://cannabisnow.com/cannabis-avengers-arcana-collective/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 17:09:07 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/cannabis-avengers-arcana-collective/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:_ol0gbZ1TIs",
+   "platform": "youtube",
+   "source": "The Cannabist",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Broncos-Steelers preview podcast: Plus, where does Denver stand in the changing AFC race",
+   "url": "https://www.youtube.com/watch?v=_ol0gbZ1TIs",
+   "embed": "https://www.youtube-nocookie.com/embed/_ol0gbZ1TIs",
+   "thumbnail": "https://i4.ytimg.com/vi/_ol0gbZ1TIs/hqdefault.jpg",
+   "published": "2026-11-24T18:33:04+00:00",
+   "views": 281,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "The Cannabist",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:9rp3Z2Tt67k",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Javier Hasse Takes Cannabis Through Airport Security in Argentina",
+   "url": "https://www.youtube.com/shorts/9rp3Z2Tt67k",
+   "embed": "https://www.youtube-nocookie.com/embed/9rp3Z2Tt67k",
+   "thumbnail": "https://i2.ytimg.com/vi/9rp3Z2Tt67k/hqdefault.jpg",
+   "published": "2026-11-23T21:00:37+00:00",
+   "views": 453,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:538447712112",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Study: More Canadians Consuming Cannabis Daily than Using Alcohol Daily",
+   "url": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 08:05:46 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:305833163086",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Los Angeles Dispensary Workers Reach Tentative Agreement After Authorizing Strike",
+   "url": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 08:02:20 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
     "breaking"
    ],
    "breaking": true
