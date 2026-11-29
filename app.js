@@ -99,8 +99,8 @@ const SAMPLE_CLIPS = [
 }));
 
 const FRIENDS = ["Late Mic", "Court Tape", "Amina", "Jordan", "Street Roll", "After Hours", "Nia", "Diego"];
-const SECTIONS = ["home", "videos", "shorts", "wall"];
-const SECTION_TONE = { home: "dark", videos: "light", shorts: "dark", wall: "light" };
+const SECTIONS = ["home", "videos", "shorts", "wall", "shop"];
+const SECTION_TONE = { home: "dark", videos: "light", shorts: "dark", wall: "light", shop: "dark" };
 const FILTERS = ["All", "Channel Baul", "News", "Shorts", "Links", "Mine", "Wild", "Music", "Sports", "Life"];
 const MAX_UPLOAD = 200 * 1024 * 1024;
 const YT_CHANNEL = "https://www.youtube.com/@ChannelBaul420";
@@ -149,6 +149,13 @@ const state = {
   overlay: null,
   deviceDraft: null,
   linkDraft: null,
+  nation: store.get("cb.nation", "US"),
+  lang: store.get("cb.lang", "en"),
+  langOpen: false,
+  langQuery: "",
+  langFocus: "",
+  friend: null,
+  shopAsks: store.get("cb.shopAsks", {}),
 };
 
 const app = document.querySelector("#app");
@@ -888,6 +895,60 @@ function tickerClips() {
   return out.slice(0, want);
 }
 
+const SHOP_GROUPS = [
+  {
+    id: "apparel",
+    label: "apparel",
+    items: [
+      ["hats", "Hats", "Black and yellow. Sits low."],
+      ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest."],
+      ["shirts", "Shirts", "Button front. Cut for a night out."],
+      ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black."],
+      ["tshirts", "T-shirts", "The daily shirt. Logo on the back."],
+      ["punjabi", "Punjabi", "A panjabi cut in the Channel Baul colors."],
+      ["sari", "Sari", "Black and yellow drape, made to wear."],
+    ],
+  },
+  {
+    id: "goods",
+    label: "goods",
+    items: [
+      ["papers", "Rolling paper", "Slow-burn hemp papers with the Channel Baul mark."],
+      ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session."],
+      ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms."],
+      ["stickers", "Stickers", "Logo stickers for the laptop and the case."],
+      ["journals", "Journals", "A blank book for notes, routes, and the night."],
+    ],
+  },
+];
+
+function shop() {
+  const card = (item) => {
+    const asked = !!state.shopAsks[item[0]];
+    return `<article class="shop-card inv">
+      <h3>${esc(item[1])}</h3>
+      <p>${esc(item[2])}</p>
+      <footer>
+        <span class="drop">${esc(tr("dropSoon"))}</span>
+        <button type="button" class="btn${asked ? " is-on" : ""}" data-ask="${esc(item[0])}" ${asked ? "disabled" : ""}>${asked ? esc(tr("asked")) : esc(tr("ask"))}</button>
+      </footer>
+    </article>`;
+  };
+  return `<main class="shop base">
+    <header class="shop-head">
+      <p class="kicker">CHANNEL BAUL</p>
+      <h1>${esc(tr("shop"))}</h1>
+      <p class="byline">${esc(tr("shopLead"))}</p>
+    </header>
+    ${SHOP_GROUPS.map(
+      (group) => `<section class="shop-group">
+        <h2 class="label">${esc(tr(group.label))}</h2>
+        <div class="shop-grid">${group.items.map(card).join("")}</div>
+      </section>`,
+    ).join("")}
+  </main>`;
+}
+
 function render() {
   const active = state.activeId ? clipById(state.activeId) : null;
   let body = "";
@@ -897,6 +958,7 @@ function render() {
     else if (state.section === "videos" && active) body = watch(active);
     else if (state.section === "shorts") body = shorts();
     else if (state.section === "wall") body = wall();
+    else if (state.section === "shop") body = shop();
   } catch (err) {
     console.error("Channelbaul render section failed", err);
     state.section = "home";
@@ -915,23 +977,26 @@ function render() {
       <nav class="nav">
         ${SECTIONS.map(
           (id) =>
-            `<button type="button" data-go="${id}" class="${state.section === id && !(id === "videos" && active) ? "is-on" : ""}">${id}</button>`,
+            `<button type="button" data-go="${id}" class="${state.section === id && !(id === "videos" && active) ? "is-on" : ""}">${tr(id)}</button>`,
         ).join("")}
       </nav>
       <div class="bar-tools">
-        <button type="button" class="btn" data-upload="device">▲ Upload</button>
-        <button type="button" class="btn ghost invert-btn" data-invert aria-pressed="${state.invert}">◐ Invert</button>
+        <button type="button" class="btn" data-upload="device">▲ ${tr("upload")}</button>
+        <button type="button" class="btn ghost invert-btn" data-invert aria-pressed="${state.invert}">◐ ${tr("invert")}</button>
+        ${state.section === "home" ? langButton() : ""}
       </div>
       <form class="search" data-search>
-        <input name="q" value="${esc(state.query)}" placeholder="Search clips" aria-label="Search clips" />
-        <button type="submit" class="btn">Search</button>
+        <input name="q" value="${esc(state.query)}" placeholder="${esc(tr("search"))}" aria-label="${esc(tr("search"))}" />
+        <button type="submit" class="btn">${tr("searchBtn")}</button>
       </form>
     </header>
     ${body}
     ${
       state.section === "shorts"
         ? ""
-        : `<footer class="site-foot inv"><span>CHANNELBAUL.COM</span><a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a><a href="https://www.instagram.com/baul_international/" target="_blank" rel="noopener">Instagram @baul_international</a></footer>`
+        : `<footer class="site-foot inv"><span>CHANNELBAUL.COM</span>${
+            state.section === "home" ? landingChannelLinks() : textChannelLinks()
+          }</footer>`
     }
   `;
   applyTone();
@@ -978,7 +1043,7 @@ function ticker() {
       .join("");
   return `
     <div class="ticker inv" role="region" aria-label="Breaking news">
-      <span class="ticker-tag">Breaking</span>
+      <span class="ticker-tag">${tr("breaking")}</span>
       <div class="ticker-track">
         <div class="ticker-run">
           <div>${items(false)}</div>
@@ -1058,7 +1123,7 @@ function home() {
           ${clipActions(featured)}
         </article>
         <aside class="rise inv">
-          <h2>${cannabisBand.length ? "Cannabis & culture" : news.length ? "News & world" : "On the rise"}</h2>
+          <h2>${cannabisBand.length ? tr("culture") : news.length ? tr("world") : tr("rising")}</h2>
           <ol>
             ${rise
               .map(
@@ -1088,7 +1153,7 @@ function home() {
       newsBand.length
         ? `<section class="latest-band inv">
       <div class="latest">
-        <div class="strip-head"><h2 class="label">${cannabisBand.length ? "Hemp · Cannabis · Psychedelics" : "News"}</h2><button type="button" class="btn ghost" data-chip="${cannabisBand.length ? "Channel Baul" : "News"}">${cannabisBand.length ? "Channel Baul" : "All news"}</button></div>
+        <div class="strip-head"><h2 class="label">${cannabisBand.length ? tr("hemp") : tr("news")}</h2><button type="button" class="btn ghost" data-chip="${cannabisBand.length ? "Channel Baul" : "News"}">${cannabisBand.length ? tr("channel") : tr("allnews")}</button></div>
         <div class="cards">${newsBand.map((c) => card(c, { views: false })).join("")}</div>
       </div>
     </section>`
@@ -1096,7 +1161,7 @@ function home() {
     }
     <section class="latest-band ${newsBand.length ? "base" : "inv"}">
       <div class="latest">
-        <h2 class="label">Latest clips</h2>
+        <h2 class="label">${tr("latest")}</h2>
         <div class="cards">${(latest.length ? latest : flat.slice(0, 8)).map(card).join("")}</div>
       </div>
     </section>
@@ -1104,7 +1169,7 @@ function home() {
       tall.length
         ? `<section class="shorts-strip ${newsBand.length ? "inv" : "base"}">
       <div class="latest">
-        <div class="strip-head"><h2 class="label">Shorts</h2><button type="button" class="btn" data-go="shorts">Doom scroll ↓</button></div>
+        <div class="strip-head"><h2 class="label">${tr("shorts")}</h2><button type="button" class="btn" data-go="shorts">${tr("doom")} ↓</button></div>
         <div class="tall-row">
           ${tall
             .slice(0, 8)
@@ -1302,8 +1367,12 @@ function shortTopicPill(clip) {
   return "";
 }
 
-function channelBrandLinks() {
-  return `<div class="short-brands"><a href="${IG_CHANNEL}" target="_blank" rel="noopener" aria-label="Instagram baul_international">${IG_MARK}</a><a href="${YT_CHANNEL}" target="_blank" rel="noopener" aria-label="YouTube Channel Baul">${YT_MARK}</a></div>`;
+function textChannelLinks() {
+  return `<a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a><a href="${IG_CHANNEL}" target="_blank" rel="noopener">Instagram @baul_international</a>`;
+}
+
+function landingChannelLinks() {
+  return `<a class="brand-link" href="${YT_CHANNEL}" target="_blank" rel="noopener">${YT_MARK}<span>YouTube @ChannelBaul420</span></a><a class="brand-link" href="${IG_CHANNEL}" target="_blank" rel="noopener">${IG_MARK}<span>Instagram @baul_international</span></a>`;
 }
 
 function shortPoster(clip) {
@@ -1343,7 +1412,6 @@ function shortCard(clip, key) {
       <div class="short-frame">
         <div class="short-media">${shortPoster(clip)}</div>
         <div class="short-info">
-          ${channelBrandLinks()}
           <p>${esc(clip.title)}</p>
           ${pill ? `<span class="pill">${esc(pill)}</span>` : ""}
         </div>
@@ -1367,7 +1435,7 @@ function shortsLoop(loop) {
 function shorts() {
   const items = shortsItems();
   if (!items.length) {
-    return `<main class="shorts base" data-shorts tabindex="-1" aria-label="Shorts feed"><section class="short" data-role="poster"><div class="short-frame"><div class="short-media">${thumbImgTag({})}</div><div class="short-info">${channelBrandLinks()}<p>Shorts will show Channel Baul and cannabis news here.</p></div></div></section></main>`;
+    return `<main class="shorts base" data-shorts tabindex="-1" aria-label="Shorts feed"><section class="short" data-role="poster"><div class="short-frame"><div class="short-media">${thumbImgTag({})}</div><div class="short-info"><p>Shorts will show Channel Baul and cannabis news here.</p></div></div></section></main>`;
   }
   let html = "";
   for (let loop = 0; loop < state.shortsLoops; loop++) html += shortsLoop(loop);
@@ -1608,8 +1676,8 @@ function postHtml(post) {
     <article class="post inv" id="post-${esc(post.id)}">
       ${head}
       <header>
-        <span class="avatar">${esc(post.author.slice(0, 1))}</span>
-        <span><strong>${esc(post.author)}</strong><em>${esc(ago(post.time))}</em></span>
+        <button type="button" class="who" data-friend="${esc(post.author)}">${wallAvatar(post.author)}${wallName(post.author)}</button>
+        <em>${esc(ago(post.time))}</em>
       </header>
       ${post.text ? `<p>${esc(post.text)}</p>` : ""}
       ${origin ? miniCard(origin) : ""}
@@ -1625,7 +1693,7 @@ function postHtml(post) {
       ${
         post.comments.length
           ? `<ul class="comments">${post.comments
-              .map((c) => `<li><strong>${esc(c.author)}</strong> ${esc(c.text)}</li>`)
+              .map((c) => `<li><button type="button" data-friend="${esc(c.author)}">${baulKind(c.author) ? wallName(c.author) : `<strong>${esc(c.author)}</strong>`}</button> ${esc(c.text)}</li>`)
               .join("")}</ul>`
           : ""
       }
@@ -1640,40 +1708,204 @@ function postHtml(post) {
     </article>`;
 }
 
+const VERIFIED = `<i class="vcheck" aria-label="Verified"></i>`;
+
+function baulKind(name) {
+  const n = String(name || "").toLowerCase().replace(/[^a-z]/g, "");
+  if (n === "baulclips" || n === "bailclips") return "clips";
+  if (n === "channelbaul" || n === "channelbail") return "channel";
+  return "";
+}
+
+function wallAvatar(name) {
+  if (!baulKind(name)) return `<span class="avatar">${esc(String(name || "?").slice(0, 1))}</span>`;
+  return `<span class="avatar is-verified"><img src="logo-small.jpg" alt="" />${VERIFIED}</span>`;
+}
+
+function wallName(name) {
+  return `<strong>${esc(name)}${baulKind(name) ? VERIFIED : ""}</strong>`;
+}
+
+function currentNation() {
+  return typeof nationByIso === "function" ? nationByIso(state.nation) : { iso: "US", country: "United States", lang: "en", language: "English" };
+}
+
+function langsFor(iso) {
+  return typeof nationLangs === "function" ? nationLangs(iso) : [{ code: "en", name: "English" }];
+}
+
+function applyLang() {
+  const langs = langsFor(state.nation);
+  if (!langs.some((l) => l.code === state.lang)) state.lang = langs[0].code;
+  if (typeof setSiteLang === "function") setSiteLang(state.lang);
+  else document.documentElement.lang = state.lang || "en";
+}
+
+function chooseNationLang(iso, code) {
+  state.nation = iso;
+  state.lang = code;
+  state.langOpen = false;
+  state.langFocus = "";
+  state.langQuery = "";
+  store.set("cb.nation", iso);
+  store.set("cb.lang", code);
+  applyLang();
+  render();
+}
+
+function langButton() {
+  const n = currentNation();
+  return `<div class="lang">
+    <button type="button" class="flag-btn" data-lang-toggle aria-expanded="${state.langOpen}" aria-label="${esc(n.country)}">
+      <img src="${flagSrc(n.iso, 80)}" alt="" width="40" height="28" />
+    </button>
+    ${state.langOpen ? `<div class="lang-panel" data-lang-panel><input data-lang-q value="${esc(state.langQuery)}" placeholder="${esc(tr("langPh"))}" aria-label="${esc(tr("langPh"))}" /><ul data-lang-list>${nationListHtml()}</ul></div>` : ""}
+  </div>`;
+}
+
+function nationListHtml() {
+  const q = String(state.langQuery || "").trim().toLowerCase();
+  const rows = (typeof NATIONS !== "undefined" ? NATIONS : []).filter(
+    (n) => !q || n.country.toLowerCase().includes(q) || n.language.toLowerCase().includes(q) || langsFor(n.iso).some((l) => l.name.toLowerCase().includes(q)),
+  );
+  return rows
+    .map((n) => {
+      const langs = langsFor(n.iso);
+      const flag = `<img src="${flagSrc(n.iso, 40)}" alt="" width="28" height="20" />`;
+      if (langs.length < 2) {
+        const on = state.nation === n.iso ? "is-on" : "";
+        return `<li><button type="button" class="${on}" data-nation="${esc(n.iso)}" data-set-lang="${esc(langs[0].code)}">${flag}<span><b>${esc(n.country)}</b><small>${esc(langs[0].name)}</small></span></button></li>`;
+      }
+      const open = state.langFocus === n.iso;
+      const choices = langs
+        .map(
+          (l) =>
+            `<button type="button" data-nation="${esc(n.iso)}" data-set-lang="${esc(l.code)}" class="${state.nation === n.iso && state.lang === l.code ? "is-on" : ""}">${esc(l.name)}</button>`,
+        )
+        .join("");
+      return `<li class="nation-multi${open ? " is-open" : ""}"><button type="button" data-expand-nation="${esc(n.iso)}">${flag}<span><b>${esc(n.country)}</b><small>${langs.map((l) => esc(l.name)).join(" · ")}</small></span></button>${open ? `<div class="lang-choices">${choices}</div>` : ""}</li>`;
+    })
+    .join("");
+}
+
+function collectPeople() {
+  const map = new Map();
+  const add = (raw) => {
+    const name = String(raw.author || "").trim();
+    if (!name || /^you$/i.test(name)) return;
+    const key = name.toLowerCase();
+    if (!map.has(key)) map.set(key, { name, handle: raw.handle || "", city: raw.city || "", country: raw.country || "", nationality: raw.nationality || "", comments: [] });
+    const row = map.get(key);
+    if (raw.handle && !row.handle) row.handle = raw.handle;
+    if (raw.city && !row.city) row.city = raw.city;
+    if (raw.country && !row.country) row.country = raw.country;
+    if (raw.nationality && !row.nationality) row.nationality = raw.nationality;
+    const text = String(raw.text || "").trim();
+    if (text && !row.comments.some((c) => c.text === text)) row.comments.push({ text, clipId: raw.clipId || "" });
+  };
+  const walk = (id, c) => {
+    add({ ...c, clipId: id });
+    (c.replies || []).forEach((r) => add({ ...r, clipId: id }));
+  };
+  const saved = state.clipComments;
+  if (saved && typeof saved === "object" && Object.keys(saved).length) {
+    Object.entries(saved).forEach(([id, list]) => (list || []).forEach((c) => walk(id, c)));
+  } else {
+    Object.entries(state.engagement?.clips || {}).forEach(([id, pack]) => (pack.comments || []).forEach((c) => walk(id, c)));
+  }
+  state.posts.forEach((p) => {
+    add({ author: p.author, text: p.text });
+    (p.comments || []).forEach((c) => add({ author: c.author, text: c.text }));
+  });
+  FRIENDS.forEach((name) => add({ author: name }));
+  return [...map.values()].sort((a, b) => b.comments.length - a.comments.length || a.name.localeCompare(b.name));
+}
+
+function wallFriends() {
+  const people = collectPeople();
+  const pin = (kind, label) => people.find((p) => baulKind(p.name) === kind) || { name: label, handle: "", city: "", country: "", nationality: "", comments: [] };
+  return [pin("channel", "Channel Baul"), pin("clips", "Baul Clips"), ...people.filter((p) => !baulKind(p.name))];
+}
+
+function personalityOf(person) {
+  const texts = person.comments.map((c) => c.text).filter(Boolean);
+  const first = person.name.split(/\s+/)[0];
+  if (!texts.length) return `${first} ${tr("quiet")}`;
+  const blob = texts.join(" ");
+  const place = [person.city, person.country].filter(Boolean).join(", ");
+  const where = place ? `${first} · ${place}${person.nationality ? " · " + person.nationality : ""}.` : `${first}.`;
+  const traits = [];
+  if (/clip|footage|news|cable|timeline|caption/i.test(blob)) traits.push("trusts the clip more than the package");
+  if (/weed|ganja|ghanja|hemp|cannabis|marijuana|legaliz/i.test(blob)) traits.push("talks hemp and legalization like neighborhood news");
+  if (/diaspora|home|bangla|desi|second-gen/i.test(blob)) traits.push("keeps the line between here and home");
+  if (/same here|keep posting|need this/i.test(blob)) traits.push("shows up to back the next person");
+  if (/speaker|corner|freestyle|mic|beat/i.test(blob)) traits.push("sounds like they were in the room");
+  if (!traits.length) traits.push("stays on what they just watched");
+  const quote = texts[0].length > 180 ? `${texts[0].slice(0, 177)}…` : texts[0];
+  return `${where} ${first} ${traits.slice(0, 2).join(" and ")}. “${quote}”`;
+}
+
+function friendFace(person) {
+  if (baulKind(person.name)) return wallAvatar(person.name);
+  return `<span class="face">${esc(person.name.slice(0, 1))}</span>`;
+}
+
+function friendPage(person) {
+  const place = [person.city, person.country, person.nationality].filter(Boolean).join(" · ");
+  return `<article class="friend-page inv">
+    <button type="button" class="btn ghost" data-wall-back>${tr("back")}</button>
+    <header class="friend-head">${wallAvatar(person.name)}<div><h1>${wallName(person.name)}</h1>${place ? `<p>${esc(place)}</p>` : ""}${person.handle ? `<p>@${esc(String(person.handle).replace(/^@/, ""))}</p>` : ""}</div></header>
+    <h2>${tr("personality")}</h2>
+    <p class="personality">${esc(personalityOf(person))}</p>
+    <h2>${tr("said")}</h2>
+    ${
+      person.comments.length
+        ? `<ul class="comments">${person.comments
+            .map((c) => `<li>${c.clipId ? `<button type="button" data-open="${esc(c.clipId)}">` : "<span>"}${esc(c.text)}${c.clipId ? "</button>" : "</span>"}</li>`)
+            .join("")}</ul>`
+        : ""
+    }
+  </article>`;
+}
+
 function wall() {
+  const people = wallFriends();
+  const open = people.find((p) => p.name.toLowerCase() === String(state.friend || "").toLowerCase());
   return `
     <main class="wall base">
-      <div class="wall-head inv"><img src="logo-small.jpg" alt="" width="44" height="44" /><strong>channelbaul</strong><span>Wall</span></div>
+      <div class="wall-head inv"><span class="avatar is-verified head-mark"><img src="logo-small.jpg" alt="" />${VERIFIED}</span><strong>channelbaul</strong>${VERIFIED}<span>${tr("wall")}</span></div>
       <div class="cols">
         <aside class="profile inv">
-          <img class="pic" src="logo.jpg" alt="Channel Baul logo" />
-          <h1>Channelbaul</h1>
+          <div class="pic-wrap"><img class="pic" src="logo.jpg" alt="Channel Baul logo" />${VERIFIED}</div>
+          <h1>Channelbaul${VERIFIED}</h1>
           <p class="byline">channelbaul.com — clips, statuses, and whoever is around tonight.</p>
           <dl>
-            <div><dt>Network</dt><dd>channelbaul.com</dd></div>
-            <div><dt>Posts</dt><dd>${state.posts.length}</dd></div>
-            <div><dt>Reposts</dt><dd>${state.posts.filter((p) => p.kind === "repost").length}</dd></div>
+            <div><dt>${tr("network")}</dt><dd>channelbaul.com</dd></div>
+            <div><dt>${tr("posts")}</dt><dd>${state.posts.length}</dd></div>
+            <div><dt>${tr("reposts")}</dt><dd>${state.posts.filter((p) => p.kind === "repost").length}</dd></div>
           </dl>
-          <a class="btn" href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube channel</a>
-          <h2>Friends</h2>
+          <a class="btn" href="${YT_CHANNEL}" target="_blank" rel="noopener">${tr("yt")}</a>
+          <h2>${tr("friends")}</h2>
           <ul>
-            ${FRIENDS.map((name) => `<li><span>${esc(name.slice(0, 1))}</span>${esc(name)}</li>`).join("")}
+            ${people.map((p) => `<li><button type="button" data-friend="${esc(p.name)}">${friendFace(p)}${baulKind(p.name) ? wallName(p.name) : esc(p.name)}</button></li>`).join("")}
           </ul>
         </aside>
         <section>
-          <form class="publisher" data-post>
-            <label for="status">What’s on your mind?</label>
-            <textarea id="status" name="status" rows="3" maxlength="1000" placeholder="Write something…"></textarea>
-            <div><span>Saved on this device</span><span class="row"><button type="button" class="btn ghost" data-upload="link">+ Video link</button><button type="submit" class="btn">Share</button></span></div>
+          ${
+            open
+              ? friendPage(open)
+              : `<form class="publisher" data-post>
+            <label for="status">${tr("mind")}</label>
+            <textarea id="status" name="status" rows="3" maxlength="1000" placeholder="${esc(tr("write"))}"></textarea>
+            <div><span>${tr("saved")}</span><span class="row"><button type="button" class="btn ghost" data-upload="link">+ ${tr("vlink")}</button><button type="submit" class="btn">${tr("share")}</button></span></div>
           </form>
-          ${state.posts.map(postHtml).join("")}
+          ${state.posts.map(postHtml).join("")}`
+          }
         </section>
         <aside class="online">
-          <h2>Online now</h2>
+          <h2>${tr("online")}</h2>
           <ul>
-            ${FRIENDS.slice(0, 5)
-              .map((name) => `<li><i class="dot"></i>${esc(name)}</li>`)
-              .join("")}
+            ${people.slice(0, 6).map((p) => `<li><i class="dot"></i><button type="button" data-friend="${esc(p.name)}">${esc(p.name)}</button></li>`).join("")}
           </ul>
         </aside>
       </div>
@@ -1799,6 +2031,8 @@ function go(section) {
   state.section = section;
   state.activeId = null;
   state.playing = false;
+  state.friend = null;
+  state.langOpen = false;
   render();
   app.scrollTop = 0;
 }
@@ -2093,17 +2327,57 @@ function saveLink() {
 
 /* ---------- events ---------- */
 
+document.addEventListener("input", (event) => {
+  const q = event.target.closest("[data-lang-q]");
+  if (!q) return;
+  state.langQuery = q.value;
+  const list = document.querySelector("[data-lang-list]");
+  if (list) list.innerHTML = nationListHtml();
+});
+
 document.addEventListener("click", (event) => {
+  const inLang = event.target.closest("[data-lang-panel],[data-lang-toggle]");
+  const wasLang = state.langOpen;
+  if (state.langOpen && !inLang) state.langOpen = false;
   const t = event.target.closest(
-    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip]",
+    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip],[data-lang-toggle],[data-expand-nation],[data-set-lang],[data-friend],[data-wall-back],[data-ask]",
   );
-  if (!t) return;
+  if (!t) {
+    if (wasLang) render();
+    return;
+  }
   const d = t.dataset;
   if (d.backdrop !== undefined) {
     if (event.target === t) closeOverlay();
     return;
   }
   if (d.close !== undefined) return closeOverlay();
+  if (d.langToggle !== undefined) {
+    state.langOpen = !wasLang;
+    return render();
+  }
+  if (d.expandNation) {
+    state.langOpen = true;
+    state.langFocus = state.langFocus === d.expandNation ? "" : d.expandNation;
+    return render();
+  }
+  if (d.setLang && d.nation) return chooseNationLang(d.nation, d.setLang);
+  if (d.wallBack !== undefined) {
+    state.friend = null;
+    return render();
+  }
+  if (d.friend) {
+    state.section = "wall";
+    state.friend = d.friend;
+    state.activeId = null;
+    return render();
+  }
+  if (d.ask) {
+    state.shopAsks[d.ask] = Date.now();
+    store.set("cb.shopAsks", state.shopAsks);
+    toast(tr("dropToast"));
+    return render();
+  }
   if (d.go) {
     if (d.start) state.startShort = d.start;
     if (d.go === "shorts") state.shortsLoops = 1;
@@ -2297,11 +2571,17 @@ window.addEventListener("resize", measureBar);
 
 function readHash() {
   const h = decodeURIComponent(location.hash.slice(1));
+  state.friend = null;
   if (h.startsWith("v=")) {
     state.section = "videos";
     state.activeId = h.slice(2);
+  } else if (h.startsWith("f=")) {
+    state.section = "wall";
+    state.friend = h.slice(2);
+    state.activeId = null;
   } else if (SECTIONS.includes(h)) {
     state.section = h;
+    state.activeId = null;
   }
 }
 
@@ -2430,6 +2710,7 @@ document.addEventListener(
   true,
 );
 
+applyLang();
 readHash();
 safeRender();
 // Progressive boot: paint Home/Shorts as soon as feed is ready — never wait on huge engagement.json.
