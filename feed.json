@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:21:06Z",
+ "generated": "2026-11-29T16:56:33Z",
  "mode": "breaking",
  "items": [
   {
@@ -1822,7 +1822,7 @@
    "breaking": false
   },
   {
-   "id": "rss:288024685916",
+   "id": "rss:102055615503",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1849,7 +1849,33 @@
    "breaking": true
   },
   {
-   "id": "rss:261056793337",
+   "id": "rss:675403628379",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Hemp Ban Comes for Weed Seeds December 11. A Breeder Warns It Could Limit Which Strains You Can Grow.",
+   "url": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 19:18:02 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking",
+    "legalization"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:261925317244",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -1875,7 +1901,7 @@
    "breaking": true
   },
   {
-   "id": "rss:439782880409",
+   "id": "rss:562299219482",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1911,7 +1937,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sLW0nbXDY30",
    "thumbnail": "https://i4.ytimg.com/vi/sLW0nbXDY30/hqdefault.jpg",
    "published": "2026-11-20T21:00:38+00:00",
-   "views": 9052,
+   "views": 9102,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -1927,7 +1953,7 @@
    "breaking": true
   },
   {
-   "id": "rss:202395640288",
+   "id": "rss:361239216016",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1953,7 +1979,7 @@
    "breaking": true
   },
   {
-   "id": "rss:575639421471",
+   "id": "rss:317868724378",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1979,7 +2005,7 @@
    "breaking": true
   },
   {
-   "id": "rss:428736671140",
+   "id": "rss:711844186438",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2005,7 +2031,33 @@
    "breaking": true
   },
   {
-   "id": "rss:616088254818",
+   "id": "rss:204113293523",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Legalizing Marijuana In Wisconsin Is Essential—But It’s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 15:16:17 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:645358150032",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2030,7 +2082,7 @@
    "breaking": true
   },
   {
-   "id": "rss:396876647350",
+   "id": "rss:423344857923",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2055,7 +2107,7 @@
    "breaking": true
   },
   {
-   "id": "rss:495713299237",
+   "id": "rss:221555277111",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2081,7 +2133,7 @@
    "breaking": true
   },
   {
-   "id": "rss:371234913830",
+   "id": "rss:584926224791",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2106,7 +2158,7 @@
    "breaking": true
   },
   {
-   "id": "rss:574802438146",
+   "id": "rss:79657738395",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2131,7 +2183,7 @@
    "breaking": true
   },
   {
-   "id": "rss:213685287871",
+   "id": "rss:344841096119",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2156,7 +2208,7 @@
    "breaking": true
   },
   {
-   "id": "rss:339184320642",
+   "id": "rss:877984865646",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2181,7 +2233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:241607167048",
+   "id": "rss:865702700798",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2206,7 +2258,7 @@
    "breaking": true
   },
   {
-   "id": "rss:282933791753",
+   "id": "rss:631020846841",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2231,32 +2283,32 @@
    "breaking": true
   },
   {
-   "id": "rss:82813859251",
+   "id": "rss:434005025992",
    "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
+   "source": "High Times",
+   "topic": "cannabis",
    "own": false,
-   "title": "Marijuana Opponents Say Trump’s ‘Audacious’ Rescheduling Move Is Illegal And Must Be Overturned In New Lawsuit Brief",
-   "url": "https://www.marijuanamoment.net/marijuana-opponents-say-trumps-audacious-rescheduling-move-is-illegal-and-must-be-overturned-in-new-lawsuit-brief/",
+   "title": "Coca, Alcohol & an Ayahuasca Compound in Child Mummies: How the Incas Prepared Them for Sacrifice, New Study Shows",
+   "url": "https://hightimes.com/study/coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows/?utm_source=rss&utm_medium=rss&utm_campaign=coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 13:12:04 +0000",
+   "published": "Mon, 23 Nov 2026 15:54:04 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/marijuana-opponents-say-trumps-audacious-rescheduling-move-is-illegal-and-must-be-overturned-in-new-lawsuit-brief/",
+   "author": "High Times",
+   "permalink": "https://hightimes.com/study/coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows/?utm_source=rss&utm_medium=rss&utm_campaign=coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows",
    "lang": "en",
    "tags": [
-    "legalization",
     "cannabis",
+    "psychedelics",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:969770324639",
+   "id": "rss:467047663820",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2282,7 +2334,7 @@
    "breaking": true
   },
   {
-   "id": "rss:780441568943",
+   "id": "rss:6559650420",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2333,7 +2385,7 @@
    "breaking": true
   },
   {
-   "id": "rss:550371984849",
+   "id": "rss:61945936783",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2358,7 +2410,7 @@
    "breaking": true
   },
   {
-   "id": "rss:847616322255",
+   "id": "rss:782524607573",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2383,7 +2435,7 @@
    "breaking": true
   },
   {
-   "id": "rss:951201876863",
+   "id": "rss:714237334412",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2409,7 +2461,7 @@
    "breaking": true
   },
   {
-   "id": "rss:683596995931",
+   "id": "rss:355457474850",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2434,7 +2486,7 @@
    "breaking": true
   },
   {
-   "id": "rss:780653689614",
+   "id": "rss:211324490969",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2460,7 +2512,7 @@
    "breaking": true
   },
   {
-   "id": "rss:277369503349",
+   "id": "rss:434539247140",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2485,7 +2537,7 @@
    "breaking": true
   },
   {
-   "id": "rss:812562733530",
+   "id": "rss:818724913152",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2535,6 +2587,78 @@
    "breaking": true
   },
   {
+   "id": "rss:110873407479",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "America Loves Weed Now. It Still Doesn’t Want to See You Smoke It.",
+   "url": "https://hightimes.com/culture/america-loves-weed-doesnt-want-you-smoke-it-hippie-hill/?utm_source=rss&utm_medium=rss&utm_campaign=america-loves-weed-doesnt-want-you-smoke-it-hippie-hill",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/america-loves-weed-doesnt-want-you-smoke-it-hippie-hill/?utm_source=rss&utm_medium=rss&utm_campaign=america-loves-weed-doesnt-want-you-smoke-it-hippie-hill",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:770215950133",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Elevate the Season: Cannabis Hot Chocolate and Coffee",
+   "url": "https://cannabisnow.com/coffee-or-hot-chocolate/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/coffee-or-hot-chocolate/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:748405940304",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "One Grower Lit His Weed Plants From Below. He Says Under-Canopy Lighting Boosted Yields 30%.",
+   "url": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 28 Nov 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:HjOiPP3D3iM",
    "platform": "youtube",
    "source": "High Times",
@@ -2545,7 +2669,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 306,
+   "views": 388,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2559,7 +2683,7 @@
    "breaking": true
   },
   {
-   "id": "rss:692515743849",
+   "id": "rss:973682138354",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2594,7 +2718,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 1041,
+   "views": 1098,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2608,7 +2732,146 @@
    "breaking": true
   },
   {
-   "id": "rss:760209566447",
+   "id": "rss:801138812404",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Colombia’s Top Court Backs Rastafari Church’s Right to Use Cannabis as a Sacrament",
+   "url": "https://hightimes.com/news/colombia-rastafari-cannabis-sacrament-court/?utm_source=rss&utm_medium=rss&utm_campaign=colombia-rastafari-cannabis-sacrament-court",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 18:59:18 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/colombia-rastafari-cannabis-sacrament-court/?utm_source=rss&utm_medium=rss&utm_campaign=colombia-rastafari-cannabis-sacrament-court",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:507888820187",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Brain rhythm patterns point to five subtypes of depression with different symptom profiles",
+   "url": "https://www.psypost.org/brain-rhythm-patterns-point-to-five-subtypes-of-depression-with-different-symptom-profiles/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 15:00:27 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/brain-rhythm-patterns-point-to-five-subtypes-of-depression-with-different-symptom-profiles/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:666643803389",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Few teens use AI chatbots for mental health support, and nearly all who do also seek help elsewhere",
+   "url": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 14:00:22 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:548726398699",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "BDSM practitioners report higher well-being and more secure attachments than the general public",
+   "url": "https://www.psypost.org/bdsm-practitioners-report-higher-well-being-and-more-secure-attachments-than-the/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 13:00:17 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/bdsm-practitioners-report-higher-well-being-and-more-secure-attachments-than-the/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:178071520038",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "New study links teacher use of correct pronouns to modestly better well-being across entire student body",
+   "url": "https://www.psypost.org/new-study-links-teacher-use-of-correct-pronouns-to-modestly-better-well-being-across-entire-student-body/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 12:00:17 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/new-study-links-teacher-use-of-correct-pronouns-to-modestly-better-well-being-across-entire-student-body/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:139636407035",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says people who volunteer for reality dating shows aren’t begging for reassurance — they actually tended to worry less about romantic rejection",
+   "url": "https://www.psypost.org/psychology-says-people-who-volunteer-for-reality-dating-shows-arent-begging-for-reassurance-they-actually-tended-to-worry-less-about-romantic-rejection/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 11:00:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-people-who-volunteer-for-reality-dating-shows-arent-begging-for-reassurance-they-actually-tended-to-worry-less-about-romantic-rejection/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:158057998512",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2632,29 +2895,6 @@
    "breaking": true
   },
   {
-   "id": "rss:167873679868",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Why do people love true crime? New study points to curiosity about dangerous minds",
-   "url": "https://www.psypost.org/why-do-people-love-true-crime-new-study-points-to-curiosity-about-dangerous-minds/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 21:00:55 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/why-do-people-love-true-crime-new-study-points-to-curiosity-about-dangerous-minds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:pudPe9UupIM",
    "platform": "youtube",
    "source": "High Times",
@@ -2665,7 +2905,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
    "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
    "published": "2026-11-26T21:00:32+00:00",
-   "views": 1941,
+   "views": 1984,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2679,99 +2919,55 @@
    "breaking": true
   },
   {
-   "id": "rss:119607725262",
+   "id": "rss:131383515252",
    "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
+   "source": "High Times",
+   "topic": "cannabis",
    "own": false,
-   "title": "Psychology says reading on your own every day isn’t shutting people out — it tracks with feeling less lonely than monthly group activities",
-   "url": "https://www.psypost.org/psychology-says-reading-on-your-own-every-day-isnt-shutting-people-out-it-tracks-with-feeling-less-lonely-than-monthly-group-activities/",
+   "title": "Got Your Six Founder Freddy Herrera Says Cannabis Has a Money Problem",
+   "url": "https://hightimes.com/dispensaries/got-your-six-veteran-owned-new-jersey-dispensary/?utm_source=rss&utm_medium=rss&utm_campaign=got-your-six-veteran-owned-new-jersey-dispensary",
    "embed": "",
    "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 19:00:06 +0000",
+   "published": "Wed, 25 Nov 2026 20:40:03 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-reading-on-your-own-every-day-isnt-shutting-people-out-it-tracks-with-feeling-less-lonely-than-monthly-group-activities/",
+   "author": "High Times",
+   "permalink": "https://hightimes.com/dispensaries/got-your-six-veteran-owned-new-jersey-dispensary/?utm_source=rss&utm_medium=rss&utm_campaign=got-your-six-veteran-owned-new-jersey-dispensary",
    "lang": "en",
    "tags": [
-    "psychedelics"
+    "cannabis",
+    "breaking"
    ],
-   "breaking": false
+   "breaking": true
   },
   {
-   "id": "rss:487363002765",
+   "id": "rss:256174283841",
    "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
+   "source": "High Times",
+   "topic": "cannabis",
    "own": false,
-   "title": "Speaking more than one language isn’t just about keeping your mind sharp — scientists found it tracks with staying physically healthier too",
-   "url": "https://www.psypost.org/speaking-more-than-one-language-isnt-just-about-keeping-your-mind-sharp-scientists-found-it-tracks-with-staying-physically-healthier-too/",
+   "title": "Cannabis Coaches Are a Thing. They Want to Teach You How to Trip on Weed.",
+   "url": "https://hightimes.com/culture/cannabis-coach-thc-psychedelic/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-coach-thc-psychedelic",
    "embed": "",
    "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 17:00:31 +0000",
+   "published": "Wed, 25 Nov 2026 14:09:00 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/speaking-more-than-one-language-isnt-just-about-keeping-your-mind-sharp-scientists-found-it-tracks-with-staying-physically-healthier-too/",
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/cannabis-coach-thc-psychedelic/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-coach-thc-psychedelic",
    "lang": "en",
    "tags": [
-    "psychedelics"
+    "cannabis",
+    "breaking"
    ],
-   "breaking": false
+   "breaking": true
   },
   {
-   "id": "rss:717260779940",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Evening carbohydrates linked to slightly longer sleep in toddlers",
-   "url": "https://www.psypost.org/evening-carbohydrates-linked-to-slightly-longer-sleep-in-toddlers/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 17:00:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/evening-carbohydrates-linked-to-slightly-longer-sleep-in-toddlers/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:875076876836",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Calming kids with screens creates a developmental feedback loop for most families",
-   "url": "https://www.psypost.org/calming-kids-with-screens-creates-a-developmental-feedback-loop-for-most-familie/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 15:00:27 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/calming-kids-with-screens-creates-a-developmental-feedback-loop-for-most-familie/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:520665297805",
+   "id": "rss:941813075730",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2795,7 +2991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:643243634417",
+   "id": "rss:887669663191",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2819,7 +3015,7 @@
    "breaking": true
   },
   {
-   "id": "rss:860355506784",
+   "id": "rss:316464951964",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2843,7 +3039,7 @@
    "breaking": true
   },
   {
-   "id": "rss:397074042689",
+   "id": "rss:693649690255",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2867,7 +3063,7 @@
    "breaking": true
   },
   {
-   "id": "rss:944415412914",
+   "id": "rss:383264630586",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2891,7 +3087,7 @@
    "breaking": true
   },
   {
-   "id": "rss:753736849552",
+   "id": "rss:628239696786",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2915,7 +3111,7 @@
    "breaking": true
   },
   {
-   "id": "rss:762647233306",
+   "id": "rss:83723262788",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2939,7 +3135,7 @@
    "breaking": true
   },
   {
-   "id": "rss:305973658584",
+   "id": "rss:974955048499",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2963,7 +3159,7 @@
    "breaking": true
   },
   {
-   "id": "rss:286030551958",
+   "id": "rss:326829474188",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2987,7 +3183,7 @@
    "breaking": true
   },
   {
-   "id": "rss:944333398774",
+   "id": "rss:217266589415",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3021,7 +3217,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/U-DlQpHCopg",
    "thumbnail": "https://i2.ytimg.com/vi/U-DlQpHCopg/hqdefault.jpg",
    "published": "2026-11-26T10:00:40+00:00",
-   "views": 63,
+   "views": 66,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3045,7 +3241,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/5Uf4rvWWiP4",
    "thumbnail": "https://i2.ytimg.com/vi/5Uf4rvWWiP4/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 44,
+   "views": 46,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3069,7 +3265,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9Df6gQTMmps",
    "thumbnail": "https://i2.ytimg.com/vi/9Df6gQTMmps/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 85,
+   "views": 87,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3093,7 +3289,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FJi6-A5ju-Q",
    "thumbnail": "https://i3.ytimg.com/vi/FJi6-A5ju-Q/hqdefault.jpg",
    "published": "2026-11-26T10:00:31+00:00",
-   "views": 146,
+   "views": 172,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3117,7 +3313,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/t7RJwVoUmHA",
    "thumbnail": "https://i1.ytimg.com/vi/t7RJwVoUmHA/hqdefault.jpg",
    "published": "2026-11-26T10:00:29+00:00",
-   "views": 57,
+   "views": 58,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3141,7 +3337,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/DjpuJsVGBmI",
    "thumbnail": "https://i1.ytimg.com/vi/DjpuJsVGBmI/hqdefault.jpg",
    "published": "2026-11-26T10:00:23+00:00",
-   "views": 52,
+   "views": 53,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3165,7 +3361,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/NGE2aCPdHRM",
    "thumbnail": "https://i3.ytimg.com/vi/NGE2aCPdHRM/hqdefault.jpg",
    "published": "2026-11-26T10:00:21+00:00",
-   "views": 48,
+   "views": 51,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3198,200 +3394,6 @@
    "lang": "en",
    "tags": [
     "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:174038061721",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Oregon Cannabis Extracts Recalled for Pesticides Despite Passing Initial Compliance Testing",
-   "url": "https://ganjapreneur.com/oregon-cannabis-extracts-recalled-for-pesticides-despite-passing-initial-compliance-testing/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 15:22:59 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/oregon-cannabis-extracts-recalled-for-pesticides-despite-passing-initial-compliance-testing/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:ZPAH8JBkX_A",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Offset Reveals His Biggest Smoke Session Pet Peeve | Spitfire with Shirley Ju",
-   "url": "https://www.youtube.com/watch?v=ZPAH8JBkX_A",
-   "embed": "https://www.youtube-nocookie.com/embed/ZPAH8JBkX_A",
-   "thumbnail": "https://i3.ytimg.com/vi/ZPAH8JBkX_A/hqdefault.jpg",
-   "published": "2026-11-24T21:00:24+00:00",
-   "views": 515,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:596445049393",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Cannabis Avengers",
-   "url": "https://cannabisnow.com/cannabis-avengers-arcana-collective/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 24 Nov 2026 17:09:07 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/cannabis-avengers-arcana-collective/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:_ol0gbZ1TIs",
-   "platform": "youtube",
-   "source": "The Cannabist",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Broncos-Steelers preview podcast: Plus, where does Denver stand in the changing AFC race",
-   "url": "https://www.youtube.com/watch?v=_ol0gbZ1TIs",
-   "embed": "https://www.youtube-nocookie.com/embed/_ol0gbZ1TIs",
-   "thumbnail": "https://i4.ytimg.com/vi/_ol0gbZ1TIs/hqdefault.jpg",
-   "published": "2026-11-24T18:33:04+00:00",
-   "views": 279,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "The Cannabist",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:9rp3Z2Tt67k",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Javier Hasse Takes Cannabis Through Airport Security in Argentina",
-   "url": "https://www.youtube.com/shorts/9rp3Z2Tt67k",
-   "embed": "https://www.youtube-nocookie.com/embed/9rp3Z2Tt67k",
-   "thumbnail": "https://i2.ytimg.com/vi/9rp3Z2Tt67k/hqdefault.jpg",
-   "published": "2026-11-23T21:00:37+00:00",
-   "views": 440,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:66005320708",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Study: More Canadians Consuming Cannabis Daily than Using Alcohol Daily",
-   "url": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 24 Nov 2026 08:05:46 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:18329658632",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Los Angeles Dispensary Workers Reach Tentative Agreement After Authorizing Strike",
-   "url": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 24 Nov 2026 08:02:20 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:375215265075",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Massachusetts Officers Surveyed Back Legal Cannabis Sales, but Split on Question 8",
-   "url": "https://cannabisnow.com/massachusetts-police-survey-legal-cannabis-question-8/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 23 Nov 2026 16:30:42 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/massachusetts-police-survey-legal-cannabis-question-8/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
     "breaking"
    ],
    "breaking": true
