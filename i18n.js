@@ -259,7 +259,7 @@ STRINGS.yue = { home: "主頁", videos: "片", shorts: "短片", wall: "牆", up
 });
 
 var SHOP_UI = {
-  en: { shop: "Shop", apparel: "Apparel", goods: "Goods", ask: "Ask for this", asked: "Asked", dropSoon: "Drop soon", dropToast: "The drop isn’t open for payment yet. Saved on this device.", shopLead: "Channel Baul gear. Payment isn’t open yet." },
+  en: { shop: "Shop", apparel: "Apparel", goods: "Goods", shopHemp: "Hemp", ask: "Ask for this", asked: "Asked", dropSoon: "Drop soon", dropToast: "The drop isn’t open for payment yet. Saved on this device.", shopLead: "Channel Baul gear. Payment isn’t open yet." },
   es: { shop: "Tienda", apparel: "Ropa", goods: "Más", ask: "Pedir esto", asked: "Pedido", dropSoon: "Pronto", dropToast: "La drop aún no cobra. Guardado en este dispositivo.", shopLead: "Cosas de Channel Baul. Todavía no hay pago." },
   fr: { shop: "Boutique", apparel: "Vêtements", goods: "Le reste", ask: "Demander", asked: "Demandé", dropSoon: "Bientôt", dropToast: "La drop n’encaisse pas encore. Enregistré sur cet appareil.", shopLead: "Le matos Channel Baul. Pas encore de paiement." },
   pt: { shop: "Loja", apparel: "Roupas", goods: "O resto", ask: "Pedir isto", asked: "Pedido", dropSoon: "Em breve", dropToast: "A drop ainda não cobra. Salvo neste aparelho.", shopLead: "Peças da Channel Baul. Pagamento ainda fechado." },

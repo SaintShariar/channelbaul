@@ -900,24 +900,32 @@ const SHOP_GROUPS = [
     id: "apparel",
     label: "apparel",
     items: [
-      ["hats", "Hats", "Black and yellow. Sits low."],
-      ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest."],
-      ["shirts", "Shirts", "Button front. Cut for a night out."],
-      ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black."],
-      ["tshirts", "T-shirts", "The daily shirt. Logo on the back."],
-      ["punjabi", "Punjabi", "A panjabi cut in the Channel Baul colors."],
-      ["sari", "Sari", "Black and yellow drape, made to wear."],
+      ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
+      ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
+      ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
+      ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
+      ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
+      ["punjabi", "Punjabi", "A panjabi cut in the Channel Baul colors.", "media/shop/punjabi.jpg"],
+      ["sari", "Sari", "Black and yellow drape, made to wear.", "media/shop/sari.jpg"],
     ],
   },
   {
     id: "goods",
     label: "goods",
     items: [
-      ["papers", "Rolling paper", "Slow-burn hemp papers with the Channel Baul mark."],
-      ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session."],
-      ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms."],
-      ["stickers", "Stickers", "Logo stickers for the laptop and the case."],
-      ["journals", "Journals", "A blank book for notes, routes, and the night."],
+      ["papers", "Rolling paper", "Slow-burn hemp papers with the Channel Baul mark.", "media/shop/papers.jpg"],
+      ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
+      ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
+      ["stickers", "Stickers", "Logo stickers for the laptop and the case.", "media/shop/stickers.jpg"],
+      ["journals", "Journals", "A blank book for notes, routes, and the night.", "media/shop/journal.jpg"],
+    ],
+  },
+  {
+    id: "hemp",
+    label: "shopHemp",
+    items: [
+      ["thca", "THCA Flower B", "Frosty flower, jarred for the drop.", "media/shop/thca-flower.jpg"],
+      ["rosin", "Hash rosin", "Golden press, kept in glass.", "media/shop/hash-rosin.jpg"],
     ],
   },
 ];
@@ -926,6 +934,7 @@ function shop() {
   const card = (item) => {
     const asked = !!state.shopAsks[item[0]];
     return `<article class="shop-card inv">
+      <img src="${esc(item[3])}" alt="" />
       <h3>${esc(item[1])}</h3>
       <p>${esc(item[2])}</p>
       <footer>
