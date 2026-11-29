@@ -2105,12 +2105,62 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   background: #000;
   color: #f5e27a;
 }
+.shop-pic { position: relative; }
 .shop-card img {
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
   background: #000;
   display: block;
+}
+.age-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #f5e27a;
+  color: #000;
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  padding: 3px 7px;
+  border: 2px solid #000;
+}
+.shop-card.is-closed {
+  filter: grayscale(1);
+  opacity: 0.45;
+}
+.hemp-note {
+  max-width: 760px;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.45;
+}
+.hemp-note p { margin: 0 0 8px; }
+.hemp-note .fight { font-weight: 800; color: var(--accent); }
+.site-foot .fineprint {
+  flex: 1 0 100%;
+  margin: 0 auto;
+  max-width: 760px;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.45;
+  text-align: center;
+  opacity: 0.85;
+}
+.site-foot .fineprint a {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
 }
 .shop-card h3 {
   font-family: Anton, Impact, sans-serif;

@@ -924,22 +924,46 @@ const SHOP_GROUPS = [
     id: "hemp",
     label: "shopHemp",
     items: [
-      ["thca", "THCA Flower B", "Frosty flower, jarred for the drop.", "media/shop/thca-flower.jpg"],
-      ["rosin", "Hash rosin", "Golden press, kept in glass.", "media/shop/hash-rosin.jpg"],
+      ["sour-diesel", "Sour Diesel", "Sativa-leaning THCA flower.", "media/shop/sour-diesel.jpg"],
+      ["jack-herer", "Jack Herer", "Sativa-leaning THCA flower.", "media/shop/jack-herer.jpg"],
+      ["durban-poison", "Durban Poison", "Sativa-leaning THCA flower.", "media/shop/durban-poison.jpg"],
+      ["super-lemon-haze", "Super Lemon Haze", "Sativa-leaning THCA flower.", "media/shop/super-lemon-haze.jpg"],
+      ["northern-lights", "Northern Lights", "Indica-leaning THCA flower.", "media/shop/northern-lights.jpg"],
+      ["granddaddy-purple", "Granddaddy Purple", "Indica-leaning THCA flower.", "media/shop/granddaddy-purple.jpg"],
+      ["og-kush", "OG Kush", "Indica-leaning THCA flower.", "media/shop/og-kush.jpg"],
+      ["ice-cream-cake", "Ice Cream Cake", "Indica-leaning THCA flower.", "media/shop/ice-cream-cake.jpg"],
+      ["prerolls", "Prerolls", "Rolled hemp flower. Unlit.", "media/shop/prerolls.jpg"],
+      ["rosin", "Hash rosin", "Pressed hash rosin in glass.", "media/shop/hash-rosin.jpg"],
     ],
   },
 ];
 
+function hempClosed(now = new Date()) {
+  const ban = new Date(2026, 11, 10);
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return today.getTime() >= ban.getTime();
+}
+
+function isHempItem(id) {
+  const hemp = SHOP_GROUPS.find((group) => group.id === "hemp");
+  return !!(hemp && hemp.items.some((item) => item[0] === id));
+}
+
 function shop() {
-  const card = (item) => {
+  const closed = hempClosed();
+  const card = (item, hemp) => {
     const asked = !!state.shopAsks[item[0]];
-    return `<article class="shop-card inv">
-      <img src="${esc(item[3])}" alt="" />
+    const locked = hemp && closed;
+    return `<article class="shop-card inv${locked ? " is-closed" : ""}">
+      <div class="shop-pic">
+        <img src="${esc(item[3])}" alt="" />
+        ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
+      </div>
       <h3>${esc(item[1])}</h3>
       <p>${esc(item[2])}</p>
       <footer>
-        <span class="drop">${esc(tr("dropSoon"))}</span>
-        <button type="button" class="btn${asked ? " is-on" : ""}" data-ask="${esc(item[0])}" ${asked ? "disabled" : ""}>${asked ? esc(tr("asked")) : esc(tr("ask"))}</button>
+        <span class="drop">${locked ? "Unavailable" : esc(tr("dropSoon"))}</span>
+        <button type="button" class="btn${asked && !locked ? " is-on" : ""}" ${locked ? "" : `data-ask="${esc(item[0])}"`} ${locked || asked ? "disabled" : ""}>${asked && !locked ? esc(tr("asked")) : esc(tr("ask"))}</button>
       </footer>
     </article>`;
   };
@@ -949,13 +973,27 @@ function shop() {
       <h1>${esc(tr("shop"))}</h1>
       <p class="byline">${esc(tr("shopLead"))}</p>
     </header>
-    ${SHOP_GROUPS.map(
-      (group) => `<section class="shop-group">
+    ${SHOP_GROUPS.map((group) => {
+      const hemp = group.id === "hemp";
+      return `<section class="shop-group${hemp ? " shop-hemp" : ""}">
         <h2 class="label">${esc(tr(group.label))}</h2>
-        <div class="shop-grid">${group.items.map(card).join("")}</div>
-      </section>`,
-    ).join("")}
+        <div class="shop-grid">${group.items.map((item) => card(item, hemp)).join("")}</div>
+        ${
+          hemp
+            ? `<div class="hemp-note">
+                <p>The 2018 Farm Bill is the federal hemp law these products have been sold under. Under that law, hemp means cannabis with about 0.3% delta-9 THC or less.</p>
+                <p>These hemp products are set to be unavailable on December 10, 2026. That is this site’s compliance date for the federal hemp ban it is tracking.</p>
+                <p class="fight">Fight for hemp. Speak up for hemp farmers and the people who sell lawful hemp.</p>
+              </div>`
+            : ""
+        }
+      </section>`;
+    }).join("")}
   </main>`;
+}
+
+function siteFinePrint() {
+  return `<p class="fineprint">Copyright stays with the people who made the work. Channel Baul does not help anyone get around copyright locks. For a takedown notice, reach the channel through <a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a> or <a href="${IG_CHANNEL}" target="_blank" rel="noopener">Instagram @baul_international</a>.</p><p class="fineprint">Hemp items are 18+ only. Their availability follows this site’s December 10, 2026 compliance date for the federal hemp ban it is tracking. Clips and posts here are commentary, not legal advice.</p>`;
 }
 
 function render() {
@@ -1001,11 +1039,9 @@ function render() {
     </header>
     ${body}
     ${
-      state.section === "shorts"
-        ? ""
-        : `<footer class="site-foot inv"><span>CHANNELBAUL.COM</span>${
-            state.section === "home" ? landingChannelLinks() : textChannelLinks()
-          }</footer>`
+      `<footer class="site-foot inv"><span>CHANNELBAUL.COM</span>${
+            state.section === "home" ? landingChannelLinks() : state.section === "shorts" ? "" : textChannelLinks()
+          }${siteFinePrint()}</footer>`
     }
   `;
   applyTone();
@@ -2537,6 +2573,10 @@ document.addEventListener("click", (event) => {
     return render();
   }
   if (d.ask) {
+    if (isHempItem(d.ask) && hempClosed()) {
+      toast("Hemp items are unavailable on and after December 10, 2026.");
+      return render();
+    }
     state.shopAsks[d.ask] = Date.now();
     store.set("cb.shopAsks", state.shopAsks);
     toast(tr("dropToast"));
