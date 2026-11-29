@@ -1027,23 +1027,178 @@ function updateHash(active) {
   if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
 }
 
+/** Display language for Breaking headlines. Dialects share one script. English stays the source text. */
+function tickerTarget(code) {
+  const c = String(code || "en");
+  if (!c || c === "en") return "";
+  if (c.indexOf("bn") === 0) return "bn";
+  if (c === "zh") return "zh-CN";
+  return c;
+}
+
+const tickerMem = Object.create(null);
+
+function tickerCacheKey(target, text) {
+  return target + "\n" + text;
+}
+
+function tickerCacheGet(target, text) {
+  const key = tickerCacheKey(target, text);
+  if (tickerMem[key]) return tickerMem[key];
+  try {
+    const bag = JSON.parse(sessionStorage.getItem("cb.tickerTr") || "{}");
+    if (bag[key]) {
+      tickerMem[key] = bag[key];
+      return bag[key];
+    }
+  } catch {
+    /* session cache is optional */
+  }
+  return "";
+}
+
+function tickerCacheSet(target, text, value) {
+  const key = tickerCacheKey(target, text);
+  tickerMem[key] = value;
+  try {
+    const bag = JSON.parse(sessionStorage.getItem("cb.tickerTr") || "{}");
+    bag[key] = value;
+    sessionStorage.setItem("cb.tickerTr", JSON.stringify(bag));
+  } catch {
+    /* quota or private mode */
+  }
+}
+
+function decodeTr(text) {
+  return String(text || "")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">");
+}
+
+function translationUsable(out, text) {
+  const t = String(out || "").trim();
+  if (!t) return false;
+  if (/MYMEMORY WARNING|QUERY LENGTH|INVALID LANGUAGE PAIR|PLEASE SELECT/i.test(t)) return false;
+  if (t === String(text || "").trim()) return false;
+  return true;
+}
+
+function looksCantonese(text) {
+  return /[嘅咗喺唔啲嚟冇嗰哋係佢諗咩俾睇仲會銷聯蘇達將為與這來們國說時後發開關東門書長議產種權從於個許過廣東話]/u.test(String(text || ""));
+}
+
+async function fetchMemoryLine(text, target) {
+  const q = encodeURIComponent(String(text).slice(0, 480));
+  const res = await fetch(
+    "https://api.mymemory.translated.net/get?q=" + q + "&langpair=" + encodeURIComponent("en|" + target),
+  );
+  if (!res.ok) return "";
+  const data = await res.json();
+  return decodeTr(data && data.responseData && data.responseData.translatedText);
+}
+
+async function fetchGoogleLine(text, target) {
+  const q = encodeURIComponent(String(text).slice(0, 480));
+  const res = await fetch(
+    "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=" +
+      encodeURIComponent(target) +
+      "&dt=t&q=" +
+      q,
+  );
+  if (!res.ok) return "";
+  const data = await res.json();
+  return decodeTr((data && data[0] ? data[0] : []).map((row) => (row && row[0]) || "").join(""));
+}
+
+async function translateLine(text, target) {
+  const cached = tickerCacheGet(target, text);
+  if (cached && (target !== "yue" || looksCantonese(cached))) return cached;
+  let out = "";
+  const tryTake = async (fn) => {
+    try {
+      const next = await fn();
+      if (!translationUsable(next, text)) return;
+      if (target === "yue" && !looksCantonese(next)) return;
+      const mandarin = target === "yue" ? tickerCacheGet("zh-CN", text) : "";
+      if (mandarin && next.trim() === mandarin.trim()) return;
+      out = next.trim();
+    } catch {
+      /* try the other source */
+    }
+  };
+  if (target === "yue") {
+    await tryTake(() => fetchGoogleLine(text, "yue"));
+    if (!out) await tryTake(() => fetchMemoryLine(text, "yue"));
+  } else {
+    await tryTake(() => fetchMemoryLine(text, target));
+    if (!out) await tryTake(() => fetchGoogleLine(text, target));
+  }
+  if (!translationUsable(out, text)) return "";
+  tickerCacheSet(target, text, out);
+  return out;
+}
+
+async function ensureTickerTranslations() {
+  const target = tickerTarget(state.lang);
+  if (!target) return;
+  let clips = [];
+  try {
+    clips = tickerClips();
+  } catch {
+    return;
+  }
+  const missing = [];
+  const seen = new Set();
+  clips.forEach((clip) => {
+    const text = String(clip.title || "").trim();
+    if (!text || seen.has(text) || tickerCacheGet(target, text)) return;
+    seen.add(text);
+    missing.push(text);
+  });
+  for (let i = 0; i < missing.length; i += 4) {
+    await Promise.all(missing.slice(i, i + 4).map((text) => translateLine(text, target)));
+  }
+}
+
+function tickerDialectLabel() {
+  const code = String(state.lang || "");
+  if (code.indexOf("bn-") !== 0) return "";
+  const hit = langsFor(state.nation).find((row) => row.code === code);
+  return hit ? hit.name : "";
+}
+
+function tickerTitle(clip) {
+  const text = String(clip.title || "");
+  const target = tickerTarget(state.lang);
+  if (!target) return text;
+  return tickerCacheGet(target, text);
+}
+
 function ticker() {
   const clips = tickerClips();
   if (!clips.length) return "";
   const dailyOwn = tickerOwnClip();
+  const dialect = tickerDialectLabel();
   const items = (hidden) =>
     clips
       .map((clip) => {
+        const title = tickerTitle(clip);
+        if (!title) return "";
         const isBaul = !!(dailyOwn && clip.id === dailyOwn.id);
         const badge = isBaul ? `<span class="ticker-baul">BAUL</span>` : "";
         return `<button type="button" class="${isBaul ? "is-baul" : ""}" data-open="${esc(clip.id)}"${
           hidden ? ' tabindex="-1"' : ""
-        }>${badge}${esc(clip.title)}</button>`;
+        }>${badge}${esc(title)}</button>`;
       })
       .join("");
   return `
-    <div class="ticker inv" role="region" aria-label="Breaking news">
-      <span class="ticker-tag">${tr("breaking")}</span>
+    <div class="ticker inv" role="region" aria-label="${esc(tr("breaking"))}">
+      <span class="ticker-tag">${esc(tr("breaking"))}${dialect ? `<span class="ticker-dialect">${esc(dialect)}</span>` : ""}</span>
       <div class="ticker-track">
         <div class="ticker-run">
           <div>${items(false)}</div>
@@ -1750,7 +1905,7 @@ function chooseNationLang(iso, code) {
   store.set("cb.nation", iso);
   store.set("cb.lang", code);
   applyLang();
-  render();
+  ensureTickerTranslations().finally(() => render());
 }
 
 function langButton() {
@@ -2676,7 +2831,7 @@ window.addEventListener("hashchange", () => {
   safeRender();
 });
 
-function refreshAfterData() {
+async function refreshAfterData() {
   // Re-apply engagement + local own media after feed load.
   state.channel = state.channel.map(decorateClip).filter(Boolean);
   try {
@@ -2686,6 +2841,11 @@ function refreshAfterData() {
   }
   const feed = app.querySelector("[data-shorts]");
   const top = feed ? feed.scrollTop : 0;
+  try {
+    await ensureTickerTranslations();
+  } catch {
+    /* ticker keeps English only when the language is English */
+  }
   safeRender();
   const again = app.querySelector("[data-shorts]");
   if (again) again.scrollTop = top;

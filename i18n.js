@@ -254,7 +254,7 @@ STRINGS.ta = { home: "முகப்பு", videos: "வீடியோக்�
 STRINGS.ca = { home: "Inici", videos: "Vídeos", shorts: "Shorts", wall: "Mur", upload: "Puja", invert: "Inverteix", search: "Cerca clips", searchBtn: "Cerca", breaking: "Última hora", doom: "Doom scroll", latest: "Últims clips", hemp: "Cànem · Cànnabis · Psicodèlics", culture: "Cànnabis i cultura", world: "Notícies i món", rising: "A l’alça", news: "Notícies", channel: "Channel Baul", allnews: "Totes", friends: "Amics", online: "En línia", mind: "Què penses?", write: "Escriu alguna cosa…", share: "Comparteix", saved: "Desat en aquest dispositiu", vlink: "Enllaç de vídeo", like: "M’agrada", comment: "Comenta", repost: "Repost", undo: "Desfés", posts: "Posts", reposts: "Reposts", network: "Xarxa", yt: "Canal de YouTube", personality: "Personalitat", said: "El que han dit", back: "Torna al mur", quiet: "és al mur, encara en silenci.", langPh: "País o llengua" };
 STRINGS.ms = { home: "Laman utama", videos: "Video", shorts: "Shorts", wall: "Dinding", upload: "Muat naik", invert: "Songsangkan", search: "Cari klip", searchBtn: "Cari", breaking: "Terkini", doom: "Doom scroll", latest: "Klip terbaru", hemp: "Hem · Kanabis · Psikedelik", culture: "Kanabis dan budaya", world: "Berita dan dunia", rising: "Menaik", news: "Berita", channel: "Channel Baul", allnews: "Semua berita", friends: "Rakan", online: "Dalam talian", mind: "Apa yang kamu fikirkan?", write: "Tulis sesuatu…", share: "Kongsi", saved: "Disimpan pada peranti ini", vlink: "Pautan video", like: "Suka", comment: "Komen", repost: "Repost", undo: "Buat asal", posts: "Catatan", reposts: "Repost", network: "Rangkaian", yt: "Saluran YouTube", personality: "Personaliti", said: "Apa yang mereka kata", back: "Kembali ke dinding", quiet: "ada di dinding, masih senyap.", langPh: "Negara atau bahasa" };
 STRINGS.yue = { home: "主頁", videos: "片", shorts: "短片", wall: "牆", upload: "上載", invert: "反色", search: "搵片", searchBtn: "搵", breaking: "突發", doom: "一路碌", latest: "最新片段", hemp: "大麻 · 漢麻 · 迷幻", culture: "大麻同文化", world: "新聞同世界", rising: "升緊", news: "新聞", channel: "Channel Baul", allnews: "全部新聞", friends: "朋友", online: "而上網", mind: "你諗緊咩？", write: "寫啲嘢…", share: "分享", saved: "存咗喺呢部機", vlink: "片連結", like: "鍾意", comment: "留言", repost: "轉發", undo: "撤銷", posts: "帖", reposts: "轉發", network: "網絡", yt: "YouTube 頻道", personality: "性格", said: "佢哋講過嘅", back: "返去牆", quiet: "喺牆上，仲未出聲。", langPh: "國家或者語言" };
-["bn-noi", "bn-dhk", "bn-syl", "bn-kus", "bn-ctg", "bn-bar", "bn-ckm"].forEach(function (code) {
+["bn-noi", "bn-dhk", "bn-syl", "bn-kus", "bn-ctg", "bn-bar", "bn-ckm", "bn-fen"].forEach(function (code) {
   STRINGS[code] = STRINGS.bn;
 });
 
@@ -296,7 +296,7 @@ Object.keys(SHOP_UI).forEach(function (code) {
 
 var MULTI = {
   IN: [["hi", "Hindi"], ["te", "Telugu"], ["ta", "Tamil"], ["bn", "Kolkata Bengali"]],
-  BD: [["bn-noi", "Noakhali dialect"], ["bn-dhk", "Dhaka dialect"], ["bn-syl", "Sylhet dialect"], ["bn-kus", "Kushtia dialect"], ["bn-ctg", "Chittagong dialect"], ["bn-bar", "Barishal dialect"], ["bn-ckm", "Chakma dialect"]],
+  BD: [["bn-noi", "Noakhali dialect"], ["bn-dhk", "Dhaka dialect"], ["bn-syl", "Sylhet dialect"], ["bn-kus", "Kushtia dialect"], ["bn-ctg", "Chittagong dialect"], ["bn-bar", "Barishal dialect"], ["bn-ckm", "Chakma dialect"], ["bn-fen", "Feni dialect"]],
   CN: [["zh", "Mandarin"], ["yue", "Cantonese"]],
   CA: [["en", "English"], ["fr", "French"]],
   BE: [["nl", "Dutch"], ["fr", "French"], ["de", "German"]],

@@ -318,6 +318,15 @@ body.has-overlay #app {
   padding: 8px 14px;
 }
 
+.ticker-dialect {
+  margin-left: 8px;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
 .ticker-track {
   flex: 1;
   min-width: 0;
