@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:29:47Z",
+ "generated": "2026-11-29T07:21:06Z",
  "mode": "breaking",
  "items": [
   {
@@ -1822,7 +1822,7 @@
    "breaking": false
   },
   {
-   "id": "rss:14231251221",
+   "id": "rss:288024685916",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1849,33 +1849,7 @@
    "breaking": true
   },
   {
-   "id": "rss:899845669460",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Hemp Ban Comes for Weed Seeds December 11. A Breeder Warns It Could Limit Which Strains You Can Grow.",
-   "url": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 19:18:02 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "breaking",
-    "legalization"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:443312389122",
+   "id": "rss:261056793337",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -1901,7 +1875,7 @@
    "breaking": true
   },
   {
-   "id": "rss:571418852223",
+   "id": "rss:439782880409",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1937,7 +1911,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sLW0nbXDY30",
    "thumbnail": "https://i4.ytimg.com/vi/sLW0nbXDY30/hqdefault.jpg",
    "published": "2026-11-20T21:00:38+00:00",
-   "views": 8997,
+   "views": 9052,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -1953,7 +1927,7 @@
    "breaking": true
   },
   {
-   "id": "rss:360300035026",
+   "id": "rss:202395640288",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1979,7 +1953,7 @@
    "breaking": true
   },
   {
-   "id": "rss:327813775127",
+   "id": "rss:575639421471",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2005,7 +1979,7 @@
    "breaking": true
   },
   {
-   "id": "rss:839212632744",
+   "id": "rss:428736671140",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2031,7 +2005,7 @@
    "breaking": true
   },
   {
-   "id": "rss:607372104360",
+   "id": "rss:616088254818",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2056,7 +2030,7 @@
    "breaking": true
   },
   {
-   "id": "rss:484966342305",
+   "id": "rss:396876647350",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2081,7 +2055,7 @@
    "breaking": true
   },
   {
-   "id": "rss:608145363950",
+   "id": "rss:495713299237",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2107,7 +2081,7 @@
    "breaking": true
   },
   {
-   "id": "rss:843839887140",
+   "id": "rss:371234913830",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2132,7 +2106,7 @@
    "breaking": true
   },
   {
-   "id": "rss:569127574061",
+   "id": "rss:574802438146",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2157,7 +2131,7 @@
    "breaking": true
   },
   {
-   "id": "rss:155512650873",
+   "id": "rss:213685287871",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2182,7 +2156,7 @@
    "breaking": true
   },
   {
-   "id": "rss:914959335228",
+   "id": "rss:339184320642",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2207,7 +2181,7 @@
    "breaking": true
   },
   {
-   "id": "rss:573543205214",
+   "id": "rss:241607167048",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2232,7 +2206,7 @@
    "breaking": true
   },
   {
-   "id": "rss:199654935863",
+   "id": "rss:282933791753",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2257,7 +2231,7 @@
    "breaking": true
   },
   {
-   "id": "rss:261282570275",
+   "id": "rss:82813859251",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2282,32 +2256,7 @@
    "breaking": true
   },
   {
-   "id": "rss:463713793642",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Coca, Alcohol & an Ayahuasca Compound in Child Mummies: How the Incas Prepared Them for Sacrifice, New Study Shows",
-   "url": "https://hightimes.com/study/coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows/?utm_source=rss&utm_medium=rss&utm_campaign=coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 23 Nov 2026 15:54:04 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/study/coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows/?utm_source=rss&utm_medium=rss&utm_campaign=coca-alcohol-ayahuasca-in-child-mummies-how-the-incas-prepared-them-for-sacrifices-new-study-shows",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:3805491656",
+   "id": "rss:969770324639",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2333,7 +2282,7 @@
    "breaking": true
   },
   {
-   "id": "rss:32251565077",
+   "id": "rss:780441568943",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2384,7 +2333,7 @@
    "breaking": true
   },
   {
-   "id": "rss:836297079035",
+   "id": "rss:550371984849",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2409,7 +2358,7 @@
    "breaking": true
   },
   {
-   "id": "rss:317012790619",
+   "id": "rss:847616322255",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2434,7 +2383,7 @@
    "breaking": true
   },
   {
-   "id": "rss:357840346908",
+   "id": "rss:951201876863",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2460,7 +2409,7 @@
    "breaking": true
   },
   {
-   "id": "rss:953745380737",
+   "id": "rss:683596995931",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2485,7 +2434,7 @@
    "breaking": true
   },
   {
-   "id": "rss:921638020419",
+   "id": "rss:780653689614",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2511,7 +2460,7 @@
    "breaking": true
   },
   {
-   "id": "rss:871035233157",
+   "id": "rss:277369503349",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2536,7 +2485,7 @@
    "breaking": true
   },
   {
-   "id": "rss:40594974367",
+   "id": "rss:812562733530",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2586,30 +2535,6 @@
    "breaking": true
   },
   {
-   "id": "rss:194635402951",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "One Grower Lit His Weed Plants From Below. He Says Under-Canopy Lighting Boosted Yields 30%.",
-   "url": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
    "id": "yt:HjOiPP3D3iM",
    "platform": "youtube",
    "source": "High Times",
@@ -2620,7 +2545,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 187,
+   "views": 306,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2634,7 +2559,7 @@
    "breaking": true
   },
   {
-   "id": "rss:840013223867",
+   "id": "rss:692515743849",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2669,7 +2594,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 952,
+   "views": 1041,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2683,31 +2608,7 @@
    "breaking": true
   },
   {
-   "id": "rss:99441326348",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Colombia’s Top Court Backs Rastafari Church’s Right to Use Cannabis as a Sacrament",
-   "url": "https://hightimes.com/news/colombia-rastafari-cannabis-sacrament-court/?utm_source=rss&utm_medium=rss&utm_campaign=colombia-rastafari-cannabis-sacrament-court",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 18:59:18 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/colombia-rastafari-cannabis-sacrament-court/?utm_source=rss&utm_medium=rss&utm_campaign=colombia-rastafari-cannabis-sacrament-court",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:748263303874",
+   "id": "rss:760209566447",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2731,31 +2632,7 @@
    "breaking": true
   },
   {
-   "id": "yt:pudPe9UupIM",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Aladdin Khalifa: \"We lose a lot of things in the process\" | Planted with Sara Payan",
-   "url": "https://www.youtube.com/watch?v=pudPe9UupIM",
-   "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
-   "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
-   "published": "2026-11-26T21:00:32+00:00",
-   "views": 1875,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:797341409570",
+   "id": "rss:167873679868",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2778,7 +2655,31 @@
    "breaking": false
   },
   {
-   "id": "rss:72228125736",
+   "id": "yt:pudPe9UupIM",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Aladdin Khalifa: \"We lose a lot of things in the process\" | Planted with Sara Payan",
+   "url": "https://www.youtube.com/watch?v=pudPe9UupIM",
+   "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
+   "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
+   "published": "2026-11-26T21:00:32+00:00",
+   "views": 1941,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:119607725262",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2801,7 +2702,7 @@
    "breaking": false
   },
   {
-   "id": "rss:322112767169",
+   "id": "rss:487363002765",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2824,7 +2725,7 @@
    "breaking": false
   },
   {
-   "id": "rss:614582053817",
+   "id": "rss:717260779940",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2847,7 +2748,7 @@
    "breaking": false
   },
   {
-   "id": "rss:792538956275",
+   "id": "rss:875076876836",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2870,55 +2771,7 @@
    "breaking": false
   },
   {
-   "id": "rss:540245022589",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Got Your Six Founder Freddy Herrera Says Cannabis Has a Money Problem",
-   "url": "https://hightimes.com/dispensaries/got-your-six-veteran-owned-new-jersey-dispensary/?utm_source=rss&utm_medium=rss&utm_campaign=got-your-six-veteran-owned-new-jersey-dispensary",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 20:40:03 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/dispensaries/got-your-six-veteran-owned-new-jersey-dispensary/?utm_source=rss&utm_medium=rss&utm_campaign=got-your-six-veteran-owned-new-jersey-dispensary",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:232933735122",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Cannabis Coaches Are a Thing. They Want to Teach You How to Trip on Weed.",
-   "url": "https://hightimes.com/culture/cannabis-coach-thc-psychedelic/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-coach-thc-psychedelic",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/cannabis-coach-thc-psychedelic/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-coach-thc-psychedelic",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:682242148395",
+   "id": "rss:520665297805",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2942,7 +2795,7 @@
    "breaking": true
   },
   {
-   "id": "rss:234909055017",
+   "id": "rss:643243634417",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2966,7 +2819,7 @@
    "breaking": true
   },
   {
-   "id": "rss:245025897680",
+   "id": "rss:860355506784",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2990,7 +2843,7 @@
    "breaking": true
   },
   {
-   "id": "rss:811854222470",
+   "id": "rss:397074042689",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3014,7 +2867,7 @@
    "breaking": true
   },
   {
-   "id": "rss:949059038213",
+   "id": "rss:944415412914",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3038,7 +2891,7 @@
    "breaking": true
   },
   {
-   "id": "rss:81925371653",
+   "id": "rss:753736849552",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3062,7 +2915,7 @@
    "breaking": true
   },
   {
-   "id": "rss:245598650996",
+   "id": "rss:762647233306",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3086,7 +2939,7 @@
    "breaking": true
   },
   {
-   "id": "rss:344299109944",
+   "id": "rss:305973658584",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3110,7 +2963,7 @@
    "breaking": true
   },
   {
-   "id": "rss:364516157360",
+   "id": "rss:286030551958",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3134,7 +2987,7 @@
    "breaking": true
   },
   {
-   "id": "rss:762817369484",
+   "id": "rss:944333398774",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3168,7 +3021,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/U-DlQpHCopg",
    "thumbnail": "https://i2.ytimg.com/vi/U-DlQpHCopg/hqdefault.jpg",
    "published": "2026-11-26T10:00:40+00:00",
-   "views": 60,
+   "views": 63,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3192,7 +3045,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/5Uf4rvWWiP4",
    "thumbnail": "https://i2.ytimg.com/vi/5Uf4rvWWiP4/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 39,
+   "views": 44,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3216,7 +3069,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9Df6gQTMmps",
    "thumbnail": "https://i2.ytimg.com/vi/9Df6gQTMmps/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 82,
+   "views": 85,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3240,7 +3093,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FJi6-A5ju-Q",
    "thumbnail": "https://i3.ytimg.com/vi/FJi6-A5ju-Q/hqdefault.jpg",
    "published": "2026-11-26T10:00:31+00:00",
-   "views": 113,
+   "views": 146,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3264,7 +3117,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/t7RJwVoUmHA",
    "thumbnail": "https://i1.ytimg.com/vi/t7RJwVoUmHA/hqdefault.jpg",
    "published": "2026-11-26T10:00:29+00:00",
-   "views": 56,
+   "views": 57,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3312,7 +3165,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/NGE2aCPdHRM",
    "thumbnail": "https://i3.ytimg.com/vi/NGE2aCPdHRM/hqdefault.jpg",
    "published": "2026-11-26T10:00:21+00:00",
-   "views": 46,
+   "views": 48,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3336,7 +3189,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/TUhqRuxPjH4",
    "thumbnail": "https://i1.ytimg.com/vi/TUhqRuxPjH4/hqdefault.jpg",
    "published": "2026-11-26T10:00:19+00:00",
-   "views": 22,
+   "views": 23,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3350,7 +3203,7 @@
    "breaking": true
   },
   {
-   "id": "rss:957782838373",
+   "id": "rss:174038061721",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3385,7 +3238,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/ZPAH8JBkX_A",
    "thumbnail": "https://i3.ytimg.com/vi/ZPAH8JBkX_A/hqdefault.jpg",
    "published": "2026-11-24T21:00:24+00:00",
-   "views": 513,
+   "views": 515,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3394,6 +3247,151 @@
    "lang": "en",
    "tags": [
     "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:596445049393",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Cannabis Avengers",
+   "url": "https://cannabisnow.com/cannabis-avengers-arcana-collective/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 17:09:07 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/cannabis-avengers-arcana-collective/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:_ol0gbZ1TIs",
+   "platform": "youtube",
+   "source": "The Cannabist",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Broncos-Steelers preview podcast: Plus, where does Denver stand in the changing AFC race",
+   "url": "https://www.youtube.com/watch?v=_ol0gbZ1TIs",
+   "embed": "https://www.youtube-nocookie.com/embed/_ol0gbZ1TIs",
+   "thumbnail": "https://i4.ytimg.com/vi/_ol0gbZ1TIs/hqdefault.jpg",
+   "published": "2026-11-24T18:33:04+00:00",
+   "views": 279,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "The Cannabist",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:9rp3Z2Tt67k",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Javier Hasse Takes Cannabis Through Airport Security in Argentina",
+   "url": "https://www.youtube.com/shorts/9rp3Z2Tt67k",
+   "embed": "https://www.youtube-nocookie.com/embed/9rp3Z2Tt67k",
+   "thumbnail": "https://i2.ytimg.com/vi/9rp3Z2Tt67k/hqdefault.jpg",
+   "published": "2026-11-23T21:00:37+00:00",
+   "views": 440,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:66005320708",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Study: More Canadians Consuming Cannabis Daily than Using Alcohol Daily",
+   "url": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 08:05:46 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:18329658632",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Los Angeles Dispensary Workers Reach Tentative Agreement After Authorizing Strike",
+   "url": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 24 Nov 2026 08:02:20 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:375215265075",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Massachusetts Officers Surveyed Back Legal Cannabis Sales, but Split on Question 8",
+   "url": "https://cannabisnow.com/massachusetts-police-survey-legal-cannabis-question-8/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 23 Nov 2026 16:30:42 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/massachusetts-police-survey-legal-cannabis-question-8/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "usa",
     "breaking"
    ],
    "breaking": true
