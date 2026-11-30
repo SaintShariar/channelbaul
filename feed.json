@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T15:22:36Z",
- "mode": "breaking",
+ "generated": "2026-11-30T22:30:07Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:C7Ddus9lhRM",
@@ -61,7 +61,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 132,
+   "views": 160,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -202,7 +202,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/SdXrqSDNgdQ",
    "thumbnail": "https://i4.ytimg.com/vi/SdXrqSDNgdQ/hqdefault.jpg",
    "published": "2026-11-21T18:08:24+00:00",
-   "views": 17,
+   "views": 18,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -1822,7 +1822,34 @@
    "breaking": false
   },
   {
-   "id": "rss:12089888947",
+   "id": "rss:497291533359",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "GOP Senator Celebrates Big Tobacco While Trying To Ban Hemp THC Products",
+   "url": "https://www.marijuanamoment.net/gop-senator-celebrates-big-tobacco-while-trying-to-ban-hemp-thc-products/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 16:08:24 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/gop-senator-celebrates-big-tobacco-while-trying-to-ban-hemp-thc-products/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:405412101406",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1849,7 +1876,7 @@
    "breaking": true
   },
   {
-   "id": "rss:600546417234",
+   "id": "rss:839679326868",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1876,7 +1903,7 @@
    "breaking": true
   },
   {
-   "id": "rss:315468160663",
+   "id": "rss:297607790081",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1902,7 +1929,7 @@
    "breaking": true
   },
   {
-   "id": "rss:773259405044",
+   "id": "rss:982520079337",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1928,7 +1955,7 @@
    "breaking": true
   },
   {
-   "id": "rss:446263293427",
+   "id": "rss:740958416604",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -1954,7 +1981,7 @@
    "breaking": true
   },
   {
-   "id": "rss:421830838451",
+   "id": "rss:2794726584",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1980,7 +2007,7 @@
    "breaking": true
   },
   {
-   "id": "rss:200232211484",
+   "id": "rss:899227679958",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2016,7 +2043,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sLW0nbXDY30",
    "thumbnail": "https://i4.ytimg.com/vi/sLW0nbXDY30/hqdefault.jpg",
    "published": "2026-11-20T21:00:38+00:00",
-   "views": 9235,
+   "views": 9245,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2032,7 +2059,7 @@
    "breaking": true
   },
   {
-   "id": "rss:357989444300",
+   "id": "rss:708589321816",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2058,7 +2085,7 @@
    "breaking": true
   },
   {
-   "id": "rss:337087397528",
+   "id": "rss:685323914466",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2084,7 +2111,58 @@
    "breaking": true
   },
   {
-   "id": "rss:204479264009",
+   "id": "rss:71915399170",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Is Kaiser Healthcare Starting To Follow California’s Medical Marijuana Law Against Patient Discrimination? (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/is-kaiser-healthcare-starting-to-follow-californias-medical-marijuana-law-against-patient-discrimination-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 18:28:52 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/is-kaiser-healthcare-starting-to-follow-californias-medical-marijuana-law-against-patient-discrimination-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:975859951005",
+   "platform": "article",
+   "source": "MAPS News",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "MAPS Joins Leaders at MJBizCon Associations Day, Bridging the Cannabis and Psychedelic Research Communities",
+   "url": "https://maps.org/2026/11/30/maps-joins-leaders-at-mjbizcon/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 22:03:22 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "MAPS News",
+   "permalink": "https://maps.org/2026/11/30/maps-joins-leaders-at-mjbizcon/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:878812439854",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2108,7 +2186,7 @@
    "breaking": false
   },
   {
-   "id": "rss:151987311997",
+   "id": "rss:953881761208",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2134,7 +2212,7 @@
    "breaking": true
   },
   {
-   "id": "rss:41653797491",
+   "id": "rss:914866597002",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2160,7 +2238,7 @@
    "breaking": true
   },
   {
-   "id": "rss:710908501104",
+   "id": "rss:635579850275",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2185,32 +2263,7 @@
    "breaking": true
   },
   {
-   "id": "rss:587986251039",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Court blocks DEA medical cannabis restrictions (Newsletter: November 27, 2026)",
-   "url": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 11:12:46 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:18332145459",
+   "id": "rss:714278138992",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2236,32 +2289,7 @@
    "breaking": true
   },
   {
-   "id": "rss:189266908755",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Firefighter Suing City For Medical Marijuana Rights Wins Key Court Victory (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/firefighter-suing-city-for-medical-marijuana-rights-wins-key-court-victory-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 26 Nov 2026 13:36:07 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/firefighter-suing-city-for-medical-marijuana-rights-wins-key-court-victory-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:264650571335",
+   "id": "rss:209543307293",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2286,7 +2314,7 @@
    "breaking": true
   },
   {
-   "id": "rss:479912181777",
+   "id": "rss:698732525487",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2311,7 +2339,7 @@
    "breaking": true
   },
   {
-   "id": "rss:104937300523",
+   "id": "rss:349632854431",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2337,7 +2365,7 @@
    "breaking": true
   },
   {
-   "id": "rss:593021337051",
+   "id": "rss:319052210050",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2388,7 +2416,7 @@
    "breaking": true
   },
   {
-   "id": "rss:433602962611",
+   "id": "rss:2021783771",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2413,7 +2441,7 @@
    "breaking": true
   },
   {
-   "id": "rss:229257884016",
+   "id": "rss:273059113587",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2438,7 +2466,7 @@
    "breaking": true
   },
   {
-   "id": "rss:764293096101",
+   "id": "rss:80061113898",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2464,7 +2492,7 @@
    "breaking": true
   },
   {
-   "id": "rss:677111820928",
+   "id": "rss:65499281409",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2489,7 +2517,7 @@
    "breaking": true
   },
   {
-   "id": "rss:299722520046",
+   "id": "rss:856143301899",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2539,7 +2567,7 @@
    "breaking": true
   },
   {
-   "id": "rss:931287272706",
+   "id": "rss:690618612077",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2575,7 +2603,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
    "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
    "published": "2026-11-30T13:09:44+00:00",
-   "views": 4,
+   "views": 9,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2590,7 +2618,31 @@
    "breaking": true
   },
   {
-   "id": "rss:593305331067",
+   "id": "yt:p9KYpH_k9vs",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Is Marijuana a Racist Word? Javier Hasse Weighs In",
+   "url": "https://www.youtube.com/shorts/p9KYpH_k9vs",
+   "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
+   "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
+   "published": "2026-11-30T21:00:05+00:00",
+   "views": 56,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:578899387437",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2614,7 +2666,31 @@
    "breaking": true
   },
   {
-   "id": "rss:342046370294",
+   "id": "rss:431235270138",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Cannabis Connoisseur’s Guide to Holiday Parties",
+   "url": "https://cannabisnow.com/the-marijuana-smokers-guide-to-high-holiday-parties/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 16:49:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/the-marijuana-smokers-guide-to-high-holiday-parties/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:860729579215",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2639,7 +2715,7 @@
    "breaking": true
   },
   {
-   "id": "rss:443844180452",
+   "id": "rss:848698219167",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2674,7 +2750,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
    "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
    "published": "2026-11-29T22:00:28+00:00",
-   "views": 520,
+   "views": 634,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2688,7 +2764,7 @@
    "breaking": true
   },
   {
-   "id": "rss:333364274572",
+   "id": "rss:273500171713",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2722,7 +2798,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/am8qHuq6V14",
    "thumbnail": "https://i2.ytimg.com/vi/am8qHuq6V14/hqdefault.jpg",
    "published": "2026-11-30T04:43:52+00:00",
-   "views": 66,
+   "views": 113,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2736,7 +2812,7 @@
    "breaking": true
   },
   {
-   "id": "rss:757065888056",
+   "id": "rss:429761180400",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2760,7 +2836,76 @@
    "breaking": true
   },
   {
-   "id": "rss:956020505693",
+   "id": "rss:606413097318",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says being single isn’t putting your life on hold — viewing it as room to grow tracks with less fear of staying single",
+   "url": "https://www.psypost.org/psychology-says-being-single-isnt-putting-your-life-on-hold-viewing-it-as-room-to-grow-tracks-with-less-fear-of-staying-single/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 19:00:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-being-single-isnt-putting-your-life-on-hold-viewing-it-as-room-to-grow-tracks-with-less-fear-of-staying-single/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:834594542792",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Researchers analyzed 150 episodes of ‘Bluey’ and uncovered a surprising pattern in how it teaches emotional resilience",
+   "url": "https://www.psypost.org/study-of-150-bluey-episodes-reveals-powerful-lessons-in-resilience-and-emotional-growth/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 18:30:52 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/study-of-150-bluey-episodes-reveals-powerful-lessons-in-resilience-and-emotional-growth/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:190909538923",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "New research sheds light on how white racial identity shapes American perceptions of foreign threats",
+   "url": "https://www.psypost.org/how-white-racial-identity-shapes-american-perceptions-of-foreign-threats/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 17:00:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/how-white-racial-identity-shapes-american-perceptions-of-foreign-threats/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:870008992245",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2784,7 +2929,7 @@
    "breaking": true
   },
   {
-   "id": "rss:98841891724",
+   "id": "rss:385313918759",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2817,7 +2962,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 478,
+   "views": 499,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2831,76 +2976,7 @@
    "breaking": true
   },
   {
-   "id": "rss:276473983562",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Feeling mentally drained does not always show up physically, study suggests",
-   "url": "https://www.psypost.org/feeling-mentally-drained-does-not-always-show-up-physically-study-suggests/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 13:00:27 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/feeling-mentally-drained-does-not-always-show-up-physically-study-suggests/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:576098583971",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Poor sleep isn’t just leaving you foggy — neuroscientists found it’s linked to a surprising slowdown in your brain’s fluid drainage",
-   "url": "https://www.psypost.org/poor-sleep-isnt-just-leaving-you-foggy-neuroscientists-found-its-linked-to-a-surprising-slowdown-in-your-brains-fluid-drainage/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 12:00:23 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/poor-sleep-isnt-just-leaving-you-foggy-neuroscientists-found-its-linked-to-a-surprising-slowdown-in-your-brains-fluid-drainage/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:760277076899",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Calling someone a “victim” or “survivor” shifts perceptions of psychological pain, depending on the crime",
-   "url": "https://www.psypost.org/calling-someone-a-victim-or-survivor-shifts-perceptions-of-psychological-pain-depending-on-the-crime/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 11:00:20 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/calling-someone-a-victim-or-survivor-shifts-perceptions-of-psychological-pain-depending-on-the-crime/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:306519946307",
+   "id": "rss:881669812598",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2935,7 +3011,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 1241,
+   "views": 1268,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2949,7 +3025,7 @@
    "breaking": true
   },
   {
-   "id": "rss:704347461611",
+   "id": "rss:691312396617",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2973,7 +3049,7 @@
    "breaking": true
   },
   {
-   "id": "rss:950418887695",
+   "id": "rss:254531951883",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2997,7 +3073,7 @@
    "breaking": true
   },
   {
-   "id": "rss:482878861977",
+   "id": "rss:696041381123",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3031,7 +3107,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
    "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
    "published": "2026-11-26T21:00:32+00:00",
-   "views": 2039,
+   "views": 2058,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3045,7 +3121,7 @@
    "breaking": true
   },
   {
-   "id": "rss:706243875321",
+   "id": "rss:201357866682",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3069,7 +3145,7 @@
    "breaking": true
   },
   {
-   "id": "rss:590742308512",
+   "id": "rss:687402066469",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3093,7 +3169,7 @@
    "breaking": true
   },
   {
-   "id": "rss:605025473444",
+   "id": "rss:47739072995",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3117,7 +3193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:728440756566",
+   "id": "rss:656976425500",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3141,7 +3217,7 @@
    "breaking": true
   },
   {
-   "id": "rss:508370449928",
+   "id": "rss:976962903539",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3165,7 +3241,7 @@
    "breaking": true
   },
   {
-   "id": "rss:346321398878",
+   "id": "rss:429129727625",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3189,7 +3265,7 @@
    "breaking": true
   },
   {
-   "id": "rss:508241712950",
+   "id": "rss:85437903080",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3213,7 +3289,7 @@
    "breaking": true
   },
   {
-   "id": "rss:992252235265",
+   "id": "rss:371783851900",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3237,7 +3313,7 @@
    "breaking": true
   },
   {
-   "id": "rss:961146390944",
+   "id": "rss:14291773767",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3261,7 +3337,7 @@
    "breaking": true
   },
   {
-   "id": "rss:732725857925",
+   "id": "rss:226259318817",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3285,7 +3361,7 @@
    "breaking": true
   },
   {
-   "id": "rss:598909152884",
+   "id": "rss:260721573683",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3320,78 +3396,6 @@
    "thumbnail": "https://i2.ytimg.com/vi/U-DlQpHCopg/hqdefault.jpg",
    "published": "2026-11-26T10:00:40+00:00",
    "views": 80,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:5Uf4rvWWiP4",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Who Will Pay for Psychedelic Therapies, and When? | Psychedelic Healthcare Forum, 2026",
-   "url": "https://www.youtube.com/watch?v=5Uf4rvWWiP4",
-   "embed": "https://www.youtube-nocookie.com/embed/5Uf4rvWWiP4",
-   "thumbnail": "https://i2.ytimg.com/vi/5Uf4rvWWiP4/hqdefault.jpg",
-   "published": "2026-11-26T10:00:37+00:00",
-   "views": 54,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:9Df6gQTMmps",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Eli Lilly's Carole Ho on Psychedelics | Psychedelic Healthcare Forum, 2026",
-   "url": "https://www.youtube.com/watch?v=9Df6gQTMmps",
-   "embed": "https://www.youtube-nocookie.com/embed/9Df6gQTMmps",
-   "thumbnail": "https://i2.ytimg.com/vi/9Df6gQTMmps/hqdefault.jpg",
-   "published": "2026-11-26T10:00:37+00:00",
-   "views": 105,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:FJi6-A5ju-Q",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "AbbVie, Lilly and Definium on Psychedelic R&D | Psychedelic Healthcare Forum, 2026",
-   "url": "https://www.youtube.com/watch?v=FJi6-A5ju-Q",
-   "embed": "https://www.youtube-nocookie.com/embed/FJi6-A5ju-Q",
-   "thumbnail": "https://i3.ytimg.com/vi/FJi6-A5ju-Q/hqdefault.jpg",
-   "published": "2026-11-26T10:00:31+00:00",
-   "views": 294,
    "score": null,
    "comments": null,
    "vertical": false,
