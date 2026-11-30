@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T17:47:44Z",
- "mode": "full",
+ "generated": "2026-11-30T01:56:35Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:C7Ddus9lhRM",
@@ -1822,7 +1822,7 @@
    "breaking": false
   },
   {
-   "id": "rss:673031966764",
+   "id": "rss:306695624684",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1848,7 +1848,7 @@
    "breaking": true
   },
   {
-   "id": "rss:69403799305",
+   "id": "rss:160561967206",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -1884,7 +1884,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sLW0nbXDY30",
    "thumbnail": "https://i4.ytimg.com/vi/sLW0nbXDY30/hqdefault.jpg",
    "published": "2026-11-20T21:00:38+00:00",
-   "views": 9102,
+   "views": 9182,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -1900,7 +1900,7 @@
    "breaking": true
   },
   {
-   "id": "rss:776824179631",
+   "id": "rss:455902259738",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1926,7 +1926,7 @@
    "breaking": true
   },
   {
-   "id": "rss:4336105809",
+   "id": "rss:889182944257",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1952,7 +1952,7 @@
    "breaking": true
   },
   {
-   "id": "rss:496748266664",
+   "id": "rss:374431264353",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -1978,7 +1978,7 @@
    "breaking": true
   },
   {
-   "id": "rss:888667538586",
+   "id": "rss:99058085420",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2003,7 +2003,7 @@
    "breaking": true
   },
   {
-   "id": "rss:993334708929",
+   "id": "rss:885333961769",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2028,7 +2028,7 @@
    "breaking": true
   },
   {
-   "id": "rss:817922685844",
+   "id": "rss:20964151896",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2053,7 +2053,7 @@
    "breaking": true
   },
   {
-   "id": "rss:592576479860",
+   "id": "rss:463764655427",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2079,7 +2079,7 @@
    "breaking": true
   },
   {
-   "id": "rss:737847373062",
+   "id": "rss:352113238222",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2130,7 +2130,7 @@
    "breaking": true
   },
   {
-   "id": "rss:478956608470",
+   "id": "rss:174752019005",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2155,7 +2155,7 @@
    "breaking": true
   },
   {
-   "id": "rss:455344146544",
+   "id": "rss:645148599917",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2180,7 +2180,7 @@
    "breaking": true
   },
   {
-   "id": "rss:513587259990",
+   "id": "rss:964665658746",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2206,7 +2206,7 @@
    "breaking": true
   },
   {
-   "id": "rss:367419522410",
+   "id": "rss:468721522613",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2231,7 +2231,7 @@
    "breaking": true
   },
   {
-   "id": "rss:833070036073",
+   "id": "rss:574703105498",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2257,7 +2257,7 @@
    "breaking": true
   },
   {
-   "id": "rss:11269702548",
+   "id": "rss:967484687566",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2282,7 +2282,7 @@
    "breaking": true
   },
   {
-   "id": "rss:860572258309",
+   "id": "rss:175222225263",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2332,7 +2332,31 @@
    "breaking": true
   },
   {
-   "id": "rss:768583585084",
+   "id": "yt:D447gGCIlNE",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "From Tiger King to Cannabis: The Story of JT Barnett",
+   "url": "https://www.youtube.com/shorts/D447gGCIlNE",
+   "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
+   "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
+   "published": "2026-11-29T22:00:28+00:00",
+   "views": 244,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:690366620426",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2356,7 +2380,7 @@
    "breaking": true
   },
   {
-   "id": "rss:917240702928",
+   "id": "rss:928106416477",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2380,7 +2404,7 @@
    "breaking": true
   },
   {
-   "id": "rss:508999214613",
+   "id": "rss:507277915807",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2414,7 +2438,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 388,
+   "views": 437,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2428,7 +2452,7 @@
    "breaking": true
   },
   {
-   "id": "rss:475441328737",
+   "id": "rss:288832098040",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2463,7 +2487,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 1100,
+   "views": 1179,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2477,7 +2501,53 @@
    "breaking": true
   },
   {
-   "id": "rss:578096735138",
+   "id": "rss:634209274623",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Experimental copper drug restores brain waste pumps and improves memory in animal model of Alzheimer’s",
+   "url": "https://www.psypost.org/experimental-copper-drug-restores-brain-waste-pumps-and-improves-memory-in-alzhe/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 21:00:03 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/experimental-copper-drug-restores-brain-waste-pumps-and-improves-memory-in-alzhe/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:716341670479",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Even modest sibling differences in perceived home chaos track with conduct problems and restlessness",
+   "url": "https://www.psypost.org/even-modest-sibling-differences-in-perceived-home-chaos-track-with-conduct-problems-and-restlessness/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 19:00:25 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/even-modest-sibling-differences-in-perceived-home-chaos-track-with-conduct-problems-and-restlessness/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:823828107149",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2501,7 +2571,7 @@
    "breaking": true
   },
   {
-   "id": "rss:277263119849",
+   "id": "rss:595533159885",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2524,7 +2594,7 @@
    "breaking": false
   },
   {
-   "id": "rss:223303035734",
+   "id": "rss:65348571382",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2547,7 +2617,7 @@
    "breaking": false
   },
   {
-   "id": "rss:780721335982",
+   "id": "rss:692735223629",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2570,53 +2640,7 @@
    "breaking": false
   },
   {
-   "id": "rss:371822709840",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "BDSM practitioners report higher well-being and more secure attachments than the general public",
-   "url": "https://www.psypost.org/bdsm-practitioners-report-higher-well-being-and-more-secure-attachments-than-the/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 29 Nov 2026 13:00:17 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/bdsm-practitioners-report-higher-well-being-and-more-secure-attachments-than-the/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:926262537179",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "New study links teacher use of correct pronouns to modestly better well-being across entire student body",
-   "url": "https://www.psypost.org/new-study-links-teacher-use-of-correct-pronouns-to-modestly-better-well-being-across-entire-student-body/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 29 Nov 2026 12:00:17 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/new-study-links-teacher-use-of-correct-pronouns-to-modestly-better-well-being-across-entire-student-body/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:196210099505",
+   "id": "rss:434448570854",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2650,7 +2674,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
    "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
    "published": "2026-11-26T21:00:32+00:00",
-   "views": 1985,
+   "views": 2011,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2664,7 +2688,7 @@
    "breaking": true
   },
   {
-   "id": "rss:712694149498",
+   "id": "rss:397430957721",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2688,7 +2712,7 @@
    "breaking": true
   },
   {
-   "id": "rss:12676304656",
+   "id": "rss:117277896326",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2712,7 +2736,7 @@
    "breaking": true
   },
   {
-   "id": "rss:303853181517",
+   "id": "rss:48830037734",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2736,7 +2760,7 @@
    "breaking": true
   },
   {
-   "id": "rss:774459921110",
+   "id": "rss:341737138266",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2760,7 +2784,7 @@
    "breaking": true
   },
   {
-   "id": "rss:820235154001",
+   "id": "rss:438717770525",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2784,7 +2808,7 @@
    "breaking": true
   },
   {
-   "id": "rss:646714499392",
+   "id": "rss:451117994196",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2808,7 +2832,7 @@
    "breaking": true
   },
   {
-   "id": "rss:825543616998",
+   "id": "rss:42535909473",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2832,7 +2856,7 @@
    "breaking": true
   },
   {
-   "id": "rss:795403623458",
+   "id": "rss:747275554296",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2856,7 +2880,7 @@
    "breaking": true
   },
   {
-   "id": "rss:489247557317",
+   "id": "rss:438323076427",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2880,7 +2904,7 @@
    "breaking": true
   },
   {
-   "id": "rss:600565334767",
+   "id": "rss:69319177469",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2904,7 +2928,7 @@
    "breaking": true
   },
   {
-   "id": "rss:365915845666",
+   "id": "rss:46245203483",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2928,7 +2952,7 @@
    "breaking": true
   },
   {
-   "id": "rss:644724256145",
+   "id": "rss:711528923608",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2962,7 +2986,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/U-DlQpHCopg",
    "thumbnail": "https://i2.ytimg.com/vi/U-DlQpHCopg/hqdefault.jpg",
    "published": "2026-11-26T10:00:40+00:00",
-   "views": 66,
+   "views": 71,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2986,7 +3010,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/5Uf4rvWWiP4",
    "thumbnail": "https://i2.ytimg.com/vi/5Uf4rvWWiP4/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 46,
+   "views": 52,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3010,7 +3034,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9Df6gQTMmps",
    "thumbnail": "https://i2.ytimg.com/vi/9Df6gQTMmps/hqdefault.jpg",
    "published": "2026-11-26T10:00:37+00:00",
-   "views": 87,
+   "views": 95,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3034,7 +3058,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FJi6-A5ju-Q",
    "thumbnail": "https://i3.ytimg.com/vi/FJi6-A5ju-Q/hqdefault.jpg",
    "published": "2026-11-26T10:00:31+00:00",
-   "views": 174,
+   "views": 245,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3058,7 +3082,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/t7RJwVoUmHA",
    "thumbnail": "https://i1.ytimg.com/vi/t7RJwVoUmHA/hqdefault.jpg",
    "published": "2026-11-26T10:00:29+00:00",
-   "views": 58,
+   "views": 69,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3082,7 +3106,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/DjpuJsVGBmI",
    "thumbnail": "https://i1.ytimg.com/vi/DjpuJsVGBmI/hqdefault.jpg",
    "published": "2026-11-26T10:00:23+00:00",
-   "views": 53,
+   "views": 54,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3106,7 +3130,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/NGE2aCPdHRM",
    "thumbnail": "https://i3.ytimg.com/vi/NGE2aCPdHRM/hqdefault.jpg",
    "published": "2026-11-26T10:00:21+00:00",
-   "views": 51,
+   "views": 58,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3130,7 +3154,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/TUhqRuxPjH4",
    "thumbnail": "https://i1.ytimg.com/vi/TUhqRuxPjH4/hqdefault.jpg",
    "published": "2026-11-26T10:00:19+00:00",
-   "views": 23,
+   "views": 39,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3144,7 +3168,7 @@
    "breaking": true
   },
   {
-   "id": "rss:294978676543",
+   "id": "rss:608311485530",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3179,7 +3203,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/ZPAH8JBkX_A",
    "thumbnail": "https://i3.ytimg.com/vi/ZPAH8JBkX_A/hqdefault.jpg",
    "published": "2026-11-24T21:00:24+00:00",
-   "views": 524,
+   "views": 536,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3193,7 +3217,7 @@
    "breaking": true
   },
   {
-   "id": "rss:80867506208",
+   "id": "rss:445031498383",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3217,7 +3241,7 @@
    "breaking": true
   },
   {
-   "id": "rss:428280946712",
+   "id": "rss:364524662438",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3241,7 +3265,7 @@
    "breaking": true
   },
   {
-   "id": "rss:640621503362",
+   "id": "rss:984924380668",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3265,7 +3289,7 @@
    "breaking": true
   },
   {
-   "id": "rss:529351814457",
+   "id": "rss:119236826150",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3323,7 +3347,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9rp3Z2Tt67k",
    "thumbnail": "https://i2.ytimg.com/vi/9rp3Z2Tt67k/hqdefault.jpg",
    "published": "2026-11-23T21:00:37+00:00",
-   "views": 453,
+   "views": 460,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3337,7 +3361,7 @@
    "breaking": true
   },
   {
-   "id": "rss:538447712112",
+   "id": "rss:904047381393",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3353,30 +3377,6 @@
    "vertical": false,
    "author": "Ganjapreneur",
    "permalink": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:305833163086",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Los Angeles Dispensary Workers Reach Tentative Agreement After Authorizing Strike",
-   "url": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 24 Nov 2026 08:02:20 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
    "lang": "en",
    "tags": [
     "cannabis",
