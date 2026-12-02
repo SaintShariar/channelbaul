@@ -931,7 +931,7 @@ const SHOP_GROUPS = [
     items: [
       ["sour-diesel", "Sour Diesel", "Sativa-leaning THCA flower. Gassy, sharp, and bright.", "media/shop/sour-diesel.jpg", "Caryophyllene, myrcene, limonene, pinene", "4.8", "Veg 4–6 weeks. Flower 10–11 weeks (about 14–17 in all)."],
       ["jack-herer", "Jack Herer", "Sativa-leaning THCA flower. Pine and spice, clear and up.", "media/shop/jack-herer.jpg", "Terpinolene, caryophyllene, pinene, humulene", "4.7", "Veg 4–6 weeks. Flower 8–10 weeks (about 12–16 in all)."],
-      ["durban-poison", "Durban Poison", "Sativa-leaning THCA flower. Sweet anise, alert and dry.", "media/shop/durban-poison.jpg", "Terpinolene, myrcene, ocimene, caryophyllene", "4.6", "Veg 4–6 weeks. Flower 8–9 weeks (about 12–15 in all)."],
+      ["toad-venom", "Toad Venom", "Indica-leaning THCA flower. Earthy herb, dense and slow.", "media/shop/toad-venom.jpg", "Myrcene, caryophyllene, humulene, linalool", "4.6", "Veg 4–6 weeks. Flower 8–10 weeks (about 12–16 in all)."],
       ["super-lemon-haze", "Super Lemon Haze", "Sativa-leaning THCA flower. Lemon peel, fizzy and bright.", "media/shop/super-lemon-haze.jpg", "Limonene, terpinolene, caryophyllene, myrcene", "4.8", "Veg 4–8 weeks. Flower 9–10 weeks (about 13–18 in all)."],
       ["blue-dream", "Blue Dream", "Sativa-leaning THCA flower. Berry haze, easy and daytime.", "media/shop/blue-dream.jpg", "Myrcene, pinene, caryophyllene, limonene", "4.9", "Veg 4–6 weeks. Flower 9–10 weeks (about 13–16 in all)."],
       ["green-crack", "Green Crack", "Sativa-leaning THCA flower. Mango citrus, sharp and electric.", "media/shop/green-crack.jpg", "Myrcene, caryophyllene, pinene, ocimene", "4.6", "Veg 3–5 weeks. Flower 7–9 weeks (about 10–14 in all)."],
@@ -1040,7 +1040,7 @@ function shop() {
     const pay = stripePayLink(item[0]);
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=37" alt="" />
+        <img src="${esc(item[3])}?v=38" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
