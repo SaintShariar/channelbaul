@@ -901,6 +901,7 @@ const SHOP_GROUPS = [
     label: "apparel",
     items: [
       ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
+      ["trucker", "Trucker hat", "Foam front, mesh back. Black and yellow.", "media/shop/trucker-hat.jpg"],
       ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
       ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
@@ -920,6 +921,7 @@ const SHOP_GROUPS = [
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
       ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
+      ["lighter", "Lighter", "Black and yellow. The Channel Baul mark on the body.", "media/shop/lighter.jpg"],
       ["journals", "Journals", "A black book with the Channel Baul mark on the cover.", "media/shop/journal.jpg"],
     ],
   },
@@ -993,6 +995,17 @@ function isHempItem(id) {
   return !!(hemp && hemp.items.some((item) => item[0] === id));
 }
 
+// Stripe: paste your own Payment Links in shop-stripe.js (https://buy.stripe.com/...).
+// A blank line keeps that card on "Ask for this". Opening a link is not a paid order.
+// Do not add flower, prerolls, hash rosin, or hemp papers. Never put sk_live or sk_test here.
+function stripePayLink(id) {
+  if (isHempItem(id)) return "";
+  const table = window.SHOP_STRIPE || {};
+  const raw = String(table[id] || "").trim();
+  if (!/^https:\/\/(buy|checkout|donate)\.stripe\.com\/[A-Za-z0-9]+(?:[A-Za-z0-9_-]*[A-Za-z0-9])?$/.test(raw)) return "";
+  return raw;
+}
+
 function starRow(rating) {
   const n = Number(rating);
   if (!n) return "";
@@ -1024,9 +1037,10 @@ function shop() {
   const card = (item, hemp) => {
     const asked = !!state.shopAsks[item[0]];
     const locked = hemp && closed;
-    return `<article class="shop-card inv${locked ? " is-closed" : ""}">
+    const pay = stripePayLink(item[0]);
+    return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=35" alt="" />
+        <img src="${esc(item[3])}?v=37" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
@@ -1035,8 +1049,12 @@ function shop() {
       ${item[6] ? `<p class="times">${esc(item[6])}</p>` : ""}
       ${item[5] ? starRow(item[5]) : ""}
       <footer>
-        <span class="drop">${locked ? "Unavailable" : esc(tr("dropSoon"))}</span>
-        <button type="button" class="btn${asked && !locked ? " is-on" : ""}" ${locked ? "" : `data-ask="${esc(item[0])}"`} ${locked || asked ? "disabled" : ""}>${asked && !locked ? esc(tr("asked")) : esc(tr("ask"))}</button>
+        <span class="drop">${locked ? "Unavailable" : pay ? "" : esc(tr("dropSoon"))}</span>
+        ${
+          pay
+            ? `<a class="btn" href="${esc(pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>`
+            : `<button type="button" class="btn${asked && !locked ? " is-on" : ""}" ${locked ? "" : `data-ask="${esc(item[0])}"`} ${locked || asked ? "disabled" : ""}>${asked && !locked ? esc(tr("asked")) : esc(tr("ask"))}</button>`
+        }
       </footer>
     </article>`;
   };
