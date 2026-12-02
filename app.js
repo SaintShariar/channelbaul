@@ -916,7 +916,7 @@ const SHOP_GROUPS = [
     id: "goods",
     label: "goods",
     items: [
-      ["papers", "Hemp paper", "A slim booklet of unbleached hemp papers.", "media/shop/papers.jpg"],
+      ["papers", "Hemp paper", "King-size slim. Hemp papers made in part from plantain.", "media/shop/papers.jpg"],
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
       ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
@@ -1026,7 +1026,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=33" alt="" />
+        <img src="${esc(item[3])}?v=34" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
