@@ -1006,6 +1006,9 @@ const SHOP_PRICES = {
   journals: 4.99,
   belt: 399.99,
   jeans: 99.99,
+  "ektara-night": 1999.99,
+  "ektara-brass": 1999.99,
+  "ektara-baul": 1999.99,
 };
 
 function priceCents(id) {
@@ -1183,9 +1186,9 @@ const SHOP_GALLERIES = {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=51" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=52" alt="${esc(item[1])}" />`;
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=51" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=52" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
     .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
