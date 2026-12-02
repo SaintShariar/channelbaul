@@ -904,7 +904,6 @@ const SHOP_GROUPS = [
     items: [
       ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
       ["trucker", "Trucker hat", "Foam front, mesh back. Black and yellow.", "media/shop/trucker-hat.jpg"],
-      ["belt", "Crystal belt", "Black leather, yellow stones. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
       ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
       ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
@@ -924,6 +923,7 @@ const SHOP_GROUPS = [
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
       ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
+      ["belt", "Crystal belt", "Black strap, yellow sparkle. Ektara studs. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
       ["lighter", "Lighter", "Black and yellow. The Channel Baul mark on the body.", "media/shop/lighter.jpg"],
       ["journals", "Journals", "A black book with the Channel Baul mark on the cover.", "media/shop/journal.jpg"],
     ],
@@ -1003,6 +1003,7 @@ const SHOP_PRICES = {
   stickers: 4.99,
   lighter: 9.99,
   journals: 4.99,
+  belt: 399.99,
 };
 
 function priceCents(id) {
@@ -1180,7 +1181,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=44" alt="" />
+        <img src="${esc(item[3])}?v=45" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
