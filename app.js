@@ -1026,7 +1026,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=34" alt="" />
+        <img src="${esc(item[3])}?v=35" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
