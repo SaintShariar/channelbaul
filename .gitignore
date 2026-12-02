@@ -1,6 +1,8 @@
 SECRETS.md
 .env
 .env.*
+# Public Stripe Payment Links only. Never put sk_live, sk_test, or a webhook secret here.
+shop-stripe.js
 scripts/__pycache__/
 __pycache__/
 # Oversized own downloads — host on R2/Cloudflare later; YT/IG embed is fallback

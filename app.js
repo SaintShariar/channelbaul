@@ -997,15 +997,24 @@ function isHempItem(id) {
   return !!(hemp && hemp.items.some((item) => item[0] === id));
 }
 
-// Stripe: paste your own Payment Links in shop-stripe.js (https://buy.stripe.com/...).
-// A blank line keeps that card on "Ask for this". Opening a link is not a paid order.
+// Stripe: paste public Payment Links in the local shop-stripe.js (https://buy.stripe.com/...).
+// A blank line does not charge anyone. Opening a link is not a paid order.
 // Do not add flower, prerolls, or hash rosin. Hemp paper is allowed. Never put sk_live or sk_test here.
+function stripeUrl(raw) {
+  const link = String(raw || "").trim();
+  if (!/^https:\/\/(buy|checkout|donate)\.stripe\.com\/[A-Za-z0-9]+(?:[A-Za-z0-9_-]*[A-Za-z0-9])?$/.test(link)) return "";
+  return link;
+}
+
 function stripePayLink(id) {
-  if (isHempItem(id)) return "";
+  if (!id || id === "cart" || isHempItem(id)) return "";
   const table = window.SHOP_STRIPE || {};
-  const raw = String(table[id] || "").trim();
-  if (!/^https:\/\/(buy|checkout|donate)\.stripe\.com\/[A-Za-z0-9]+(?:[A-Za-z0-9_-]*[A-Za-z0-9])?$/.test(raw)) return "";
-  return raw;
+  return stripeUrl(table[id]);
+}
+
+function stripeCartLink() {
+  const table = window.SHOP_STRIPE || {};
+  return stripeUrl(table.cart);
 }
 
 function starRow(rating) {
@@ -1087,7 +1096,15 @@ function removeFromCart(id) {
 function cartPanel() {
   if (!state.cartOpen) return "";
   const rows = cartEntries();
-  const ready = rows.length > 0 && rows.every((row) => row.pay);
+  const cartLink = rows.length ? stripeCartLink() : "";
+  const linesReady = rows.length > 0 && rows.every((row) => row.pay);
+  const checkout = cartLink
+    ? `<a class="btn" href="${esc(cartLink)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>`
+    : linesReady
+      ? ""
+      : rows.length
+        ? `<button type="button" class="btn" disabled>Payment is not connected yet</button>`
+        : "";
   return `<button type="button" class="cart-backdrop" data-cart-close aria-label="Close cart"></button>
     <aside class="cart-panel" role="dialog" aria-label="Cart">
       <header>
@@ -1101,7 +1118,7 @@ function cartPanel() {
                 (row) => `<li>
                   <span><strong>${esc(row.item[1])}</strong> × ${row.qty}</span>
                   <span class="cart-line-actions">
-                    ${row.pay ? `<a class="btn" href="${esc(row.pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>` : ""}
+                    ${!cartLink && row.pay ? `<a class="btn" href="${esc(row.pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>` : ""}
                     <button type="button" class="btn" data-cart-remove="${esc(row.item[0])}">Remove</button>
                   </span>
                 </li>`,
@@ -1109,11 +1126,7 @@ function cartPanel() {
               .join("")}</ul>`
           : `<p class="cart-empty">Cart is empty.</p>`
       }
-      ${
-        rows.length && !ready
-          ? `<button type="button" class="btn" disabled>Payment is not connected yet</button>`
-          : ""
-      }
+      ${checkout}
     </aside>`;
 }
 
@@ -1123,7 +1136,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=41" alt="" />
+        <img src="${esc(item[3])}?v=42" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
