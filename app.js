@@ -1005,6 +1005,7 @@ const SHOP_PRICES = {
   lighter: 9.99,
   journals: 4.99,
   belt: 399.99,
+  jeans: 99.99,
 };
 
 function priceCents(id) {
@@ -1176,13 +1177,29 @@ function cartPanel() {
     </aside>`;
 }
 
+const SHOP_GALLERIES = {
+  jeans: ["media/shop/jeans.jpg", "media/shop/jeans-front.jpg"],
+};
+
+function shopSlides(item) {
+  const shots = SHOP_GALLERIES[item[0]];
+  if (!shots) return `<img src="${esc(item[3])}?v=48" alt="${esc(item[1])}" />`;
+  const frames = shots
+    .map((src, i) => `<img src="${esc(src)}?v=48" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .join("");
+  const dots = shots
+    .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
+    .join("");
+  return `<div class="shop-slides">${frames}<button type="button" class="slide-prev" data-slide="-1" aria-label="Previous photo">‹</button><button type="button" class="slide-next" data-slide="1" aria-label="Next photo">›</button><div class="slide-dots">${dots}</div></div>`;
+}
+
 function shop() {
   const closed = hempClosed();
   const card = (item, hemp) => {
     const locked = hemp && closed;
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=47" alt="${esc(item[1])}" />
+        ${shopSlides(item)}
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
@@ -2773,6 +2790,22 @@ document.addEventListener("input", (event) => {
 });
 
 document.addEventListener("click", (event) => {
+  const slide = event.target.closest("[data-slide],[data-slide-to]");
+  if (slide) {
+    const box = slide.closest(".shop-slides");
+    if (!box) return;
+    const imgs = [...box.querySelectorAll("img")];
+    const dots = [...box.querySelectorAll("[data-slide-to]")];
+    let index = imgs.findIndex((img) => !img.hidden);
+    if (index < 0) index = 0;
+    if (slide.dataset.slideTo !== undefined) index = Number(slide.dataset.slideTo);
+    else index = (index + Number(slide.dataset.slide) + imgs.length) % imgs.length;
+    imgs.forEach((img, n) => {
+      img.hidden = n !== index;
+    });
+    dots.forEach((dot, n) => dot.classList.toggle("is-on", n === index));
+    return;
+  }
   const inLang = event.target.closest("[data-lang-panel],[data-lang-toggle]");
   const wasLang = state.langOpen;
   if (state.langOpen && !inLang) state.langOpen = false;
