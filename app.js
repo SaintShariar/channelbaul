@@ -1037,10 +1037,10 @@ function shop() {
   const card = (item, hemp) => {
     const asked = !!state.shopAsks[item[0]];
     const locked = hemp && closed;
-    const pay = stripePayLink(item[0]);
-    return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${locked ? " is-closed" : ""}">
+    const pay = hemp ? "" : stripePayLink(item[0]);
+    return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=38" alt="" />
+        <img src="${esc(item[3])}?v=39" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
@@ -1049,11 +1049,13 @@ function shop() {
       ${item[6] ? `<p class="times">${esc(item[6])}</p>` : ""}
       ${item[5] ? starRow(item[5]) : ""}
       <footer>
-        <span class="drop">${locked ? "Unavailable" : pay ? "" : esc(tr("dropSoon"))}</span>
+        <span class="drop">${hemp ? "Unavailable" : esc(tr("available"))}</span>
         ${
-          pay
-            ? `<a class="btn" href="${esc(pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>`
-            : `<button type="button" class="btn${asked && !locked ? " is-on" : ""}" ${locked ? "" : `data-ask="${esc(item[0])}"`} ${locked || asked ? "disabled" : ""}>${asked && !locked ? esc(tr("asked")) : esc(tr("ask"))}</button>`
+          hemp
+            ? ""
+            : pay
+              ? `<a class="btn" href="${esc(pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>`
+              : `<button type="button" class="btn${asked ? " is-on" : ""}" data-ask="${esc(item[0])}" ${asked ? "disabled" : ""}>${asked ? esc(tr("asked")) : esc(tr("ask"))}</button>`
         }
       </footer>
     </article>`;
@@ -1073,7 +1075,7 @@ function shop() {
           hemp
             ? `<div class="hemp-note">
                 <p>The 2018 Farm Bill is the federal hemp law these products have been sold under. Under that law, hemp means cannabis with about 0.3% delta-9 THC or less.</p>
-                <p>These hemp products are set to be unavailable on December 10, 2026. That is this site’s compliance date for the federal hemp ban it is tracking.</p>
+                <p>These hemp products are not available. On and after December 10, 2026 they stay unavailable. That is this site’s compliance date for the federal hemp ban it is tracking.</p>
                 <p class="fight">Fight for hemp. Speak up for hemp farmers and the people who sell lawful hemp.</p>
               </div>`
             : ""
@@ -1084,7 +1086,7 @@ function shop() {
 }
 
 function siteFinePrint() {
-  return `<p class="fineprint">Copyright stays with the people who made the work. Channel Baul does not help anyone get around copyright locks. For a takedown notice, reach the channel through <a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a> or <a href="${IG_CHANNEL}" target="_blank" rel="noopener">Instagram @baul_international</a>.</p><p class="fineprint">Hemp items are 18+ only. Their availability follows this site’s December 10, 2026 compliance date for the federal hemp ban it is tracking. Clips and posts here are commentary, not legal advice.</p>`;
+  return `<p class="fineprint">Copyright stays with the people who made the work. Channel Baul does not help anyone get around copyright locks. For a takedown notice, reach the channel through <a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a> or <a href="${IG_CHANNEL}" target="_blank" rel="noopener">Instagram @baul_international</a>.</p><p class="fineprint">Hemp items are 18+ only and are not available. On and after December 10, 2026 they stay unavailable under this site’s compliance date for the federal hemp ban it is tracking. Clips and posts here are commentary, not legal advice.</p>`;
 }
 
 function render() {
@@ -2664,8 +2666,8 @@ document.addEventListener("click", (event) => {
     return render();
   }
   if (d.ask) {
-    if (isHempItem(d.ask) && hempClosed()) {
-      toast("Hemp items are unavailable on and after December 10, 2026.");
+    if (isHempItem(d.ask)) {
+      toast(hempClosed() ? "Hemp items are unavailable on and after December 10, 2026." : "Hemp items are unavailable.");
       return render();
     }
     state.shopAsks[d.ask] = Date.now();

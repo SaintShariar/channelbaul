@@ -2125,6 +2125,12 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   padding: 3px 7px;
   border: 2px solid #000;
 }
+.shop-card.is-unavailable {
+  opacity: 0.72;
+}
+.shop-card.is-unavailable .drop {
+  color: #fff;
+}
 .shop-card.is-closed {
   filter: grayscale(1);
   opacity: 0.45;
