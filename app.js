@@ -916,7 +916,7 @@ const SHOP_GROUPS = [
     id: "goods",
     label: "goods",
     items: [
-      ["papers", "Hemp paper", "A black-and-yellow pack of slow hemp papers.", "media/shop/papers.jpg"],
+      ["papers", "Hemp paper", "A slim booklet of unbleached hemp papers.", "media/shop/papers.jpg"],
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
       ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
@@ -927,20 +927,20 @@ const SHOP_GROUPS = [
     id: "hemp",
     label: "shopHemp",
     items: [
-      ["sour-diesel", "Sour Diesel", "Sativa-leaning THCA flower. Gassy, sharp, and bright.", "media/shop/sour-diesel.jpg", "Caryophyllene, myrcene, limonene, pinene", "4.8"],
-      ["jack-herer", "Jack Herer", "Sativa-leaning THCA flower. Pine and spice, clear and up.", "media/shop/jack-herer.jpg", "Terpinolene, caryophyllene, pinene, humulene", "4.7"],
-      ["durban-poison", "Durban Poison", "Sativa-leaning THCA flower. Sweet anise, alert and dry.", "media/shop/durban-poison.jpg", "Terpinolene, myrcene, ocimene, caryophyllene", "4.6"],
-      ["super-lemon-haze", "Super Lemon Haze", "Sativa-leaning THCA flower. Lemon peel, fizzy and bright.", "media/shop/super-lemon-haze.jpg", "Limonene, terpinolene, caryophyllene, myrcene", "4.8"],
-      ["blue-dream", "Blue Dream", "Sativa-leaning THCA flower. Berry haze, easy and daytime.", "media/shop/blue-dream.jpg", "Myrcene, pinene, caryophyllene, limonene", "4.9"],
-      ["green-crack", "Green Crack", "Sativa-leaning THCA flower. Mango citrus, sharp and electric.", "media/shop/green-crack.jpg", "Myrcene, caryophyllene, pinene, ocimene", "4.6"],
-      ["strawberry-cough", "Strawberry Cough", "Sativa-leaning THCA flower. Strawberry candy, light and airy.", "media/shop/strawberry-cough.jpg", "Myrcene, pinene, caryophyllene, limonene", "4.5"],
-      ["northern-lights", "Northern Lights", "Indica-leaning THCA flower. Sweet pine, heavy and quiet.", "media/shop/northern-lights.jpg", "Myrcene, caryophyllene, limonene, linalool", "4.9"],
-      ["granddaddy-purple", "Granddaddy Purple", "Indica-leaning THCA flower. Grape and berry, dense and slow.", "media/shop/granddaddy-purple.jpg", "Myrcene, caryophyllene, pinene, linalool", "4.8"],
-      ["og-kush", "OG Kush", "Indica-leaning THCA flower. Earthy fuel, thick behind the eyes.", "media/shop/og-kush.jpg", "Myrcene, limonene, caryophyllene, linalool", "4.7"],
-      ["ice-cream-cake", "Ice Cream Cake", "Indica-leaning THCA flower. Vanilla dough, plush and evening.", "media/shop/ice-cream-cake.jpg", "Limonene, caryophyllene, linalool, myrcene", "4.6"],
-      ["bubba-kush", "Bubba Kush", "Indica-leaning THCA flower. Coffee and cocoa, deep and still.", "media/shop/bubba-kush.jpg", "Caryophyllene, myrcene, limonene, humulene", "4.8"],
-      ["purple-punch", "Purple Punch", "Indica-leaning THCA flower. Grape candy, soft and slow.", "media/shop/purple-punch.jpg", "Caryophyllene, limonene, linalool, pinene", "4.5"],
-      ["hindu-kush", "Hindu Kush", "Indica-leaning THCA flower. Sandalwood and spice, grounded.", "media/shop/hindu-kush.jpg", "Myrcene, caryophyllene, pinene, humulene", "4.7"],
+      ["sour-diesel", "Sour Diesel", "Sativa-leaning THCA flower. Gassy, sharp, and bright.", "media/shop/sour-diesel.jpg", "Caryophyllene, myrcene, limonene, pinene", "4.8", "Veg 4–6 weeks. Flower 10–11 weeks (about 14–17 in all)."],
+      ["jack-herer", "Jack Herer", "Sativa-leaning THCA flower. Pine and spice, clear and up.", "media/shop/jack-herer.jpg", "Terpinolene, caryophyllene, pinene, humulene", "4.7", "Veg 4–6 weeks. Flower 8–10 weeks (about 12–16 in all)."],
+      ["durban-poison", "Durban Poison", "Sativa-leaning THCA flower. Sweet anise, alert and dry.", "media/shop/durban-poison.jpg", "Terpinolene, myrcene, ocimene, caryophyllene", "4.6", "Veg 4–6 weeks. Flower 8–9 weeks (about 12–15 in all)."],
+      ["super-lemon-haze", "Super Lemon Haze", "Sativa-leaning THCA flower. Lemon peel, fizzy and bright.", "media/shop/super-lemon-haze.jpg", "Limonene, terpinolene, caryophyllene, myrcene", "4.8", "Veg 4–8 weeks. Flower 9–10 weeks (about 13–18 in all)."],
+      ["blue-dream", "Blue Dream", "Sativa-leaning THCA flower. Berry haze, easy and daytime.", "media/shop/blue-dream.jpg", "Myrcene, pinene, caryophyllene, limonene", "4.9", "Veg 4–6 weeks. Flower 9–10 weeks (about 13–16 in all)."],
+      ["green-crack", "Green Crack", "Sativa-leaning THCA flower. Mango citrus, sharp and electric.", "media/shop/green-crack.jpg", "Myrcene, caryophyllene, pinene, ocimene", "4.6", "Veg 3–5 weeks. Flower 7–9 weeks (about 10–14 in all)."],
+      ["strawberry-cough", "Strawberry Cough", "Sativa-leaning THCA flower. Strawberry candy, light and airy.", "media/shop/strawberry-cough.jpg", "Myrcene, pinene, caryophyllene, limonene", "4.5", "Veg 4–6 weeks. Flower 9–10 weeks (about 13–16 in all)."],
+      ["northern-lights", "Northern Lights", "Indica-leaning THCA flower. Sweet pine, heavy and quiet.", "media/shop/northern-lights.jpg", "Myrcene, caryophyllene, limonene, linalool", "4.9", "Veg 3–5 weeks. Flower 7–9 weeks (about 10–14 in all)."],
+      ["granddaddy-purple", "Granddaddy Purple", "Indica-leaning THCA flower. Grape and berry, dense and slow.", "media/shop/granddaddy-purple.jpg", "Myrcene, caryophyllene, pinene, linalool", "4.8", "Veg 4–6 weeks. Flower 8–9 weeks (about 12–15 in all)."],
+      ["og-kush", "OG Kush", "Indica-leaning THCA flower. Earthy fuel, thick behind the eyes.", "media/shop/og-kush.jpg", "Myrcene, limonene, caryophyllene, linalool", "4.7", "Veg 4–6 weeks. Flower 8–9 weeks (about 12–15 in all)."],
+      ["ice-cream-cake", "Ice Cream Cake", "Indica-leaning THCA flower. Vanilla dough, plush and evening.", "media/shop/ice-cream-cake.jpg", "Limonene, caryophyllene, linalool, myrcene", "4.6", "Veg 4–6 weeks. Flower 8–10 weeks (about 12–16 in all)."],
+      ["bubba-kush", "Bubba Kush", "Indica-leaning THCA flower. Coffee and cocoa, deep and still.", "media/shop/bubba-kush.jpg", "Caryophyllene, myrcene, limonene, humulene", "4.8", "Veg 4–6 weeks. Flower 8–9 weeks (about 12–15 in all)."],
+      ["purple-punch", "Purple Punch", "Indica-leaning THCA flower. Grape candy, soft and slow.", "media/shop/purple-punch.jpg", "Caryophyllene, limonene, linalool, pinene", "4.5", "Veg 3–5 weeks. Flower 7–9 weeks (about 10–14 in all)."],
+      ["hindu-kush", "Hindu Kush", "Indica-leaning THCA flower. Sandalwood and spice, grounded.", "media/shop/hindu-kush.jpg", "Myrcene, caryophyllene, pinene, humulene", "4.7", "Veg 3–5 weeks. Flower 7–8 weeks (about 10–13 in all)."],
       ["prerolls", "Prerolls", "Rolled hemp flower. Unlit.", "media/shop/prerolls.jpg"],
       ["rosin", "Hash rosin", "Pressed hash rosin in glass.", "media/shop/hash-rosin.jpg"],
     ],
@@ -999,6 +999,26 @@ function starRow(rating) {
   return `<p class="stars" style="--score:${n}" aria-label="${esc(String(n))} out of 5"><span class="starbar" aria-hidden="true">★★★★★</span><span>${esc(String(n))}</span></p>`;
 }
 
+const TERP_LINES = {
+  caryophyllene: "Caryophyllene — pepper terpene, warm and grounded.",
+  myrcene: "Myrcene — earthy mango, heavy body.",
+  limonene: "Limonene — citrus peel, bright and lifted.",
+  pinene: "Pinene — pine needle, clear and alert.",
+  terpinolene: "Terpinolene — floral herb, lively.",
+  humulene: "Humulene — woody hops, dry and earthy.",
+  ocimene: "Ocimene — sweet herb, light and airy.",
+  linalool: "Linalool — lavender, soft and calm.",
+};
+
+function terpNotes(list) {
+  const lines = String(list || "")
+    .split(",")
+    .map((name) => TERP_LINES[name.trim().toLowerCase()])
+    .filter(Boolean);
+  if (!lines.length) return "";
+  return `<ul class="terp-notes">${lines.map((line) => `<li>${esc(line)}</li>`).join("")}</ul>`;
+}
+
 function shop() {
   const closed = hempClosed();
   const card = (item, hemp) => {
@@ -1006,12 +1026,13 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=32" alt="" />
+        <img src="${esc(item[3])}?v=33" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
       <p>${esc(item[2])}</p>
-      ${item[4] ? `<p class="terps"><span>All terps</span>${esc(item[4])}</p>` : ""}
+      ${item[4] ? `<p class="terps"><span>All terps</span>${esc(item[4])}</p>${terpNotes(item[4])}` : ""}
+      ${item[6] ? `<p class="times">${esc(item[6])}</p>` : ""}
       ${item[5] ? starRow(item[5]) : ""}
       <footer>
         <span class="drop">${locked ? "Unavailable" : esc(tr("dropSoon"))}</span>

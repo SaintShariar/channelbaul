@@ -2172,6 +2172,8 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
 }
 .shop-card p { margin: 0; flex: 1; }
 .shop-card .terps,
+.shop-card .terp-notes,
+.shop-card .times,
 .shop-card .stars { flex: none; }
 .shop-card .terps {
   font-size: 13px;
@@ -2187,6 +2189,23 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+.shop-card .terp-notes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.35;
+  text-transform: none;
+}
+.shop-card .terp-notes li { margin: 0 0 2px; }
+.shop-card .times {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
 }
 .shop-card .stars {
   display: flex;
