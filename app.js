@@ -939,6 +939,20 @@ const SHOP_GROUPS = [
       ["rosin", "Hash rosin", "Pressed hash rosin in glass.", "media/shop/hash-rosin.jpg"],
     ],
   },
+  {
+    id: "decor",
+    label: "decor",
+    items: [
+      ["cushion-cover", "Cushion cover", "Black cotton, yellow edge, the mark in the corner.", "media/shop/cushion-cover.jpg"],
+      ["nakshi-kantha", "Nakshi kantha throw", "A black throw with yellow running stitch.", "media/shop/nakshi-kantha.jpg"],
+      ["table-runner", "Table runner", "Long black linen with a yellow border.", "media/shop/table-runner.jpg"],
+      ["wall-hanging", "Wall hanging", "Cloth for the wall, the disc in the field.", "media/shop/wall-hanging.jpg"],
+      ["clay-vase", "Clay vase", "Thrown clay, smoked black, a yellow band.", "media/shop/clay-vase.jpg"],
+      ["ceramic-plate", "Ceramic plate", "A black plate with a yellow rim.", "media/shop/ceramic-plate.jpg"],
+      ["basket", "Basket", "Woven cane, black, with a yellow rim.", "media/shop/basket.jpg"],
+      ["candle-holder", "Candle holder", "A small clay cup and one unlit candle.", "media/shop/candle-holder.jpg"],
+    ],
+  },
 ];
 
 function hempClosed(now = new Date()) {
@@ -959,7 +973,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=30" alt="" />
+        <img src="${esc(item[3])}?v=31" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
