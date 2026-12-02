@@ -995,10 +995,10 @@ const SHOP_PRICES = {
   sweatpants: 99.99,
   tshirts: 29.99,
   punjabi: 499.99,
-  jamdani: 499.99,
-  rajshahi: 499.99,
-  mirpur: 499.99,
-  tangail: 499.99,
+  jamdani: 999.99,
+  rajshahi: 999.99,
+  mirpur: 999.99,
+  tangail: 999.99,
   papers: 4.99,
   grinders: 14.99,
   stickers: 4.99,
@@ -1190,9 +1190,9 @@ const SHOP_GALLERIES = {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=53" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=54" alt="${esc(item[1])}" />`;
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=53" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=54" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
     .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
