@@ -2229,6 +2229,27 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   padding: 0;
   text-decoration: underline;
 }
+.shop-card .grams {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.shop-card .grams select {
+  background: #000;
+  color: #f5e27a;
+  border: 2px solid #f5e27a;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  padding: 6px 8px;
+}
 .shop-card .price {
   margin: 0;
   font-weight: 800;

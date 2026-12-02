@@ -904,6 +904,7 @@ const SHOP_GROUPS = [
     items: [
       ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
       ["trucker", "Trucker hat", "Foam front, mesh back. Black and yellow.", "media/shop/trucker-hat.jpg"],
+      ["belt", "Crystal belt", "Black leather, yellow stones. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
       ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
       ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
@@ -987,15 +988,16 @@ const SHOP_GROUPS = [
 
 const SHOP_PRICES = {
   hats: 50,
+  trucker: 50,
   hoodies: 200,
   shirts: 100,
   sweatpants: 99.99,
   tshirts: 29.99,
   punjabi: 149.99,
-  jamdani: 499,
-  rajshahi: 499,
-  mirpur: 499,
-  tangail: 499,
+  jamdani: 499.99,
+  rajshahi: 499.99,
+  mirpur: 499.99,
+  tangail: 499.99,
   papers: 4.99,
   grinders: 14.99,
   stickers: 4.99,
@@ -1178,7 +1180,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=43" alt="" />
+        <img src="${esc(item[3])}?v=44" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
@@ -1187,6 +1189,11 @@ function shop() {
       ${item[4] ? `<p class="terps"><span>All terps</span>${esc(item[4])}</p>${terpNotes(item[4])}` : ""}
       ${item[6] ? `<p class="times">${esc(item[6])}</p>` : ""}
       ${item[5] ? starRow(item[5]) : ""}
+      ${
+        item[4]
+          ? `<label class="grams">Amount<select aria-label="Amount"><option>1g</option><option>3.5g</option><option>7g</option><option>14g</option><option>1 oz</option></select></label>`
+          : ""
+      }
       <footer>
         <span class="drop">${hemp ? "Unavailable" : esc(tr("available"))}</span>
         ${hemp ? "" : `<button type="button" class="btn" data-cart-add="${esc(item[0])}">${esc(tr("addToCart"))}</button>`}
