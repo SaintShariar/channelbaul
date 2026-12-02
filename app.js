@@ -985,6 +985,36 @@ const SHOP_GROUPS = [
   },
 ];
 
+const SHOP_PRICES = {
+  hats: 50,
+  hoodies: 200,
+  shirts: 100,
+  sweatpants: 99.99,
+  tshirts: 29.99,
+  punjabi: 149.99,
+  jamdani: 499,
+  rajshahi: 499,
+  mirpur: 499,
+  tangail: 499,
+  papers: 4.99,
+  grinders: 14.99,
+  stickers: 4.99,
+  lighter: 9.99,
+  journals: 4.99,
+};
+
+function priceCents(id) {
+  if (!Object.prototype.hasOwnProperty.call(SHOP_PRICES, id)) return null;
+  return Math.round(SHOP_PRICES[id] * 100);
+}
+
+function formatCents(cents) {
+  const dollars = Math.floor(cents / 100);
+  const rem = cents % 100;
+  if (rem === 0) return "$" + dollars;
+  return "$" + dollars + "." + String(rem).padStart(2, "0");
+}
+
 function hempClosed(now = new Date()) {
   const ban = new Date(2026, 11, 10);
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -1115,16 +1145,28 @@ function cartPanel() {
         rows.length
           ? `<ul class="cart-lines">${rows
               .map(
-                (row) => `<li>
-                  <span><strong>${esc(row.item[1])}</strong> × ${row.qty}</span>
+                (row) => {
+                  const cents = priceCents(row.item[0]);
+                  const line = cents == null ? "" : formatCents(cents * row.qty);
+                  return `<li>
+                  <span><strong>${esc(row.item[1])}</strong> × ${row.qty}${line ? ` <span class="line-price">${line}</span>` : ""}</span>
                   <span class="cart-line-actions">
                     ${!cartLink && row.pay ? `<a class="btn" href="${esc(row.pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>` : ""}
                     <button type="button" class="btn" data-cart-remove="${esc(row.item[0])}">Remove</button>
                   </span>
-                </li>`,
+                </li>`;
+                },
               )
               .join("")}</ul>`
           : `<p class="cart-empty">Cart is empty.</p>`
+      }
+      ${
+        rows.some((row) => priceCents(row.item[0]) != null)
+          ? `<p class="cart-total">Total ${formatCents(rows.reduce((sum, row) => {
+              const cents = priceCents(row.item[0]);
+              return sum + (cents == null ? 0 : cents * row.qty);
+            }, 0))}</p>`
+          : ""
       }
       ${checkout}
     </aside>`;
@@ -1136,10 +1178,11 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=42" alt="" />
+        <img src="${esc(item[3])}?v=43" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
+      ${!hemp && priceCents(item[0]) != null ? `<p class="price">${formatCents(priceCents(item[0]))}</p>` : ""}
       <p>${esc(item[2])}</p>
       ${item[4] ? `<p class="terps"><span>All terps</span>${esc(item[4])}</p>${terpNotes(item[4])}` : ""}
       ${item[6] ? `<p class="times">${esc(item[6])}</p>` : ""}
