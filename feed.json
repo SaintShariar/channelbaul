@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:52:01Z",
+ "generated": "2026-12-02T05:46:25Z",
  "mode": "breaking",
  "items": [
   {
@@ -1822,7 +1822,7 @@
    "breaking": false
   },
   {
-   "id": "rss:578736906860",
+   "id": "rss:534125734479",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1849,7 +1849,86 @@
    "breaking": true
   },
   {
-   "id": "rss:688146144930",
+   "id": "rss:338356795742",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Republican Senators Urge Trump to Oppose Any Attempt to Delay Federal Hemp Ban",
+   "url": "https://ganjapreneur.com/republican-senators-urge-trump-to-oppose-any-attempt-to-delay-federal-hemp-ban/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 06:16:23 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/republican-senators-urge-trump-to-oppose-any-attempt-to-delay-federal-hemp-ban/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "red_states",
+    "breaking",
+    "legalization"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:624724006698",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Hemp Farmers Plead With Congress To Delay THC Product Ban Scheduled For Next Week And Enact Regulations Instead",
+   "url": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 20:54:34 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:3268614631",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Federal Health Officials Defend Trump’s Hemp CBD Medicare Coverage Plan In New Court Brief",
+   "url": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 13:51:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:444228088393",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1876,34 +1955,7 @@
    "breaking": true
   },
   {
-   "id": "rss:743580577685",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Minnesota Will Allow Continued Hemp THC Product Sales Even If Federal Ban Takes Effect, Top Cannabis Official Says",
-   "url": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 14:02:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:105960772743",
+   "id": "rss:732871462200",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1929,7 +1981,33 @@
    "breaking": true
   },
   {
-   "id": "rss:723386582454",
+   "id": "rss:91794746113",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Tennessee Lawmakers Considering Medical Cannabis Proposal",
+   "url": "https://ganjapreneur.com/tennessee-lawmakers-considering-medical-cannabis-proposal/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 06:16:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/tennessee-lawmakers-considering-medical-cannabis-proposal/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:887127623462",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1955,12 +2033,12 @@
    "breaking": true
   },
   {
-   "id": "rss:85204835276",
+   "id": "rss:409612372897",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
    "own": false,
-   "title": "Alabama Requires Monthly Pregnancy Tests for All Medical Cannabis Patients",
+   "title": "Alabama Requires Monthly Pregnancy Tests for Medical Cannabis Patients",
    "url": "https://www.talkingdrugs.org/alabama-requires-monthly-pregnancy-tests-for-all-medical-cannabis-patients/",
    "embed": "",
    "thumbnail": "",
@@ -1981,85 +2059,7 @@
    "breaking": true
   },
   {
-   "id": "rss:975626262313",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "GOP senators float hemp product compromise (Newsletter: November 30, 2026)",
-   "url": "https://www.marijuanamoment.net/gop-senators-float-hemp-product-compromise-newsletter-november-30-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 11:12:53 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/gop-senators-float-hemp-product-compromise-newsletter-november-30-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:66075246273",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Anti-Hemp GOP Senators Float ‘Carveouts’ For Veterans And Seniors To Keep Legal Access As Compromise To Outright Ban",
-   "url": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 14:22:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:sLW0nbXDY30",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Higher Times with Kyle Kushman: Texas Is Coming for Hemp | Episode 5 ft. Lucas Gilkey | High Times",
-   "url": "https://www.youtube.com/watch?v=sLW0nbXDY30",
-   "embed": "https://www.youtube-nocookie.com/embed/sLW0nbXDY30",
-   "thumbnail": "https://i4.ytimg.com/vi/sLW0nbXDY30/hqdefault.jpg",
-   "published": "2026-11-20T21:00:38+00:00",
-   "views": 9289,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:866018172766",
+   "id": "rss:323028349788",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2085,7 +2085,7 @@
    "breaking": true
   },
   {
-   "id": "rss:650689488296",
+   "id": "rss:695886217470",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2111,7 +2111,7 @@
    "breaking": true
   },
   {
-   "id": "rss:656703847171",
+   "id": "rss:171814491728",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2137,7 +2137,7 @@
    "breaking": true
   },
   {
-   "id": "rss:446754795064",
+   "id": "rss:264842648008",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2162,7 +2162,82 @@
    "breaking": true
   },
   {
-   "id": "rss:837093835300",
+   "id": "rss:581192124484",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "DEA’s Medical Cannabis Rules Are Working As Intended, Which Is Why The Plant Doesn’t Fit In Schedule III (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/deas-medical-cannabis-rules-are-working-as-intended-which-is-why-the-plant-doesnt-fit-in-schedule-iii-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 17:33:10 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/deas-medical-cannabis-rules-are-working-as-intended-which-is-why-the-plant-doesnt-fit-in-schedule-iii-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:711257225604",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader",
+   "url": "https://www.marijuanamoment.net/where-chuck-schumer-stands-on-marijuana-as-democrats-reelect-him-to-be-majority-leader/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 16:03:08 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/where-chuck-schumer-stands-on-marijuana-as-democrats-reelect-him-to-be-majority-leader/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:112016340639",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Medical Marijuana Company Petitions Feds To Let Hospitals Administer It Without Being Punished",
+   "url": "https://www.marijuanamoment.net/medical-marijuana-company-petitions-feds-to-let-hospitals-administer-it-without-being-punished/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 13:09:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/medical-marijuana-company-petitions-feds-to-let-hospitals-administer-it-without-being-punished/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:457849291498",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2187,108 +2262,32 @@
    "breaking": true
   },
   {
-   "id": "rss:689500966553",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Sleep hygiene practices linked to better rest for frequent cannabis users",
-   "url": "https://www.psypost.org/sleep-hygiene-practices-linked-to-better-rest-for-frequent-cannabis-users/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 15:00:40 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/sleep-hygiene-practices-linked-to-better-rest-for-frequent-cannabis-users/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "cannabis"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:924156906748",
+   "id": "rss:655201936774",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "What Terps USA’s Trademark Dispute With The University Of Maryland Means For Cannabis Branding (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/what-terps-usas-trademark-dispute-with-the-university-of-maryland-means-for-cannabis-branding-op-ed/",
+   "title": "Senator pushes to ban hemp while celebrating tobacco (Newsletter: December 1, 2026)",
+   "url": "https://www.marijuanamoment.net/senator-pushes-to-ban-hemp-while-celebrating-tobacco-newsletter-december-1-2026/",
    "embed": "",
    "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 15:15:09 +0000",
+   "published": "Tue, 01 Dec 2026 11:12:17 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/what-terps-usas-trademark-dispute-with-the-university-of-maryland-means-for-cannabis-branding-op-ed/",
+   "permalink": "https://www.marijuanamoment.net/senator-pushes-to-ban-hemp-while-celebrating-tobacco-newsletter-december-1-2026/",
    "lang": "en",
    "tags": [
     "legalization",
-    "cannabis",
-    "usa",
+    "hemp",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:209067864565",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Legalizing Marijuana In Wisconsin Is Essential—But It’s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 29 Nov 2026 15:16:17 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:107549711055",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Bipartisan New Hampshire Lawmakers File Marijuana Legalization And Psychedelics Bill Requests For 2027",
-   "url": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 13:35:51 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:158827513253",
+   "id": "rss:226461609062",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2314,7 +2313,7 @@
    "breaking": true
   },
   {
-   "id": "rss:993787103717",
+   "id": "rss:623870840719",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2339,7 +2338,7 @@
    "breaking": true
   },
   {
-   "id": "rss:151126462052",
+   "id": "rss:97010430274",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2359,58 +2358,6 @@
    "tags": [
     "legalization",
     "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:210306067323",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Illinois Has Added 148 New Medical Cannabis Dispensary Licenses Since September",
-   "url": "https://ganjapreneur.com/illinois-has-added-148-new-medical-cannabis-dispensary-licenses-since-september/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 15:22:56 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/illinois-has-added-148-new-medical-cannabis-dispensary-licenses-since-september/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "legalization",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:481933886940",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Survey: 87% of U.S. Veterans Support Federal Medical Cannabis Legalization",
-   "url": "https://ganjapreneur.com/survey-87-of-u-s-veterans-support-federal-medical-cannabis-legalization/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 24 Nov 2026 08:14:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/survey-87-of-u-s-veterans-support-federal-medical-cannabis-legalization/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "legalization",
-    "usa",
     "breaking"
    ],
    "breaking": true
@@ -2441,7 +2388,7 @@
    "breaking": true
   },
   {
-   "id": "rss:885576292191",
+   "id": "rss:203329087440",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2466,7 +2413,7 @@
    "breaking": true
   },
   {
-   "id": "rss:187128811513",
+   "id": "rss:215010160630",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2491,7 +2438,7 @@
    "breaking": true
   },
   {
-   "id": "rss:531114162685",
+   "id": "rss:282948635035",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2517,7 +2464,7 @@
    "breaking": true
   },
   {
-   "id": "rss:242854107388",
+   "id": "rss:860468678180",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2542,7 +2489,7 @@
    "breaking": true
   },
   {
-   "id": "rss:221428285674",
+   "id": "rss:316455740564",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2592,7 +2539,56 @@
    "breaking": true
   },
   {
-   "id": "rss:973144934550",
+   "id": "rss:202101078408",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "New York Reports 960 Cannabis Arrests for All of 2025",
+   "url": "https://ganjapreneur.com/new-york-reports-960-cannabis-arrests-for-all-of-2025/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 06:15:42 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/new-york-reports-960-cannabis-arrests-for-all-of-2025/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:pkITCk_0bs4",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "N3ON on Being Single and Finding Peace | Spitfire with Shirley Ju",
+   "url": "https://www.youtube.com/watch?v=pkITCk_0bs4",
+   "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
+   "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
+   "published": "2026-12-01T21:00:00+00:00",
+   "views": 568,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:893540629974",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2628,7 +2624,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
    "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
    "published": "2026-11-30T13:09:44+00:00",
-   "views": 30,
+   "views": 47,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2638,6 +2634,30 @@
    "tags": [
     "psychedelics",
     "canada",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:917000327208",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Jaunty’s Jaywalkers Put a THC Number on Every Puff",
+   "url": "https://cannabisnow.com/jaunty-jaywalkers-thc-per-puff/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/jaunty-jaywalkers-thc-per-puff/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
     "breaking"
    ],
    "breaking": true
@@ -2653,7 +2673,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
    "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
    "published": "2026-11-30T21:00:05+00:00",
-   "views": 330,
+   "views": 496,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2667,7 +2687,7 @@
    "breaking": true
   },
   {
-   "id": "rss:43687833939",
+   "id": "rss:225776771582",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2691,7 +2711,31 @@
    "breaking": true
   },
   {
-   "id": "rss:733114652532",
+   "id": "rss:114441444345",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
+   "url": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-01T14:00:05Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:554790499971",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2715,7 +2759,7 @@
    "breaking": true
   },
   {
-   "id": "rss:368202631524",
+   "id": "rss:564024135627",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2740,7 +2784,7 @@
    "breaking": true
   },
   {
-   "id": "rss:458912644777",
+   "id": "rss:870027038066",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2775,7 +2819,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
    "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
    "published": "2026-11-29T22:00:28+00:00",
-   "views": 711,
+   "views": 839,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2789,7 +2833,76 @@
    "breaking": true
   },
   {
-   "id": "rss:950097707537",
+   "id": "rss:267568386342",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Reddit analysis provides new insight into why online groups become more negative over time",
+   "url": "https://www.psypost.org/why-social-media-conversations-always-seem-to-turn-negative/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 19:00:35 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/why-social-media-conversations-always-seem-to-turn-negative/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:739127746053",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "New metacognition study sheds light on how thinking about your thoughts influences sexual satisfaction",
+   "url": "https://www.psypost.org/how-thinking-about-your-thoughts-influences-sexual-satisfaction/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 17:00:47 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/how-thinking-about-your-thoughts-influences-sexual-satisfaction/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:977034094354",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Social isolation and loneliness are linked to shorter disease-free life, especially for mental health",
+   "url": "https://www.psypost.org/social-isolation-and-loneliness-are-linked-to-shorter-disease-free-life-especially-for-mental-health/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 15:00:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/social-isolation-and-loneliness-are-linked-to-shorter-disease-free-life-especially-for-mental-health/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:194371160342",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2813,6 +2926,52 @@
    "breaking": true
   },
   {
+   "id": "rss:571866526539",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says autistic people who worry they can’t read a room may be selling their own empathy short",
+   "url": "https://www.psypost.org/psychology-says-autistic-people-who-worry-they-cant-read-a-room-may-be-selling-their-own-empathy-short/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 14:00:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-autistic-people-who-worry-they-cant-read-a-room-may-be-selling-their-own-empathy-short/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:207547864493",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Does finger length really relate to sexual orientation? New psychology research indicates it depends on how you ask the question",
+   "url": "https://www.psypost.org/finger-length-ratios-link-to-sexual-attraction-in-the-same-way-for-men-and-women-when-attraction-is-measured-separately/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 13:00:39 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/finger-length-ratios-link-to-sexual-attraction-in-the-same-way-for-men-and-women-when-attraction-is-measured-separately/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:am8qHuq6V14",
    "platform": "youtube",
    "source": "The Cannabist",
@@ -2823,7 +2982,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/am8qHuq6V14",
    "thumbnail": "https://i2.ytimg.com/vi/am8qHuq6V14/hqdefault.jpg",
    "published": "2026-11-30T04:43:52+00:00",
-   "views": 169,
+   "views": 182,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2837,7 +2996,7 @@
    "breaking": true
   },
   {
-   "id": "rss:79139108575",
+   "id": "rss:129162143749",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2861,76 +3020,7 @@
    "breaking": true
   },
   {
-   "id": "rss:71894753174",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says being single isn’t putting your life on hold — viewing it as room to grow tracks with less fear of staying single",
-   "url": "https://www.psypost.org/psychology-says-being-single-isnt-putting-your-life-on-hold-viewing-it-as-room-to-grow-tracks-with-less-fear-of-staying-single/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 19:00:44 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-being-single-isnt-putting-your-life-on-hold-viewing-it-as-room-to-grow-tracks-with-less-fear-of-staying-single/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:965294123127",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Researchers analyzed 150 episodes of ‘Bluey’ and uncovered a surprising pattern in how it teaches emotional resilience",
-   "url": "https://www.psypost.org/study-of-150-bluey-episodes-reveals-powerful-lessons-in-resilience-and-emotional-growth/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 18:30:52 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/study-of-150-bluey-episodes-reveals-powerful-lessons-in-resilience-and-emotional-growth/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:127409649611",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "New research sheds light on how white racial identity shapes American perceptions of foreign threats",
-   "url": "https://www.psypost.org/how-white-racial-identity-shapes-american-perceptions-of-foreign-threats/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 17:00:44 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/how-white-racial-identity-shapes-american-perceptions-of-foreign-threats/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:995561733968",
+   "id": "rss:884845688258",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2954,29 +3044,6 @@
    "breaking": true
   },
   {
-   "id": "rss:820450291690",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology experiment compares how real and computer-generated influencers affect women across adulthood",
-   "url": "https://www.psypost.org/psychology-experiment-compares-how-real-and-computer-generated-influencers-affect-women-across-adulthood/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 14:00:38 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-experiment-compares-how-real-and-computer-generated-influencers-affect-women-across-adulthood/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:HjOiPP3D3iM",
    "platform": "youtube",
    "source": "High Times",
@@ -2987,7 +3054,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 522,
+   "views": 558,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3001,7 +3068,7 @@
    "breaking": true
   },
   {
-   "id": "rss:302424340586",
+   "id": "rss:918448829521",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3036,7 +3103,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 1291,
+   "views": 1380,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3050,7 +3117,7 @@
    "breaking": true
   },
   {
-   "id": "rss:421419499069",
+   "id": "rss:193441322096",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3074,7 +3141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:395817566409",
+   "id": "rss:248913008397",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3098,7 +3165,7 @@
    "breaking": true
   },
   {
-   "id": "rss:683720714534",
+   "id": "rss:840871910919",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3132,7 +3199,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
    "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
    "published": "2026-11-26T21:00:32+00:00",
-   "views": 2098,
+   "views": 2188,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3146,7 +3213,7 @@
    "breaking": true
   },
   {
-   "id": "rss:673055329412",
+   "id": "rss:27097613964",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3170,7 +3237,7 @@
    "breaking": true
   },
   {
-   "id": "rss:158538988357",
+   "id": "rss:962885603609",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3194,7 +3261,7 @@
    "breaking": true
   },
   {
-   "id": "rss:243649346878",
+   "id": "rss:941560201594",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3218,7 +3285,7 @@
    "breaking": true
   },
   {
-   "id": "rss:732934050322",
+   "id": "rss:179456245903",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3242,7 +3309,7 @@
    "breaking": true
   },
   {
-   "id": "rss:382465143945",
+   "id": "rss:458548096246",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3266,7 +3333,7 @@
    "breaking": true
   },
   {
-   "id": "rss:182656021793",
+   "id": "rss:689431267937",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3290,7 +3357,7 @@
    "breaking": true
   },
   {
-   "id": "rss:381956097003",
+   "id": "rss:63126079469",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3314,7 +3381,7 @@
    "breaking": true
   },
   {
-   "id": "rss:377830363820",
+   "id": "rss:846811193838",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3330,78 +3397,6 @@
    "vertical": false,
    "author": "Psychedelic Alpha",
    "permalink": "https://psychedelicalpha.com/news/video-abbvie-lilly-and-definium-on-psychedelic-rd/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:832230973781",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Courting Capital for Psychedelic Medicine",
-   "url": "https://psychedelicalpha.com/news/video-courting-capital-for-psychedelic-medicine/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:49Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-courting-capital-for-psychedelic-medicine/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:992561019313",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: FDA, VA and ARPA-H on Psychedelic Medicine",
-   "url": "https://psychedelicalpha.com/news/video-fda-va-and-arpa-h-on-psychedelic-medicine/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:46Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-fda-va-and-arpa-h-on-psychedelic-medicine/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:556554259002",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: HHS&#8217;s Matt Zorn on Psychedelic Safety and Speed",
-   "url": "https://psychedelicalpha.com/news/video-hhss-matt-zorn-on-psychedelic-safety-and-speed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:45Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-hhss-matt-zorn-on-psychedelic-safety-and-speed/",
    "lang": "en",
    "tags": [
     "psychedelics",
