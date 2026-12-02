@@ -1089,11 +1089,37 @@ function knownShopItem(id) {
   return SHOP_GROUPS.some((group) => group.items.some((item) => item[0] === id));
 }
 
+const SIZES = ["S", "M", "L", "XL", "XXL", "XXXL"];
+const NO_SIZE = new Set(["hats", "trucker", "belt", "jamdani", "rajshahi", "mirpur", "tangail"]);
+
+function itemTakesSize(id) {
+  const apparel = SHOP_GROUPS.find((group) => group.id === "apparel");
+  return !!(apparel && apparel.items.some((item) => item[0] === id) && !NO_SIZE.has(id));
+}
+
+function splitCartKey(key) {
+  const cut = String(key).lastIndexOf(":");
+  if (cut < 0) return { id: key, size: "" };
+  const id = key.slice(0, cut);
+  const size = key.slice(cut + 1);
+  if (SIZES.includes(size)) return { id, size };
+  return { id: key, size: "" };
+}
+
 function saveCart(next) {
   const clean = {};
-  Object.entries(next || {}).forEach(([id, qty]) => {
+  Object.entries(next || {}).forEach(([key, qty]) => {
     const n = Math.floor(Number(qty) || 0);
-    if (n < 1 || n > 99 || isHempItem(id) || !knownShopItem(id)) return;
+    if (n < 1 || n > 99) return;
+    const parsed = splitCartKey(key);
+    const id = parsed.id;
+    if (isHempItem(id) || !knownShopItem(id)) return;
+    if (itemTakesSize(id)) {
+      const size = SIZES.includes(parsed.size) ? parsed.size : "M";
+      const slot = id + ":" + size;
+      clean[slot] = Math.min(99, (clean[slot] || 0) + n);
+      return;
+    }
     clean[id] = n;
   });
   state.cart = clean;
@@ -1107,8 +1133,11 @@ function cartEntries() {
   SHOP_GROUPS.forEach((group) => {
     group.items.forEach((item) => {
       if (isHempItem(item[0])) return;
-      const qty = Math.floor(Number(state.cart[item[0]]) || 0);
-      if (qty > 0) rows.push({ item, qty, pay: stripePayLink(item[0]) });
+      const keys = itemTakesSize(item[0]) ? SIZES.map((size) => item[0] + ":" + size) : [item[0]];
+      keys.forEach((key) => {
+        const qty = Math.floor(Number(state.cart[key]) || 0);
+        if (qty > 0) rows.push({ item, qty, key, size: splitCartKey(key).size, pay: stripePayLink(item[0]) });
+      });
     });
   });
   return rows;
@@ -1118,13 +1147,15 @@ function cartCount() {
   return cartEntries().reduce((sum, row) => sum + row.qty, 0);
 }
 
-function addToCart(id) {
+function addToCart(id, size) {
   if (isHempItem(id)) {
     toast(hempClosed() ? "Hemp items are unavailable on and after December 10, 2026." : "Hemp items are unavailable.");
     return;
   }
   if (!knownShopItem(id)) return;
-  const next = { ...state.cart, [id]: Math.min(99, (Number(state.cart[id]) || 0) + 1) };
+  const picked = itemTakesSize(id) ? (SIZES.includes(size) ? size : "M") : "";
+  const key = picked ? id + ":" + picked : id;
+  const next = { ...state.cart, [key]: Math.min(99, (Number(state.cart[key]) || 0) + 1) };
   saveCart(next);
   toast("Added to cart.");
 }
@@ -1161,10 +1192,10 @@ function cartPanel() {
                   const cents = priceCents(row.item[0]);
                   const line = cents == null ? "" : formatCents(cents * row.qty);
                   return `<li>
-                  <span><strong>${esc(row.item[1])}</strong> × ${row.qty}${line ? ` <span class="line-price">${line}</span>` : ""}</span>
+                  <span><strong>${esc(row.item[1])}</strong>${row.size ? " " + esc(row.size) : ""} × ${row.qty}${line ? ` <span class="line-price">${line}</span>` : ""}</span>
                   <span class="cart-line-actions">
                     ${!cartLink && row.pay ? `<a class="btn" href="${esc(row.pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>` : ""}
-                    <button type="button" class="btn" data-cart-remove="${esc(row.item[0])}">Remove</button>
+                    <button type="button" class="btn" data-cart-remove="${esc(row.key)}">Remove</button>
                   </span>
                 </li>`;
                 },
@@ -1190,9 +1221,9 @@ const SHOP_GALLERIES = {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=54" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=55" alt="${esc(item[1])}" />`;
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=54" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=55" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
     .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
@@ -1218,6 +1249,11 @@ function shop() {
       ${
         item[4]
           ? `<label class="grams">Amount<select aria-label="Amount"><option>1g</option><option>3.5g</option><option>7g</option><option>14g</option><option>1 oz</option></select></label>`
+          : ""
+      }
+      ${
+        itemTakesSize(item[0])
+          ? `<label class="grams">Size<select data-size aria-label="Size">${SIZES.map((size) => `<option${size === "M" ? " selected" : ""}>${size}</option>`).join("")}</select></label>`
           : ""
       }
       <footer>
@@ -2858,7 +2894,9 @@ document.addEventListener("click", (event) => {
     return render();
   }
   if (d.cartAdd) {
-    addToCart(d.cartAdd);
+    const card = t.closest(".shop-card");
+    const pick = card && card.querySelector("[data-size]");
+    addToCart(d.cartAdd, pick ? pick.value : "");
     return render();
   }
   if (d.cartRemove) {
