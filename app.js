@@ -908,6 +908,7 @@ const SHOP_GROUPS = [
       ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
       ["jeans", "Jeans", "Black denim. Thick contrast stitch. An ektara on the back pocket.", "media/shop/jeans.jpg"],
+      ["belt", "Zodiac belt", "Black strap, yellow sparkle. Ektara studs. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
       ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
       ["punjabi", "Punjabi", "A panjabi cut in the Channel Baul colors.", "media/shop/punjabi.jpg"],
       ["jamdani", "Dhakai Jamdani", "Fine cotton with the woven floral figures of Dhaka.", "media/shop/dhakai-jamdani.jpg"],
@@ -924,7 +925,6 @@ const SHOP_GROUPS = [
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
       ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
-      ["belt", "Zodiac belt", "Black strap, yellow sparkle. Ektara studs. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
       ["lighter", "Lighter", "Black and yellow. The Channel Baul mark on the body.", "media/shop/lighter.jpg"],
       ["journals", "Journals", "A black book with the Channel Baul mark on the cover.", "media/shop/journal.jpg"],
     ],
@@ -1183,9 +1183,9 @@ const SHOP_GALLERIES = {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=50" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=51" alt="${esc(item[1])}" />`;
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=50" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=51" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
     .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
