@@ -923,7 +923,7 @@ const SHOP_GROUPS = [
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
       ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
-      ["belt", "Crystal belt", "Black strap, yellow sparkle. Ektara studs. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
+      ["belt", "Zodiac belt", "Black strap, yellow sparkle. Ektara studs. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
       ["lighter", "Lighter", "Black and yellow. The Channel Baul mark on the body.", "media/shop/lighter.jpg"],
       ["journals", "Journals", "A black book with the Channel Baul mark on the cover.", "media/shop/journal.jpg"],
     ],
@@ -1181,7 +1181,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=45" alt="" />
+        <img src="${esc(item[3])}?v=46" alt="${esc(item[1])}" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
