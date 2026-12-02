@@ -906,7 +906,10 @@ const SHOP_GROUPS = [
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
       ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
       ["punjabi", "Punjabi", "A panjabi cut in the Channel Baul colors.", "media/shop/punjabi.jpg"],
-      ["sari", "Sari", "Black and yellow drape, made to wear.", "media/shop/sari.jpg"],
+      ["jamdani", "Dhakai Jamdani", "Fine cotton with the woven floral figures of Dhaka.", "media/shop/dhakai-jamdani.jpg"],
+      ["rajshahi", "Rajshahi Silk", "Lustrous silk from the Rajshahi weave.", "media/shop/rajshahi-silk.jpg"],
+      ["mirpur", "Mirpur Benarasi Katan", "Heavy katan silk with a Mirpur zari field.", "media/shop/mirpur-benarasi.jpg"],
+      ["tangail", "Tangail Tant", "Cotton tant with a colored border and small butis.", "media/shop/tangail-tant.jpg"],
     ],
   },
   {
@@ -916,8 +919,8 @@ const SHOP_GROUPS = [
       ["papers", "Rolling paper", "Slow-burn hemp papers with the Channel Baul mark.", "media/shop/papers.jpg"],
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
-      ["stickers", "Stickers", "Logo stickers for the laptop and the case.", "media/shop/stickers.jpg"],
-      ["journals", "Journals", "A blank book for notes, routes, and the night.", "media/shop/journal.jpg"],
+      ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
+      ["journals", "Journals", "A black book with the Channel Baul mark on the cover.", "media/shop/journal.jpg"],
     ],
   },
   {
@@ -956,7 +959,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}" alt="" />
+        <img src="${esc(item[3])}?v=30" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
