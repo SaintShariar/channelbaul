@@ -994,7 +994,7 @@ const SHOP_PRICES = {
   shirts: 100,
   sweatpants: 99.99,
   tshirts: 29.99,
-  punjabi: 149.99,
+  punjabi: 499.99,
   jamdani: 499.99,
   rajshahi: 499.99,
   mirpur: 499.99,
@@ -1005,7 +1005,11 @@ const SHOP_PRICES = {
   lighter: 9.99,
   journals: 4.99,
   belt: 399.99,
-  jeans: 99.99,
+  jeans: 399.99,
+  "cotton-shawl": 399.99,
+  "jamdani-shawl": 399.99,
+  "silk-shawl": 399.99,
+  "wool-shawl": 399.99,
   "ektara-night": 1999.99,
   "ektara-brass": 1999.99,
   "ektara-baul": 1999.99,
@@ -1186,9 +1190,9 @@ const SHOP_GALLERIES = {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=52" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=53" alt="${esc(item[1])}" />`;
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=52" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=53" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
     .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
