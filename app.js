@@ -992,14 +992,14 @@ function hempClosed(now = new Date()) {
 }
 
 function isHempItem(id) {
-  if (id === "papers") return true;
+  if (id === "papers") return false;
   const hemp = SHOP_GROUPS.find((group) => group.id === "hemp");
   return !!(hemp && hemp.items.some((item) => item[0] === id));
 }
 
 // Stripe: paste your own Payment Links in shop-stripe.js (https://buy.stripe.com/...).
 // A blank line keeps that card on "Ask for this". Opening a link is not a paid order.
-// Do not add flower, prerolls, hash rosin, or hemp papers. Never put sk_live or sk_test here.
+// Do not add flower, prerolls, or hash rosin. Hemp paper is allowed. Never put sk_live or sk_test here.
 function stripePayLink(id) {
   if (isHempItem(id)) return "";
   const table = window.SHOP_STRIPE || {};
@@ -1123,7 +1123,7 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=40" alt="" />
+        <img src="${esc(item[3])}?v=41" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
@@ -1147,7 +1147,7 @@ function shop() {
       const hemp = group.id === "hemp";
       return `<section class="shop-group${hemp ? " shop-hemp" : ""}">
         <h2 class="label">${esc(tr(group.label))}</h2>
-        <div class="shop-grid">${group.items.map((item) => card(item, hemp || item[0] === "papers")).join("")}</div>
+        <div class="shop-grid">${group.items.map((item) => card(item, hemp)).join("")}</div>
         ${
           hemp
             ? `<div class="hemp-note">

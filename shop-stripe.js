@@ -1,7 +1,7 @@
 // Paste your own Stripe Payment Links below. Create them in the Stripe Dashboard.
 // Each value is a public https://buy.stripe.com/... URL. Leave "" to keep "Ask for this".
 // This file does not charge a card and does not mark an order as paid.
-// Do not add flower, prerolls, hash rosin, or hemp papers.
+// Do not add flower, prerolls, or hash rosin. Hemp paper is allowed.
 // Never paste a secret key. No sk_live. No sk_test.
 window.SHOP_STRIPE = {
   hats: "",
@@ -15,6 +15,7 @@ window.SHOP_STRIPE = {
   rajshahi: "",
   mirpur: "",
   tangail: "",
+  papers: "",
   grinders: "",
   sunglasses: "",
   stickers: "",
