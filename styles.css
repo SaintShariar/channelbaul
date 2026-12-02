@@ -2171,6 +2171,48 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   color: var(--accent);
 }
 .shop-card p { margin: 0; flex: 1; }
+.shop-card .terps,
+.shop-card .stars { flex: none; }
+.shop-card .terps {
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0;
+  line-height: 1.35;
+  text-transform: none;
+}
+.shop-card .terps span {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.shop-card .stars {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.shop-card .starbar {
+  position: relative;
+  display: inline-block;
+  color: rgba(245, 226, 122, 0.28);
+  letter-spacing: 0.08em;
+  font-size: 16px;
+  line-height: 1;
+}
+.shop-card .starbar::before {
+  content: "★★★★★";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--score) / 5 * 100%);
+  overflow: hidden;
+  white-space: nowrap;
+  color: #f5e27a;
+}
 .shop-card footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .shop-card .drop {
   font-weight: 800;

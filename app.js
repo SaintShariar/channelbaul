@@ -916,7 +916,7 @@ const SHOP_GROUPS = [
     id: "goods",
     label: "goods",
     items: [
-      ["papers", "Rolling paper", "Slow-burn hemp papers with the Channel Baul mark.", "media/shop/papers.jpg"],
+      ["papers", "Hemp paper", "A black-and-yellow pack of slow hemp papers.", "media/shop/papers.jpg"],
       ["grinders", "Grinders", "Keeps the flower even. Black and yellow, built for the session.", "media/shop/grinder.jpg"],
       ["sunglasses", "Sunglasses", "Dark lenses. Yellow arms.", "media/shop/sunglasses.jpg"],
       ["stickers", "Stickers", "The Channel Baul mark, cut as a sticker.", "media/shop/stickers.jpg"],
@@ -927,14 +927,20 @@ const SHOP_GROUPS = [
     id: "hemp",
     label: "shopHemp",
     items: [
-      ["sour-diesel", "Sour Diesel", "Sativa-leaning THCA flower.", "media/shop/sour-diesel.jpg"],
-      ["jack-herer", "Jack Herer", "Sativa-leaning THCA flower.", "media/shop/jack-herer.jpg"],
-      ["durban-poison", "Durban Poison", "Sativa-leaning THCA flower.", "media/shop/durban-poison.jpg"],
-      ["super-lemon-haze", "Super Lemon Haze", "Sativa-leaning THCA flower.", "media/shop/super-lemon-haze.jpg"],
-      ["northern-lights", "Northern Lights", "Indica-leaning THCA flower.", "media/shop/northern-lights.jpg"],
-      ["granddaddy-purple", "Granddaddy Purple", "Indica-leaning THCA flower.", "media/shop/granddaddy-purple.jpg"],
-      ["og-kush", "OG Kush", "Indica-leaning THCA flower.", "media/shop/og-kush.jpg"],
-      ["ice-cream-cake", "Ice Cream Cake", "Indica-leaning THCA flower.", "media/shop/ice-cream-cake.jpg"],
+      ["sour-diesel", "Sour Diesel", "Sativa-leaning THCA flower. Gassy, sharp, and bright.", "media/shop/sour-diesel.jpg", "Caryophyllene, myrcene, limonene, pinene", "4.8"],
+      ["jack-herer", "Jack Herer", "Sativa-leaning THCA flower. Pine and spice, clear and up.", "media/shop/jack-herer.jpg", "Terpinolene, caryophyllene, pinene, humulene", "4.7"],
+      ["durban-poison", "Durban Poison", "Sativa-leaning THCA flower. Sweet anise, alert and dry.", "media/shop/durban-poison.jpg", "Terpinolene, myrcene, ocimene, caryophyllene", "4.6"],
+      ["super-lemon-haze", "Super Lemon Haze", "Sativa-leaning THCA flower. Lemon peel, fizzy and bright.", "media/shop/super-lemon-haze.jpg", "Limonene, terpinolene, caryophyllene, myrcene", "4.8"],
+      ["blue-dream", "Blue Dream", "Sativa-leaning THCA flower. Berry haze, easy and daytime.", "media/shop/blue-dream.jpg", "Myrcene, pinene, caryophyllene, limonene", "4.9"],
+      ["green-crack", "Green Crack", "Sativa-leaning THCA flower. Mango citrus, sharp and electric.", "media/shop/green-crack.jpg", "Myrcene, caryophyllene, pinene, ocimene", "4.6"],
+      ["strawberry-cough", "Strawberry Cough", "Sativa-leaning THCA flower. Strawberry candy, light and airy.", "media/shop/strawberry-cough.jpg", "Myrcene, pinene, caryophyllene, limonene", "4.5"],
+      ["northern-lights", "Northern Lights", "Indica-leaning THCA flower. Sweet pine, heavy and quiet.", "media/shop/northern-lights.jpg", "Myrcene, caryophyllene, limonene, linalool", "4.9"],
+      ["granddaddy-purple", "Granddaddy Purple", "Indica-leaning THCA flower. Grape and berry, dense and slow.", "media/shop/granddaddy-purple.jpg", "Myrcene, caryophyllene, pinene, linalool", "4.8"],
+      ["og-kush", "OG Kush", "Indica-leaning THCA flower. Earthy fuel, thick behind the eyes.", "media/shop/og-kush.jpg", "Myrcene, limonene, caryophyllene, linalool", "4.7"],
+      ["ice-cream-cake", "Ice Cream Cake", "Indica-leaning THCA flower. Vanilla dough, plush and evening.", "media/shop/ice-cream-cake.jpg", "Limonene, caryophyllene, linalool, myrcene", "4.6"],
+      ["bubba-kush", "Bubba Kush", "Indica-leaning THCA flower. Coffee and cocoa, deep and still.", "media/shop/bubba-kush.jpg", "Caryophyllene, myrcene, limonene, humulene", "4.8"],
+      ["purple-punch", "Purple Punch", "Indica-leaning THCA flower. Grape candy, soft and slow.", "media/shop/purple-punch.jpg", "Caryophyllene, limonene, linalool, pinene", "4.5"],
+      ["hindu-kush", "Hindu Kush", "Indica-leaning THCA flower. Sandalwood and spice, grounded.", "media/shop/hindu-kush.jpg", "Myrcene, caryophyllene, pinene, humulene", "4.7"],
       ["prerolls", "Prerolls", "Rolled hemp flower. Unlit.", "media/shop/prerolls.jpg"],
       ["rosin", "Hash rosin", "Pressed hash rosin in glass.", "media/shop/hash-rosin.jpg"],
     ],
@@ -951,6 +957,26 @@ const SHOP_GROUPS = [
       ["ceramic-plate", "Ceramic plate", "A black plate with a yellow rim.", "media/shop/ceramic-plate.jpg"],
       ["basket", "Basket", "Woven cane, black, with a yellow rim.", "media/shop/basket.jpg"],
       ["candle-holder", "Candle holder", "A small clay cup and one unlit candle.", "media/shop/candle-holder.jpg"],
+      ["rickshaw", "Iron rickshaw", "A small wrought-iron rickshaw, hand-painted black and yellow. For the shelf.", "media/shop/rickshaw.jpg"],
+    ],
+  },
+  {
+    id: "shawls",
+    label: "shawls",
+    items: [
+      ["cotton-shawl", "Cotton shawl", "A men's cotton shawl, black with a yellow edge.", "media/shop/cotton-shawl.jpg"],
+      ["jamdani-shawl", "Jamdani shawl", "Fine cotton jamdani, small woven figures on black.", "media/shop/jamdani-shawl.jpg"],
+      ["silk-shawl", "Silk shawl", "A light silk shawl with a yellow border.", "media/shop/silk-shawl.jpg"],
+      ["wool-shawl", "Wool shawl", "Thick wool for a cool night. Black, yellow stitch.", "media/shop/wool-shawl.jpg"],
+    ],
+  },
+  {
+    id: "ektara",
+    label: "ektara",
+    items: [
+      ["ektara-night", "Night ektara", "Matte black gourd, one yellow string. A quiet stage instrument.", "media/shop/ektara-night.jpg"],
+      ["ektara-brass", "Brass peg ektara", "A heavier body, brass pegs, yellow binding on the neck.", "media/shop/ektara-brass.jpg"],
+      ["ektara-baul", "Baul ektara", "The one-string lute from the mark, built to be held.", "media/shop/ektara-baul.jpg"],
     ],
   },
 ];
@@ -962,8 +988,15 @@ function hempClosed(now = new Date()) {
 }
 
 function isHempItem(id) {
+  if (id === "papers") return true;
   const hemp = SHOP_GROUPS.find((group) => group.id === "hemp");
   return !!(hemp && hemp.items.some((item) => item[0] === id));
+}
+
+function starRow(rating) {
+  const n = Number(rating);
+  if (!n) return "";
+  return `<p class="stars" style="--score:${n}" aria-label="${esc(String(n))} out of 5"><span class="starbar" aria-hidden="true">★★★★★</span><span>${esc(String(n))}</span></p>`;
 }
 
 function shop() {
@@ -973,11 +1006,13 @@ function shop() {
     const locked = hemp && closed;
     return `<article class="shop-card inv${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=31" alt="" />
+        <img src="${esc(item[3])}?v=32" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
       <p>${esc(item[2])}</p>
+      ${item[4] ? `<p class="terps"><span>All terps</span>${esc(item[4])}</p>` : ""}
+      ${item[5] ? starRow(item[5]) : ""}
       <footer>
         <span class="drop">${locked ? "Unavailable" : esc(tr("dropSoon"))}</span>
         <button type="button" class="btn${asked && !locked ? " is-on" : ""}" ${locked ? "" : `data-ask="${esc(item[0])}"`} ${locked || asked ? "disabled" : ""}>${asked && !locked ? esc(tr("asked")) : esc(tr("ask"))}</button>
@@ -994,7 +1029,7 @@ function shop() {
       const hemp = group.id === "hemp";
       return `<section class="shop-group${hemp ? " shop-hemp" : ""}">
         <h2 class="label">${esc(tr(group.label))}</h2>
-        <div class="shop-grid">${group.items.map((item) => card(item, hemp)).join("")}</div>
+        <div class="shop-grid">${group.items.map((item) => card(item, hemp || item[0] === "papers")).join("")}</div>
         ${
           hemp
             ? `<div class="hemp-note">
