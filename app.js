@@ -156,6 +156,8 @@ const state = {
   langFocus: "",
   friend: null,
   shopAsks: store.get("cb.shopAsks", {}),
+  cart: store.get("cb.cart", {}),
+  cartOpen: false,
 };
 
 const app = document.querySelector("#app");
@@ -1032,15 +1034,96 @@ function terpNotes(list) {
   return `<ul class="terp-notes">${lines.map((line) => `<li>${esc(line)}</li>`).join("")}</ul>`;
 }
 
+function knownShopItem(id) {
+  return SHOP_GROUPS.some((group) => group.items.some((item) => item[0] === id));
+}
+
+function saveCart(next) {
+  const clean = {};
+  Object.entries(next || {}).forEach(([id, qty]) => {
+    const n = Math.floor(Number(qty) || 0);
+    if (n < 1 || n > 99 || isHempItem(id) || !knownShopItem(id)) return;
+    clean[id] = n;
+  });
+  state.cart = clean;
+  store.set("cb.cart", clean);
+}
+
+saveCart(state.cart);
+
+function cartEntries() {
+  const rows = [];
+  SHOP_GROUPS.forEach((group) => {
+    group.items.forEach((item) => {
+      if (isHempItem(item[0])) return;
+      const qty = Math.floor(Number(state.cart[item[0]]) || 0);
+      if (qty > 0) rows.push({ item, qty, pay: stripePayLink(item[0]) });
+    });
+  });
+  return rows;
+}
+
+function cartCount() {
+  return cartEntries().reduce((sum, row) => sum + row.qty, 0);
+}
+
+function addToCart(id) {
+  if (isHempItem(id)) {
+    toast(hempClosed() ? "Hemp items are unavailable on and after December 10, 2026." : "Hemp items are unavailable.");
+    return;
+  }
+  if (!knownShopItem(id)) return;
+  const next = { ...state.cart, [id]: Math.min(99, (Number(state.cart[id]) || 0) + 1) };
+  saveCart(next);
+  toast("Added to cart.");
+}
+
+function removeFromCart(id) {
+  const next = { ...state.cart };
+  delete next[id];
+  saveCart(next);
+}
+
+function cartPanel() {
+  if (!state.cartOpen) return "";
+  const rows = cartEntries();
+  const ready = rows.length > 0 && rows.every((row) => row.pay);
+  return `<button type="button" class="cart-backdrop" data-cart-close aria-label="Close cart"></button>
+    <aside class="cart-panel" role="dialog" aria-label="Cart">
+      <header>
+        <h2>Cart</h2>
+        <button type="button" class="btn" data-cart-close>Close</button>
+      </header>
+      ${
+        rows.length
+          ? `<ul class="cart-lines">${rows
+              .map(
+                (row) => `<li>
+                  <span><strong>${esc(row.item[1])}</strong> × ${row.qty}</span>
+                  <span class="cart-line-actions">
+                    ${row.pay ? `<a class="btn" href="${esc(row.pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>` : ""}
+                    <button type="button" class="btn" data-cart-remove="${esc(row.item[0])}">Remove</button>
+                  </span>
+                </li>`,
+              )
+              .join("")}</ul>`
+          : `<p class="cart-empty">Cart is empty.</p>`
+      }
+      ${
+        rows.length && !ready
+          ? `<button type="button" class="btn" disabled>Payment is not connected yet</button>`
+          : ""
+      }
+    </aside>`;
+}
+
 function shop() {
   const closed = hempClosed();
   const card = (item, hemp) => {
-    const asked = !!state.shopAsks[item[0]];
     const locked = hemp && closed;
-    const pay = hemp ? "" : stripePayLink(item[0]);
     return `<article class="shop-card inv${item[4] ? " is-strain" : ""}${hemp ? " is-unavailable" : ""}${locked ? " is-closed" : ""}">
       <div class="shop-pic">
-        <img src="${esc(item[3])}?v=39" alt="" />
+        <img src="${esc(item[3])}?v=40" alt="" />
         ${hemp ? `<span class="age-badge" aria-label="18 plus only">18+</span>` : ""}
       </div>
       <h3>${esc(item[1])}</h3>
@@ -1050,13 +1133,7 @@ function shop() {
       ${item[5] ? starRow(item[5]) : ""}
       <footer>
         <span class="drop">${hemp ? "Unavailable" : esc(tr("available"))}</span>
-        ${
-          hemp
-            ? ""
-            : pay
-              ? `<a class="btn" href="${esc(pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>`
-              : `<button type="button" class="btn${asked ? " is-on" : ""}" data-ask="${esc(item[0])}" ${asked ? "disabled" : ""}>${asked ? esc(tr("asked")) : esc(tr("ask"))}</button>`
-        }
+        ${hemp ? "" : `<button type="button" class="btn" data-cart-add="${esc(item[0])}">${esc(tr("addToCart"))}</button>`}
       </footer>
     </article>`;
   };
@@ -1121,6 +1198,7 @@ function render() {
         ).join("")}
       </nav>
       <div class="bar-tools">
+        <button type="button" class="btn cart-btn" data-cart-open aria-pressed="${state.cartOpen}">Cart ${cartCount()}</button>
         <button type="button" class="btn" data-upload="device">▲ ${tr("upload")}</button>
         <button type="button" class="btn ghost invert-btn" data-invert aria-pressed="${state.invert}">◐ ${tr("invert")}</button>
         ${state.section === "home" ? langButton() : ""}
@@ -1131,6 +1209,7 @@ function render() {
       </form>
     </header>
     ${body}
+    ${cartPanel()}
     ${
       `<footer class="site-foot inv"><span>CHANNELBAUL.COM</span>${
             state.section === "home" ? landingChannelLinks() : state.section === "shorts" ? "" : textChannelLinks()
@@ -2633,7 +2712,7 @@ document.addEventListener("click", (event) => {
   const wasLang = state.langOpen;
   if (state.langOpen && !inLang) state.langOpen = false;
   const t = event.target.closest(
-    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip],[data-lang-toggle],[data-expand-nation],[data-set-lang],[data-friend],[data-wall-back],[data-ask]",
+    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip],[data-lang-toggle],[data-expand-nation],[data-set-lang],[data-friend],[data-wall-back],[data-ask],[data-cart-open],[data-cart-close],[data-cart-add],[data-cart-remove]",
   );
   if (!t) {
     if (wasLang) render();
@@ -2665,14 +2744,28 @@ document.addEventListener("click", (event) => {
     state.activeId = null;
     return render();
   }
+  if (d.cartOpen !== undefined) {
+    state.cartOpen = !state.cartOpen;
+    return render();
+  }
+  if (d.cartClose !== undefined) {
+    state.cartOpen = false;
+    return render();
+  }
+  if (d.cartAdd) {
+    addToCart(d.cartAdd);
+    return render();
+  }
+  if (d.cartRemove) {
+    removeFromCart(d.cartRemove);
+    return render();
+  }
   if (d.ask) {
     if (isHempItem(d.ask)) {
       toast(hempClosed() ? "Hemp items are unavailable on and after December 10, 2026." : "Hemp items are unavailable.");
       return render();
     }
-    state.shopAsks[d.ask] = Date.now();
-    store.set("cb.shopAsks", state.shopAsks);
-    toast(tr("dropToast"));
+    toast("Use Add to cart.");
     return render();
   }
   if (d.go) {
