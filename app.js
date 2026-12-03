@@ -1041,19 +1041,28 @@ function isHempItem(id) {
   return !!(hemp && hemp.items.some((item) => item[0] === id));
 }
 
-// Stripe: paste public Payment Links in the local shop-stripe.js (https://buy.stripe.com/...).
-// A blank line does not charge anyone. Opening a link is not a paid order.
+// Public Payment Links live in shop-links.js (https://buy.stripe.com/...).
+// One cart line opens that product's link. Size is its own link. Quantity is on the URL.
+// Opening a link is not a paid order.
 // Do not add flower, prerolls, or hash rosin. Hemp paper is allowed. Never put sk_live or sk_test here.
 function stripeUrl(raw) {
   const link = String(raw || "").trim();
-  if (!/^https:\/\/(buy|checkout|donate)\.stripe\.com\/[A-Za-z0-9]+(?:[A-Za-z0-9_-]*[A-Za-z0-9])?$/.test(link)) return "";
+  if (!/^https:\/\/(buy|pay|checkout|donate)\.stripe\.com\/[A-Za-z0-9]+(?:[A-Za-z0-9_-]*[A-Za-z0-9])?$/.test(link)) return "";
   return link;
 }
 
-function stripePayLink(id) {
+function stripePayLink(id, size) {
   if (!id || id === "cart" || isHempItem(id)) return "";
   const table = window.SHOP_STRIPE || {};
-  return stripeUrl(table[id]);
+  const sized = size ? table[id + ":" + size] : "";
+  return stripeUrl(sized || table[id]);
+}
+
+function stripeLineHref(url, qty) {
+  const link = stripeUrl(url);
+  if (!link) return "";
+  const n = Math.min(99, Math.max(1, Math.floor(Number(qty) || 1)));
+  return link + "?quantity=" + n;
 }
 
 function stripeCartLink() {
@@ -1138,7 +1147,7 @@ function cartEntries() {
       const keys = itemTakesSize(item[0]) ? SIZES.map((size) => item[0] + ":" + size) : [item[0]];
       keys.forEach((key) => {
         const qty = Math.floor(Number(state.cart[key]) || 0);
-        if (qty > 0) rows.push({ item, qty, key, size: splitCartKey(key).size, pay: stripePayLink(item[0]) });
+        if (qty > 0) rows.push({ item, qty, key, size: splitCartKey(key).size, pay: stripePayLink(item[0], splitCartKey(key).size) });
       });
     });
   });
@@ -1172,10 +1181,10 @@ function cartPanel() {
   if (!state.cartOpen) return "";
   const rows = cartEntries();
   const cartLink = rows.length ? stripeCartLink() : "";
-  const linesReady = rows.length > 0 && rows.every((row) => row.pay);
+  const anyPay = rows.some((row) => row.pay);
   const checkout = cartLink
     ? `<a class="btn" href="${esc(cartLink)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>`
-    : linesReady
+    : anyPay
       ? ""
       : rows.length
         ? `<button type="button" class="btn" disabled>Payment is not connected yet</button>`
@@ -1196,7 +1205,7 @@ function cartPanel() {
                   return `<li>
                   <span><strong>${esc(row.item[1])}</strong>${row.size ? " " + esc(row.size) : ""} × ${row.qty}${line ? ` <span class="line-price">${line}</span>` : ""}</span>
                   <span class="cart-line-actions">
-                    ${!cartLink && row.pay ? `<a class="btn" href="${esc(row.pay)}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>` : ""}
+                    ${!cartLink && row.pay ? `<a class="btn" href="${esc(stripeLineHref(row.pay, row.qty))}" target="_blank" rel="noopener noreferrer">${esc(tr("checkout"))}</a>` : ""}
                     <button type="button" class="btn" data-cart-remove="${esc(row.key)}">Remove</button>
                   </span>
                 </li>`;
