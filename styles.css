@@ -2220,6 +2220,30 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   border-bottom: 2px solid #f5e27a;
   padding-bottom: 10px;
 }
+.checkout-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.checkout-size,
+.checkout-qty {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.checkout-note {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+.cart-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cart-actions .cart-pay { flex: 1; }
 .cart-line-actions {
   display: flex;
   gap: 8px;
