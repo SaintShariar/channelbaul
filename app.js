@@ -1225,7 +1225,7 @@ async function startCheckout() {
   try {
     const res = await fetch(endpoint, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "X-Pinggy-No-Screen": "1" },
       body: JSON.stringify({
         lines: rows.map((row) => ({ id: row.item[0], size: row.size || "", qty: row.qty })),
       }),
