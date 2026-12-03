@@ -1043,10 +1043,11 @@ function isHempItem(id) {
 }
 
 // Public Payment Links live in shop-links.js (https://buy.stripe.com/...).
-// Checkout lists the order on this site, then Pay opens Stripe.
-// One combined Checkout Session needs a server secret, so Pay opens each priced line.
-// If SHOP_STRIPE.cart is set, Pay uses that single link instead.
+// Checkout lists every priced line here: name, size, quantity, and price.
+// Each line's Pay opens that product's Payment Link. A t-shirt never opens the belt.
 // Size is its own link. Quantity is on the URL. Opening a link is not a paid order.
+// One Stripe Checkout Session for the whole cart needs a secret, which this static site does not hold.
+// If SHOP_STRIPE.cart is set, the bottom Pay uses that single link instead.
 // Do not add flower, prerolls, or hash rosin. Hemp paper is allowed. Never put sk_live or sk_test here.
 function stripeUrl(raw) {
   const link = String(raw || "").trim();
@@ -1199,9 +1200,13 @@ function removeFromCart(id) {
   saveCart(next);
 }
 
-function cartLineHtml(row, withRemove) {
+function cartLineHtml(row, withRemove, withPay) {
   const cents = lineCents(row);
   const line = cents == null ? "" : formatCents(cents);
+  const href = withPay ? stripeLineHref(row.pay, row.qty) : "";
+  const pay = href && cents != null
+    ? `<a class="btn cart-pay" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Pay</a>`
+    : "";
   return `<li>
     <span class="checkout-item">
       <strong>${esc(row.item[1])}</strong>
@@ -1212,7 +1217,9 @@ function cartLineHtml(row, withRemove) {
     ${
       withRemove
         ? `<span class="cart-line-actions"><button type="button" class="btn" data-cart-remove="${esc(row.key)}">Remove</button></span>`
-        : ""
+        : pay
+          ? `<span class="cart-line-actions">${pay}</span>`
+          : ""
     }
   </li>`;
 }
@@ -1240,10 +1247,11 @@ function cartPanel() {
 
 function checkoutPanel() {
   const rows = cartEntries();
-  const links = payLinksFor(rows);
+  const cartLink = rows.length ? stripeCartLink() : "";
   const priced = rows.some((row) => lineCents(row) != null);
-  const pay = links.length
-    ? `<a class="btn cart-pay" href="${esc(links[0])}" target="_blank" rel="noopener noreferrer" data-pay>Pay</a>`
+  const linePays = !cartLink && rows.some((row) => stripeLineHref(row.pay, row.qty) && lineCents(row) != null);
+  const pay = cartLink
+    ? `<a class="btn cart-pay" href="${esc(cartLink)}" target="_blank" rel="noopener noreferrer">Pay</a>`
     : "";
   return `<button type="button" class="cart-backdrop" data-cart-close aria-label="Close checkout"></button>
     <aside class="cart-panel" role="dialog" aria-label="Checkout">
@@ -1253,13 +1261,13 @@ function checkoutPanel() {
       </header>
       ${
         rows.length
-          ? `<ul class="cart-lines checkout-lines">${rows.map((row) => cartLineHtml(row, false)).join("")}</ul>`
+          ? `<ul class="cart-lines checkout-lines">${rows.map((row) => cartLineHtml(row, false, !cartLink)).join("")}</ul>`
           : `<p class="cart-empty">Cart is empty.</p>`
       }
       ${priced ? `<p class="cart-total">Total ${formatCents(orderTotalCents(rows))}</p>` : ""}
       ${
-        links.length > 1
-          ? `<p class="checkout-note">Pay opens a Stripe page for each item.</p>`
+        linePays
+          ? `<p class="checkout-note">Each Pay opens that item on Stripe.</p>`
           : ""
       }
       <div class="cart-actions">
