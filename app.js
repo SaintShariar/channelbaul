@@ -105,9 +105,11 @@ const FILTERS = ["All", "Channel Baul", "News", "Shorts", "Links", "Mine", "Wild
 const MAX_UPLOAD = 200 * 1024 * 1024;
 const YT_CHANNEL = "https://www.youtube.com/@ChannelBaul420";
 const IG_CHANNEL = "https://www.instagram.com/baul_international/";
+const SS_CHANNEL = "https://channelbaul.substack.com/";
 const LOGO_SRC = "logo-small.jpg";
 const IG_MARK = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#E1306C"/><rect x="6.2" y="6.2" width="11.6" height="11.6" rx="3.4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="16.3" cy="7.8" r="0.9" fill="#fff"/></svg>`;
 const YT_MARK = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#FF0033"/><path fill="#fff" d="M10 8.1v7.8l6.4-3.9z"/></svg>`;
+const SS_MARK = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#FF6719"/><path fill="#fff" transform="translate(4.56 4.56) scale(0.62)" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>`;
 const NEWS_SOURCE_RE = /news|vox|al jazeera|democracy now|guardian|last\s*week|dw\b|bbc|cnn|intercept|middle east eye|mondoweiss/i;
 const CANNABIS_TOPIC_RE = /^(cannabis|hemp|psychedelics|legalization|red_states)$/i;
 /** Weed/hemp or psychedelic substance markers for Breaking legalization filter. */
@@ -1869,7 +1871,7 @@ function textChannelLinks() {
 }
 
 function landingChannelLinks() {
-  return `<a class="brand-link" href="${YT_CHANNEL}" target="_blank" rel="noopener">${YT_MARK}<span>YouTube @ChannelBaul420</span></a><a class="brand-link" href="${IG_CHANNEL}" target="_blank" rel="noopener">${IG_MARK}<span>Instagram @baul_international</span></a>`;
+  return `<a class="brand-link" href="${YT_CHANNEL}" target="_blank" rel="noopener">${YT_MARK}<span>YouTube @ChannelBaul420</span></a><a class="brand-link" href="${IG_CHANNEL}" target="_blank" rel="noopener">${IG_MARK}<span>Instagram @baul_international</span></a><a class="brand-link" href="${SS_CHANNEL}" target="_blank" rel="noopener">${SS_MARK}<span>Substack @channelbaul</span></a>`;
 }
 
 function shortPoster(clip) {
