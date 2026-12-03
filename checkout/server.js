@@ -57,7 +57,7 @@ function send(res, origin, status, body) {
   if (origin) {
     headers["access-control-allow-origin"] = origin;
     headers["access-control-allow-methods"] = "POST, OPTIONS";
-    headers["access-control-allow-headers"] = "content-type, x-pinggy-no-screen";
+    headers["access-control-allow-headers"] = "content-type, bypass-tunnel-reminder";
     headers.vary = "Origin";
   }
   res.writeHead(status, headers);
