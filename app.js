@@ -161,6 +161,7 @@ const state = {
   cart: store.get("cb.cart", {}),
   cartOpen: false,
   checkoutOpen: false,
+  checkoutBusy: false,
 };
 
 const app = document.querySelector("#app");
@@ -1042,36 +1043,13 @@ function isHempItem(id) {
   return !!(hemp && hemp.items.some((item) => item[0] === id));
 }
 
-// Public Payment Links live in shop-links.js (https://buy.stripe.com/...).
-// Checkout lists every priced line here: name, size, quantity, and price.
-// Each line's Pay opens that product's Payment Link. A t-shirt never opens the belt.
-// Size is its own link. Quantity is on the URL. Opening a link is not a paid order.
-// One Stripe Checkout Session for the whole cart needs a secret, which this static site does not hold.
-// If SHOP_STRIPE.cart is set, the bottom Pay uses that single link instead.
-// Do not add flower, prerolls, or hash rosin. Hemp paper is allowed. Never put sk_live or sk_test here.
-function stripeUrl(raw) {
-  const link = String(raw || "").trim();
-  if (!/^https:\/\/(buy|pay|checkout|donate)\.stripe\.com\/[A-Za-z0-9]+(?:[A-Za-z0-9_-]*[A-Za-z0-9])?$/.test(link)) return "";
-  return link;
-}
-
-function stripePayLink(id, size) {
-  if (!id || id === "cart" || isHempItem(id)) return "";
-  const table = window.SHOP_STRIPE || {};
-  const sized = size ? table[id + ":" + size] : "";
-  return stripeUrl(sized || table[id]);
-}
-
-function stripeLineHref(url, qty) {
-  const link = stripeUrl(url);
-  if (!link) return "";
-  const n = Math.min(99, Math.max(1, Math.floor(Number(qty) || 1)));
-  return link + "?quantity=" + n;
-}
-
-function stripeCartLink() {
-  const table = window.SHOP_STRIPE || {};
-  return stripeUrl(table.cart);
+// One Pay button posts the priced cart lines to SHOP_CHECKOUT_URL.
+// That host creates one Stripe Checkout Session. This file does not hold a secret.
+// Flower, prerolls, and hash rosin stay off Stripe. Hemp paper is allowed.
+function checkoutEndpoint() {
+  const url = String(window.SHOP_CHECKOUT_URL || "").trim();
+  if (!/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[a-z0-9._~:/?#\[\]@!$&'()*+,;=%-]*)?$/i.test(url)) return "";
+  return url;
 }
 
 function lineCents(row) {
@@ -1082,15 +1060,6 @@ function lineCents(row) {
 
 function orderTotalCents(rows) {
   return rows.reduce((sum, row) => sum + (lineCents(row) || 0), 0);
-}
-
-function payLinksFor(rows) {
-  const cartLink = rows.length ? stripeCartLink() : "";
-  if (cartLink) return [cartLink];
-  return rows
-    .filter((row) => row.pay && lineCents(row) != null)
-    .map((row) => stripeLineHref(row.pay, row.qty))
-    .filter(Boolean);
 }
 
 function starRow(rating) {
@@ -1170,7 +1139,7 @@ function cartEntries() {
       const keys = itemTakesSize(item[0]) ? SIZES.map((size) => item[0] + ":" + size) : [item[0]];
       keys.forEach((key) => {
         const qty = Math.floor(Number(state.cart[key]) || 0);
-        if (qty > 0) rows.push({ item, qty, key, size: splitCartKey(key).size, pay: stripePayLink(item[0], splitCartKey(key).size) });
+        if (qty > 0) rows.push({ item, qty, key, size: splitCartKey(key).size });
       });
     });
   });
@@ -1200,13 +1169,9 @@ function removeFromCart(id) {
   saveCart(next);
 }
 
-function cartLineHtml(row, withRemove, withPay) {
+function cartLineHtml(row, withRemove) {
   const cents = lineCents(row);
   const line = cents == null ? "" : formatCents(cents);
-  const href = withPay ? stripeLineHref(row.pay, row.qty) : "";
-  const pay = href && cents != null
-    ? `<a class="btn cart-pay" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Pay</a>`
-    : "";
   return `<li>
     <span class="checkout-item">
       <strong>${esc(row.item[1])}</strong>
@@ -1214,13 +1179,7 @@ function cartLineHtml(row, withRemove, withPay) {
       <span class="checkout-qty">Qty ${row.qty}</span>
     </span>
     ${line ? `<span class="line-price">${line}</span>` : ""}
-    ${
-      withRemove
-        ? `<span class="cart-line-actions"><button type="button" class="btn" data-cart-remove="${esc(row.key)}">Remove</button></span>`
-        : pay
-          ? `<span class="cart-line-actions">${pay}</span>`
-          : ""
-    }
+    ${withRemove ? `<span class="cart-line-actions"><button type="button" class="btn" data-cart-remove="${esc(row.key)}">Remove</button></span>` : ""}
   </li>`;
 }
 
@@ -1245,13 +1204,53 @@ function cartPanel() {
     </aside>`;
 }
 
+function payableRows() {
+  return cartEntries().filter((row) => lineCents(row) != null && !isHempItem(row.item[0]));
+}
+
+async function startCheckout() {
+  if (state.checkoutBusy) return;
+  const endpoint = checkoutEndpoint();
+  const rows = payableRows();
+  if (!rows.length) {
+    toast("Nothing in the cart can be paid here.");
+    return;
+  }
+  if (!endpoint) {
+    toast("Payment is not connected yet.");
+    return;
+  }
+  state.checkoutBusy = true;
+  render();
+  try {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        lines: rows.map((row) => ({ id: row.item[0], size: row.size || "", qty: row.qty })),
+      }),
+    });
+    const data = await res.json().catch(() => ({}));
+    const url = data && typeof data.url === "string" ? data.url : "";
+    if (!res.ok || !/^https:\/\/checkout\.stripe\.com\//.test(url)) {
+      state.checkoutBusy = false;
+      render();
+      toast("Payment could not start.");
+      return;
+    }
+    location.assign(url);
+  } catch {
+    state.checkoutBusy = false;
+    render();
+    toast("Payment could not start.");
+  }
+}
+
 function checkoutPanel() {
   const rows = cartEntries();
-  const cartLink = rows.length ? stripeCartLink() : "";
-  const priced = rows.some((row) => lineCents(row) != null);
-  const linePays = !cartLink && rows.some((row) => stripeLineHref(row.pay, row.qty) && lineCents(row) != null);
-  const pay = cartLink
-    ? `<a class="btn cart-pay" href="${esc(cartLink)}" target="_blank" rel="noopener noreferrer">Pay</a>`
+  const priced = payableRows().length > 0;
+  const pay = priced
+    ? `<button type="button" class="btn cart-pay" data-checkout-pay${state.checkoutBusy ? " disabled" : ""}>${state.checkoutBusy ? "Opening Stripe…" : "Pay"}</button>`
     : "";
   return `<button type="button" class="cart-backdrop" data-cart-close aria-label="Close checkout"></button>
     <aside class="cart-panel" role="dialog" aria-label="Checkout">
@@ -1261,15 +1260,10 @@ function checkoutPanel() {
       </header>
       ${
         rows.length
-          ? `<ul class="cart-lines checkout-lines">${rows.map((row) => cartLineHtml(row, false, !cartLink)).join("")}</ul>`
+          ? `<ul class="cart-lines checkout-lines">${rows.map((row) => cartLineHtml(row, false)).join("")}</ul>`
           : `<p class="cart-empty">Cart is empty.</p>`
       }
       ${priced ? `<p class="cart-total">Total ${formatCents(orderTotalCents(rows))}</p>` : ""}
-      ${
-        linePays
-          ? `<p class="checkout-note">Each Pay opens that item on Stripe.</p>`
-          : ""
-      }
       <div class="cart-actions">
         <button type="button" class="btn ghost" data-checkout-back>Back</button>
         ${pay}
@@ -2915,7 +2909,7 @@ document.addEventListener("click", (event) => {
   const wasLang = state.langOpen;
   if (state.langOpen && !inLang) state.langOpen = false;
   const t = event.target.closest(
-    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip],[data-lang-toggle],[data-expand-nation],[data-set-lang],[data-friend],[data-wall-back],[data-ask],[data-cart-open],[data-cart-close],[data-cart-add],[data-cart-remove],[data-checkout-open],[data-checkout-back],[data-pay]",
+    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip],[data-lang-toggle],[data-expand-nation],[data-set-lang],[data-friend],[data-wall-back],[data-ask],[data-cart-open],[data-cart-close],[data-cart-add],[data-cart-remove],[data-checkout-open],[data-checkout-back],[data-checkout-pay]",
   );
   if (!t) {
     if (wasLang) render();
@@ -2971,10 +2965,8 @@ document.addEventListener("click", (event) => {
     state.checkoutOpen = false;
     return render();
   }
-  if (d.pay !== undefined) {
-    const links = payLinksFor(cartEntries());
-    const rest = t.tagName === "A" ? links.slice(1) : links;
-    rest.forEach((href) => window.open(href, "_blank", "noopener,noreferrer"));
+  if (d.checkoutPay !== undefined) {
+    startCheckout();
     return;
   }
   if (d.cartAdd) {
@@ -3332,8 +3324,24 @@ document.addEventListener(
   true,
 );
 
+function readShopReturn() {
+  const params = new URLSearchParams(location.search);
+  if (params.get("cart") === "1") {
+    state.section = "shop";
+    state.cartOpen = true;
+    state.checkoutOpen = false;
+    history.replaceState(null, "", location.pathname + "#shop");
+  } else if (params.get("shop") === "1") {
+    state.section = "shop";
+    state.cartOpen = false;
+    state.checkoutOpen = false;
+    history.replaceState(null, "", location.pathname + "#shop");
+  }
+}
+
 applyLang();
 readHash();
+readShopReturn();
 safeRender();
 // Progressive boot: paint Home/Shorts as soon as feed is ready — never wait on huge engagement.json.
 loadOwnMedia().catch(() => {}).finally(() => {
