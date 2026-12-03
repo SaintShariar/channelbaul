@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-03T10:14:00Z",
- "mode": "breaking",
+ "generated": "2026-12-03T11:30:49Z",
+ "mode": "full",
  "items": [
+  {
+   "id": "yt:jI3-xGwLDvE",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "December 2",
+   "url": "https://www.youtube.com/shorts/jI3-xGwLDvE",
+   "embed": "https://www.youtube-nocookie.com/embed/jI3-xGwLDvE",
+   "thumbnail": "https://i3.ytimg.com/vi/jI3-xGwLDvE/hqdefault.jpg",
+   "published": "2026-12-03T00:53:18+00:00",
+   "views": 1,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
   {
    "id": "yt:C7Ddus9lhRM",
    "platform": "youtube",
@@ -36,7 +59,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/r6-4LNuFCJA",
    "thumbnail": "https://i3.ytimg.com/vi/r6-4LNuFCJA/hqdefault.jpg",
    "published": "2026-11-26T14:05:39+00:00",
-   "views": 1,
+   "views": 2,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -61,7 +84,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 224,
+   "views": 304,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -344,9 +367,9 @@
    "title": "Dagonbhuyian Origins, Elder brother Dagonbhuyian and Younger Brother Matu Bhuyian founded it",
    "url": "https://www.youtube.com/watch?v=ZDLMvW62A5I",
    "embed": "https://www.youtube-nocookie.com/embed/ZDLMvW62A5I",
-   "thumbnail": "https://i3.ytimg.com/vi/ZDLMvW62A5I/hqdefault.jpg",
-   "published": "2026-11-18T15:24:02+00:00",
-   "views": 5,
+   "thumbnail": "https://i.ytimg.com/vi/ZDLMvW62A5I/hqdefault.jpg",
+   "published": "",
+   "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -785,30 +808,6 @@
     "own",
     "cannabis",
     "usa"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:flinNIGqKfY",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "Bangladesh Women Calls Americans: \"Poorest Rich People\"",
-   "url": "https://www.youtube.com/shorts/flinNIGqKfY",
-   "embed": "https://www.youtube-nocookie.com/embed/flinNIGqKfY",
-   "thumbnail": "https://i.ytimg.com/vi/flinNIGqKfY/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own",
-    "bangladesh"
    ],
    "breaking": false
   },
@@ -1822,7 +1821,7 @@
    "breaking": false
   },
   {
-   "id": "rss:43504950425",
+   "id": "rss:428688485154",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -1849,7 +1848,7 @@
    "breaking": true
   },
   {
-   "id": "rss:239934487381",
+   "id": "rss:276974897185",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1875,7 +1874,7 @@
    "breaking": true
   },
   {
-   "id": "rss:677861373232",
+   "id": "rss:314359436274",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1902,7 +1901,7 @@
    "breaking": true
   },
   {
-   "id": "rss:74745537135",
+   "id": "rss:160835224868",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1928,7 +1927,7 @@
    "breaking": true
   },
   {
-   "id": "rss:567059178794",
+   "id": "rss:588339206671",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1954,33 +1953,7 @@
    "breaking": true
   },
   {
-   "id": "rss:18328168684",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Federal Health Officials Defend Trump’s Hemp CBD Medicare Coverage Plan In New Court Brief",
-   "url": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 01 Dec 2026 13:51:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:609965393329",
+   "id": "rss:148256174932",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2006,7 +1979,7 @@
    "breaking": true
   },
   {
-   "id": "rss:696813840830",
+   "id": "rss:468535320495",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2032,7 +2005,7 @@
    "breaking": true
   },
   {
-   "id": "rss:496140783696",
+   "id": "rss:233905643036",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2058,7 +2031,7 @@
    "breaking": true
   },
   {
-   "id": "rss:37247229377",
+   "id": "rss:415882017982",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2084,7 +2057,7 @@
    "breaking": true
   },
   {
-   "id": "rss:527012842540",
+   "id": "rss:994704657414",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2110,7 +2083,7 @@
    "breaking": true
   },
   {
-   "id": "rss:940577636364",
+   "id": "rss:356046232357",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2136,7 +2109,7 @@
    "breaking": true
   },
   {
-   "id": "rss:648135577267",
+   "id": "rss:712419836428",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2162,7 +2135,7 @@
    "breaking": true
   },
   {
-   "id": "rss:172668632741",
+   "id": "rss:527745002882",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2188,7 +2161,7 @@
    "breaking": true
   },
   {
-   "id": "rss:698463309063",
+   "id": "rss:137883355336",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2213,7 +2186,32 @@
    "breaking": true
   },
   {
-   "id": "rss:397320793364",
+   "id": "rss:147337970389",
+   "platform": "article",
+   "source": "MAPS News",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "MAPS Joins Leaders at MJBizCon Associations Day, Bridging the Cannabis and Psychedelic Research Communities",
+   "url": "https://maps.org/2026/11/30/maps-joins-leaders-at-mjbizcon/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 22:03:22 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "MAPS News",
+   "permalink": "https://maps.org/2026/11/30/maps-joins-leaders-at-mjbizcon/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:808201801081",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2238,7 +2236,7 @@
    "breaking": true
   },
   {
-   "id": "rss:947835107459",
+   "id": "rss:136322135046",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2263,7 +2261,7 @@
    "breaking": true
   },
   {
-   "id": "rss:46844367134",
+   "id": "rss:881386993645",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2288,7 +2286,7 @@
    "breaking": true
   },
   {
-   "id": "rss:450139341029",
+   "id": "rss:375044543214",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2313,7 +2311,7 @@
    "breaking": true
   },
   {
-   "id": "rss:28916729288",
+   "id": "rss:7500426571",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2339,7 +2337,7 @@
    "breaking": true
   },
   {
-   "id": "rss:972681690165",
+   "id": "rss:603213467654",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2364,7 +2362,7 @@
    "breaking": true
   },
   {
-   "id": "rss:919387143095",
+   "id": "rss:934854957664",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2414,7 +2412,7 @@
    "breaking": true
   },
   {
-   "id": "rss:978900471773",
+   "id": "rss:392418608945",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2439,7 +2437,7 @@
    "breaking": true
   },
   {
-   "id": "rss:175888768182",
+   "id": "rss:305554136809",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2464,7 +2462,7 @@
    "breaking": true
   },
   {
-   "id": "rss:637182048711",
+   "id": "rss:984499791448",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2490,7 +2488,7 @@
    "breaking": true
   },
   {
-   "id": "rss:13678009720",
+   "id": "rss:628633254256",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2515,7 +2513,7 @@
    "breaking": true
   },
   {
-   "id": "rss:54581266073",
+   "id": "rss:754316836511",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2540,7 +2538,7 @@
    "breaking": true
   },
   {
-   "id": "rss:443661528775",
+   "id": "rss:345044662532",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2590,7 +2588,7 @@
    "breaking": true
   },
   {
-   "id": "rss:644866866180",
+   "id": "rss:295405312012",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2615,7 +2613,7 @@
    "breaking": true
   },
   {
-   "id": "rss:937421943252",
+   "id": "rss:434180555437",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2640,7 +2638,7 @@
    "breaking": true
   },
   {
-   "id": "rss:747480814622",
+   "id": "rss:54358391261",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2665,7 +2663,7 @@
    "breaking": true
   },
   {
-   "id": "rss:811578811820",
+   "id": "rss:568758160816",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2713,7 +2711,7 @@
    "breaking": true
   },
   {
-   "id": "rss:357802997019",
+   "id": "rss:564969577549",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2737,7 +2735,54 @@
    "breaking": true
   },
   {
-   "id": "rss:319846320590",
+   "id": "rss:405503833844",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Court overturns DEA rule on synthetic cannabinoid HHC (Newsletter: December 3, 2026)",
+   "url": "https://www.marijuanamoment.net/court-overturns-dea-rule-on-synthetic-cannabinoid-hhc-newsletter-december-3-2026/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 11:13:56 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/court-overturns-dea-rule-on-synthetic-cannabinoid-hhc-newsletter-december-3-2026/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:367286551490",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Neuroscientists spot a subtle pattern in 9-year-olds’ brains linked to chronic inflammation genes and reward motivation",
+   "url": "https://www.psypost.org/neuroscientists-spot-a-subtle-pattern-in-9-year-olds-brains-linked-to-chronic-inflammation-genes-and-reward-motivation/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 11:00:46 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/neuroscientists-spot-a-subtle-pattern-in-9-year-olds-brains-linked-to-chronic-inflammation-genes-and-reward-motivation/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:5015834478",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2788,7 +2833,7 @@
    "breaking": true
   },
   {
-   "id": "rss:934637057855",
+   "id": "rss:883423506154",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2811,7 +2856,7 @@
    "breaking": false
   },
   {
-   "id": "rss:395712301417",
+   "id": "rss:12401777220",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2835,7 +2880,7 @@
    "breaking": true
   },
   {
-   "id": "rss:78679494234",
+   "id": "rss:192498410509",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2882,7 +2927,7 @@
    "breaking": true
   },
   {
-   "id": "rss:858105069753",
+   "id": "rss:392602928920",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2905,7 +2950,7 @@
    "breaking": false
   },
   {
-   "id": "rss:201636248488",
+   "id": "rss:293287391809",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2928,30 +2973,7 @@
    "breaking": false
   },
   {
-   "id": "rss:790289639796",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychologists challenge a common assumption about how people get attached to AI chatbots",
-   "url": "https://www.psypost.org/psychologists-challenge-a-common-assumption-about-how-people-get-attached-to-ai-chatbots/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 17:00:20 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychologists-challenge-a-common-assumption-about-how-people-get-attached-to-ai-chatbots/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:291999510987",
+   "id": "rss:144802156843",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2975,7 +2997,7 @@
    "breaking": true
   },
   {
-   "id": "rss:511052528769",
+   "id": "rss:294182557037",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2999,7 +3021,7 @@
    "breaking": true
   },
   {
-   "id": "rss:850221607174",
+   "id": "rss:678301641759",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3047,7 +3069,7 @@
    "breaking": true
   },
   {
-   "id": "rss:519918231079",
+   "id": "rss:454678536777",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3081,7 +3103,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/am8qHuq6V14",
    "thumbnail": "https://i2.ytimg.com/vi/am8qHuq6V14/hqdefault.jpg",
    "published": "2026-11-30T04:43:52+00:00",
-   "views": 203,
+   "views": 205,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3095,7 +3117,7 @@
    "breaking": true
   },
   {
-   "id": "rss:747753917846",
+   "id": "rss:471320634814",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3119,7 +3141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:956851685953",
+   "id": "rss:352147431038",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3153,7 +3175,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 596,
+   "views": 598,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3167,7 +3189,7 @@
    "breaking": true
   },
   {
-   "id": "rss:223751087054",
+   "id": "rss:876192914157",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3216,7 +3238,7 @@
    "breaking": true
   },
   {
-   "id": "rss:57674256849",
+   "id": "rss:306584655512",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3240,7 +3262,7 @@
    "breaking": true
   },
   {
-   "id": "rss:560436092319",
+   "id": "rss:895750399807",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3264,7 +3286,7 @@
    "breaking": true
   },
   {
-   "id": "rss:3567705330",
+   "id": "rss:759261471153",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3312,7 +3334,7 @@
    "breaking": true
   },
   {
-   "id": "rss:303004884992",
+   "id": "rss:847731097251",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3336,7 +3358,7 @@
    "breaking": true
   },
   {
-   "id": "rss:626685130384",
+   "id": "rss:661851882185",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3360,7 +3382,7 @@
    "breaking": true
   },
   {
-   "id": "rss:735089798953",
+   "id": "rss:337766177403",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3376,30 +3398,6 @@
    "vertical": false,
    "author": "Psychedelic Alpha",
    "permalink": "https://psychedelicalpha.com/news/video-eli-lillys-carole-ho-on-psychedelics/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:970357507226",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Are Clinics Ready for Psychedelics?",
-   "url": "https://psychedelicalpha.com/news/video-are-clinics-ready-for-psychedelics/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:33:01Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-are-clinics-ready-for-psychedelics/",
    "lang": "en",
    "tags": [
     "psychedelics",
