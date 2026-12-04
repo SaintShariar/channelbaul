@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T11:30:49Z",
- "mode": "full",
+ "generated": "2026-12-04T07:52:55Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:jI3-xGwLDvE",
@@ -1821,34 +1821,59 @@
    "breaking": false
   },
   {
-   "id": "rss:428688485154",
+   "id": "rss:337122208674",
    "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
    "own": false,
-   "title": "Republican Senators Urge Trump to Oppose Any Attempt to Delay Federal Hemp Ban",
-   "url": "https://ganjapreneur.com/republican-senators-urge-trump-to-oppose-any-attempt-to-delay-federal-hemp-ban/",
+   "title": "Medical Marijuana Companies Defend Trump’s Hemp CBD Medicare Coverage Plan From Challenge In Federal Court",
+   "url": "https://www.marijuanamoment.net/medical-marijuana-companies-defend-trumps-hemp-cbd-medicare-coverage-plan-from-challenge-in-federal-court/",
    "embed": "",
    "thumbnail": "",
-   "published": "Tue, 01 Dec 2026 06:16:23 +0000",
+   "published": "Thu, 03 Dec 2026 19:38:54 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/republican-senators-urge-trump-to-oppose-any-attempt-to-delay-federal-hemp-ban/",
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/medical-marijuana-companies-defend-trumps-hemp-cbd-medicare-coverage-plan-from-challenge-in-federal-court/",
    "lang": "en",
    "tags": [
+    "legalization",
     "cannabis",
     "hemp",
-    "red_states",
-    "breaking",
-    "legalization"
+    "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:276974897185",
+   "id": "rss:545794662242",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Police Group Raises Concerns About Enforcing New Federal Ban On Hemp THC Products",
+   "url": "https://www.marijuanamoment.net/police-group-raises-concerns-about-enforcing-new-federal-ban-on-hemp-thc-products/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 15:26:32 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/police-group-raises-concerns-about-enforcing-new-federal-ban-on-hemp-thc-products/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:726202603745",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1874,86 +1899,7 @@
    "breaking": true
   },
   {
-   "id": "rss:314359436274",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Federal Hemp THC Product Ban Won’t Change What’s Legal In Colorado, State Officials Say",
-   "url": "https://www.marijuanamoment.net/federal-hemp-thc-product-ban-wont-change-whats-legal-in-colorado-state-officials-says/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 13:06:48 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/federal-hemp-thc-product-ban-wont-change-whats-legal-in-colorado-state-officials-says/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:160835224868",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Feds defend Medicare hemp CBD program in court (Newsletter: December 2, 2026)",
-   "url": "https://www.marijuanamoment.net/feds-defend-medicare-hemp-cbd-program-in-court-newsletter-december-2-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 11:12:42 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/feds-defend-medicare-hemp-cbd-program-in-court-newsletter-december-2-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:588339206671",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Hemp Farmers Plead With Congress To Delay THC Product Ban Scheduled For Next Week And Enact Regulations Instead",
-   "url": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 01 Dec 2026 20:54:34 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:148256174932",
+   "id": "rss:250376871088",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1979,7 +1925,111 @@
    "breaking": true
   },
   {
-   "id": "rss:468535320495",
+   "id": "rss:477815581770",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Florida Attorney General Sues Major Marijuana Companies Over Alleged ‘Deceptive’ Marketing Tactics",
+   "url": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 16:42:56 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:261019496981",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Marijuana Businesses Should Withdraw Applications For Federal Registration Due To DEA Rules, Ohio Industry Group Says",
+   "url": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 12:45:20 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:378608079388",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "Florida: AG Sues State-Licensed Medical Cannabis Providers, Argues “Marijuana Is Not Medicine”",
+   "url": "https://norml.org/blog/2026/12/03/florida-ag-sues-state-licensed-medical-cannabis-providers-argues-marijuana-is-not-medicine/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 16:05:54 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/12/03/florida-ag-sues-state-licensed-medical-cannabis-providers-argues-marijuana-is-not-medicine/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:192766152413",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Florida AG Alleges False Advertising in Lawsuit Against Medical Cannabis Companies",
+   "url": "https://ganjapreneur.com/florida-ag-alleges-false-advertising-in-lawsuit-against-medical-cannabis-companies/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 06:23:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/florida-ag-alleges-false-advertising-in-lawsuit-against-medical-cannabis-companies/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:627519045546",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2005,33 +2055,7 @@
    "breaking": true
   },
   {
-   "id": "rss:233905643036",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "North Carolina Governor Supports Legalizing Marijuana Sales Through Government-Run Stores",
-   "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 12:28:54 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:415882017982",
+   "id": "rss:469525453202",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2057,7 +2081,7 @@
    "breaking": true
   },
   {
-   "id": "rss:994704657414",
+   "id": "rss:699419465073",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2083,7 +2107,7 @@
    "breaking": true
   },
   {
-   "id": "rss:356046232357",
+   "id": "rss:464715003477",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2109,7 +2133,7 @@
    "breaking": true
   },
   {
-   "id": "rss:712419836428",
+   "id": "rss:922419024223",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2135,7 +2159,7 @@
    "breaking": true
   },
   {
-   "id": "rss:527745002882",
+   "id": "rss:551121070335",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2161,7 +2185,107 @@
    "breaking": true
   },
   {
-   "id": "rss:137883355336",
+   "id": "rss:41195543540",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "I Accidentally Ate 100mg of THC at Work. It Felt Like a Psychedelic Trip.",
+   "url": "https://hightimes.com/culture/psychedelic-side-of-cannabis/?utm_source=rss&utm_medium=rss&utm_campaign=psychedelic-side-of-cannabis",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/psychedelic-side-of-cannabis/?utm_source=rss&utm_medium=rss&utm_campaign=psychedelic-side-of-cannabis",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:536970851348",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "IND Hemp & The Fight at Capitol Hill",
+   "url": "https://cannabisnow.com/ind-hemp-the-fight-at-capitol-hill/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 07:23:39 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/ind-hemp-the-fight-at-capitol-hill/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:950344308246",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "HHC Is Legal Hemp Under the Farm Bill, Fourth Circuit Rules—But the Fight Isn’t Over",
+   "url": "https://hightimes.com/news/laws/hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over/?utm_source=rss&utm_medium=rss&utm_campaign=hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 15:48:33 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/laws/hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over/?utm_source=rss&utm_medium=rss&utm_campaign=hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:428482715094",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Congress Is About To Take Away The CBD Products My Family Uses To Treat Alzheimer’s And Seizures (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/congress-is-about-to-take-away-the-cbd-products-my-family-uses-to-treat-alzheimers-and-seizures-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 14:44:21 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/congress-is-about-to-take-away-the-cbd-products-my-family-uses-to-treat-alzheimers-and-seizures-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:198990206169",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2186,7 +2310,32 @@
    "breaking": true
   },
   {
-   "id": "rss:147337970389",
+   "id": "rss:637754182832",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Banning Hemp Products Will Create An ‘Unsafe Black Market,’ Convenience Store Industry Says",
+   "url": "https://www.marijuanamoment.net/banning-hemp-products-will-create-an-unsafe-black-market-convenience-store-industry-says/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 17:27:53 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/banning-hemp-products-will-create-an-unsafe-black-market-convenience-store-industry-says/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:926176022479",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2211,57 +2360,7 @@
    "breaking": true
   },
   {
-   "id": "rss:808201801081",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "DEA’s Medical Cannabis Rules Are Working As Intended, Which Is Why The Plant Doesn’t Fit In Schedule III (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/deas-medical-cannabis-rules-are-working-as-intended-which-is-why-the-plant-doesnt-fit-in-schedule-iii-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 01 Dec 2026 17:33:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/deas-medical-cannabis-rules-are-working-as-intended-which-is-why-the-plant-doesnt-fit-in-schedule-iii-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:136322135046",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader",
-   "url": "https://www.marijuanamoment.net/where-chuck-schumer-stands-on-marijuana-as-democrats-reelect-him-to-be-majority-leader/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 01 Dec 2026 16:03:08 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/where-chuck-schumer-stands-on-marijuana-as-democrats-reelect-him-to-be-majority-leader/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:881386993645",
+   "id": "rss:118095915417",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2286,7 +2385,7 @@
    "breaking": true
   },
   {
-   "id": "rss:375044543214",
+   "id": "rss:912300995094",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2311,58 +2410,7 @@
    "breaking": true
   },
   {
-   "id": "rss:7500426571",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "New York’s Medical Cannabis Symposium Looks Ahead to Rescheduling",
-   "url": "https://cannabisnow.com/ny-medical-cannabis-symposium-rescheduling/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/ny-medical-cannabis-symposium-rescheduling/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "legalization",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:603213467654",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Did the Pilgrims Bring Hemp to Thanksgiving? Separating Fact From Folklore",
-   "url": "https://cannabisnow.com/pilgrims-hemp-thanksgiving-myths/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 26 Nov 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/pilgrims-hemp-thanksgiving-myths/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:934854957664",
+   "id": "rss:926019465895",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2412,7 +2460,7 @@
    "breaking": true
   },
   {
-   "id": "rss:392418608945",
+   "id": "rss:730193554813",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2437,7 +2485,7 @@
    "breaking": true
   },
   {
-   "id": "rss:305554136809",
+   "id": "rss:825889003975",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2462,7 +2510,7 @@
    "breaking": true
   },
   {
-   "id": "rss:984499791448",
+   "id": "rss:785464172760",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2488,32 +2536,7 @@
    "breaking": true
   },
   {
-   "id": "rss:628633254256",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "Marijuana Midterms Alert: Double Your Impact Before Election Day",
-   "url": "https://norml.org/blog/2026/10/29/marijuana-midterms-alert-double-your-impact-before-election-day/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 29 Oct 2026 12:00:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/10/29/marijuana-midterms-alert-double-your-impact-before-election-day/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:754316836511",
+   "id": "rss:257260332549",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2538,7 +2561,7 @@
    "breaking": true
   },
   {
-   "id": "rss:345044662532",
+   "id": "rss:970427058624",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2588,7 +2611,32 @@
    "breaking": true
   },
   {
-   "id": "rss:295405312012",
+   "id": "rss:536407832520",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "California Updates Labeling Requirements for Cannabis-Infused Beverages",
+   "url": "https://ganjapreneur.com/california-updates-labeling-requirements-for-cannabis-beverages-and-edibles/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 06:21:59 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/california-updates-labeling-requirements-for-cannabis-beverages-and-edibles/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:898035111992",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2613,7 +2661,55 @@
    "breaking": true
   },
   {
-   "id": "rss:434180555437",
+   "id": "yt:sJIghdyre7s",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Ben Cohen: \"Too much of it has got taken over by Wall Street\" | Planted with Sara Payan",
+   "url": "https://www.youtube.com/watch?v=sJIghdyre7s",
+   "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
+   "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
+   "published": "2026-12-03T21:00:14+00:00",
+   "views": 448,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:540779740415",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Your Spice Rack Is a Terpene Cheat Sheet",
+   "url": "https://cannabisnow.com/spice-rack-terpene-cheat-sheet/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/spice-rack-terpene-cheat-sheet/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:469816688585",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2638,7 +2734,7 @@
    "breaking": true
   },
   {
-   "id": "rss:54358391261",
+   "id": "rss:247596744642",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2663,28 +2759,73 @@
    "breaking": true
   },
   {
-   "id": "rss:568758160816",
+   "id": "rss:441530174399",
    "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
+   "source": "PsyPost",
+   "topic": "psychedelics",
    "own": false,
-   "title": "Ayr Wellness Reaches Agreement to Acquire Edibles Maker Wana Brands",
-   "url": "https://ganjapreneur.com/ayr-wellness-reaches-agreement-to-acquire-edibles-maker-wana-brands/",
+   "title": "Psilocybin’s antidepressant effects might not require a psychedelic trip",
+   "url": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 16:21:54 +0000",
+   "published": "Fri, 04 Dec 2026 01:00:51 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/ayr-wellness-reaches-agreement-to-acquire-edibles-maker-wana-brands/",
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
    "lang": "en",
    "tags": [
-    "cannabis",
-    "breaking"
+    "psychedelics"
    ],
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "id": "rss:582403143185",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Neuroscience says sleep apnea isn’t only hurting you at night — it’s linked to weaker brain blood flow during simple daytime effort",
+   "url": "https://www.psypost.org/neuroscience-says-sleep-apnea-isnt-only-hurting-you-at-night-its-linked-to-weaker-brain-blood-flow-during-simple-daytime-effort/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 23:00:50 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/neuroscience-says-sleep-apnea-isnt-only-hurting-you-at-night-its-linked-to-weaker-brain-blood-flow-during-simple-daytime-effort/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:492839620101",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Cognitive processing speed training may have the potential to delay dementia",
+   "url": "https://www.psypost.org/cognitive-processing-speed-training-may-have-the-potential-to-delay-dementia/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 21:00:30 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/cognitive-processing-speed-training-may-have-the-potential-to-delay-dementia/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
   },
   {
    "id": "yt:pkITCk_0bs4",
@@ -2697,7 +2838,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
    "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
    "published": "2026-12-01T21:00:00+00:00",
-   "views": 1003,
+   "views": 1083,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2711,7 +2852,30 @@
    "breaking": true
   },
   {
-   "id": "rss:564969577549",
+   "id": "rss:141140467270",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Scientists create light-powered “BrainBots” that cross the blood-brain barrier",
+   "url": "https://www.psypost.org/scientists-create-light-powered-brainbots-that-cross-the-blood-brain-barrier/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 19:00:11 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/scientists-create-light-powered-brainbots-that-cross-the-blood-brain-barrier/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:343566928639",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2735,7 +2899,30 @@
    "breaking": true
   },
   {
-   "id": "rss:405503833844",
+   "id": "rss:69411415443",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Neuroscience says your coffee habit isn’t the sleep-wrecker you think — in heavy drinkers, the brain seems to make a trade-off after lights out",
+   "url": "https://www.psypost.org/neuroscience-says-your-coffee-habit-isnt-the-sleep-wrecker-you-think-in-heavy-drinkers-the-brain-seems-to-make-a-trade-off-after-lights-out/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 17:00:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/neuroscience-says-your-coffee-habit-isnt-the-sleep-wrecker-you-think-in-heavy-drinkers-the-brain-seems-to-make-a-trade-off-after-lights-out/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:113920496177",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2759,30 +2946,7 @@
    "breaking": true
   },
   {
-   "id": "rss:367286551490",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Neuroscientists spot a subtle pattern in 9-year-olds’ brains linked to chronic inflammation genes and reward motivation",
-   "url": "https://www.psypost.org/neuroscientists-spot-a-subtle-pattern-in-9-year-olds-brains-linked-to-chronic-inflammation-genes-and-reward-motivation/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 11:00:46 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/neuroscientists-spot-a-subtle-pattern-in-9-year-olds-brains-linked-to-chronic-inflammation-genes-and-reward-motivation/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:5015834478",
+   "id": "rss:504147831814",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2818,7 +2982,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
    "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
    "published": "2026-11-30T13:09:44+00:00",
-   "views": 54,
+   "views": 60,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2833,30 +2997,7 @@
    "breaking": true
   },
   {
-   "id": "rss:883423506154",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says people who get “the ick” over minor quirks often share one trait",
-   "url": "https://www.psypost.org/psychology-says-people-who-get-the-ick-over-minor-quirks-often-share-one-trait/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 01:00:52 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-people-who-get-the-ick-over-minor-quirks-often-share-one-trait/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:12401777220",
+   "id": "rss:83638504794",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2880,29 +3021,6 @@
    "breaking": true
   },
   {
-   "id": "rss:192498410509",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Certain personality traits are tied to severe insomnia, but new research points to a state of mind that alters that link",
-   "url": "https://www.psypost.org/how-severe-anxiety-masks-the-influence-of-personality-on-insomnia/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 23:00:44 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/how-severe-anxiety-masks-the-influence-of-personality-on-insomnia/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:p9KYpH_k9vs",
    "platform": "youtube",
    "source": "High Times",
@@ -2913,7 +3031,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
    "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
    "published": "2026-11-30T21:00:05+00:00",
-   "views": 559,
+   "views": 594,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2927,53 +3045,7 @@
    "breaking": true
   },
   {
-   "id": "rss:392602928920",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "People who leave organized religion aren’t simply losing God — dropping the label is linked to strained ties at home, two studies found",
-   "url": "https://www.psypost.org/people-who-leave-organized-religion-arent-simply-losing-god-dropping-the-label-is-linked-to-strained-ties-at-home-two-studies-found/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 21:00:26 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/people-who-leave-organized-religion-arent-simply-losing-god-dropping-the-label-is-linked-to-strained-ties-at-home-two-studies-found/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:293287391809",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Midlife memory is improving across much of the world, but a 16-country study hints at why Americans are falling behind",
-   "url": "https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 19:00:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:144802156843",
+   "id": "rss:626703983713",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2997,7 +3069,7 @@
    "breaking": true
   },
   {
-   "id": "rss:294182557037",
+   "id": "rss:294894588190",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3021,7 +3093,7 @@
    "breaking": true
   },
   {
-   "id": "rss:678301641759",
+   "id": "rss:620297938619",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3055,7 +3127,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
    "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
    "published": "2026-11-29T22:00:28+00:00",
-   "views": 909,
+   "views": 946,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3069,7 +3141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:454678536777",
+   "id": "rss:268230681316",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3103,7 +3175,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/am8qHuq6V14",
    "thumbnail": "https://i2.ytimg.com/vi/am8qHuq6V14/hqdefault.jpg",
    "published": "2026-11-30T04:43:52+00:00",
-   "views": 205,
+   "views": 209,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3117,7 +3189,7 @@
    "breaking": true
   },
   {
-   "id": "rss:471320634814",
+   "id": "rss:697328637653",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3141,7 +3213,7 @@
    "breaking": true
   },
   {
-   "id": "rss:352147431038",
+   "id": "rss:246586452414",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3175,7 +3247,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 598,
+   "views": 623,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3189,7 +3261,7 @@
    "breaking": true
   },
   {
-   "id": "rss:876192914157",
+   "id": "rss:975970516117",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3224,7 +3296,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
    "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
    "published": "2026-11-27T21:00:00+00:00",
-   "views": 1454,
+   "views": 1490,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3238,7 +3310,7 @@
    "breaking": true
   },
   {
-   "id": "rss:306584655512",
+   "id": "rss:650443399540",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3262,7 +3334,7 @@
    "breaking": true
   },
   {
-   "id": "rss:895750399807",
+   "id": "rss:952007148658",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3286,7 +3358,7 @@
    "breaking": true
   },
   {
-   "id": "rss:759261471153",
+   "id": "rss:909745415919",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3320,7 +3392,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
    "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
    "published": "2026-11-26T21:00:32+00:00",
-   "views": 2233,
+   "views": 2305,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3329,78 +3401,6 @@
    "lang": "en",
    "tags": [
     "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:847731097251",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Got Your Six Founder Freddy Herrera Says Cannabis Has a Money Problem",
-   "url": "https://hightimes.com/dispensaries/got-your-six-veteran-owned-new-jersey-dispensary/?utm_source=rss&utm_medium=rss&utm_campaign=got-your-six-veteran-owned-new-jersey-dispensary",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 20:40:03 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/dispensaries/got-your-six-veteran-owned-new-jersey-dispensary/?utm_source=rss&utm_medium=rss&utm_campaign=got-your-six-veteran-owned-new-jersey-dispensary",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:661851882185",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Cannabis Coaches Are a Thing. They Want to Teach You How to Trip on Weed.",
-   "url": "https://hightimes.com/culture/cannabis-coach-thc-psychedelic/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-coach-thc-psychedelic",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 25 Nov 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/cannabis-coach-thc-psychedelic/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-coach-thc-psychedelic",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:337766177403",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Eli Lilly&#8217;s Carole Ho on Psychedelics",
-   "url": "https://psychedelicalpha.com/news/video-eli-lillys-carole-ho-on-psychedelics/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:33:03Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-eli-lillys-carole-ho-on-psychedelics/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
     "breaking"
    ],
    "breaking": true
