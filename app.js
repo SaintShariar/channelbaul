@@ -1017,6 +1017,16 @@ const SHOP_PRICES = {
   "ektara-night": 1999.99,
   "ektara-brass": 1999.99,
   "ektara-baul": 1999.99,
+  sunglasses: 699.99,
+  "cushion-cover": 99.99,
+  "nakshi-kantha": 499.99,
+  "table-runner": 299.99,
+  "wall-hanging": 399.99,
+  "clay-vase": 799.99,
+  "ceramic-plate": 399.99,
+  basket: 199.99,
+  "candle-holder": 99.99,
+  rickshaw: 599.99,
 };
 
 function priceCents(id) {

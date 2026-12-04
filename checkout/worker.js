@@ -30,6 +30,16 @@ const CATALOG = {
   "ektara-night": { name: "Channel Baul Night ektara", cents: 199999 },
   "ektara-brass": { name: "Channel Baul Brass peg ektara", cents: 199999 },
   "ektara-baul": { name: "Channel Baul Baul ektara", cents: 199999 },
+  sunglasses: { name: "Channel Baul Sunglasses", cents: 69999 },
+  "cushion-cover": { name: "Channel Baul Cushion cover", cents: 9999 },
+  "nakshi-kantha": { name: "Channel Baul Nakshi kantha throw", cents: 49999 },
+  "table-runner": { name: "Channel Baul Table runner", cents: 29999 },
+  "wall-hanging": { name: "Channel Baul Wall hanging", cents: 39999 },
+  "clay-vase": { name: "Channel Baul Clay vase", cents: 79999 },
+  "ceramic-plate": { name: "Channel Baul Ceramic plate", cents: 39999 },
+  basket: { name: "Channel Baul Basket", cents: 19999 },
+  "candle-holder": { name: "Channel Baul Candle holder", cents: 9999 },
+  rickshaw: { name: "Channel Baul Iron rickshaw", cents: 59999 },
 };
 
 function allowedOrigin(origin) {
