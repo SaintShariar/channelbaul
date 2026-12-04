@@ -1,3 +1,3 @@
 // Public checkout endpoint only. No secret keys.
 // Pay posts the cart here. The host creates one Stripe Checkout Session.
-window.SHOP_CHECKOUT_URL = "https://nine-groups-design.loca.lt";
+window.SHOP_CHECKOUT_URL = "https://new-terms-cover.loca.lt";
