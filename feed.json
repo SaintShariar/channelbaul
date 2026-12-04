@@ -1,7 +1,53 @@
 {
- "generated": "2026-12-04T16:58:09Z",
- "mode": "breaking",
+ "generated": "2026-12-04T17:56:05Z",
+ "mode": "full",
  "items": [
+  {
+   "id": "yt:n44_zYe0PLE",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "GenZ pulled up to Town Hall to protest police brutality, the Election Commission, CEC Gyanesh Kumar",
+   "url": "https://www.youtube.com/watch?v=n44_zYe0PLE",
+   "embed": "https://www.youtube-nocookie.com/embed/n44_zYe0PLE",
+   "thumbnail": "https://i3.ytimg.com/vi/n44_zYe0PLE/hqdefault.jpg",
+   "published": "2026-12-03T23:12:51+00:00",
+   "views": 4,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:D3vyZdZqX4c",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "December 3",
+   "url": "https://www.youtube.com/shorts/D3vyZdZqX4c",
+   "embed": "https://www.youtube-nocookie.com/embed/D3vyZdZqX4c",
+   "thumbnail": "https://i1.ytimg.com/vi/D3vyZdZqX4c/hqdefault.jpg",
+   "published": "2026-12-03T20:51:58+00:00",
+   "views": 1,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
   {
    "id": "yt:jI3-xGwLDvE",
    "platform": "youtube",
@@ -84,7 +130,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 304,
+   "views": 330,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -155,7 +201,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/gsIz9jNVf7w",
    "thumbnail": "https://i4.ytimg.com/vi/gsIz9jNVf7w/hqdefault.jpg",
    "published": "2026-11-25T21:31:54+00:00",
-   "views": 4,
+   "views": 5,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -319,9 +365,9 @@
    "title": "কি ভয়াবহ পরিস্থিতিশ্রমিক আন্দোলন। #Dhaka #Banglanews #kolkata #india #nyc #bangladeshi #london",
    "url": "https://www.youtube.com/watch?v=_wmcNSRyqEo",
    "embed": "https://www.youtube-nocookie.com/embed/_wmcNSRyqEo",
-   "thumbnail": "https://i4.ytimg.com/vi/_wmcNSRyqEo/hqdefault.jpg",
-   "published": "2026-11-21T04:47:59+00:00",
-   "views": 1,
+   "thumbnail": "https://i.ytimg.com/vi/_wmcNSRyqEo/hqdefault.jpg",
+   "published": "",
+   "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -332,29 +378,6 @@
     "own",
     "bangladesh",
     "south_asia"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:di_kd8qbriE",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "উনার বাড়ি বেগমগঞ্জে",
-   "url": "https://www.youtube.com/shorts/di_kd8qbriE",
-   "embed": "https://www.youtube-nocookie.com/embed/di_kd8qbriE",
-   "thumbnail": "https://i1.ytimg.com/vi/di_kd8qbriE/hqdefault.jpg",
-   "published": "2026-11-21T04:23:38+00:00",
-   "views": 4,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "bn",
-   "tags": [
-    "own"
    ],
    "breaking": false
   },
@@ -591,6 +614,29 @@
    "author": "Channel Baul",
    "permalink": null,
    "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:di_kd8qbriE",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "উনার বাড়ি বেগমগঞ্জে",
+   "url": "https://www.youtube.com/shorts/di_kd8qbriE",
+   "embed": "https://www.youtube-nocookie.com/embed/di_kd8qbriE",
+   "thumbnail": "https://i.ytimg.com/vi/di_kd8qbriE/hqdefault.jpg",
+   "published": "",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "bn",
    "tags": [
     "own"
    ],
@@ -1821,7 +1867,7 @@
    "breaking": false
   },
   {
-   "id": "rss:75409132153",
+   "id": "rss:225489615022",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1847,7 +1893,7 @@
    "breaking": true
   },
   {
-   "id": "rss:352925549850",
+   "id": "rss:704997432757",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1873,7 +1919,33 @@
    "breaking": true
   },
   {
-   "id": "rss:299799362155",
+   "id": "rss:478457762056",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Hemp Ban Comes for Weed Seeds December 11. A Breeder Warns It Could Limit Which Strains You Can Grow.",
+   "url": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 19:18:02 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/grow/cannabis-seed-ban-genetics-breeder/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-seed-ban-genetics-breeder",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking",
+    "legalization"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:530349331767",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1899,7 +1971,7 @@
    "breaking": true
   },
   {
-   "id": "rss:158666271947",
+   "id": "rss:518533608285",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1925,7 +1997,7 @@
    "breaking": true
   },
   {
-   "id": "rss:83808988417",
+   "id": "rss:288176057871",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1951,7 +2023,7 @@
    "breaking": true
   },
   {
-   "id": "rss:812056847522",
+   "id": "rss:245272662640",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -1977,7 +2049,7 @@
    "breaking": true
   },
   {
-   "id": "rss:197908393412",
+   "id": "rss:57708313816",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2003,7 +2075,7 @@
    "breaking": true
   },
   {
-   "id": "rss:544720504545",
+   "id": "rss:543599594563",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2030,7 +2102,7 @@
    "breaking": true
   },
   {
-   "id": "rss:610004532385",
+   "id": "rss:357058041568",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2056,7 +2128,7 @@
    "breaking": true
   },
   {
-   "id": "rss:74548225462",
+   "id": "rss:351850021238",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2082,7 +2154,7 @@
    "breaking": true
   },
   {
-   "id": "rss:282805535909",
+   "id": "rss:406459076538",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2108,7 +2180,7 @@
    "breaking": true
   },
   {
-   "id": "rss:69076263589",
+   "id": "rss:590759668780",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2134,7 +2206,32 @@
    "breaking": true
   },
   {
-   "id": "rss:856545585182",
+   "id": "rss:115074613614",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "I Accidentally Ate 100mg of THC at Work. It Felt Like a Psychedelic Trip.",
+   "url": "https://hightimes.com/culture/psychedelic-side-of-cannabis/?utm_source=rss&utm_medium=rss&utm_campaign=psychedelic-side-of-cannabis",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/psychedelic-side-of-cannabis/?utm_source=rss&utm_medium=rss&utm_campaign=psychedelic-side-of-cannabis",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:669519191538",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2158,7 +2255,7 @@
    "breaking": false
   },
   {
-   "id": "rss:538975402260",
+   "id": "rss:18397531638",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2183,7 +2280,7 @@
    "breaking": true
   },
   {
-   "id": "rss:157918201762",
+   "id": "rss:603502163851",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2208,7 +2305,32 @@
    "breaking": true
   },
   {
-   "id": "rss:152221413730",
+   "id": "rss:618677339404",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "HHC Is Legal Hemp Under the Farm Bill, Fourth Circuit Rules—But the Fight Isn’t Over",
+   "url": "https://hightimes.com/news/laws/hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over/?utm_source=rss&utm_medium=rss&utm_campaign=hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 03 Dec 2026 15:48:33 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/laws/hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over/?utm_source=rss&utm_medium=rss&utm_campaign=hhc-is-legal-hemp-under-the-farm-bill-fourth-circuit-rules-but-the-fight-isnt-over",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:350298436403",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2233,7 +2355,7 @@
    "breaking": true
   },
   {
-   "id": "rss:50799346928",
+   "id": "rss:646644126545",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2258,7 +2380,32 @@
    "breaking": true
   },
   {
-   "id": "rss:6948612396",
+   "id": "rss:852132216327",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Medical Marijuana Got Rescheduled. Your Rights Didn’t.",
+   "url": "https://hightimes.com/culture/washington-rescheduled-medical-weed-six-women-what-it-didnt-fix/?utm_source=rss&utm_medium=rss&utm_campaign=washington-rescheduled-medical-weed-six-women-what-it-didnt-fix",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 02 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/washington-rescheduled-medical-weed-six-women-what-it-didnt-fix/?utm_source=rss&utm_medium=rss&utm_campaign=washington-rescheduled-medical-weed-six-women-what-it-didnt-fix",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:514713161695",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2283,7 +2430,7 @@
    "breaking": true
   },
   {
-   "id": "rss:40282581284",
+   "id": "rss:818943380338",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2308,7 +2455,7 @@
    "breaking": true
   },
   {
-   "id": "rss:489941566074",
+   "id": "rss:634035369395",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2333,7 +2480,7 @@
    "breaking": true
   },
   {
-   "id": "rss:313316359154",
+   "id": "rss:220208602324",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2383,7 +2530,7 @@
    "breaking": true
   },
   {
-   "id": "rss:163636514910",
+   "id": "rss:493185573998",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2408,7 +2555,7 @@
    "breaking": true
   },
   {
-   "id": "rss:71381848141",
+   "id": "rss:759796956702",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2433,7 +2580,7 @@
    "breaking": true
   },
   {
-   "id": "rss:386744274281",
+   "id": "rss:175832570445",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2459,7 +2606,7 @@
    "breaking": true
   },
   {
-   "id": "rss:536043760051",
+   "id": "rss:364860229785",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2484,7 +2631,7 @@
    "breaking": true
   },
   {
-   "id": "rss:108713022529",
+   "id": "rss:279537421766",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2534,7 +2681,7 @@
    "breaking": true
   },
   {
-   "id": "rss:315495653932",
+   "id": "rss:656098985728",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2559,6 +2706,56 @@
    "breaking": true
   },
   {
+   "id": "rss:569977535867",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Canada Legalized Weed Eight Years Ago. Turns Out That Was the Easy Part.",
+   "url": "https://hightimes.com/culture/canada-cannabis-legalization-hangover/?utm_source=rss&utm_medium=rss&utm_campaign=canada-cannabis-legalization-hangover",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/canada-cannabis-legalization-hangover/?utm_source=rss&utm_medium=rss&utm_campaign=canada-cannabis-legalization-hangover",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "canada",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:40153262612",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "New York, Once the ‘Marijuana Arrest Capital of the World,’ Reported Just 960 Weed Arrests in 2025, Down From 47,172 in 2018",
+   "url": "https://hightimes.com/news/new-york/new-york-weed-arrests-2025/?utm_source=rss&utm_medium=rss&utm_campaign=new-york-weed-arrests-2025",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 02 Dec 2026 18:03:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/new-york/new-york-weed-arrests-2025/?utm_source=rss&utm_medium=rss&utm_campaign=new-york-weed-arrests-2025",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:FBbNlYIJGOE",
    "platform": "youtube",
    "source": "High Times",
@@ -2569,7 +2766,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 76,
+   "views": 124,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2583,7 +2780,7 @@
    "breaking": true
   },
   {
-   "id": "rss:692987780750",
+   "id": "rss:826931474790",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2617,7 +2814,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 670,
+   "views": 676,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2631,7 +2828,7 @@
    "breaking": true
   },
   {
-   "id": "rss:347614119654",
+   "id": "rss:504541427407",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2655,7 +2852,30 @@
    "breaking": true
   },
   {
-   "id": "rss:522965591803",
+   "id": "rss:237410189835",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychologists identify an overlooked social factor behind how citizens judge the economy",
+   "url": "https://www.psypost.org/psychologists-identify-an-overlooked-social-factor-behind-how-citizens-judge-the-economy/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 17:00:45 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychologists-identify-an-overlooked-social-factor-behind-how-citizens-judge-the-economy/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:676230162560",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2678,7 +2898,7 @@
    "breaking": false
   },
   {
-   "id": "rss:74925315573",
+   "id": "rss:5190343818",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2703,7 +2923,7 @@
    "breaking": true
   },
   {
-   "id": "rss:218140871683",
+   "id": "rss:210344997292",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2728,7 +2948,7 @@
    "breaking": true
   },
   {
-   "id": "rss:721547791667",
+   "id": "rss:470270296071",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2751,7 +2971,7 @@
    "breaking": false
   },
   {
-   "id": "rss:550378927626",
+   "id": "rss:71168916927",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2767,29 +2987,6 @@
    "vertical": false,
    "author": "PsyPost",
    "permalink": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:527629361558",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Taylor Swift opened up about her eating disorder — research suggests her words had real ripple effects",
-   "url": "https://www.psypost.org/taylor-swift-opened-up-about-her-eating-disorder-research-suggests-her-words-had-real-ripple-effects/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 11:00:38 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/taylor-swift-opened-up-about-her-eating-disorder-research-suggests-her-words-had-real-ripple-effects/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -2821,7 +3018,31 @@
    "breaking": true
   },
   {
-   "id": "rss:120474374259",
+   "id": "rss:724819841652",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "An Unsolved Murder and the History of Magic Truffles",
+   "url": "https://doubleblindmag.com/an-unsolved-murder-and-the-history-of-magic-truffles/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 02 Dec 2026 13:33:27 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/an-unsolved-murder-and-the-history-of-magic-truffles/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:844657130807",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2845,7 +3066,7 @@
    "breaking": true
   },
   {
-   "id": "rss:305990808328",
+   "id": "rss:205955736293",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2896,7 +3117,7 @@
    "breaking": true
   },
   {
-   "id": "rss:454654725367",
+   "id": "rss:94281060312",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2944,7 +3165,31 @@
    "breaking": true
   },
   {
-   "id": "rss:152299138806",
+   "id": "rss:196623923444",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "High Times Strains of the Month: November 2026",
+   "url": "https://hightimes.com/strains/strains-of-the-month-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=strains-of-the-month-november-2026",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 30 Nov 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/strains/strains-of-the-month-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=strains-of-the-month-november-2026",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:69019696953",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2968,7 +3213,7 @@
    "breaking": true
   },
   {
-   "id": "rss:525697964084",
+   "id": "rss:391214841855",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3016,6 +3261,30 @@
    "breaking": true
   },
   {
+   "id": "rss:68960644430",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "America Loves Weed Now. It Still Doesn’t Want to See You Smoke It.",
+   "url": "https://hightimes.com/culture/america-loves-weed-doesnt-want-you-smoke-it-hippie-hill/?utm_source=rss&utm_medium=rss&utm_campaign=america-loves-weed-doesnt-want-you-smoke-it-hippie-hill",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 29 Nov 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/america-loves-weed-doesnt-want-you-smoke-it-hippie-hill/?utm_source=rss&utm_medium=rss&utm_campaign=america-loves-weed-doesnt-want-you-smoke-it-hippie-hill",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:am8qHuq6V14",
    "platform": "youtube",
    "source": "The Cannabist",
@@ -3040,7 +3309,7 @@
    "breaking": true
   },
   {
-   "id": "rss:456207010443",
+   "id": "rss:108864144205",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3064,6 +3333,30 @@
    "breaking": true
   },
   {
+   "id": "rss:809420296871",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "One Grower Lit His Weed Plants From Below. He Says Under-Canopy Lighting Boosted Yields 30%.",
+   "url": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 28 Nov 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:HjOiPP3D3iM",
    "platform": "youtube",
    "source": "High Times",
@@ -3074,7 +3367,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 626,
+   "views": 630,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3088,7 +3381,7 @@
    "breaking": true
   },
   {
-   "id": "rss:873851132138",
+   "id": "rss:845759705945",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3108,294 +3401,6 @@
    "tags": [
     "cannabis",
     "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:w5ApTKoAfH8",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Higher Times with Kyle Kushman: Cannabis Drying Tips | Episode 6 ft. JT Barnett | High Times",
-   "url": "https://www.youtube.com/watch?v=w5ApTKoAfH8",
-   "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
-   "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
-   "published": "2026-11-27T21:00:00+00:00",
-   "views": 1501,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:706093993160",
-   "platform": "article",
-   "source": "Talking Drugs",
-   "topic": "legalization",
-   "own": false,
-   "title": "An Uphill Battle: The Fight To Save Harm Reduction in Northern Ireland",
-   "url": "https://www.talkingdrugs.org/an-uphill-battle-the-fight-to-save-harm-reduction-in-northern-ireland/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 15:02:34 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Talking Drugs",
-   "permalink": "https://www.talkingdrugs.org/an-uphill-battle-the-fight-to-save-harm-reduction-in-northern-ireland/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:pudPe9UupIM",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Aladdin Khalifa: \"We lose a lot of things in the process\" | Planted with Sara Payan",
-   "url": "https://www.youtube.com/watch?v=pudPe9UupIM",
-   "embed": "https://www.youtube-nocookie.com/embed/pudPe9UupIM",
-   "thumbnail": "https://i1.ytimg.com/vi/pudPe9UupIM/hqdefault.jpg",
-   "published": "2026-11-26T21:00:32+00:00",
-   "views": 2312,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:480729727748",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Eli Lilly&#8217;s Carole Ho on Psychedelics",
-   "url": "https://psychedelicalpha.com/news/video-eli-lillys-carole-ho-on-psychedelics/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:33:03Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-eli-lillys-carole-ho-on-psychedelics/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:585328685884",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Are Clinics Ready for Psychedelics?",
-   "url": "https://psychedelicalpha.com/news/video-are-clinics-ready-for-psychedelics/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:33:01Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-are-clinics-ready-for-psychedelics/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:920855686384",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Launching Psychedelic Therapies: A Roundtable",
-   "url": "https://psychedelicalpha.com/news/video-launching-psychedelic-therapies-a-roundtable/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:59Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-launching-psychedelic-therapies-a-roundtable/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:565319365051",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Who Will Pay for Psychedelic Therapies, and When?",
-   "url": "https://psychedelicalpha.com/news/video-who-will-pay-for-psychedelic-therapies-and-when/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:57Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-who-will-pay-for-psychedelic-therapies-and-when/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:133795937282",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: From FDA Approval to First Appointment",
-   "url": "https://psychedelicalpha.com/news/video-from-fda-approval-to-first-appointment/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:55Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-from-fda-approval-to-first-appointment/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:762056812854",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: AbbVie, Lilly and Definium on Psychedelic R&#038;D",
-   "url": "https://psychedelicalpha.com/news/video-abbvie-lilly-and-definium-on-psychedelic-rd/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:53Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-abbvie-lilly-and-definium-on-psychedelic-rd/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:392172501766",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: Courting Capital for Psychedelic Medicine",
-   "url": "https://psychedelicalpha.com/news/video-courting-capital-for-psychedelic-medicine/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:49Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-courting-capital-for-psychedelic-medicine/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:759044370051",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Video: FDA, VA and ARPA-H on Psychedelic Medicine",
-   "url": "https://psychedelicalpha.com/news/video-fda-va-and-arpa-h-on-psychedelic-medicine/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-26T11:32:46Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/video-fda-va-and-arpa-h-on-psychedelic-medicine/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:U-DlQpHCopg",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Are Clinics Ready for Psychedelics? | Psychedelic Healthcare Forum, 2026",
-   "url": "https://www.youtube.com/watch?v=U-DlQpHCopg",
-   "embed": "https://www.youtube-nocookie.com/embed/U-DlQpHCopg",
-   "thumbnail": "https://i2.ytimg.com/vi/U-DlQpHCopg/hqdefault.jpg",
-   "published": "2026-11-26T10:00:40+00:00",
-   "views": 123,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
     "breaking"
    ],
    "breaking": true
