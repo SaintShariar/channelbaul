@@ -1,0 +1,7 @@
+name = "channelbaul-checkout"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-02"
+
+[[kv_namespaces]]
+binding = "CHECKOUT_KV"
+id = "52912462c10a4d609779437f70b49972"

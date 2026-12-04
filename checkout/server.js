@@ -1,48 +1,24 @@
 // Local checkout endpoint. It asks the Stripe CLI, which is already logged in,
 // to create one Checkout Session. This file does not contain a secret key.
 const http = require("http");
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
 const { spawn } = require("child_process");
+const { cartLines, sessionMatches, summary } = require("./cart.js");
 
 const PORT = Number(process.env.PORT || 8791);
 const STRIPE = process.env.STRIPE_CLI || "C:\\Users\\Shari\\AppData\\Local\\Temp\\stripe-cli\\stripe.exe";
-const SIZES = ["S", "M", "L", "XL", "XXL", "XXXL"];
-const CATALOG = {
-  hats: { name: "Channel Baul Hats", cents: 5000 },
-  trucker: { name: "Channel Baul Trucker hat", cents: 5000 },
-  hoodies: { name: "Channel Baul Hoodies", cents: 20000, sized: true },
-  shirts: { name: "Channel Baul Shirts", cents: 10000, sized: true },
-  sweatpants: { name: "Channel Baul Sweatpants", cents: 9999, sized: true },
-  jeans: { name: "Channel Baul Jeans", cents: 39999, sized: true },
-  belt: { name: "Channel Baul Zodiac belt", cents: 39999 },
-  tshirts: { name: "Channel Baul T-shirts", cents: 2999, sized: true },
-  punjabi: { name: "Channel Baul Punjabi", cents: 49999, sized: true },
-  jamdani: { name: "Channel Baul Dhakai Jamdani", cents: 99999 },
-  rajshahi: { name: "Channel Baul Rajshahi Silk", cents: 99999 },
-  mirpur: { name: "Channel Baul Mirpur Benarasi Katan", cents: 99999 },
-  tangail: { name: "Channel Baul Tangail Tant", cents: 99999 },
-  papers: { name: "Channel Baul Hemp paper", cents: 499 },
-  grinders: { name: "Channel Baul Grinders", cents: 1499 },
-  stickers: { name: "Channel Baul Stickers", cents: 499 },
-  lighter: { name: "Channel Baul Lighter", cents: 999 },
-  journals: { name: "Channel Baul Journals", cents: 499 },
-  "cotton-shawl": { name: "Channel Baul Cotton shawl", cents: 39999 },
-  "jamdani-shawl": { name: "Channel Baul Jamdani shawl", cents: 39999 },
-  "silk-shawl": { name: "Channel Baul Silk shawl", cents: 39999 },
-  "wool-shawl": { name: "Channel Baul Wool shawl", cents: 39999 },
-  "ektara-night": { name: "Channel Baul Night ektara", cents: 199999 },
-  "ektara-brass": { name: "Channel Baul Brass peg ektara", cents: 199999 },
-  "ektara-baul": { name: "Channel Baul Baul ektara", cents: 199999 },
-  sunglasses: { name: "Channel Baul Sunglasses", cents: 69999 },
-  "cushion-cover": { name: "Channel Baul Cushion cover", cents: 9999 },
-  "nakshi-kantha": { name: "Channel Baul Nakshi kantha throw", cents: 49999 },
-  "table-runner": { name: "Channel Baul Table runner", cents: 29999 },
-  "wall-hanging": { name: "Channel Baul Wall hanging", cents: 39999 },
-  "clay-vase": { name: "Channel Baul Clay vase", cents: 79999 },
-  "ceramic-plate": { name: "Channel Baul Ceramic plate", cents: 39999 },
-  basket: { name: "Channel Baul Basket", cents: 19999 },
-  "candle-holder": { name: "Channel Baul Candle holder", cents: 9999 },
-  rickshaw: { name: "Channel Baul Iron rickshaw", cents: 59999 },
-};
+// Shared with the Cloudflare Pages proxy as a host secret. Lives outside git.
+const TOKEN_FILE = path.join(process.env.LOCALAPPDATA || "", "channelbauk-checkout", "proxy-token");
+const PROXY_TOKEN = fs.existsSync(TOKEN_FILE) ? fs.readFileSync(TOKEN_FILE, "utf8").trim() : "";
+
+function fromProxy(req) {
+  if (!PROXY_TOKEN) return false;
+  const got = Buffer.from(String(req.headers["x-checkout-proxy"] || ""));
+  const want = Buffer.from(PROXY_TOKEN);
+  return got.length === want.length && crypto.timingSafeEqual(got, want);
+}
 
 const hits = [];
 function limited() {
@@ -55,7 +31,6 @@ function limited() {
 
 function allowedOrigin(origin) {
   if (origin === "https://channelbaul.com" || origin === "https://www.channelbaul.com") return origin;
-  if (/^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin)) return origin;
   return "";
 }
 
@@ -74,63 +49,9 @@ function send(res, origin, status, body) {
   res.end(JSON.stringify(body));
 }
 
-function cartLines(payload) {
-  const raw = payload && Array.isArray(payload.lines) ? payload.lines : null;
-  if (!raw || raw.length < 1 || raw.length > 40) return { error: "cart" };
-  const merged = new Map();
-  for (const line of raw) {
-    if (!line || typeof line !== "object") return { error: "line" };
-    const id = String(line.id || "");
-    const item = CATALOG[id];
-    if (!item) return { error: "item" };
-    const size = String(line.size || "");
-    if (item.sized) {
-      if (!SIZES.includes(size)) return { error: "size" };
-    } else if (size) return { error: "size" };
-    const qty = Math.floor(Number(line.qty));
-    if (!Number.isFinite(qty) || qty < 1) return { error: "qty" };
-    const key = item.sized ? id + ":" + size : id;
-    merged.set(key, Math.min(99, (merged.get(key) || 0) + qty));
-  }
-  return {
-    lines: [...merged.entries()].map(([key, qty]) => {
-      const cut = key.lastIndexOf(":");
-      const id = cut > 0 && SIZES.includes(key.slice(cut + 1)) ? key.slice(0, cut) : key;
-      const size = id === key ? "" : key.slice(id.length + 1);
-      return { id, size, qty, item: CATALOG[id] };
-    }),
-  };
-}
-
-function createSession(lines, origin) {
-  const args = [
-    "checkout",
-    "sessions",
-    "create",
-    "--live",
-    "--log-level",
-    "error",
-    "--mode",
-    "payment",
-    "--success-url",
-    origin + "/?shop=1",
-    "--cancel-url",
-    origin + "/?cart=1",
-    "-d",
-    "custom_text[submit][message]=Channel Baul",
-    "-d",
-    "payment_intent_data[description]=Channel Baul",
-    "-d",
-    "payment_intent_data[statement_descriptor]=CHANNEL BAUL",
-  ];
-  lines.forEach((line, index) => {
-    const prefix = `line_items[${index}]`;
-    args.push("-d", `${prefix}[quantity]=${line.qty}`);
-    args.push("-d", `${prefix}[price_data][currency]=usd`);
-    args.push("-d", `${prefix}[price_data][unit_amount]=${line.item.cents}`);
-    args.push("-d", `${prefix}[price_data][product_data][name]=${line.item.name}`);
-    if (line.size) args.push("-d", `${prefix}[price_data][product_data][description]=Size ${line.size}`);
-  });
+function stripe(method, path, data) {
+  const args = [method, path, "--live", "--log-level", "error"];
+  Object.entries(data || {}).forEach(([key, value]) => args.push("-d", `${key}=${value}`));
   return new Promise((resolve, reject) => {
     const child = spawn(STRIPE, args, { windowsHide: true });
     let out = "";
@@ -144,8 +65,8 @@ function createSession(lines, origin) {
       if (code !== 0 || start < 0) return reject(new Error("stripe"));
       try {
         const json = JSON.parse(out.slice(start));
-        if (!json.url || !/^https:\/\/checkout\.stripe\.com\//.test(json.url)) return reject(new Error("url"));
-        resolve(json.url);
+        if (json.error) return reject(new Error("stripe"));
+        resolve(json);
       } catch {
         reject(new Error("parse"));
       }
@@ -153,20 +74,66 @@ function createSession(lines, origin) {
   });
 }
 
+async function createSession(lines, total, origin) {
+  const orderId = crypto.randomUUID();
+  const data = {
+    mode: "payment",
+    success_url: origin + "/?shop=1&session_id={CHECKOUT_SESSION_ID}",
+    cancel_url: origin + "/?cart=1",
+    client_reference_id: orderId,
+    "metadata[site]": "channelbaul",
+    "metadata[order_id]": orderId,
+    "custom_text[submit][message]": "Channel Baul",
+    "payment_intent_data[description]": "Channel Baul",
+    "payment_intent_data[statement_descriptor]": "CHANNEL BAUL",
+  };
+  lines.forEach((line, index) => {
+    const prefix = `line_items[${index}]`;
+    data[`${prefix}[quantity]`] = line.qty;
+    data[`${prefix}[price_data][currency]`] = "usd";
+    data[`${prefix}[price_data][unit_amount]`] = line.cents;
+    data[`${prefix}[price_data][product_data][name]`] = line.name;
+  });
+  const session = await stripe("post", "/v1/checkout/sessions", data);
+  if (!session.url || !/^https:\/\/checkout\.stripe\.com\//.test(session.url)) throw new Error("url");
+  const items = await stripe("get", `/v1/checkout/sessions/${session.id}/line_items`, { limit: 100 });
+  if (!sessionMatches(lines, total, session, items.data)) {
+    await stripe("post", `/v1/checkout/sessions/${session.id}/expire`).catch(() => {});
+    throw new Error("mismatch");
+  }
+  return session.url;
+}
+
+async function sessionStatus(res, origin, sessionId) {
+  if (!/^cs_live_[A-Za-z0-9]+$/.test(sessionId)) return send(res, origin, 400, { error: "session" });
+  try {
+    const data = await stripe("get", "/v1/checkout/sessions/" + sessionId);
+    if (!data.metadata || data.metadata.site !== "channelbaul") return send(res, origin, 404, { error: "session" });
+    send(res, origin, 200, { paid: data.status === "complete" && data.payment_status === "paid" });
+  } catch {
+    send(res, origin, 404, { error: "session" });
+  }
+}
+
 const server = http.createServer((req, res) => {
   const origin = allowedOrigin(req.headers.origin || "");
   if (req.method === "OPTIONS") return send(res, origin, origin ? 204 : 403, {});
-  if (req.method !== "POST") return send(res, origin, 405, { error: "post" });
   if (!origin) return send(res, "", 403, { error: "origin" });
+  if (PROXY_TOKEN && !fromProxy(req)) return send(res, origin, 403, { error: "proxy" });
+  const reqUrl = new URL(req.url, "http://127.0.0.1");
+  if (req.method === "GET" && reqUrl.pathname === "/status") {
+    return sessionStatus(res, origin, reqUrl.searchParams.get("session_id") || "");
+  }
+  if (req.method !== "POST") return send(res, origin, 405, { error: "post" });
   if (limited()) return send(res, origin, 429, { error: "busy" });
   const chunks = [];
   let size = 0;
   req.on("data", (chunk) => {
     size += chunk.length;
-    if (size < 100000) chunks.push(chunk);
+    if (size < 16384) chunks.push(chunk);
   });
   req.on("end", async () => {
-    if (size >= 100000) return send(res, origin, 400, { error: "json" });
+    if (size >= 16384) return send(res, origin, 413, { error: "large" });
     let payload;
     try {
       payload = JSON.parse(Buffer.concat(chunks).toString("utf8"));
@@ -174,12 +141,12 @@ const server = http.createServer((req, res) => {
       return send(res, origin, 400, { error: "json" });
     }
     const cart = cartLines(payload);
-    if (cart.error) return send(res, origin, 400, { error: cart.error });
+    if (cart.error) return send(res, origin, 400, { error: cart.error, items: cart.items });
     try {
-      const url = await createSession(cart.lines, origin);
-      send(res, origin, 200, { url });
-    } catch {
-      send(res, origin, 502, { error: "stripe" });
+      const url = await createSession(cart.lines, cart.total, origin);
+      send(res, origin, 200, { url, ...summary(cart.lines, cart.total) });
+    } catch (err) {
+      send(res, origin, 502, { error: err.message === "mismatch" ? "mismatch" : "stripe" });
     }
   });
 });

@@ -991,47 +991,16 @@ const SHOP_GROUPS = [
   },
 ];
 
-const SHOP_PRICES = {
-  hats: 50,
-  trucker: 50,
-  hoodies: 200,
-  shirts: 100,
-  sweatpants: 99.99,
-  tshirts: 29.99,
-  punjabi: 499.99,
-  jamdani: 999.99,
-  rajshahi: 999.99,
-  mirpur: 999.99,
-  tangail: 999.99,
-  papers: 4.99,
-  grinders: 14.99,
-  stickers: 4.99,
-  lighter: 9.99,
-  journals: 4.99,
-  belt: 399.99,
-  jeans: 399.99,
-  "cotton-shawl": 399.99,
-  "jamdani-shawl": 399.99,
-  "silk-shawl": 399.99,
-  "wool-shawl": 399.99,
-  "ektara-night": 1999.99,
-  "ektara-brass": 1999.99,
-  "ektara-baul": 1999.99,
-  sunglasses: 699.99,
-  "cushion-cover": 99.99,
-  "nakshi-kantha": 499.99,
-  "table-runner": 299.99,
-  "wall-hanging": 399.99,
-  "clay-vase": 799.99,
-  "ceramic-plate": 399.99,
-  basket: 199.99,
-  "candle-holder": 99.99,
-  rickshaw: 599.99,
-};
+// Prices and sizes come from shop-catalog.js, the same file the checkout host reads.
+const SHOP_CATALOG = window.SHOP_CATALOG || {};
+
+function catalogItem(id) {
+  return Object.prototype.hasOwnProperty.call(SHOP_CATALOG, id) ? SHOP_CATALOG[id] : null;
+}
 
 function priceCents(id) {
-  if (!Object.prototype.hasOwnProperty.call(SHOP_PRICES, id)) return null;
-  return Math.round(SHOP_PRICES[id] * 100);
+  const item = catalogItem(id);
+  return item ? item.cents : null;
 }
 
 function formatCents(cents) {
@@ -1103,11 +1072,10 @@ function knownShopItem(id) {
 }
 
 const SIZES = ["S", "M", "L", "XL", "XXL", "XXXL"];
-const NO_SIZE = new Set(["hats", "trucker", "belt", "jamdani", "rajshahi", "mirpur", "tangail"]);
 
 function itemTakesSize(id) {
-  const apparel = SHOP_GROUPS.find((group) => group.id === "apparel");
-  return !!(apparel && apparel.items.some((item) => item[0] === id) && !NO_SIZE.has(id));
+  const item = catalogItem(id);
+  return !!(item && item.sized);
 }
 
 function splitCartKey(key) {
@@ -1119,27 +1087,47 @@ function splitCartKey(key) {
   return { id: key, size: "" };
 }
 
+// Returns the names of stored lines that can no longer be sold, so they are never dropped quietly.
 function saveCart(next) {
   const clean = {};
+  const dropped = [];
   Object.entries(next || {}).forEach(([key, qty]) => {
     const n = Math.floor(Number(qty) || 0);
-    if (n < 1 || n > 99) return;
+    if (n < 1) return;
     const parsed = splitCartKey(key);
     const id = parsed.id;
-    if (isHempItem(id) || !knownShopItem(id)) return;
-    if (itemTakesSize(id)) {
-      const size = SIZES.includes(parsed.size) ? parsed.size : "M";
-      const slot = id + ":" + size;
-      clean[slot] = Math.min(99, (clean[slot] || 0) + n);
+    if (isHempItem(id) || !knownShopItem(id) || priceCents(id) == null) {
+      dropped.push(shopItemName(id));
       return;
     }
-    clean[id] = n;
+    const slot = itemTakesSize(id) ? id + ":" + (SIZES.includes(parsed.size) ? parsed.size : "M") : id;
+    clean[slot] = Math.min(99, (clean[slot] || 0) + n);
   });
   state.cart = clean;
   store.set("cb.cart", clean);
+  return dropped;
 }
 
-saveCart(state.cart);
+// Another tab may have changed the cart. Always start from what is stored.
+function syncCart() {
+  return saveCart(store.get("cb.cart", {}));
+}
+
+function shopItemName(id) {
+  for (const group of SHOP_GROUPS) {
+    const item = group.items.find((row) => row[0] === id);
+    if (item) return item[1];
+  }
+  return String(id);
+}
+
+const cartDroppedAtLoad = saveCart(state.cart);
+
+window.addEventListener("storage", (event) => {
+  if (event.key !== "cb.cart" || state.checkoutBusy) return;
+  syncCart();
+  render();
+});
 
 function cartEntries() {
   const rows = [];
@@ -1165,7 +1153,11 @@ function addToCart(id, size) {
     toast(hempClosed() ? "Hemp items are unavailable on and after December 10, 2026." : "Hemp items are unavailable.");
     return;
   }
-  if (!knownShopItem(id)) return;
+  if (!knownShopItem(id) || priceCents(id) == null) {
+    toast(shopItemName(id) + " cannot be paid here.");
+    return;
+  }
+  syncCart();
   const picked = itemTakesSize(id) ? (SIZES.includes(size) ? size : "M") : "";
   const key = picked ? id + ":" + picked : id;
   const next = { ...state.cart, [key]: Math.min(99, (Number(state.cart[key]) || 0) + 1) };
@@ -1174,6 +1166,7 @@ function addToCart(id, size) {
 }
 
 function removeFromCart(id) {
+  syncCart();
   const next = { ...state.cart };
   delete next[id];
   saveCart(next);
@@ -1214,51 +1207,78 @@ function cartPanel() {
     </aside>`;
 }
 
-function payableRows() {
-  return cartEntries().filter((row) => lineCents(row) != null && !isHempItem(row.item[0]));
+function unpayableRows() {
+  return cartEntries().filter((row) => lineCents(row) == null || isHempItem(row.item[0]));
+}
+
+function checkoutFailed(message) {
+  state.checkoutBusy = false;
+  render();
+  toast(message);
+}
+
+// The host must answer with exactly the lines and total that were sent, or Pay stops.
+function sameCart(sent, got) {
+  if (!got || got.total !== sent.total || !Array.isArray(got.lines) || got.lines.length !== sent.lines.length) return false;
+  return sent.lines.every((line, i) => {
+    const back = got.lines[i];
+    return back && back.id === line.id && back.size === line.size && back.qty === line.qty;
+  });
 }
 
 async function startCheckout() {
   if (state.checkoutBusy) return;
+  const dropped = syncCart();
+  if (dropped.length) {
+    render();
+    toast("No longer sold, removed from cart: " + dropped.join(", ") + ". Check the cart, then Pay.");
+    return;
+  }
   const endpoint = checkoutEndpoint();
-  const rows = payableRows();
+  const rows = cartEntries();
   if (!rows.length) {
-    toast("Nothing in the cart can be paid here.");
+    toast("Cart is empty.");
+    return;
+  }
+  const blocked = unpayableRows();
+  if (blocked.length) {
+    toast("Cannot be paid here: " + blocked.map((row) => row.item[1]).join(", ") + ". Remove it to Pay.");
     return;
   }
   if (!endpoint) {
     toast("Payment is not connected yet.");
     return;
   }
+  const sent = {
+    lines: rows.map((row) => ({ id: row.item[0], size: row.size || "", qty: row.qty })),
+    total: orderTotalCents(rows),
+  };
+  const headers = { "Content-Type": "application/json" };
+  if (/\.loca\.lt$/i.test(new URL(endpoint).hostname)) headers["Bypass-Tunnel-Reminder"] = "true";
   state.checkoutBusy = true;
   render();
   try {
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "Bypass-Tunnel-Reminder": "true" },
-      body: JSON.stringify({
-        lines: rows.map((row) => ({ id: row.item[0], size: row.size || "", qty: row.qty })),
-      }),
-    });
+    const res = await fetch(endpoint, { method: "POST", headers, body: JSON.stringify(sent) });
     const data = await res.json().catch(() => ({}));
-    const url = data && typeof data.url === "string" ? data.url : "";
-    if (!res.ok || !/^https:\/\/checkout\.stripe\.com\//.test(url)) {
-      state.checkoutBusy = false;
-      render();
-      toast("Payment could not start.");
-      return;
+    if (!res.ok && data && data.error === "item" && Array.isArray(data.items) && data.items.length) {
+      const names = data.items.map((id) => shopItemName(String(id).split(" ")[0]));
+      return checkoutFailed("Cannot be paid here: " + names.join(", ") + ". Remove it to Pay.");
     }
+    if (!res.ok && data && data.error === "total") {
+      return checkoutFailed("Prices changed. Reload the page, then Pay.");
+    }
+    const url = data && typeof data.url === "string" ? data.url : "";
+    if (!res.ok || !/^https:\/\/checkout\.stripe\.com\//.test(url)) return checkoutFailed("Payment could not start.");
+    if (!sameCart(sent, data)) return checkoutFailed("Stripe did not get the whole cart. Nothing was charged. Try Pay again.");
     location.assign(url);
   } catch {
-    state.checkoutBusy = false;
-    render();
-    toast("Payment could not start.");
+    checkoutFailed("Payment could not start.");
   }
 }
 
 function checkoutPanel() {
   const rows = cartEntries();
-  const priced = payableRows().length > 0;
+  const priced = rows.length > 0 && unpayableRows().length === 0;
   const pay = priced
     ? `<button type="button" class="btn cart-pay" data-checkout-pay${state.checkoutBusy ? " disabled" : ""}>${state.checkoutBusy ? "Opening Stripe…" : "Pay"}</button>`
     : "";
@@ -2956,6 +2976,7 @@ document.addEventListener("click", (event) => {
       state.cartOpen = false;
       state.checkoutOpen = false;
     } else {
+      syncCart();
       state.cartOpen = true;
       state.checkoutOpen = false;
     }
@@ -2967,6 +2988,7 @@ document.addEventListener("click", (event) => {
     return render();
   }
   if (d.checkoutOpen !== undefined) {
+    syncCart();
     state.cartOpen = true;
     state.checkoutOpen = true;
     return render();
@@ -3342,17 +3364,39 @@ function readShopReturn() {
     state.checkoutOpen = false;
     history.replaceState(null, "", location.pathname + "#shop");
   } else if (params.get("shop") === "1") {
+    const sessionId = params.get("session_id") || "";
     state.section = "shop";
     state.cartOpen = false;
     state.checkoutOpen = false;
     history.replaceState(null, "", location.pathname + "#shop");
+    return sessionId;
+  }
+  return "";
+}
+
+async function confirmCheckoutSuccess(sessionId) {
+  const endpoint = checkoutEndpoint();
+  if (!endpoint || !/^cs_(?:live|test)_[A-Za-z0-9]+$/.test(sessionId)) return;
+  try {
+    const statusUrl = new URL("status", endpoint.replace(/\/?$/, "/"));
+    statusUrl.searchParams.set("session_id", sessionId);
+    const res = await fetch(statusUrl);
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || data.paid !== true) return;
+    saveCart({});
+    render();
+    toast("Payment received. Cart cleared.");
+  } catch {
+    // Keep the cart when Stripe status cannot be verified.
   }
 }
 
 applyLang();
 readHash();
-readShopReturn();
+const checkoutReturnSession = readShopReturn();
 safeRender();
+if (cartDroppedAtLoad.length) toast("No longer sold, removed from cart: " + cartDroppedAtLoad.join(", ") + ".");
+if (checkoutReturnSession) void confirmCheckoutSuccess(checkoutReturnSession);
 // Progressive boot: paint Home/Shorts as soon as feed is ready — never wait on huge engagement.json.
 loadOwnMedia().catch(() => {}).finally(() => {
   loadChannel()
