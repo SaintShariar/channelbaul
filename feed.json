@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:26:07Z",
+ "generated": "2026-12-05T13:17:59Z",
  "mode": "breaking",
  "items": [
   {
@@ -1867,7 +1867,35 @@
    "breaking": false
   },
   {
-   "id": "rss:994551895104",
+   "id": "rss:5596789759",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Maine GOP Lawmaker Tells Feds To ‘Pound Sand’ Over Hemp THC Product Ban",
+   "url": "https://www.marijuanamoment.net/maine-gop-lawmaker-tells-feds-to-pound-sand-over-hemp-thc-product-ban/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 13:05:19 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/maine-gop-lawmaker-tells-feds-to-pound-sand-over-hemp-thc-product-ban/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "red_states",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:622646181860",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1894,7 +1922,7 @@
    "breaking": true
   },
   {
-   "id": "rss:522920789869",
+   "id": "rss:862098630131",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1920,33 +1948,7 @@
    "breaking": true
   },
   {
-   "id": "rss:673599920499",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Police Group Raises Concerns About Enforcing New Federal Ban On Hemp THC Products",
-   "url": "https://www.marijuanamoment.net/police-group-raises-concerns-about-enforcing-new-federal-ban-on-hemp-thc-products/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 15:26:32 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/police-group-raises-concerns-about-enforcing-new-federal-ban-on-hemp-thc-products/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:56672685947",
+   "id": "rss:576678907111",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1972,7 +1974,7 @@
    "breaking": true
   },
   {
-   "id": "rss:65443517805",
+   "id": "rss:304311493800",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1998,7 +2000,7 @@
    "breaking": true
   },
   {
-   "id": "rss:520817047467",
+   "id": "rss:585622868276",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2024,7 +2026,7 @@
    "breaking": true
   },
   {
-   "id": "rss:908953722242",
+   "id": "rss:875972746148",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2050,7 +2052,7 @@
    "breaking": true
   },
   {
-   "id": "rss:720112653094",
+   "id": "rss:610370091831",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2076,7 +2078,7 @@
    "breaking": true
   },
   {
-   "id": "rss:187489471654",
+   "id": "rss:861901993688",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2102,7 +2104,7 @@
    "breaking": true
   },
   {
-   "id": "rss:525215824521",
+   "id": "rss:112799668410",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2129,7 +2131,7 @@
    "breaking": true
   },
   {
-   "id": "rss:224151620661",
+   "id": "rss:49679609711",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2155,7 +2157,7 @@
    "breaking": true
   },
   {
-   "id": "rss:413165991931",
+   "id": "rss:933370151901",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2181,7 +2183,7 @@
    "breaking": true
   },
   {
-   "id": "rss:741315641690",
+   "id": "rss:95907070646",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2207,7 +2209,7 @@
    "breaking": true
   },
   {
-   "id": "rss:832368239598",
+   "id": "rss:996176509195",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2233,7 +2235,7 @@
    "breaking": true
   },
   {
-   "id": "rss:263494044996",
+   "id": "rss:598990562089",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2258,7 +2260,7 @@
    "breaking": true
   },
   {
-   "id": "rss:206290549863",
+   "id": "rss:147410013298",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2283,7 +2285,7 @@
    "breaking": true
   },
   {
-   "id": "rss:638776419223",
+   "id": "rss:978824868176",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2308,7 +2310,7 @@
    "breaking": true
   },
   {
-   "id": "rss:530522973073",
+   "id": "rss:912670883365",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2333,7 +2335,7 @@
    "breaking": true
   },
   {
-   "id": "rss:605671817337",
+   "id": "rss:360438443943",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2358,7 +2360,7 @@
    "breaking": true
   },
   {
-   "id": "rss:256608906375",
+   "id": "rss:771133927692",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2383,7 +2385,7 @@
    "breaking": true
   },
   {
-   "id": "rss:353621515774",
+   "id": "rss:505619241484",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2408,7 +2410,7 @@
    "breaking": true
   },
   {
-   "id": "rss:890156266437",
+   "id": "rss:521837953422",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2433,7 +2435,7 @@
    "breaking": true
   },
   {
-   "id": "rss:934369919829",
+   "id": "rss:858059481902",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2458,7 +2460,7 @@
    "breaking": true
   },
   {
-   "id": "rss:988864236937",
+   "id": "rss:301558395503",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2483,7 +2485,7 @@
    "breaking": true
   },
   {
-   "id": "rss:997918266591",
+   "id": "rss:862033605164",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2533,7 +2535,7 @@
    "breaking": true
   },
   {
-   "id": "rss:131374878330",
+   "id": "rss:317725989610",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2558,7 +2560,7 @@
    "breaking": true
   },
   {
-   "id": "rss:244476814214",
+   "id": "rss:225344372759",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2583,7 +2585,7 @@
    "breaking": true
   },
   {
-   "id": "rss:918786686938",
+   "id": "rss:255831258826",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2609,7 +2611,7 @@
    "breaking": true
   },
   {
-   "id": "rss:996367999216",
+   "id": "rss:902089020652",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2634,7 +2636,7 @@
    "breaking": true
   },
   {
-   "id": "rss:219189472585",
+   "id": "rss:946883869991",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2684,7 +2686,7 @@
    "breaking": true
   },
   {
-   "id": "rss:370851299495",
+   "id": "rss:263161722336",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2709,7 +2711,7 @@
    "breaking": true
   },
   {
-   "id": "rss:895875625375",
+   "id": "rss:458655843484",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2734,7 +2736,7 @@
    "breaking": true
   },
   {
-   "id": "rss:414210665746",
+   "id": "rss:435042270400",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2759,6 +2761,30 @@
    "breaking": true
   },
   {
+   "id": "rss:681484999280",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "What Does the Future Hold for the Global Cannabis Industry?",
+   "url": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 11:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:FBbNlYIJGOE",
    "platform": "youtube",
    "source": "High Times",
@@ -2769,7 +2795,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 562,
+   "views": 813,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2783,7 +2809,7 @@
    "breaking": true
   },
   {
-   "id": "rss:369336836079",
+   "id": "rss:837805322847",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2817,7 +2843,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 790,
+   "views": 864,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2831,7 +2857,76 @@
    "breaking": true
   },
   {
-   "id": "rss:614777155537",
+   "id": "rss:794027336482",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Postpartum sex struggles during breastfeeding are not just about hormones, new research suggests",
+   "url": "https://www.psypost.org/postpartum-sex-struggles-during-breastfeeding-are-not-just-about-hormones-new-research-suggests/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 13:00:46 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/postpartum-sex-struggles-during-breastfeeding-are-not-just-about-hormones-new-research-suggests/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:341305150133",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says your preschooler’s Disney princess phase isn’t trapping them in old stereotypes — it’s actually linked to rejecting rigid rules about hiding feelings",
+   "url": "https://www.psypost.org/psychology-says-your-preschoolers-disney-princess-phase-isnt-trapping-them-in-old-stereotypes-its-actually-linked-to-rejecting-rigid-rules-about-hiding-feelings/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 12:00:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-your-preschoolers-disney-princess-phase-isnt-trapping-them-in-old-stereotypes-its-actually-linked-to-rejecting-rigid-rules-about-hiding-feelings/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:267734251348",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "A bloody 1629 shipwreck mutiny may offer one of the earliest examples of corporate psychopathy, case study suggests",
+   "url": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 11:00:33 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:971471298895",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2854,7 +2949,7 @@
    "breaking": false
   },
   {
-   "id": "rss:667819108982",
+   "id": "rss:827770911098",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2878,7 +2973,7 @@
    "breaking": true
   },
   {
-   "id": "rss:745214007794",
+   "id": "rss:947975388492",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2901,76 +2996,7 @@
    "breaking": false
   },
   {
-   "id": "rss:792085649178",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says feeling cut off doesn’t hit outgoing people hardest — it’s tied to a rougher toll on the people you’d assume are fine alone",
-   "url": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 23:00:54 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:546622580080",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "A five-year study uncovers two very different kinds of vaccine conspiracy beliefs",
-   "url": "https://www.psypost.org/a-five-year-study-uncovers-two-very-different-kinds-of-vaccine-conspiracy-beliefs/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 22:00:52 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/a-five-year-study-uncovers-two-very-different-kinds-of-vaccine-conspiracy-beliefs/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:636949684658",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says getting a dog for your mental health misses what actually helps — mood benefits only showed up alongside exercise",
-   "url": "https://www.psypost.org/psychology-says-getting-a-dog-for-your-mental-health-misses-what-actually-helps-mood-benefits-only-showed-up-alongside-exercise/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 21:00:51 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-getting-a-dog-for-your-mental-health-misses-what-actually-helps-mood-benefits-only-showed-up-alongside-exercise/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:235704073953",
+   "id": "rss:723462963957",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2995,7 +3021,7 @@
    "breaking": true
   },
   {
-   "id": "rss:630484379884",
+   "id": "rss:102615949683",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3030,7 +3056,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
    "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
    "published": "2026-12-01T21:00:00+00:00",
-   "views": 1115,
+   "views": 1131,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3044,7 +3070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:352638529489",
+   "id": "rss:358992932273",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3068,7 +3094,7 @@
    "breaking": true
   },
   {
-   "id": "rss:524317655671",
+   "id": "rss:98463774572",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3104,7 +3130,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
    "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
    "published": "2026-11-30T13:09:44+00:00",
-   "views": 63,
+   "views": 64,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3119,7 +3145,7 @@
    "breaking": true
   },
   {
-   "id": "rss:108686817071",
+   "id": "rss:342015797410",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3153,7 +3179,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
    "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
    "published": "2026-11-30T21:00:05+00:00",
-   "views": 614,
+   "views": 623,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3167,7 +3193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:255598742174",
+   "id": "rss:54287605699",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3191,7 +3217,7 @@
    "breaking": true
   },
   {
-   "id": "rss:218986249872",
+   "id": "rss:45415608712",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3215,7 +3241,7 @@
    "breaking": true
   },
   {
-   "id": "rss:101763328957",
+   "id": "rss:411702557261",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3249,7 +3275,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
    "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
    "published": "2026-11-29T22:00:28+00:00",
-   "views": 962,
+   "views": 968,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3263,7 +3289,7 @@
    "breaking": true
   },
   {
-   "id": "rss:171579437398",
+   "id": "rss:609244685008",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3297,7 +3323,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/am8qHuq6V14",
    "thumbnail": "https://i2.ytimg.com/vi/am8qHuq6V14/hqdefault.jpg",
    "published": "2026-11-30T04:43:52+00:00",
-   "views": 210,
+   "views": 212,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3311,7 +3337,7 @@
    "breaking": true
   },
   {
-   "id": "rss:118075162965",
+   "id": "rss:349776374996",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3335,7 +3361,7 @@
    "breaking": true
   },
   {
-   "id": "rss:138518955333",
+   "id": "rss:718392609692",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3369,34 +3395,10 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 653,
+   "views": 665,
    "score": null,
    "comments": null,
    "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:w5ApTKoAfH8",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Higher Times with Kyle Kushman: Cannabis Drying Tips | Episode 6 ft. JT Barnett | High Times",
-   "url": "https://www.youtube.com/watch?v=w5ApTKoAfH8",
-   "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
-   "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
-   "published": "2026-11-27T21:00:00+00:00",
-   "views": 1509,
-   "score": null,
-   "comments": null,
-   "vertical": false,
    "author": "High Times",
    "permalink": null,
    "lang": "en",
