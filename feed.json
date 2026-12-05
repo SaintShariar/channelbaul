@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T13:17:59Z",
- "mode": "breaking",
+ "generated": "2026-12-05T17:56:44Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:n44_zYe0PLE",
@@ -105,7 +105,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/r6-4LNuFCJA",
    "thumbnail": "https://i3.ytimg.com/vi/r6-4LNuFCJA/hqdefault.jpg",
    "published": "2026-11-26T14:05:39+00:00",
-   "views": 2,
+   "views": 3,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -130,7 +130,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 330,
+   "views": 343,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -1867,7 +1867,7 @@
    "breaking": false
   },
   {
-   "id": "rss:5596789759",
+   "id": "rss:295173135306",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1895,7 +1895,7 @@
    "breaking": true
   },
   {
-   "id": "rss:622646181860",
+   "id": "rss:956023431691",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1922,7 +1922,7 @@
    "breaking": true
   },
   {
-   "id": "rss:862098630131",
+   "id": "rss:892851118784",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1948,7 +1948,7 @@
    "breaking": true
   },
   {
-   "id": "rss:576678907111",
+   "id": "rss:190276306930",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1974,33 +1974,7 @@
    "breaking": true
   },
   {
-   "id": "rss:304311493800",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Florida Attorney General Sues Major Marijuana Companies Over Alleged ‘Deceptive’ Marketing Tactics",
-   "url": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 16:42:56 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:585622868276",
+   "id": "rss:123463407294",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2026,7 +2000,7 @@
    "breaking": true
   },
   {
-   "id": "rss:875972746148",
+   "id": "rss:249890148709",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2052,7 +2026,33 @@
    "breaking": true
   },
   {
-   "id": "rss:610370091831",
+   "id": "rss:729842791881",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Company That Controls More Than A Quarter Of Missouri Marijuana Dispensaries Pushes Back On ‘Cartel’ Accusations",
+   "url": "https://www.marijuanamoment.net/company-that-controls-more-than-a-quarter-of-missouri-marijuana-dispensaries-pushes-back-on-cartel-accusations/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 17:43:08 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/company-that-controls-more-than-a-quarter-of-missouri-marijuana-dispensaries-pushes-back-on-cartel-accusations/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:481738170119",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2078,7 +2078,7 @@
    "breaking": true
   },
   {
-   "id": "rss:861901993688",
+   "id": "rss:602456176501",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2104,7 +2104,7 @@
    "breaking": true
   },
   {
-   "id": "rss:112799668410",
+   "id": "rss:432444912495",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2131,7 +2131,7 @@
    "breaking": true
   },
   {
-   "id": "rss:49679609711",
+   "id": "rss:291423058516",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2157,7 +2157,7 @@
    "breaking": true
   },
   {
-   "id": "rss:933370151901",
+   "id": "rss:650890451404",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2183,7 +2183,7 @@
    "breaking": true
   },
   {
-   "id": "rss:95907070646",
+   "id": "rss:896817083648",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2209,7 +2209,7 @@
    "breaking": true
   },
   {
-   "id": "rss:996176509195",
+   "id": "rss:295593489798",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2235,7 +2235,31 @@
    "breaking": true
   },
   {
-   "id": "rss:598990562089",
+   "id": "rss:426518725350",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Study of veterans finds cannabis and depression linked in unexpected ways",
+   "url": "https://www.psypost.org/study-of-veterans-finds-cannabis-and-depression-linked-in-unexpected-ways/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 15:00:50 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/study-of-veterans-finds-cannabis-and-depression-linked-in-unexpected-ways/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "cannabis"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:857734183053",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2260,7 +2284,7 @@
    "breaking": true
   },
   {
-   "id": "rss:147410013298",
+   "id": "rss:576398838914",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2285,7 +2309,7 @@
    "breaking": true
   },
   {
-   "id": "rss:978824868176",
+   "id": "rss:367343172586",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2310,7 +2334,7 @@
    "breaking": true
   },
   {
-   "id": "rss:912670883365",
+   "id": "rss:13739576374",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2335,7 +2359,7 @@
    "breaking": true
   },
   {
-   "id": "rss:360438443943",
+   "id": "rss:397246456738",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2360,7 +2384,7 @@
    "breaking": true
   },
   {
-   "id": "rss:771133927692",
+   "id": "rss:647471887815",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2385,7 +2409,7 @@
    "breaking": true
   },
   {
-   "id": "rss:505619241484",
+   "id": "rss:576023107661",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2410,7 +2434,7 @@
    "breaking": true
   },
   {
-   "id": "rss:521837953422",
+   "id": "rss:235646105853",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2435,7 +2459,7 @@
    "breaking": true
   },
   {
-   "id": "rss:858059481902",
+   "id": "rss:661884448662",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2460,7 +2484,7 @@
    "breaking": true
   },
   {
-   "id": "rss:301558395503",
+   "id": "rss:855380520006",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2485,7 +2509,7 @@
    "breaking": true
   },
   {
-   "id": "rss:862033605164",
+   "id": "rss:168075513811",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2535,7 +2559,7 @@
    "breaking": true
   },
   {
-   "id": "rss:317725989610",
+   "id": "rss:75094320839",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2560,7 +2584,7 @@
    "breaking": true
   },
   {
-   "id": "rss:225344372759",
+   "id": "rss:462492266275",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2585,7 +2609,7 @@
    "breaking": true
   },
   {
-   "id": "rss:255831258826",
+   "id": "rss:243262280033",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2611,7 +2635,7 @@
    "breaking": true
   },
   {
-   "id": "rss:902089020652",
+   "id": "rss:35527630032",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2636,7 +2660,7 @@
    "breaking": true
   },
   {
-   "id": "rss:946883869991",
+   "id": "rss:56002190404",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2686,7 +2710,7 @@
    "breaking": true
   },
   {
-   "id": "rss:263161722336",
+   "id": "rss:202947281419",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2711,7 +2735,7 @@
    "breaking": true
   },
   {
-   "id": "rss:458655843484",
+   "id": "rss:867262424854",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2736,7 +2760,7 @@
    "breaking": true
   },
   {
-   "id": "rss:435042270400",
+   "id": "rss:148614130443",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2761,7 +2785,55 @@
    "breaking": true
   },
   {
-   "id": "rss:681484999280",
+   "id": "rss:686155274087",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Weed Industry Is Worth Billions. Parker Coleman Is Still Serving 60 Years in a Marijuana Case.",
+   "url": "https://hightimes.com/activism/wiz-khalifa-parker-coleman-cannabis-prisoners/?utm_source=rss&utm_medium=rss&utm_campaign=wiz-khalifa-parker-coleman-cannabis-prisoners",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/activism/wiz-khalifa-parker-coleman-cannabis-prisoners/?utm_source=rss&utm_medium=rss&utm_campaign=wiz-khalifa-parker-coleman-cannabis-prisoners",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:GrEKr9jQlSU",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Growing Old, Staying High | High Times",
+   "url": "https://www.youtube.com/shorts/GrEKr9jQlSU",
+   "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
+   "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
+   "published": "2026-12-05T14:00:37+00:00",
+   "views": 1095,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:176907582700",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2795,7 +2867,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 813,
+   "views": 910,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2809,7 +2881,7 @@
    "breaking": true
   },
   {
-   "id": "rss:837805322847",
+   "id": "rss:816292603417",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2843,7 +2915,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 864,
+   "views": 893,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2857,7 +2929,53 @@
    "breaking": true
   },
   {
-   "id": "rss:794027336482",
+   "id": "rss:491389830931",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Single low dose of ayahuasca weakens recalled fear memories and increases synaptic connections in rats",
+   "url": "https://www.psypost.org/single-low-dose-of-ayahuasca-weakens-recalled-fear-memories-and-increases-synaptic-connections-in-rats/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 17:00:55 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/single-low-dose-of-ayahuasca-weakens-recalled-fear-memories-and-increases-synaptic-connections-in-rats/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:354540017238",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Large new study finds little evidence that fathers’ antidepressants harm children’s metabolic health",
+   "url": "https://www.psypost.org/large-new-study-finds-little-evidence-that-fathers-antidepressants-harm-childrens-metabolic-health/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 14:00:48 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/large-new-study-finds-little-evidence-that-fathers-antidepressants-harm-childrens-metabolic-health/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:21495231008",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2880,7 +2998,7 @@
    "breaking": false
   },
   {
-   "id": "rss:341305150133",
+   "id": "rss:355398717821",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2903,53 +3021,7 @@
    "breaking": false
   },
   {
-   "id": "rss:267734251348",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "A bloody 1629 shipwreck mutiny may offer one of the earliest examples of corporate psychopathy, case study suggests",
-   "url": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 05 Dec 2026 11:00:33 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:971471298895",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "What eye movements show about reading and memory limits",
-   "url": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 05 Dec 2026 01:00:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:827770911098",
+   "id": "rss:765171539902",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2973,30 +3045,7 @@
    "breaking": true
   },
   {
-   "id": "rss:947975388492",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Your daily matcha isn’t a shortcut to sharper thinking — but scientists found it may actually change how well you sleep and read faces",
-   "url": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 05 Dec 2026 00:00:02 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:723462963957",
+   "id": "rss:758432865080",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3021,7 +3070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:102615949683",
+   "id": "rss:701245112344",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3056,7 +3105,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
    "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
    "published": "2026-12-01T21:00:00+00:00",
-   "views": 1131,
+   "views": 1136,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3070,7 +3119,7 @@
    "breaking": true
   },
   {
-   "id": "rss:358992932273",
+   "id": "rss:594453178239",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3094,7 +3143,7 @@
    "breaking": true
   },
   {
-   "id": "rss:98463774572",
+   "id": "rss:698769890212",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3145,7 +3194,7 @@
    "breaking": true
   },
   {
-   "id": "rss:342015797410",
+   "id": "rss:288045478091",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3179,7 +3228,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
    "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
    "published": "2026-11-30T21:00:05+00:00",
-   "views": 623,
+   "views": 622,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3193,7 +3242,7 @@
    "breaking": true
   },
   {
-   "id": "rss:54287605699",
+   "id": "rss:686895719953",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3217,7 +3266,7 @@
    "breaking": true
   },
   {
-   "id": "rss:45415608712",
+   "id": "rss:392279409834",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3241,7 +3290,7 @@
    "breaking": true
   },
   {
-   "id": "rss:411702557261",
+   "id": "rss:258804464534",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3289,7 +3338,7 @@
    "breaking": true
   },
   {
-   "id": "rss:609244685008",
+   "id": "rss:497956723458",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3337,7 +3386,7 @@
    "breaking": true
   },
   {
-   "id": "rss:349776374996",
+   "id": "rss:996329584966",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3353,54 +3402,6 @@
    "vertical": false,
    "author": "Cannabis Now",
    "permalink": "https://cannabisnow.com/coffee-or-hot-chocolate/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:718392609692",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "One Grower Lit His Weed Plants From Below. He Says Under-Canopy Lighting Boosted Yields 30%.",
-   "url": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/grow/under-canopy-lighting-far-red-xray-cannabis-growers/?utm_source=rss&utm_medium=rss&utm_campaign=under-canopy-lighting-far-red-xray-cannabis-growers",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:HjOiPP3D3iM",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Inside Barcelona’s Terps Army Cannabis Club | Cloud Atlas EP 16 | High Times",
-   "url": "https://www.youtube.com/shorts/HjOiPP3D3iM",
-   "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
-   "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
-   "published": "2026-11-28T14:00:11+00:00",
-   "views": 665,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
    "lang": "en",
    "tags": [
     "cannabis",
