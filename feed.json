@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T17:56:05Z",
- "mode": "full",
+ "generated": "2026-12-05T02:26:07Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:n44_zYe0PLE",
@@ -1867,7 +1867,34 @@
    "breaking": false
   },
   {
-   "id": "rss:225489615022",
+   "id": "rss:994551895104",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "GOP Lawmakers Push Trump To Support Delaying Hemp THC Product Ban For Another Year",
+   "url": "https://www.marijuanamoment.net/gop-lawmakers-push-trump-to-support-delaying-hemp-thc-product-ban-for-another-year/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 21:48:33 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/gop-lawmakers-push-trump-to-support-delaying-hemp-thc-product-ban-for-another-year/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:522920789869",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1893,7 +1920,7 @@
    "breaking": true
   },
   {
-   "id": "rss:704997432757",
+   "id": "rss:673599920499",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1919,7 +1946,7 @@
    "breaking": true
   },
   {
-   "id": "rss:478457762056",
+   "id": "rss:56672685947",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -1945,7 +1972,7 @@
    "breaking": true
   },
   {
-   "id": "rss:530349331767",
+   "id": "rss:65443517805",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1971,33 +1998,7 @@
    "breaking": true
   },
   {
-   "id": "rss:518533608285",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Marijuana Businesses Should Withdraw Applications For Federal Registration Due To DEA Rules, Ohio Industry Group Says",
-   "url": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 12:45:20 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:288176057871",
+   "id": "rss:520817047467",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2023,7 +2024,7 @@
    "breaking": true
   },
   {
-   "id": "rss:245272662640",
+   "id": "rss:908953722242",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2049,7 +2050,33 @@
    "breaking": true
   },
   {
-   "id": "rss:57708313816",
+   "id": "rss:720112653094",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Indiana GOP Senator Announces Plan To Legalize Medical Marijuana Sales At Pharmacies",
+   "url": "https://www.marijuanamoment.net/indiana-gop-senator-announces-plan-to-legalize-medical-marijuana-sales-at-pharmacies/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 18:05:04 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/indiana-gop-senator-announces-plan-to-legalize-medical-marijuana-sales-at-pharmacies/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:187489471654",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2075,7 +2102,7 @@
    "breaking": true
   },
   {
-   "id": "rss:543599594563",
+   "id": "rss:525215824521",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2102,7 +2129,7 @@
    "breaking": true
   },
   {
-   "id": "rss:357058041568",
+   "id": "rss:224151620661",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2128,7 +2155,7 @@
    "breaking": true
   },
   {
-   "id": "rss:351850021238",
+   "id": "rss:413165991931",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2154,7 +2181,7 @@
    "breaking": true
   },
   {
-   "id": "rss:406459076538",
+   "id": "rss:741315641690",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2180,7 +2207,7 @@
    "breaking": true
   },
   {
-   "id": "rss:590759668780",
+   "id": "rss:832368239598",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2206,7 +2233,32 @@
    "breaking": true
   },
   {
-   "id": "rss:115074613614",
+   "id": "rss:263494044996",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Why Won’t VA Recognize Medical Cannabis’s Role In Treating Veterans’ Mental Health? (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/why-wont-va-recognize-medical-cannabiss-role-in-treating-veterans-mental-health-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 19:16:10 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/why-wont-va-recognize-medical-cannabiss-role-in-treating-veterans-mental-health-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:206290549863",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2231,31 +2283,7 @@
    "breaking": true
   },
   {
-   "id": "rss:669519191538",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "People often use cannabis hoping for better rest, but a 35-year study tells a different story",
-   "url": "https://www.psypost.org/people-often-use-cannabis-hoping-for-better-rest-but-a-35-year-study-tells-a-different-story/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 15:00:45 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/people-often-use-cannabis-hoping-for-better-rest-but-a-35-year-study-tells-a-different-story/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "cannabis"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:18397531638",
+   "id": "rss:638776419223",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2280,7 +2308,7 @@
    "breaking": true
   },
   {
-   "id": "rss:603502163851",
+   "id": "rss:530522973073",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2305,7 +2333,7 @@
    "breaking": true
   },
   {
-   "id": "rss:618677339404",
+   "id": "rss:605671817337",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2330,32 +2358,7 @@
    "breaking": true
   },
   {
-   "id": "rss:350298436403",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Congress Is About To Take Away The CBD Products My Family Uses To Treat Alzheimer’s And Seizures (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/congress-is-about-to-take-away-the-cbd-products-my-family-uses-to-treat-alzheimers-and-seizures-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 14:44:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/congress-is-about-to-take-away-the-cbd-products-my-family-uses-to-treat-alzheimers-and-seizures-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:646644126545",
+   "id": "rss:256608906375",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2380,7 +2383,7 @@
    "breaking": true
   },
   {
-   "id": "rss:852132216327",
+   "id": "rss:353621515774",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2405,7 +2408,7 @@
    "breaking": true
   },
   {
-   "id": "rss:514713161695",
+   "id": "rss:890156266437",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2430,7 +2433,7 @@
    "breaking": true
   },
   {
-   "id": "rss:818943380338",
+   "id": "rss:934369919829",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2455,7 +2458,7 @@
    "breaking": true
   },
   {
-   "id": "rss:634035369395",
+   "id": "rss:988864236937",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2480,7 +2483,7 @@
    "breaking": true
   },
   {
-   "id": "rss:220208602324",
+   "id": "rss:997918266591",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2530,7 +2533,7 @@
    "breaking": true
   },
   {
-   "id": "rss:493185573998",
+   "id": "rss:131374878330",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2555,7 +2558,7 @@
    "breaking": true
   },
   {
-   "id": "rss:759796956702",
+   "id": "rss:244476814214",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2580,7 +2583,7 @@
    "breaking": true
   },
   {
-   "id": "rss:175832570445",
+   "id": "rss:918786686938",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2606,7 +2609,7 @@
    "breaking": true
   },
   {
-   "id": "rss:364860229785",
+   "id": "rss:996367999216",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2631,7 +2634,7 @@
    "breaking": true
   },
   {
-   "id": "rss:279537421766",
+   "id": "rss:219189472585",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2681,7 +2684,7 @@
    "breaking": true
   },
   {
-   "id": "rss:656098985728",
+   "id": "rss:370851299495",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2706,7 +2709,7 @@
    "breaking": true
   },
   {
-   "id": "rss:569977535867",
+   "id": "rss:895875625375",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2731,7 +2734,7 @@
    "breaking": true
   },
   {
-   "id": "rss:40153262612",
+   "id": "rss:414210665746",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2766,7 +2769,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 124,
+   "views": 562,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2780,7 +2783,7 @@
    "breaking": true
   },
   {
-   "id": "rss:826931474790",
+   "id": "rss:369336836079",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2814,7 +2817,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 676,
+   "views": 790,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2828,7 +2831,30 @@
    "breaking": true
   },
   {
-   "id": "rss:504541427407",
+   "id": "rss:614777155537",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "What eye movements show about reading and memory limits",
+   "url": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 01:00:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:667819108982",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2852,22 +2878,22 @@
    "breaking": true
   },
   {
-   "id": "rss:237410189835",
+   "id": "rss:745214007794",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
    "own": false,
-   "title": "Psychologists identify an overlooked social factor behind how citizens judge the economy",
-   "url": "https://www.psypost.org/psychologists-identify-an-overlooked-social-factor-behind-how-citizens-judge-the-economy/",
+   "title": "Your daily matcha isn’t a shortcut to sharper thinking — but scientists found it may actually change how well you sleep and read faces",
+   "url": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
    "embed": "",
    "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 17:00:45 +0000",
+   "published": "Sat, 05 Dec 2026 00:00:02 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychologists-identify-an-overlooked-social-factor-behind-how-citizens-judge-the-economy/",
+   "permalink": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -2875,22 +2901,22 @@
    "breaking": false
   },
   {
-   "id": "rss:676230162560",
+   "id": "rss:792085649178",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
    "own": false,
-   "title": "Psychology says your personality doesn’t drive your dating app swipes the way you think — and the belief system you’d expect to make women pickier actually came with swiping right more often",
-   "url": "https://www.psypost.org/psychology-says-your-personality-doesnt-drive-your-dating-app-swipes-the-way-you-think-and-the-belief-system-youd-expect-to-make-women-pickier-actually-came-with-swiping-right-more-often/",
+   "title": "Psychology says feeling cut off doesn’t hit outgoing people hardest — it’s tied to a rougher toll on the people you’d assume are fine alone",
+   "url": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
    "embed": "",
    "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 14:00:44 +0000",
+   "published": "Fri, 04 Dec 2026 23:00:54 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-your-personality-doesnt-drive-your-dating-app-swipes-the-way-you-think-and-the-belief-system-youd-expect-to-make-women-pickier-actually-came-with-swiping-right-more-often/",
+   "permalink": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -2898,7 +2924,53 @@
    "breaking": false
   },
   {
-   "id": "rss:5190343818",
+   "id": "rss:546622580080",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "A five-year study uncovers two very different kinds of vaccine conspiracy beliefs",
+   "url": "https://www.psypost.org/a-five-year-study-uncovers-two-very-different-kinds-of-vaccine-conspiracy-beliefs/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 22:00:52 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/a-five-year-study-uncovers-two-very-different-kinds-of-vaccine-conspiracy-beliefs/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:636949684658",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says getting a dog for your mental health misses what actually helps — mood benefits only showed up alongside exercise",
+   "url": "https://www.psypost.org/psychology-says-getting-a-dog-for-your-mental-health-misses-what-actually-helps-mood-benefits-only-showed-up-alongside-exercise/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 21:00:51 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-getting-a-dog-for-your-mental-health-misses-what-actually-helps-mood-benefits-only-showed-up-alongside-exercise/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:235704073953",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2923,7 +2995,7 @@
    "breaking": true
   },
   {
-   "id": "rss:210344997292",
+   "id": "rss:630484379884",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2948,52 +3020,6 @@
    "breaking": true
   },
   {
-   "id": "rss:470270296071",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Scientists sent lab-grown human brain tissue into orbit to study Alzheimer’s disease, with unexpected results",
-   "url": "https://www.psypost.org/scientists-sent-lab-grown-human-brain-tissue-into-orbit-to-study-alzheimers-disease-with-unexpected-results/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 13:00:39 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/scientists-sent-lab-grown-human-brain-tissue-into-orbit-to-study-alzheimers-disease-with-unexpected-results/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:71168916927",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "A two-week break from ChatGPT reduces loneliness and boosts in-person socializing, Stanford-led experiment finds",
-   "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 12:00:38 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:pkITCk_0bs4",
    "platform": "youtube",
    "source": "High Times",
@@ -3004,7 +3030,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
    "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
    "published": "2026-12-01T21:00:00+00:00",
-   "views": 1100,
+   "views": 1115,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3018,7 +3044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:724819841652",
+   "id": "rss:352638529489",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3042,31 +3068,7 @@
    "breaking": true
   },
   {
-   "id": "rss:844657130807",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Court overturns DEA rule on synthetic cannabinoid HHC (Newsletter: December 3, 2026)",
-   "url": "https://www.marijuanamoment.net/court-overturns-dea-rule-on-synthetic-cannabinoid-hhc-newsletter-december-3-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 11:13:56 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/court-overturns-dea-rule-on-synthetic-cannabinoid-hhc-newsletter-december-3-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:205955736293",
+   "id": "rss:524317655671",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3102,7 +3104,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
    "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
    "published": "2026-11-30T13:09:44+00:00",
-   "views": 60,
+   "views": 63,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3117,7 +3119,7 @@
    "breaking": true
   },
   {
-   "id": "rss:94281060312",
+   "id": "rss:108686817071",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3151,7 +3153,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
    "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
    "published": "2026-11-30T21:00:05+00:00",
-   "views": 604,
+   "views": 614,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3165,7 +3167,7 @@
    "breaking": true
   },
   {
-   "id": "rss:196623923444",
+   "id": "rss:255598742174",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3189,7 +3191,7 @@
    "breaking": true
   },
   {
-   "id": "rss:69019696953",
+   "id": "rss:218986249872",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3213,7 +3215,7 @@
    "breaking": true
   },
   {
-   "id": "rss:391214841855",
+   "id": "rss:101763328957",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3247,7 +3249,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
    "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
    "published": "2026-11-29T22:00:28+00:00",
-   "views": 956,
+   "views": 962,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3261,7 +3263,7 @@
    "breaking": true
   },
   {
-   "id": "rss:68960644430",
+   "id": "rss:171579437398",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3309,7 +3311,7 @@
    "breaking": true
   },
   {
-   "id": "rss:108864144205",
+   "id": "rss:118075162965",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3333,7 +3335,7 @@
    "breaking": true
   },
   {
-   "id": "rss:809420296871",
+   "id": "rss:138518955333",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3367,7 +3369,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/HjOiPP3D3iM",
    "thumbnail": "https://i1.ytimg.com/vi/HjOiPP3D3iM/hqdefault.jpg",
    "published": "2026-11-28T14:00:11+00:00",
-   "views": 630,
+   "views": 653,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3381,26 +3383,25 @@
    "breaking": true
   },
   {
-   "id": "rss:845759705945",
-   "platform": "article",
-   "source": "Cannabis Now",
+   "id": "yt:w5ApTKoAfH8",
+   "platform": "youtube",
+   "source": "High Times",
    "topic": "cannabis",
    "own": false,
-   "title": "Massachusetts Keeps Legal Cannabis, Rejects Question 8",
-   "url": "https://cannabisnow.com/massachusetts-keeps-legal-cannabis-rejects-question-8/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 28 Nov 2026 12:20:00 +0000",
-   "views": null,
+   "title": "Higher Times with Kyle Kushman: Cannabis Drying Tips | Episode 6 ft. JT Barnett | High Times",
+   "url": "https://www.youtube.com/watch?v=w5ApTKoAfH8",
+   "embed": "https://www.youtube-nocookie.com/embed/w5ApTKoAfH8",
+   "thumbnail": "https://i4.ytimg.com/vi/w5ApTKoAfH8/hqdefault.jpg",
+   "published": "2026-11-27T21:00:00+00:00",
+   "views": 1509,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/massachusetts-keeps-legal-cannabis-rejects-question-8/",
+   "author": "High Times",
+   "permalink": null,
    "lang": "en",
    "tags": [
     "cannabis",
-    "usa",
     "breaking"
    ],
    "breaking": true
