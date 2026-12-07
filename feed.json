@@ -1,7 +1,80 @@
 {
- "generated": "2026-12-07T15:12:48Z",
- "mode": "breaking",
+ "generated": "2026-12-07T22:50:23Z",
+ "mode": "full",
  "items": [
+  {
+   "id": "yt:l_DCsNQorgE",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "বাংলাদেশের প্রাতিষ্ঠানিক দুর্নীতি ভেঙে ফেলা , Breaking Down Bangladesh Institutional Corruption",
+   "url": "https://www.youtube.com/watch?v=l_DCsNQorgE",
+   "embed": "https://www.youtube-nocookie.com/embed/l_DCsNQorgE",
+   "thumbnail": "https://i1.ytimg.com/vi/l_DCsNQorgE/hqdefault.jpg",
+   "published": "2026-12-07T21:12:59+00:00",
+   "views": 1,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "bn",
+   "tags": [
+    "own",
+    "bangladesh"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:V0RfdlBN-vI",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Bangla Girls Catch Female Awami League Bully 🇧🇩 #fyp #awamileague #dhaka",
+   "url": "https://www.youtube.com/watch?v=V0RfdlBN-vI",
+   "embed": "https://www.youtube-nocookie.com/embed/V0RfdlBN-vI",
+   "thumbnail": "https://i3.ytimg.com/vi/V0RfdlBN-vI/hqdefault.jpg",
+   "published": "2026-12-07T04:01:43+00:00",
+   "views": 0,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own",
+    "bangladesh"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:lGyuMPcCriU",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "USA 🇺🇸 vs Coporate Cannabis",
+   "url": "https://www.youtube.com/shorts/lGyuMPcCriU",
+   "embed": "https://www.youtube-nocookie.com/embed/lGyuMPcCriU",
+   "thumbnail": "https://i1.ytimg.com/vi/lGyuMPcCriU/hqdefault.jpg",
+   "published": "2026-12-03T23:35:20+00:00",
+   "views": 4,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own",
+    "cannabis",
+    "usa"
+   ],
+   "breaking": false
+  },
   {
    "id": "yt:n44_zYe0PLE",
    "platform": "youtube",
@@ -130,7 +203,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 353,
+   "views": 367,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -224,7 +297,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/R5ykRxfs2bQ",
    "thumbnail": "https://i3.ytimg.com/vi/R5ykRxfs2bQ/hqdefault.jpg",
    "published": "2026-11-22T22:50:56+00:00",
-   "views": 33,
+   "views": 36,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -285,29 +358,6 @@
    "breaking": false
   },
   {
-   "id": "yt:4ikOMCYCj7I",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "ছাত্রলীগ ছুটাতে এসে ...খিলগাঁও থানায় এসে বিএনপির নেতা পরিচয় দিয়ে",
-   "url": "https://www.youtube.com/shorts/4ikOMCYCj7I",
-   "embed": "https://www.youtube-nocookie.com/embed/4ikOMCYCj7I",
-   "thumbnail": "https://i1.ytimg.com/vi/4ikOMCYCj7I/hqdefault.jpg",
-   "published": "2026-11-21T06:49:32+00:00",
-   "views": 6,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "bn",
-   "tags": [
-    "own"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:xbom1hUu_m4",
    "platform": "youtube",
    "source": "Channel Baul",
@@ -316,9 +366,9 @@
    "title": "Cannabis has long been used in Dagonbhuyian  #bangladesh #bangladeshweed #deshal",
    "url": "https://www.youtube.com/watch?v=xbom1hUu_m4",
    "embed": "https://www.youtube-nocookie.com/embed/xbom1hUu_m4",
-   "thumbnail": "https://i1.ytimg.com/vi/xbom1hUu_m4/hqdefault.jpg",
-   "published": "2026-11-21T05:56:15+00:00",
-   "views": 9,
+   "thumbnail": "https://i.ytimg.com/vi/xbom1hUu_m4/hqdefault.jpg",
+   "published": "",
+   "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -329,30 +379,6 @@
     "own",
     "cannabis",
     "bangladesh"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:yt2yn2fvBCA",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "Muslim Cannabis Ceremony",
-   "url": "https://www.youtube.com/shorts/yt2yn2fvBCA",
-   "embed": "https://www.youtube-nocookie.com/embed/yt2yn2fvBCA",
-   "thumbnail": "https://i2.ytimg.com/vi/yt2yn2fvBCA/hqdefault.jpg",
-   "published": "2026-11-21T05:18:05+00:00",
-   "views": 8,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own",
-    "cannabis"
    ],
    "breaking": false
   },
@@ -616,6 +642,53 @@
    "lang": "en",
    "tags": [
     "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:4ikOMCYCj7I",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "ছাত্রলীগ ছুটাতে এসে ...খিলগাঁও থানায় এসে বিএনপির নেতা পরিচয় দিয়ে",
+   "url": "https://www.youtube.com/shorts/4ikOMCYCj7I",
+   "embed": "https://www.youtube-nocookie.com/embed/4ikOMCYCj7I",
+   "thumbnail": "https://i.ytimg.com/vi/4ikOMCYCj7I/hqdefault.jpg",
+   "published": "",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "bn",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:yt2yn2fvBCA",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Muslim Cannabis Ceremony",
+   "url": "https://www.youtube.com/shorts/yt2yn2fvBCA",
+   "embed": "https://www.youtube-nocookie.com/embed/yt2yn2fvBCA",
+   "thumbnail": "https://i.ytimg.com/vi/yt2yn2fvBCA/hqdefault.jpg",
+   "published": "",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own",
+    "cannabis"
    ],
    "breaking": false
   },
@@ -1867,62 +1940,7 @@
    "breaking": false
   },
   {
-   "id": "rss:196410793326",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Maine GOP Lawmaker Tells Feds To ‘Pound Sand’ Over Hemp THC Product Ban",
-   "url": "https://www.marijuanamoment.net/maine-gop-lawmaker-tells-feds-to-pound-sand-over-hemp-thc-product-ban/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 05 Dec 2026 13:05:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/maine-gop-lawmaker-tells-feds-to-pound-sand-over-hemp-thc-product-ban/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "red_states",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:611191316270",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "GOP Lawmakers Push Trump To Support Delaying Hemp THC Product Ban For Another Year",
-   "url": "https://www.marijuanamoment.net/gop-lawmakers-push-trump-to-support-delaying-hemp-thc-product-ban-for-another-year/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 21:48:33 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/gop-lawmakers-push-trump-to-support-delaying-hemp-thc-product-ban-for-another-year/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:244342672989",
+   "id": "rss:189285629367",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1948,7 +1966,7 @@
    "breaking": true
   },
   {
-   "id": "rss:159174286424",
+   "id": "rss:838676937124",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1974,7 +1992,7 @@
    "breaking": true
   },
   {
-   "id": "rss:157585463887",
+   "id": "rss:401079847951",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2000,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:268908944975",
+   "id": "rss:204377401439",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2026,7 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:675272743507",
+   "id": "rss:601851735927",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2052,33 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:512550866632",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Indiana GOP Senator Announces Plan To Legalize Medical Marijuana Sales At Pharmacies",
-   "url": "https://www.marijuanamoment.net/indiana-gop-senator-announces-plan-to-legalize-medical-marijuana-sales-at-pharmacies/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 18:05:04 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/indiana-gop-senator-announces-plan-to-legalize-medical-marijuana-sales-at-pharmacies/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:330949738122",
+   "id": "rss:580746252406",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2104,7 +2096,7 @@
    "breaking": true
   },
   {
-   "id": "rss:502078155837",
+   "id": "rss:847070167450",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2130,7 +2122,7 @@
    "breaking": true
   },
   {
-   "id": "rss:464512977924",
+   "id": "rss:964878405201",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2156,7 +2148,7 @@
    "breaking": true
   },
   {
-   "id": "rss:55981787725",
+   "id": "rss:464723007206",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2182,7 +2174,7 @@
    "breaking": true
   },
   {
-   "id": "rss:653604844993",
+   "id": "rss:384634191008",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2208,7 +2200,134 @@
    "breaking": true
   },
   {
-   "id": "rss:16845759722",
+   "id": "rss:53134104605",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Pennsylvania Senate Creates New Marijuana-Focused Committee Chaired By Legalization Supporter",
+   "url": "https://www.marijuanamoment.net/pennsylvania-senate-creates-new-marijuana-focused-committee-chaired-by-legalization-supporter/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 15:43:56 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/pennsylvania-senate-creates-new-marijuana-focused-committee-chaired-by-legalization-supporter/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:885052815635",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Nation’s Largest Employee-Owned Marijuana Company Marks First Anniversary Of New Business Structure",
+   "url": "https://www.marijuanamoment.net/nations-largest-employee-owned-marijuana-company-marks-first-anniversary-of-new-business-structure/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 19:56:26 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/nations-largest-employee-owned-marijuana-company-marks-first-anniversary-of-new-business-structure/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:494125345771",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Virginia Will Launch Recreational Marijuana Sales Without Delay, Lawmaker Says, As Advocates Want More Time For Small Businesses To Compete",
+   "url": "https://www.marijuanamoment.net/virginia-will-launch-recreational-marijuana-sales-without-delay-lawmaker-says-as-advocates-want-more-time-for-small-businesses-to-compete/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 18:42:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/virginia-will-launch-recreational-marijuana-sales-without-delay-lawmaker-says-as-advocates-want-more-time-for-small-businesses-to-compete/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:199948159113",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "DEA’s Marijuana Rescheduling Process Is Charting A Path Toward Corporate Market Capture (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/deas-marijuana-rescheduling-process-is-charting-a-path-toward-corporate-market-capture-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 18:09:19 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/deas-marijuana-rescheduling-process-is-charting-a-path-toward-corporate-market-capture-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:55431992277",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "Meta-Analysis: No Differences in Overall Neurocognitive Performance Between Cannabis Consumers and Abstainers",
+   "url": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 20:24:23 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:464614419334",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2233,7 +2352,82 @@
    "breaking": true
   },
   {
-   "id": "rss:941740162157",
+   "id": "yt:uWQBqpIOKZk",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Chile’s Medical Cannabis Crisis: What Javier Hasse Saw Coming",
+   "url": "https://www.youtube.com/shorts/uWQBqpIOKZk",
+   "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
+   "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
+   "published": "2026-12-07T22:00:27+00:00",
+   "views": 15,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:914664158947",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Lawmakers Appeal for Trump to Delay This Week’s Federal Hemp Crackdown",
+   "url": "https://ganjapreneur.com/lawmakers-appeal-for-trump-to-delay-this-weeks-federal-hemp-crackdown/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 15:25:07 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/lawmakers-appeal-for-trump-to-delay-this-weeks-federal-hemp-crackdown/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:292065794275",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "New Farm Bill Agreement In Congress Would Change Rules For Hemp Crop Testing And Industry Participation",
+   "url": "https://www.marijuanamoment.net/new-farm-bill-agreement-in-congress-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 16:48:18 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/new-farm-bill-agreement-in-congress-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:653243584265",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2258,32 +2452,7 @@
    "breaking": true
   },
   {
-   "id": "rss:98771413453",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Why Won’t VA Recognize Medical Cannabis’s Role In Treating Veterans’ Mental Health? (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/why-wont-va-recognize-medical-cannabiss-role-in-treating-veterans-mental-health-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 19:16:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/why-wont-va-recognize-medical-cannabiss-role-in-treating-veterans-mental-health-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:353812889566",
+   "id": "rss:428572934747",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2308,7 +2477,7 @@
    "breaking": true
   },
   {
-   "id": "rss:748440505223",
+   "id": "rss:875793390566",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2333,7 +2502,7 @@
    "breaking": true
   },
   {
-   "id": "rss:996798774647",
+   "id": "rss:238993239471",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2358,32 +2527,7 @@
    "breaking": true
   },
   {
-   "id": "rss:411772564962",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Bipartisan Senators Revise Hemp Bill With New Regulations As Federal Ban Deadline Looms",
-   "url": "https://www.marijuanamoment.net/bipartisan-senators-revise-hemp-bill-with-new-regulations-as-federal-ban-deadline-looms/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 14:03:07 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/bipartisan-senators-revise-hemp-bill-with-new-regulations-as-federal-ban-deadline-looms/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:10378566300",
+   "id": "rss:437262069729",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2408,7 +2552,7 @@
    "breaking": true
   },
   {
-   "id": "rss:979519193537",
+   "id": "rss:686332658294",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2433,7 +2577,7 @@
    "breaking": true
   },
   {
-   "id": "rss:126627137256",
+   "id": "rss:74282435758",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2483,7 +2627,7 @@
    "breaking": true
   },
   {
-   "id": "rss:110603549341",
+   "id": "rss:207773222271",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2508,7 +2652,7 @@
    "breaking": true
   },
   {
-   "id": "rss:564752529077",
+   "id": "rss:583910536873",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2533,7 +2677,7 @@
    "breaking": true
   },
   {
-   "id": "rss:39280043855",
+   "id": "rss:464829410161",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2558,33 +2702,7 @@
    "breaking": true
   },
   {
-   "id": "rss:586680578435",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "Massachusetts Voters Overwhelmingly Reject Ballot Proposal Seeking To Repeal Marijuana Legalization",
-   "url": "https://norml.org/blog/2026/11/04/massachusetts-voters-overwhelmingly-reject-ballot-proposal-seeking-to-repeal-marijuana-legalization/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 04 Nov 2026 05:01:53 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/11/04/massachusetts-voters-overwhelmingly-reject-ballot-proposal-seeking-to-repeal-marijuana-legalization/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:239419807996",
+   "id": "rss:886357708915",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2609,22 +2727,22 @@
    "breaking": true
   },
   {
-   "id": "rss:270767135134",
+   "id": "rss:373046593419",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
    "own": false,
-   "title": "St. Louis, Missouri, Uses Cannabis Tax Revenue to Fund Cold-Weather Shelters",
-   "url": "https://ganjapreneur.com/st-louis-missouri-uses-cannabis-tax-revenue-to-fund-cold-weather-shelters/",
+   "title": "Indiana Cannabis Legalization Petition Collects Over 35,000 Signatures",
+   "url": "https://ganjapreneur.com/indiana-cannabis-legalization-petition-collects-over-35000-signatures/",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 16:22:10 +0000",
+   "published": "Mon, 07 Dec 2026 15:24:58 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/st-louis-missouri-uses-cannabis-tax-revenue-to-fund-cold-weather-shelters/",
+   "permalink": "https://ganjapreneur.com/indiana-cannabis-legalization-petition-collects-over-35000-signatures/",
    "lang": "en",
    "tags": [
     "cannabis",
@@ -2659,7 +2777,31 @@
    "breaking": true
   },
   {
-   "id": "rss:349801717617",
+   "id": "rss:937184528949",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Lost in Translation: Pedro Pascal Got High to Watch Bad Bunny’s Halftime Show. He Ended Up in It.",
+   "url": "https://hightimes.com/news/lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it/?utm_source=rss&utm_medium=rss&utm_campaign=lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 16:41:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it/?utm_source=rss&utm_medium=rss&utm_campaign=lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:957051071636",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2683,6 +2825,30 @@
    "breaking": true
   },
   {
+   "id": "rss:700007911753",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Getting Lit for the Festival of Lights: Hanukkah and Cannabis",
+   "url": "https://cannabisnow.com/hanukkah-cannabis/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 18:47:27 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/hanukkah-cannabis/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:f3BFK8zrzDU",
    "platform": "youtube",
    "source": "High Times",
@@ -2693,7 +2859,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/f3BFK8zrzDU",
    "thumbnail": "https://i3.ytimg.com/vi/f3BFK8zrzDU/hqdefault.jpg",
    "published": "2026-12-06T22:00:14+00:00",
-   "views": 316,
+   "views": 373,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2707,7 +2873,31 @@
    "breaking": true
   },
   {
-   "id": "rss:336243692076",
+   "id": "rss:542990933350",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
+   "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-07T19:15:02Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:155427579461",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2732,12 +2922,12 @@
    "breaking": true
   },
   {
-   "id": "rss:114770103785",
+   "id": "rss:271357668065",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
    "own": false,
-   "title": "The Flying Weed Pipe That Almost Took Off, Until a Defense Contractor Got in the Way",
+   "title": "The Flying Weed Pipe That Almost Took Off, Until a Defense Contractor Got in the Way, Its Maker Says",
    "url": "https://hightimes.com/culture/buzzbee-flying-weed-pipe-history/?utm_source=rss&utm_medium=rss&utm_campaign=buzzbee-flying-weed-pipe-history",
    "embed": "",
    "thumbnail": "",
@@ -2766,7 +2956,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/H2Sbm-4FkmE",
    "thumbnail": "https://i1.ytimg.com/vi/H2Sbm-4FkmE/hqdefault.jpg",
    "published": "2026-12-06T14:00:27+00:00",
-   "views": 737,
+   "views": 804,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2780,7 +2970,7 @@
    "breaking": true
   },
   {
-   "id": "rss:737543724270",
+   "id": "rss:354060589903",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2815,7 +3005,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/y0fQWIVf6ak",
    "thumbnail": "https://i2.ytimg.com/vi/y0fQWIVf6ak/hqdefault.jpg",
    "published": "2026-12-07T03:31:33+00:00",
-   "views": 125,
+   "views": 195,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2829,7 +3019,7 @@
    "breaking": true
   },
   {
-   "id": "rss:916049087859",
+   "id": "rss:637905249205",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2854,7 +3044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:48234770870",
+   "id": "rss:276761739150",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2878,7 +3068,76 @@
    "breaking": true
   },
   {
-   "id": "rss:638776007921",
+   "id": "rss:171975365420",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Does politics weaken solidarity between people of color? A study of 5,813 people offers an unexpected answer",
+   "url": "https://www.psypost.org/does-politics-weaken-solidarity-between-people-of-color-a-study-of-5813-people-offers-an-unexpected-answer/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 21:00:07 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/does-politics-weaken-solidarity-between-people-of-color-a-study-of-5813-people-offers-an-unexpected-answer/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:391530044264",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says parents who prize strict obedience tend to have young kids who struggle more to figure out what others think and feel",
+   "url": "https://www.psypost.org/psychology-says-parents-who-prize-strict-obedience-tend-to-have-young-kids-who-struggle-more-to-figure-out-what-others-think-and-feel/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 19:00:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-parents-who-prize-strict-obedience-tend-to-have-young-kids-who-struggle-more-to-figure-out-what-others-think-and-feel/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:284041682084",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Aggressive people tend to have lower self-esteem, but new research challenges what causes what",
+   "url": "https://www.psypost.org/aggressive-people-tend-to-have-lower-self-esteem-but-new-research-challenges-what-causes-what/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 17:00:04 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/aggressive-people-tend-to-have-lower-self-esteem-but-new-research-challenges-what-causes-what/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:144960116645",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2903,7 +3162,7 @@
    "breaking": true
   },
   {
-   "id": "rss:629954143625",
+   "id": "rss:190223212947",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2926,7 +3185,7 @@
    "breaking": false
   },
   {
-   "id": "rss:835731416928",
+   "id": "rss:689405922333",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2960,7 +3219,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
    "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
    "published": "2026-12-05T14:00:37+00:00",
-   "views": 3186,
+   "views": 3353,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2974,7 +3233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:840707099824",
+   "id": "rss:918467646417",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2997,76 +3256,7 @@
    "breaking": false
   },
   {
-   "id": "rss:430248299767",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "New VR research finds a surprising link between arm movement and visual learning",
-   "url": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 13:00:57 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:660575046692",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "According to psychology, it’s not outgoing people whose happiness is most tied to close friends — it’s the group everyone assumes is happiest on their own",
-   "url": "https://www.psypost.org/according-to-psychology-its-not-outgoing-people-whose-happiness-is-most-tied-to-close-friends-its-the-group-everyone-assumes-is-happiest-on-their-own/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 12:00:57 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/according-to-psychology-its-not-outgoing-people-whose-happiness-is-most-tied-to-close-friends-its-the-group-everyone-assumes-is-happiest-on-their-own/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:71230770313",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Who Americans filter out on dating sites is tied to an overlooked piece of state history, new study finds",
-   "url": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 11:00:54 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:470942809843",
+   "id": "rss:963219777172",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3100,7 +3290,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 1315,
+   "views": 1332,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3114,7 +3304,7 @@
    "breaking": true
   },
   {
-   "id": "rss:120317820454",
+   "id": "rss:873913551741",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3148,7 +3338,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 1043,
+   "views": 1067,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3162,7 +3352,7 @@
    "breaking": true
   },
   {
-   "id": "rss:720033257507",
+   "id": "rss:162358545664",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3186,7 +3376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:280217749893",
+   "id": "rss:677085828697",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3206,202 +3396,6 @@
    "tags": [
     "cannabis",
     "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:643432501473",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "New Jersey Bank Exits Cannabis Sector",
-   "url": "https://ganjapreneur.com/new-jersey-bank-exits-cannabis-sector/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 05:47:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/new-jersey-bank-exits-cannabis-sector/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:pkITCk_0bs4",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "N3ON on Being Single and Finding Peace | Spitfire with Shirley Ju",
-   "url": "https://www.youtube.com/watch?v=pkITCk_0bs4",
-   "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
-   "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
-   "published": "2026-12-01T21:00:00+00:00",
-   "views": 1189,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:771361638279",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "An Unsolved Murder and the History of Magic Truffles",
-   "url": "https://doubleblindmag.com/an-unsolved-murder-and-the-history-of-magic-truffles/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 02 Dec 2026 13:33:27 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/an-unsolved-murder-and-the-history-of-magic-truffles/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:612531014389",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Podcast: Usona’s Psilocybin Program Comes Under Fire, Helus Shares First Phase 3 Readout, Is Canada Outpacing the U.S. on Ibogaine?",
-   "url": "https://psychedelicalpha.com/news/podcast-usonas-psilocybin-program-comes-under-fire-helus-shares-first-phase-3-readout-is-canada-outpacing-the-u-s-on-ibogaine/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-30T13:10:29Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/podcast-usonas-psilocybin-program-comes-under-fire-helus-shares-first-phase-3-readout-is-canada-outpacing-the-u-s-on-ibogaine/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "usa",
-    "canada",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:lSqMZwEEeEI",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Usona’s Psilocybin Program Comes Under Fire, Helus Shares First Phase 3 Readout, Is Canada Outpac...",
-   "url": "https://www.youtube.com/watch?v=lSqMZwEEeEI",
-   "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
-   "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
-   "published": "2026-11-30T13:09:44+00:00",
-   "views": 65,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "canada",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:446315549225",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Jaunty’s Jaywalkers Put a THC Number on Every Puff",
-   "url": "https://cannabisnow.com/jaunty-jaywalkers-thc-per-puff/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 01 Dec 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/jaunty-jaywalkers-thc-per-puff/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:p9KYpH_k9vs",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Is Marijuana a Racist Word? Javier Hasse Weighs In",
-   "url": "https://www.youtube.com/shorts/p9KYpH_k9vs",
-   "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
-   "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
-   "published": "2026-11-30T21:00:05+00:00",
-   "views": 658,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:745407343966",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "High Times Strains of the Month: November 2026",
-   "url": "https://hightimes.com/strains/strains-of-the-month-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=strains-of-the-month-november-2026",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/strains/strains-of-the-month-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=strains-of-the-month-november-2026",
-   "lang": "en",
-   "tags": [
-    "cannabis",
     "breaking"
    ],
    "breaking": true
