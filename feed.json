@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T17:51:26Z",
- "mode": "full",
+ "generated": "2026-12-07T01:52:28Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:n44_zYe0PLE",
@@ -1867,7 +1867,7 @@
    "breaking": false
   },
   {
-   "id": "rss:466932651146",
+   "id": "rss:888835135730",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1895,7 +1895,7 @@
    "breaking": true
   },
   {
-   "id": "rss:349170751134",
+   "id": "rss:811690930297",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1922,7 +1922,7 @@
    "breaking": true
   },
   {
-   "id": "rss:741170533009",
+   "id": "rss:867281609833",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1948,7 +1948,7 @@
    "breaking": true
   },
   {
-   "id": "rss:920542691980",
+   "id": "rss:72045052334",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1974,7 +1974,7 @@
    "breaking": true
   },
   {
-   "id": "rss:829334469457",
+   "id": "rss:763751281",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2000,7 +2000,7 @@
    "breaking": true
   },
   {
-   "id": "rss:54573064230",
+   "id": "rss:961250953105",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2026,7 +2026,7 @@
    "breaking": true
   },
   {
-   "id": "rss:914396072478",
+   "id": "rss:225505557788",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2052,7 +2052,7 @@
    "breaking": true
   },
   {
-   "id": "rss:468127314483",
+   "id": "rss:228573663922",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2078,7 +2078,7 @@
    "breaking": true
   },
   {
-   "id": "rss:891721624612",
+   "id": "rss:209274239368",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2104,7 +2104,7 @@
    "breaking": true
   },
   {
-   "id": "rss:422845293010",
+   "id": "rss:550833718511",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2131,7 +2131,7 @@
    "breaking": true
   },
   {
-   "id": "rss:81467571340",
+   "id": "rss:426667504263",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2157,33 +2157,7 @@
    "breaking": true
   },
   {
-   "id": "rss:13546200113",
-   "platform": "article",
-   "source": "Talking Drugs",
-   "topic": "legalization",
-   "own": false,
-   "title": "Alabama Requires Monthly Pregnancy Tests for Medical Cannabis Patients",
-   "url": "https://www.talkingdrugs.org/alabama-requires-monthly-pregnancy-tests-for-all-medical-cannabis-patients/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 27 Nov 2026 14:12:37 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Talking Drugs",
-   "permalink": "https://www.talkingdrugs.org/alabama-requires-monthly-pregnancy-tests-for-all-medical-cannabis-patients/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:145024401209",
+   "id": "rss:798686082186",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2209,7 +2183,33 @@
    "breaking": true
   },
   {
-   "id": "rss:183786434514",
+   "id": "rss:677324498905",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "Alabama Requires Monthly Pregnancy Tests for Medical Cannabis Patients",
+   "url": "https://www.talkingdrugs.org/alabama-requires-monthly-pregnancy-tests-for-all-medical-cannabis-patients/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 27 Nov 2026 14:12:37 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/alabama-requires-monthly-pregnancy-tests-for-all-medical-cannabis-patients/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:992879128868",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2235,7 +2235,31 @@
    "breaking": true
   },
   {
-   "id": "rss:295659094872",
+   "id": "rss:202825368892",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "New research in rats strengthens the biological case for a THC-to-opioid gateway effect, with one major qualifier",
+   "url": "https://www.psypost.org/new-research-in-rats-strengthens-the-biological-case-for-a-thc-to-opioid-gateway-effect-with-one-major-qualifier/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 06 Dec 2026 21:00:50 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/new-research-in-rats-strengthens-the-biological-case-for-a-thc-to-opioid-gateway-effect-with-one-major-qualifier/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "cannabis"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:253981370638",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2260,7 +2284,7 @@
    "breaking": true
   },
   {
-   "id": "rss:700887287227",
+   "id": "rss:907035624433",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2285,7 +2309,7 @@
    "breaking": true
   },
   {
-   "id": "rss:109065671775",
+   "id": "rss:628948838657",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2310,7 +2334,7 @@
    "breaking": true
   },
   {
-   "id": "rss:174452526681",
+   "id": "rss:264394857663",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2335,7 +2359,7 @@
    "breaking": true
   },
   {
-   "id": "rss:431507401907",
+   "id": "rss:472324642138",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2360,7 +2384,7 @@
    "breaking": true
   },
   {
-   "id": "rss:418842688731",
+   "id": "rss:433775135027",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2385,7 +2409,7 @@
    "breaking": true
   },
   {
-   "id": "rss:373892765899",
+   "id": "rss:444129327410",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2410,7 +2434,7 @@
    "breaking": true
   },
   {
-   "id": "rss:383534329875",
+   "id": "rss:637759668864",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2435,7 +2459,7 @@
    "breaking": true
   },
   {
-   "id": "rss:899216294326",
+   "id": "rss:555108784795",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2485,7 +2509,7 @@
    "breaking": true
   },
   {
-   "id": "rss:437212272865",
+   "id": "rss:872063863312",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2510,7 +2534,7 @@
    "breaking": true
   },
   {
-   "id": "rss:75099384656",
+   "id": "rss:531047983595",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2535,7 +2559,7 @@
    "breaking": true
   },
   {
-   "id": "rss:672289954148",
+   "id": "rss:979237180604",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2560,7 +2584,7 @@
    "breaking": true
   },
   {
-   "id": "rss:434732029834",
+   "id": "rss:361175699003",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2586,7 +2610,7 @@
    "breaking": true
   },
   {
-   "id": "rss:330010134605",
+   "id": "rss:330901559299",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2611,7 +2635,7 @@
    "breaking": true
   },
   {
-   "id": "rss:468784252846",
+   "id": "rss:810848115499",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2661,7 +2685,31 @@
    "breaking": true
   },
   {
-   "id": "rss:362832613688",
+   "id": "yt:f3BFK8zrzDU",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Too Much Sobriety? Not on Higher Times 😮‍💨",
+   "url": "https://www.youtube.com/shorts/f3BFK8zrzDU",
+   "embed": "https://www.youtube-nocookie.com/embed/f3BFK8zrzDU",
+   "thumbnail": "https://i3.ytimg.com/vi/f3BFK8zrzDU/hqdefault.jpg",
+   "published": "2026-12-06T22:00:14+00:00",
+   "views": 147,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:263628158399",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2695,7 +2743,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/H2Sbm-4FkmE",
    "thumbnail": "https://i1.ytimg.com/vi/H2Sbm-4FkmE/hqdefault.jpg",
    "published": "2026-12-06T14:00:27+00:00",
-   "views": 415,
+   "views": 589,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2709,7 +2757,7 @@
    "breaking": true
   },
   {
-   "id": "rss:911589384052",
+   "id": "rss:551216189967",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2734,7 +2782,7 @@
    "breaking": true
   },
   {
-   "id": "rss:328169354268",
+   "id": "rss:684821621440",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2759,7 +2807,7 @@
    "breaking": true
   },
   {
-   "id": "rss:320704661294",
+   "id": "rss:566709211737",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2783,7 +2831,7 @@
    "breaking": true
   },
   {
-   "id": "rss:509741507909",
+   "id": "rss:339477539445",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2808,7 +2856,7 @@
    "breaking": true
   },
   {
-   "id": "rss:82683314540",
+   "id": "rss:262202419166",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2842,7 +2890,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
    "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
    "published": "2026-12-05T14:00:37+00:00",
-   "views": 2445,
+   "views": 2948,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2856,7 +2904,7 @@
    "breaking": true
   },
   {
-   "id": "rss:100155596577",
+   "id": "rss:646953255400",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2880,7 +2928,30 @@
    "breaking": true
   },
   {
-   "id": "rss:898387480193",
+   "id": "rss:972639622135",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Keeping sentimental items safely stored away might backfire in a surprising way, study suggests",
+   "url": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 06 Dec 2026 19:00:49 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:498772351751",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2904,7 +2975,7 @@
    "breaking": false
   },
   {
-   "id": "rss:33157684304",
+   "id": "rss:179740500688",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2937,7 +3008,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 1207,
+   "views": 1274,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2951,7 +3022,7 @@
    "breaking": true
   },
   {
-   "id": "rss:365880157606",
+   "id": "rss:496387150128",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2974,53 +3045,7 @@
    "breaking": false
   },
   {
-   "id": "rss:19746784617",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Your shopping habits may subtly reshape how you think about romantic commitment",
-   "url": "https://www.psypost.org/your-shopping-habits-may-subtly-reshape-how-you-think-about-romantic-commitment/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 14:00:41 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/your-shopping-habits-may-subtly-reshape-how-you-think-about-romantic-commitment/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:630500633793",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Scientists expected social media to link to teen depression and anxiety alike. It didn’t.",
-   "url": "https://www.psypost.org/scientists-expected-social-media-to-link-to-teen-depression-and-anxiety-alike-it-didnt/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 13:00:40 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/scientists-expected-social-media-to-link-to-teen-depression-and-anxiety-alike-it-didnt/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:354074675138",
+   "id": "rss:971856482579",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3054,7 +3079,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 969,
+   "views": 990,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3068,7 +3093,7 @@
    "breaking": true
   },
   {
-   "id": "rss:211018370006",
+   "id": "rss:193822742433",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3092,7 +3117,7 @@
    "breaking": true
   },
   {
-   "id": "rss:658775705706",
+   "id": "rss:701918544554",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3117,7 +3142,7 @@
    "breaking": true
   },
   {
-   "id": "rss:960703890514",
+   "id": "rss:643276350424",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3152,7 +3177,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
    "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
    "published": "2026-12-01T21:00:00+00:00",
-   "views": 1163,
+   "views": 1170,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3166,7 +3191,7 @@
    "breaking": true
   },
   {
-   "id": "rss:702334264311",
+   "id": "rss:153696330078",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3190,7 +3215,7 @@
    "breaking": true
   },
   {
-   "id": "rss:467517484120",
+   "id": "rss:270980451898",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3226,7 +3251,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
    "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
    "published": "2026-11-30T13:09:44+00:00",
-   "views": 64,
+   "views": 65,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3241,7 +3266,7 @@
    "breaking": true
   },
   {
-   "id": "rss:37842310907",
+   "id": "rss:646664079450",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3275,7 +3300,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
    "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
    "published": "2026-11-30T21:00:05+00:00",
-   "views": 637,
+   "views": 653,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3289,7 +3314,7 @@
    "breaking": true
   },
   {
-   "id": "rss:100342590819",
+   "id": "rss:521732890229",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3313,7 +3338,7 @@
    "breaking": true
   },
   {
-   "id": "rss:367382465920",
+   "id": "rss:118039907973",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3337,7 +3362,7 @@
    "breaking": true
   },
   {
-   "id": "rss:689674077859",
+   "id": "rss:355540180720",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3371,36 +3396,12 @@
    "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
    "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
    "published": "2026-11-29T22:00:28+00:00",
-   "views": 985,
+   "views": 997,
    "score": null,
    "comments": null,
    "vertical": true,
    "author": "High Times",
    "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:94926737668",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "America Loves Weed Now. It Still Doesn’t Want to See You Smoke It.",
-   "url": "https://hightimes.com/culture/america-loves-weed-doesnt-want-you-smoke-it-hippie-hill/?utm_source=rss&utm_medium=rss&utm_campaign=america-loves-weed-doesnt-want-you-smoke-it-hippie-hill",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 29 Nov 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/america-loves-weed-doesnt-want-you-smoke-it-hippie-hill/?utm_source=rss&utm_medium=rss&utm_campaign=america-loves-weed-doesnt-want-you-smoke-it-hippie-hill",
    "lang": "en",
    "tags": [
     "cannabis",
