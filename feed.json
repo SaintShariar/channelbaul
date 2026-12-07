@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:52:28Z",
+ "generated": "2026-12-07T15:12:48Z",
  "mode": "breaking",
  "items": [
   {
@@ -1867,7 +1867,7 @@
    "breaking": false
   },
   {
-   "id": "rss:888835135730",
+   "id": "rss:196410793326",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1895,7 +1895,7 @@
    "breaking": true
   },
   {
-   "id": "rss:811690930297",
+   "id": "rss:611191316270",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1922,33 +1922,33 @@
    "breaking": true
   },
   {
-   "id": "rss:867281609833",
+   "id": "rss:244342672989",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Medical Marijuana Companies Defend Trump’s Hemp CBD Medicare Coverage Plan From Challenge In Federal Court",
-   "url": "https://www.marijuanamoment.net/medical-marijuana-companies-defend-trumps-hemp-cbd-medicare-coverage-plan-from-challenge-in-federal-court/",
+   "title": "North Carolina Governor Says Plan For State-Run Marijuana Dispensaries Is Best Way To Protect Health And Safety",
+   "url": "https://www.marijuanamoment.net/north-carolina-governor-says-plan-for-state-run-marijuana-dispensaries-is-best-way-to-protect-health-and-safety/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 19:38:54 +0000",
+   "published": "Mon, 07 Dec 2026 13:49:55 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/medical-marijuana-companies-defend-trumps-hemp-cbd-medicare-coverage-plan-from-challenge-in-federal-court/",
+   "permalink": "https://www.marijuanamoment.net/north-carolina-governor-says-plan-for-state-run-marijuana-dispensaries-is-best-way-to-protect-health-and-safety/",
    "lang": "en",
    "tags": [
     "legalization",
     "cannabis",
-    "hemp",
+    "red_states",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:72045052334",
+   "id": "rss:159174286424",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1974,7 +1974,7 @@
    "breaking": true
   },
   {
-   "id": "rss:763751281",
+   "id": "rss:157585463887",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2000,7 +2000,7 @@
    "breaking": true
   },
   {
-   "id": "rss:961250953105",
+   "id": "rss:268908944975",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2026,7 +2026,7 @@
    "breaking": true
   },
   {
-   "id": "rss:225505557788",
+   "id": "rss:675272743507",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2052,7 +2052,7 @@
    "breaking": true
   },
   {
-   "id": "rss:228573663922",
+   "id": "rss:512550866632",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2078,7 +2078,7 @@
    "breaking": true
   },
   {
-   "id": "rss:209274239368",
+   "id": "rss:330949738122",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2104,34 +2104,7 @@
    "breaking": true
   },
   {
-   "id": "rss:550833718511",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "GOP-Controlled Senate Committee Announces Hearing On Chinese Role In U.S. Marijuana Market",
-   "url": "https://www.marijuanamoment.net/gop-controlled-senate-committee-announces-hearing-on-chinese-role-in-u-s-marijuana-market/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 12:45:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/gop-controlled-senate-committee-announces-hearing-on-chinese-role-in-u-s-marijuana-market/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:426667504263",
+   "id": "rss:502078155837",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2157,7 +2130,7 @@
    "breaking": true
   },
   {
-   "id": "rss:798686082186",
+   "id": "rss:464512977924",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2183,7 +2156,7 @@
    "breaking": true
   },
   {
-   "id": "rss:677324498905",
+   "id": "rss:55981787725",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2209,7 +2182,7 @@
    "breaking": true
   },
   {
-   "id": "rss:992879128868",
+   "id": "rss:653604844993",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2235,31 +2208,57 @@
    "breaking": true
   },
   {
-   "id": "rss:202825368892",
+   "id": "rss:16845759722",
    "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
    "own": false,
-   "title": "New research in rats strengthens the biological case for a THC-to-opioid gateway effect, with one major qualifier",
-   "url": "https://www.psypost.org/new-research-in-rats-strengthens-the-biological-case-for-a-thc-to-opioid-gateway-effect-with-one-major-qualifier/",
+   "title": "These States Are The Most Likely To Legalize Marijuana In 2027",
+   "url": "https://www.marijuanamoment.net/these-states-are-the-most-likely-to-legalize-marijuana-in-2027/",
    "embed": "",
    "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 21:00:50 +0000",
+   "published": "Mon, 07 Dec 2026 12:49:10 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/new-research-in-rats-strengthens-the-biological-case-for-a-thc-to-opioid-gateway-effect-with-one-major-qualifier/",
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/these-states-are-the-most-likely-to-legalize-marijuana-in-2027/",
    "lang": "en",
    "tags": [
-    "psychedelics",
-    "cannabis"
+    "legalization",
+    "cannabis",
+    "breaking"
    ],
-   "breaking": false
+   "breaking": true
   },
   {
-   "id": "rss:253981370638",
+   "id": "rss:941740162157",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Lawmakers scramble as hemp ban deadline approaches this week (Newsletter: December 7, 2026)",
+   "url": "https://www.marijuanamoment.net/lawmakers-scramble-as-hemp-ban-deadline-approaches-this-week-newsletter-december-7-2026/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 11:12:31 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/lawmakers-scramble-as-hemp-ban-deadline-approaches-this-week-newsletter-december-7-2026/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:98771413453",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2284,7 +2283,7 @@
    "breaking": true
   },
   {
-   "id": "rss:907035624433",
+   "id": "rss:353812889566",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2309,32 +2308,7 @@
    "breaking": true
   },
   {
-   "id": "rss:628948838657",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Cannabis companies should withdraw DEA applications, industry group says (Newsletter: December 4, 2026)",
-   "url": "https://www.marijuanamoment.net/cannabis-companies-should-withdraw-dea-applications-industry-group-says-newsletter-december-4-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 11:12:08 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/cannabis-companies-should-withdraw-dea-applications-industry-group-says-newsletter-december-4-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:264394857663",
+   "id": "rss:748440505223",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2359,7 +2333,7 @@
    "breaking": true
   },
   {
-   "id": "rss:472324642138",
+   "id": "rss:996798774647",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2384,7 +2358,7 @@
    "breaking": true
   },
   {
-   "id": "rss:433775135027",
+   "id": "rss:411772564962",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2409,7 +2383,7 @@
    "breaking": true
   },
   {
-   "id": "rss:444129327410",
+   "id": "rss:10378566300",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2434,7 +2408,7 @@
    "breaking": true
   },
   {
-   "id": "rss:637759668864",
+   "id": "rss:979519193537",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2459,7 +2433,7 @@
    "breaking": true
   },
   {
-   "id": "rss:555108784795",
+   "id": "rss:126627137256",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2509,7 +2483,7 @@
    "breaking": true
   },
   {
-   "id": "rss:872063863312",
+   "id": "rss:110603549341",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2534,7 +2508,7 @@
    "breaking": true
   },
   {
-   "id": "rss:531047983595",
+   "id": "rss:564752529077",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2559,7 +2533,7 @@
    "breaking": true
   },
   {
-   "id": "rss:979237180604",
+   "id": "rss:39280043855",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2584,7 +2558,7 @@
    "breaking": true
   },
   {
-   "id": "rss:361175699003",
+   "id": "rss:586680578435",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2610,7 +2584,7 @@
    "breaking": true
   },
   {
-   "id": "rss:330901559299",
+   "id": "rss:239419807996",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2635,7 +2609,7 @@
    "breaking": true
   },
   {
-   "id": "rss:810848115499",
+   "id": "rss:270767135134",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2685,6 +2659,30 @@
    "breaking": true
   },
   {
+   "id": "rss:349801717617",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Best Weed Isn’t Always the Strongest. Here’s How the Experts Judge It.",
+   "url": "https://hightimes.com/culture/best-weed-isnt-strongest-how-experts-judge-cannabis/?utm_source=rss&utm_medium=rss&utm_campaign=best-weed-isnt-strongest-how-experts-judge-cannabis",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/best-weed-isnt-strongest-how-experts-judge-cannabis/?utm_source=rss&utm_medium=rss&utm_campaign=best-weed-isnt-strongest-how-experts-judge-cannabis",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:f3BFK8zrzDU",
    "platform": "youtube",
    "source": "High Times",
@@ -2695,7 +2693,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/f3BFK8zrzDU",
    "thumbnail": "https://i3.ytimg.com/vi/f3BFK8zrzDU/hqdefault.jpg",
    "published": "2026-12-06T22:00:14+00:00",
-   "views": 147,
+   "views": 316,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2709,7 +2707,32 @@
    "breaking": true
   },
   {
-   "id": "rss:263628158399",
+   "id": "rss:336243692076",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Congo’s First Iboga Export Permit Goes to a US Drug Developer",
+   "url": "https://doubleblindmag.com/congos-first-iboga-export-permit-goes-to-a-us-drug-developer/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 13:33:31 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/congos-first-iboga-export-permit-goes-to-a-us-drug-developer/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:114770103785",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2743,7 +2766,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/H2Sbm-4FkmE",
    "thumbnail": "https://i1.ytimg.com/vi/H2Sbm-4FkmE/hqdefault.jpg",
    "published": "2026-12-06T14:00:27+00:00",
-   "views": 589,
+   "views": 737,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2757,7 +2780,7 @@
    "breaking": true
   },
   {
-   "id": "rss:551216189967",
+   "id": "rss:737543724270",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2782,7 +2805,31 @@
    "breaking": true
   },
   {
-   "id": "rss:684821621440",
+   "id": "yt:y0fQWIVf6ak",
+   "platform": "youtube",
+   "source": "The Cannabist",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Broncos crush Dolphins, 41-10, in most complete game of season",
+   "url": "https://www.youtube.com/watch?v=y0fQWIVf6ak",
+   "embed": "https://www.youtube-nocookie.com/embed/y0fQWIVf6ak",
+   "thumbnail": "https://i2.ytimg.com/vi/y0fQWIVf6ak/hqdefault.jpg",
+   "published": "2026-12-07T03:31:33+00:00",
+   "views": 125,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "The Cannabist",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:916049087859",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2807,7 +2854,7 @@
    "breaking": true
   },
   {
-   "id": "rss:566709211737",
+   "id": "rss:48234770870",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2831,7 +2878,7 @@
    "breaking": true
   },
   {
-   "id": "rss:339477539445",
+   "id": "rss:638776007921",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2856,7 +2903,30 @@
    "breaking": true
   },
   {
-   "id": "rss:262202419166",
+   "id": "rss:629954143625",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Jane Fonda, 88, started therapy to face her parenting regrets. Science backs her up.",
+   "url": "https://www.psypost.org/jane-fonda-88-started-therapy-to-face-her-parenting-regrets-science-backs-her-up/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 15:00:01 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/jane-fonda-88-started-therapy-to-face-her-parenting-regrets-science-backs-her-up/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:835731416928",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2890,7 +2960,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
    "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
    "published": "2026-12-05T14:00:37+00:00",
-   "views": 2948,
+   "views": 3186,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2904,7 +2974,99 @@
    "breaking": true
   },
   {
-   "id": "rss:646953255400",
+   "id": "rss:840707099824",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Neuroscientists spot a brain inefficiency in heavy short-video users that regular exercisers seem to sidestep",
+   "url": "https://www.psypost.org/neuroscientists-spot-a-brain-inefficiency-in-heavy-short-video-users-that-regular-exercisers-seem-to-sidestep/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 14:00:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/neuroscientists-spot-a-brain-inefficiency-in-heavy-short-video-users-that-regular-exercisers-seem-to-sidestep/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:430248299767",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "New VR research finds a surprising link between arm movement and visual learning",
+   "url": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 13:00:57 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:660575046692",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "According to psychology, it’s not outgoing people whose happiness is most tied to close friends — it’s the group everyone assumes is happiest on their own",
+   "url": "https://www.psypost.org/according-to-psychology-its-not-outgoing-people-whose-happiness-is-most-tied-to-close-friends-its-the-group-everyone-assumes-is-happiest-on-their-own/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 12:00:57 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/according-to-psychology-its-not-outgoing-people-whose-happiness-is-most-tied-to-close-friends-its-the-group-everyone-assumes-is-happiest-on-their-own/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:71230770313",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Who Americans filter out on dating sites is tied to an overlooked piece of state history, new study finds",
+   "url": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 11:00:54 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:470942809843",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2928,76 +3090,6 @@
    "breaking": true
   },
   {
-   "id": "rss:972639622135",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Keeping sentimental items safely stored away might backfire in a surprising way, study suggests",
-   "url": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 19:00:49 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:498772351751",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "New study links the appeal of Donald Trump and Elon Musk to an old New York political style",
-   "url": "https://www.psypost.org/new-study-links-the-appeal-of-donald-trump-and-elon-musk-to-an-old-new-york-political-style/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 17:00:44 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/new-study-links-the-appeal-of-donald-trump-and-elon-musk-to-an-old-new-york-political-style/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "usa"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:179740500688",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says the patience many 1970s kids feel in their 50s is real — just not for the reason nostalgia tells you",
-   "url": "https://www.psypost.org/psychology-says-the-patience-many-1970s-kids-feel-in-their-50s-is-real-just-not-for-the-reason-nostalgia-tells-you/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 16:30:32 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-the-patience-many-1970s-kids-feel-in-their-50s-is-real-just-not-for-the-reason-nostalgia-tells-you/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:FBbNlYIJGOE",
    "platform": "youtube",
    "source": "High Times",
@@ -3008,7 +3100,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 1274,
+   "views": 1315,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3022,30 +3114,7 @@
    "breaking": true
   },
   {
-   "id": "rss:496387150128",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says how close you cuddle at lights-out isn’t about your solo sleep style — it’s tied to something quieter you carry into bed",
-   "url": "https://www.psypost.org/psychology-says-how-close-you-cuddle-at-lights-out-isnt-about-your-solo-sleep-style-its-tied-to-something-quieter-you-carry-into-bed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 15:00:42 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-how-close-you-cuddle-at-lights-out-isnt-about-your-solo-sleep-style-its-tied-to-something-quieter-you-carry-into-bed/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:971856482579",
+   "id": "rss:120317820454",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3079,7 +3148,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 990,
+   "views": 1043,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3093,7 +3162,7 @@
    "breaking": true
   },
   {
-   "id": "rss:193822742433",
+   "id": "rss:720033257507",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3117,7 +3186,7 @@
    "breaking": true
   },
   {
-   "id": "rss:701918544554",
+   "id": "rss:280217749893",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3142,7 +3211,7 @@
    "breaking": true
   },
   {
-   "id": "rss:643276350424",
+   "id": "rss:643432501473",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3177,7 +3246,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/pkITCk_0bs4",
    "thumbnail": "https://i1.ytimg.com/vi/pkITCk_0bs4/hqdefault.jpg",
    "published": "2026-12-01T21:00:00+00:00",
-   "views": 1170,
+   "views": 1189,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3191,7 +3260,7 @@
    "breaking": true
   },
   {
-   "id": "rss:153696330078",
+   "id": "rss:771361638279",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3215,7 +3284,7 @@
    "breaking": true
   },
   {
-   "id": "rss:270980451898",
+   "id": "rss:612531014389",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3266,7 +3335,7 @@
    "breaking": true
   },
   {
-   "id": "rss:646664079450",
+   "id": "rss:446315549225",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3300,7 +3369,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p9KYpH_k9vs",
    "thumbnail": "https://i1.ytimg.com/vi/p9KYpH_k9vs/hqdefault.jpg",
    "published": "2026-11-30T21:00:05+00:00",
-   "views": 653,
+   "views": 658,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3314,7 +3383,7 @@
    "breaking": true
   },
   {
-   "id": "rss:521732890229",
+   "id": "rss:745407343966",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3330,78 +3399,6 @@
    "vertical": false,
    "author": "High Times",
    "permalink": "https://hightimes.com/strains/strains-of-the-month-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=strains-of-the-month-november-2026",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:118039907973",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
-   "url": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-12-01T14:00:05Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:355540180720",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Cannabis Connoisseur’s Guide to Holiday Parties",
-   "url": "https://cannabisnow.com/the-marijuana-smokers-guide-to-high-holiday-parties/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 30 Nov 2026 16:49:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/the-marijuana-smokers-guide-to-high-holiday-parties/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:D447gGCIlNE",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "From Tiger King to Cannabis: The Story of JT Barnett",
-   "url": "https://www.youtube.com/shorts/D447gGCIlNE",
-   "embed": "https://www.youtube-nocookie.com/embed/D447gGCIlNE",
-   "thumbnail": "https://i1.ytimg.com/vi/D447gGCIlNE/hqdefault.jpg",
-   "published": "2026-11-29T22:00:28+00:00",
-   "views": 997,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
    "lang": "en",
    "tags": [
     "cannabis",
