@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T22:50:23Z",
- "mode": "full",
+ "generated": "2026-12-08T05:00:47Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:l_DCsNQorgE",
@@ -1940,7 +1940,7 @@
    "breaking": false
   },
   {
-   "id": "rss:189285629367",
+   "id": "rss:410033602998",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1966,7 +1966,7 @@
    "breaking": true
   },
   {
-   "id": "rss:838676937124",
+   "id": "rss:197517344108",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -1992,7 +1992,7 @@
    "breaking": true
   },
   {
-   "id": "rss:401079847951",
+   "id": "rss:210074358356",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2018,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:204377401439",
+   "id": "rss:872712755930",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2044,7 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:601851735927",
+   "id": "rss:188967406517",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2070,7 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:580746252406",
+   "id": "rss:496880311102",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2096,7 +2096,7 @@
    "breaking": true
   },
   {
-   "id": "rss:847070167450",
+   "id": "rss:65383463879",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2122,7 +2122,7 @@
    "breaking": true
   },
   {
-   "id": "rss:964878405201",
+   "id": "rss:744295290991",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2148,7 +2148,7 @@
    "breaking": true
   },
   {
-   "id": "rss:464723007206",
+   "id": "rss:67687013105",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2174,7 +2174,7 @@
    "breaking": true
   },
   {
-   "id": "rss:384634191008",
+   "id": "rss:548159690214",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2200,7 +2200,7 @@
    "breaking": true
   },
   {
-   "id": "rss:53134104605",
+   "id": "rss:233680820429",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2226,7 +2226,7 @@
    "breaking": true
   },
   {
-   "id": "rss:885052815635",
+   "id": "rss:381898566503",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2251,7 +2251,7 @@
    "breaking": true
   },
   {
-   "id": "rss:494125345771",
+   "id": "rss:938061766903",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2277,7 +2277,7 @@
    "breaking": true
   },
   {
-   "id": "rss:199948159113",
+   "id": "rss:904707092795",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2302,7 +2302,7 @@
    "breaking": true
   },
   {
-   "id": "rss:55431992277",
+   "id": "rss:767945540665",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2327,7 +2327,7 @@
    "breaking": true
   },
   {
-   "id": "rss:464614419334",
+   "id": "rss:192920420105",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2362,7 +2362,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 15,
+   "views": 179,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2377,7 +2377,7 @@
    "breaking": true
   },
   {
-   "id": "rss:914664158947",
+   "id": "rss:673980496452",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2402,7 +2402,7 @@
    "breaking": true
   },
   {
-   "id": "rss:292065794275",
+   "id": "rss:563291571010",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2427,7 +2427,7 @@
    "breaking": true
   },
   {
-   "id": "rss:653243584265",
+   "id": "rss:954073732801",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2452,7 +2452,7 @@
    "breaking": true
   },
   {
-   "id": "rss:428572934747",
+   "id": "rss:567892540059",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2477,7 +2477,7 @@
    "breaking": true
   },
   {
-   "id": "rss:875793390566",
+   "id": "rss:261479473016",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2502,7 +2502,7 @@
    "breaking": true
   },
   {
-   "id": "rss:238993239471",
+   "id": "rss:16138377704",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2527,7 +2527,7 @@
    "breaking": true
   },
   {
-   "id": "rss:437262069729",
+   "id": "rss:151262349150",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2552,7 +2552,7 @@
    "breaking": true
   },
   {
-   "id": "rss:686332658294",
+   "id": "rss:377196197962",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2577,7 +2577,7 @@
    "breaking": true
   },
   {
-   "id": "rss:74282435758",
+   "id": "rss:486765806063",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2627,7 +2627,7 @@
    "breaking": true
   },
   {
-   "id": "rss:207773222271",
+   "id": "rss:740758484428",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2652,7 +2652,7 @@
    "breaking": true
   },
   {
-   "id": "rss:583910536873",
+   "id": "rss:446351067343",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2677,7 +2677,7 @@
    "breaking": true
   },
   {
-   "id": "rss:464829410161",
+   "id": "rss:293053297318",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2702,7 +2702,7 @@
    "breaking": true
   },
   {
-   "id": "rss:886357708915",
+   "id": "rss:107626869545",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2727,7 +2727,7 @@
    "breaking": true
   },
   {
-   "id": "rss:373046593419",
+   "id": "rss:332617363850",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2777,7 +2777,7 @@
    "breaking": true
   },
   {
-   "id": "rss:937184528949",
+   "id": "rss:350446663401",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2801,7 +2801,7 @@
    "breaking": true
   },
   {
-   "id": "rss:957051071636",
+   "id": "rss:391664481136",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2825,7 +2825,31 @@
    "breaking": true
   },
   {
-   "id": "rss:700007911753",
+   "id": "yt:GF34Os1pt80",
+   "platform": "youtube",
+   "source": "The Cannabist",
+   "topic": "cannabis",
+   "own": false,
+   "title": "ICE mistakenly detains social worker in Denver",
+   "url": "https://www.youtube.com/watch?v=GF34Os1pt80",
+   "embed": "https://www.youtube-nocookie.com/embed/GF34Os1pt80",
+   "thumbnail": "https://i4.ytimg.com/vi/GF34Os1pt80/hqdefault.jpg",
+   "published": "2026-12-08T02:02:34+00:00",
+   "views": 349,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "The Cannabist",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:490989245409",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2859,7 +2883,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/f3BFK8zrzDU",
    "thumbnail": "https://i3.ytimg.com/vi/f3BFK8zrzDU/hqdefault.jpg",
    "published": "2026-12-06T22:00:14+00:00",
-   "views": 373,
+   "views": 393,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2873,7 +2897,7 @@
    "breaking": true
   },
   {
-   "id": "rss:542990933350",
+   "id": "rss:73882034834",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2897,7 +2921,7 @@
    "breaking": true
   },
   {
-   "id": "rss:155427579461",
+   "id": "rss:569665428824",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2922,7 +2946,7 @@
    "breaking": true
   },
   {
-   "id": "rss:271357668065",
+   "id": "rss:414590805580",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2956,7 +2980,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/H2Sbm-4FkmE",
    "thumbnail": "https://i1.ytimg.com/vi/H2Sbm-4FkmE/hqdefault.jpg",
    "published": "2026-12-06T14:00:27+00:00",
-   "views": 804,
+   "views": 846,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2970,7 +2994,7 @@
    "breaking": true
   },
   {
-   "id": "rss:354060589903",
+   "id": "rss:210732344736",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3005,7 +3029,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/y0fQWIVf6ak",
    "thumbnail": "https://i2.ytimg.com/vi/y0fQWIVf6ak/hqdefault.jpg",
    "published": "2026-12-07T03:31:33+00:00",
-   "views": 195,
+   "views": 242,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3019,7 +3043,7 @@
    "breaking": true
   },
   {
-   "id": "rss:637905249205",
+   "id": "rss:671937212146",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3044,7 +3068,7 @@
    "breaking": true
   },
   {
-   "id": "rss:276761739150",
+   "id": "rss:885972799806",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3068,7 +3092,30 @@
    "breaking": true
   },
   {
-   "id": "rss:171975365420",
+   "id": "rss:288847269687",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Women perceive rivals as more flirtatious after smelling compound found in male sweat, study finds",
+   "url": "https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 23:00:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:177306531807",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3091,7 +3138,7 @@
    "breaking": false
   },
   {
-   "id": "rss:391530044264",
+   "id": "rss:40357755325",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3114,7 +3161,7 @@
    "breaking": false
   },
   {
-   "id": "rss:284041682084",
+   "id": "rss:637463431397",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3137,7 +3184,7 @@
    "breaking": false
   },
   {
-   "id": "rss:144960116645",
+   "id": "rss:52734958631",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3162,7 +3209,7 @@
    "breaking": true
   },
   {
-   "id": "rss:190223212947",
+   "id": "rss:507271646958",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3185,7 +3232,7 @@
    "breaking": false
   },
   {
-   "id": "rss:689405922333",
+   "id": "rss:219515214577",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3219,7 +3266,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
    "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
    "published": "2026-12-05T14:00:37+00:00",
-   "views": 3353,
+   "views": 3404,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3233,30 +3280,7 @@
    "breaking": true
   },
   {
-   "id": "rss:918467646417",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Neuroscientists spot a brain inefficiency in heavy short-video users that regular exercisers seem to sidestep",
-   "url": "https://www.psypost.org/neuroscientists-spot-a-brain-inefficiency-in-heavy-short-video-users-that-regular-exercisers-seem-to-sidestep/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 14:00:58 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/neuroscientists-spot-a-brain-inefficiency-in-heavy-short-video-users-that-regular-exercisers-seem-to-sidestep/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:963219777172",
+   "id": "rss:387216363060",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3290,7 +3314,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
    "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
    "published": "2026-12-04T15:30:24+00:00",
-   "views": 1332,
+   "views": 1359,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3304,7 +3328,7 @@
    "breaking": true
   },
   {
-   "id": "rss:873913551741",
+   "id": "rss:457733185900",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3338,7 +3362,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
    "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
    "published": "2026-12-03T21:00:14+00:00",
-   "views": 1067,
+   "views": 1088,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3352,7 +3376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:162358545664",
+   "id": "rss:14820913202",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3371,31 +3395,6 @@
    "lang": "en",
    "tags": [
     "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:677085828697",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "New Jersey Bill Would Bar First Responders from Off-Duty Cannabis Use",
-   "url": "https://ganjapreneur.com/new-jersey-bill-would-bar-first-responders-from-off-duty-cannabis-use/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 03 Dec 2026 05:54:17 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/new-jersey-bill-would-bar-first-responders-from-off-duty-cannabis-use/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
     "breaking"
    ],
    "breaking": true
