@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T20:23:44Z",
- "mode": "breaking",
+ "generated": "2026-12-08T21:21:12Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:l_DCsNQorgE",
@@ -203,7 +203,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 367,
+   "views": 376,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -321,7 +321,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uK5aA4yNFa8",
    "thumbnail": "https://i2.ytimg.com/vi/uK5aA4yNFa8/hqdefault.jpg",
    "published": "2026-11-21T18:10:51+00:00",
-   "views": 8,
+   "views": 10,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -1940,7 +1940,7 @@
    "breaking": false
   },
   {
-   "id": "rss:407598710076",
+   "id": "rss:935721742676",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1966,7 +1966,7 @@
    "breaking": true
   },
   {
-   "id": "rss:953391033922",
+   "id": "rss:360775459131",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1992,7 +1992,7 @@
    "breaking": true
   },
   {
-   "id": "rss:966551666406",
+   "id": "rss:183096854596",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2018,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:226079319521",
+   "id": "rss:772953261091",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2044,7 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:324293321727",
+   "id": "rss:480921961740",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2070,7 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:79602821035",
+   "id": "rss:308290773364",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2096,7 +2096,7 @@
    "breaking": true
   },
   {
-   "id": "rss:41719953031",
+   "id": "rss:993580096725",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2122,7 +2122,7 @@
    "breaking": true
   },
   {
-   "id": "rss:951894234900",
+   "id": "rss:49286228894",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2148,7 +2148,7 @@
    "breaking": true
   },
   {
-   "id": "rss:48035819702",
+   "id": "rss:542192039369",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2173,7 +2173,7 @@
    "breaking": true
   },
   {
-   "id": "rss:782625169425",
+   "id": "rss:588288710045",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2198,7 +2198,7 @@
    "breaking": true
   },
   {
-   "id": "rss:21493400834",
+   "id": "rss:833020950925",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2223,7 +2223,7 @@
    "breaking": true
   },
   {
-   "id": "rss:455610535865",
+   "id": "rss:565099012941",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2248,7 +2248,7 @@
    "breaking": true
   },
   {
-   "id": "rss:102379785554",
+   "id": "rss:410286166166",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2274,7 +2274,7 @@
    "breaking": true
   },
   {
-   "id": "rss:726889588655",
+   "id": "rss:433900381167",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2299,7 +2299,7 @@
    "breaking": true
   },
   {
-   "id": "rss:912358416131",
+   "id": "rss:309086378125",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2349,7 +2349,7 @@
    "breaking": true
   },
   {
-   "id": "rss:631757841723",
+   "id": "rss:720313816971",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2374,7 +2374,7 @@
    "breaking": true
   },
   {
-   "id": "rss:934783977380",
+   "id": "rss:49257524052",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2399,7 +2399,7 @@
    "breaking": true
   },
   {
-   "id": "rss:657864661187",
+   "id": "rss:361360736884",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2424,7 +2424,7 @@
    "breaking": true
   },
   {
-   "id": "rss:276301150251",
+   "id": "rss:249236997261",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2449,7 +2449,7 @@
    "breaking": true
   },
   {
-   "id": "rss:136777032335",
+   "id": "rss:742737029095",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2474,7 +2474,7 @@
    "breaking": true
   },
   {
-   "id": "rss:325006409606",
+   "id": "rss:144225217011",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2499,7 +2499,7 @@
    "breaking": true
   },
   {
-   "id": "rss:641148069916",
+   "id": "rss:931645919987",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2524,7 +2524,7 @@
    "breaking": true
   },
   {
-   "id": "rss:483661797714",
+   "id": "rss:378154651969",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2549,7 +2549,7 @@
    "breaking": true
   },
   {
-   "id": "rss:50493457346",
+   "id": "rss:860031178744",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2574,7 +2574,7 @@
    "breaking": true
   },
   {
-   "id": "rss:406800915733",
+   "id": "rss:506625291593",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2624,7 +2624,7 @@
    "breaking": true
   },
   {
-   "id": "rss:322409109912",
+   "id": "rss:135760900965",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2649,7 +2649,7 @@
    "breaking": true
   },
   {
-   "id": "rss:942418100533",
+   "id": "rss:799902204106",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2674,7 +2674,7 @@
    "breaking": true
   },
   {
-   "id": "rss:929544701632",
+   "id": "rss:502908511716",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2699,7 +2699,7 @@
    "breaking": true
   },
   {
-   "id": "rss:694818196352",
+   "id": "rss:178167172298",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2724,7 +2724,7 @@
    "breaking": true
   },
   {
-   "id": "rss:864851329494",
+   "id": "rss:177600876627",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2749,7 +2749,7 @@
    "breaking": true
   },
   {
-   "id": "rss:785393887925",
+   "id": "rss:919300172991",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2799,7 +2799,31 @@
    "breaking": true
   },
   {
-   "id": "rss:487852275070",
+   "id": "yt:turXUcu5T58",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Scott Storch on Cannabis, Music and His Most Memorable Session | Spitfire with Shirley Ju",
+   "url": "https://www.youtube.com/watch?v=turXUcu5T58",
+   "embed": "https://www.youtube-nocookie.com/embed/turXUcu5T58",
+   "thumbnail": "https://i1.ytimg.com/vi/turXUcu5T58/hqdefault.jpg",
+   "published": "2026-12-08T21:00:13+00:00",
+   "views": 15,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:721405735645",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2833,7 +2857,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/J5a8MpyEek8",
    "thumbnail": "https://i3.ytimg.com/vi/J5a8MpyEek8/hqdefault.jpg",
    "published": "2026-12-08T19:14:11+00:00",
-   "views": 13,
+   "views": 36,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2848,7 +2872,7 @@
    "breaking": true
   },
   {
-   "id": "rss:217630620838",
+   "id": "rss:955848245700",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2872,7 +2896,7 @@
    "breaking": true
   },
   {
-   "id": "rss:508224044919",
+   "id": "rss:867734733343",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2896,7 +2920,7 @@
    "breaking": true
   },
   {
-   "id": "rss:775756221299",
+   "id": "rss:982358931065",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2920,7 +2944,7 @@
    "breaking": true
   },
   {
-   "id": "rss:614292415117",
+   "id": "rss:524858663862",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2954,7 +2978,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/GF34Os1pt80",
    "thumbnail": "https://i4.ytimg.com/vi/GF34Os1pt80/hqdefault.jpg",
    "published": "2026-12-08T02:02:34+00:00",
-   "views": 1380,
+   "views": 1553,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2968,7 +2992,7 @@
    "breaking": true
   },
   {
-   "id": "rss:989964841570",
+   "id": "rss:830402661091",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3002,7 +3026,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/f3BFK8zrzDU",
    "thumbnail": "https://i3.ytimg.com/vi/f3BFK8zrzDU/hqdefault.jpg",
    "published": "2026-12-06T22:00:14+00:00",
-   "views": 433,
+   "views": 445,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3016,7 +3040,30 @@
    "breaking": true
   },
   {
-   "id": "rss:153977692237",
+   "id": "rss:399872622347",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says cuddling tight at bedtime isn’t strongly linked to happier relationships — a much simpler nightly habit is",
+   "url": "https://www.psypost.org/psychology-says-cuddling-tight-at-bedtime-wasnt-strongly-linked-to-happier-relationships-a-much-simpler-nightly-habit-was/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 08 Dec 2026 21:00:38 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-cuddling-tight-at-bedtime-wasnt-strongly-linked-to-happier-relationships-a-much-simpler-nightly-habit-was/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:238214111651",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3040,7 +3087,7 @@
    "breaking": true
   },
   {
-   "id": "rss:617434019343",
+   "id": "rss:267038024823",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3063,7 +3110,7 @@
    "breaking": false
   },
   {
-   "id": "rss:162696955536",
+   "id": "rss:405922824654",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3086,7 +3133,7 @@
    "breaking": false
   },
   {
-   "id": "rss:775876861796",
+   "id": "rss:457839128361",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3111,7 +3158,7 @@
    "breaking": true
   },
   {
-   "id": "rss:764064567438",
+   "id": "rss:707439152077",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3134,7 +3181,7 @@
    "breaking": false
   },
   {
-   "id": "rss:21968849586",
+   "id": "rss:143409026789",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3157,7 +3204,7 @@
    "breaking": false
   },
   {
-   "id": "rss:635751921741",
+   "id": "rss:666836829621",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3191,7 +3238,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/H2Sbm-4FkmE",
    "thumbnail": "https://i1.ytimg.com/vi/H2Sbm-4FkmE/hqdefault.jpg",
    "published": "2026-12-06T14:00:27+00:00",
-   "views": 906,
+   "views": 907,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3205,29 +3252,6 @@
    "breaking": true
   },
   {
-   "id": "rss:60729547154",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Your dog’s reaction to the smell of fear may trace back to a time before domestication",
-   "url": "https://www.psypost.org/your-dogs-reaction-to-the-smell-of-fear-may-trace-back-to-a-time-before-domestication/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 08 Dec 2026 14:00:25 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/your-dogs-reaction-to-the-smell-of-fear-may-trace-back-to-a-time-before-domestication/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:y0fQWIVf6ak",
    "platform": "youtube",
    "source": "The Cannabist",
@@ -3238,7 +3262,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/y0fQWIVf6ak",
    "thumbnail": "https://i2.ytimg.com/vi/y0fQWIVf6ak/hqdefault.jpg",
    "published": "2026-12-07T03:31:33+00:00",
-   "views": 259,
+   "views": 260,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3252,7 +3276,7 @@
    "breaking": true
   },
   {
-   "id": "rss:151129414854",
+   "id": "rss:577835123008",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3277,7 +3301,7 @@
    "breaking": true
   },
   {
-   "id": "rss:693139492660",
+   "id": "rss:65182175904",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3301,7 +3325,7 @@
    "breaking": true
   },
   {
-   "id": "rss:271076642100",
+   "id": "rss:219811805055",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3326,7 +3350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:926350056291",
+   "id": "rss:547411854846",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3360,36 +3384,12 @@
    "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
    "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
    "published": "2026-12-05T14:00:37+00:00",
-   "views": 3650,
+   "views": 3680,
    "score": null,
    "comments": null,
    "vertical": true,
    "author": "High Times",
    "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:573872998416",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "What Does the Future Hold for the Global Cannabis Industry?",
-   "url": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 05 Dec 2026 11:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
    "lang": "en",
    "tags": [
     "cannabis",
