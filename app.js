@@ -1395,7 +1395,7 @@ function render() {
     else if (state.section === "shorts") body = shorts();
     else if (state.section === "wall") body = wall();
     else if (state.section === "shop") body = shop();
-    else if (state.section === "hemp" && window.CBHemp) body = window.CBHemp.view({ newsHtml: hempClips() });
+    else if (state.section === "hemp" && window.CBHemp) body = window.CBHemp.view({ newsHtml: hempClips(), page: state.hempPage || "" });
   } catch (err) {
     console.error("Channelbaul render section failed", err);
     state.section = "home";
@@ -1466,7 +1466,7 @@ function measureBar() {
 }
 
 function updateHash(active) {
-  const hash = active ? `#v=${active.id}` : state.section === "home" ? "" : `#${state.section}`;
+  const hash = active ? `#v=${active.id}` : state.section === "home" ? "" : state.section === "hemp" && state.hempPage ? `#hemp/${state.hempPage}` : `#${state.section}`;
   if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
 }
 
@@ -2631,6 +2631,7 @@ function toast(message) {
 
 function go(section) {
   state.section = section;
+  state.hempPage = "";
   state.activeId = null;
   state.playing = false;
   state.friend = null;
@@ -2769,6 +2770,14 @@ function openUpload(tab) {
   state.overlay = { type: "upload", tab };
   renderOverlay();
 }
+
+window.CBWallUpload = (file, title, caption) => {
+  if (!file || !String(file.type || "").startsWith("video/")) return false;
+  if (state.deviceDraft?.url) URL.revokeObjectURL(state.deviceDraft.url);
+  state.deviceDraft = { file, url: URL.createObjectURL(file), title: title || "My hemp story", caption: caption || "" };
+  openUpload("device");
+  return true;
+};
 
 function closeOverlay() {
   if (state.overlay?.type === "upload" && state.deviceDraft?.url && !state.deviceDraft.saved) {
@@ -3239,6 +3248,10 @@ function readHash() {
     state.section = "wall";
     state.friend = h.slice(2);
     state.activeId = null;
+  } else if (window.CBHemp && (h === "hemp" || h.startsWith("hemp/"))) {
+    state.section = "hemp";
+    state.activeId = null;
+    state.hempPage = h.slice(5).replace(/[^a-z0-9/-]/gi, "").replace(/\/+$/, "");
   } else if (SECTIONS.includes(h)) {
     state.section = h;
     state.activeId = null;
@@ -3332,8 +3345,10 @@ async function loadUploads() {
 }
 
 window.addEventListener("hashchange", () => {
+  const before = `${state.section}|${state.hempPage || ""}|${state.activeId || ""}`;
   readHash();
   safeRender();
+  if (`${state.section}|${state.hempPage || ""}|${state.activeId || ""}` !== before && app) app.scrollTop = 0;
 });
 
 async function refreshAfterData() {
