@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T21:21:12Z",
- "mode": "full",
+ "generated": "2026-12-09T11:14:20Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:l_DCsNQorgE",
@@ -1940,7 +1940,7 @@
    "breaking": false
   },
   {
-   "id": "rss:935721742676",
+   "id": "rss:962002376351",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1966,7 +1966,7 @@
    "breaking": true
   },
   {
-   "id": "rss:360775459131",
+   "id": "rss:547813746003",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1992,7 +1992,7 @@
    "breaking": true
   },
   {
-   "id": "rss:183096854596",
+   "id": "rss:872666502991",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2018,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:772953261091",
+   "id": "rss:280237514058",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2044,7 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:480921961740",
+   "id": "rss:425599455170",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2070,7 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:308290773364",
+   "id": "rss:533982610990",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2096,7 +2096,7 @@
    "breaking": true
   },
   {
-   "id": "rss:993580096725",
+   "id": "rss:510501215582",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2122,7 +2122,7 @@
    "breaking": true
   },
   {
-   "id": "rss:49286228894",
+   "id": "rss:990666576308",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2148,7 +2148,7 @@
    "breaking": true
   },
   {
-   "id": "rss:542192039369",
+   "id": "rss:149929219862",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2173,7 +2173,32 @@
    "breaking": true
   },
   {
-   "id": "rss:588288710045",
+   "id": "rss:798990240695",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Court lets DEA cannabis biz restrictions take effect (Newsletter: December 9, 2026)",
+   "url": "https://www.marijuanamoment.net/court-lets-dea-cannabis-biz-restrictions-take-effect-newsletter-december-9-2026/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 09 Dec 2026 11:12:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/court-lets-dea-cannabis-biz-restrictions-take-effect-newsletter-december-9-2026/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:919764014600",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2198,7 +2223,7 @@
    "breaking": true
   },
   {
-   "id": "rss:833020950925",
+   "id": "rss:118113747498",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2223,7 +2248,7 @@
    "breaking": true
   },
   {
-   "id": "rss:565099012941",
+   "id": "rss:147840978054",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2248,7 +2273,7 @@
    "breaking": true
   },
   {
-   "id": "rss:410286166166",
+   "id": "rss:786945977416",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2274,32 +2299,7 @@
    "breaking": true
   },
   {
-   "id": "rss:433900381167",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "DEA’s Marijuana Rescheduling Process Is Charting A Path Toward Corporate Market Capture (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/deas-marijuana-rescheduling-process-is-charting-a-path-toward-corporate-market-capture-op-ed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 18:09:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/deas-marijuana-rescheduling-process-is-charting-a-path-toward-corporate-market-capture-op-ed/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:309086378125",
+   "id": "rss:358951012526",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2334,7 +2334,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 399,
+   "views": 879,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2349,7 +2349,7 @@
    "breaking": true
   },
   {
-   "id": "rss:720313816971",
+   "id": "rss:93884666121",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2374,7 +2374,7 @@
    "breaking": true
   },
   {
-   "id": "rss:49257524052",
+   "id": "rss:662834449163",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2399,7 +2399,7 @@
    "breaking": true
   },
   {
-   "id": "rss:361360736884",
+   "id": "rss:103367809648",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2424,7 +2424,7 @@
    "breaking": true
   },
   {
-   "id": "rss:249236997261",
+   "id": "rss:265705819904",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2449,7 +2449,7 @@
    "breaking": true
   },
   {
-   "id": "rss:742737029095",
+   "id": "rss:921894389902",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2474,7 +2474,7 @@
    "breaking": true
   },
   {
-   "id": "rss:144225217011",
+   "id": "rss:537406557413",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2499,7 +2499,7 @@
    "breaking": true
   },
   {
-   "id": "rss:931645919987",
+   "id": "rss:216212063776",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2524,7 +2524,7 @@
    "breaking": true
   },
   {
-   "id": "rss:378154651969",
+   "id": "rss:66655873841",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2549,7 +2549,7 @@
    "breaking": true
   },
   {
-   "id": "rss:860031178744",
+   "id": "rss:791214574485",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2574,7 +2574,7 @@
    "breaking": true
   },
   {
-   "id": "rss:506625291593",
+   "id": "rss:899169595894",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2624,7 +2624,7 @@
    "breaking": true
   },
   {
-   "id": "rss:135760900965",
+   "id": "rss:943458816899",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2649,7 +2649,7 @@
    "breaking": true
   },
   {
-   "id": "rss:799902204106",
+   "id": "rss:975543054201",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2674,7 +2674,7 @@
    "breaking": true
   },
   {
-   "id": "rss:502908511716",
+   "id": "rss:195115989524",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2699,7 +2699,7 @@
    "breaking": true
   },
   {
-   "id": "rss:178167172298",
+   "id": "rss:195867975452",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2724,7 +2724,7 @@
    "breaking": true
   },
   {
-   "id": "rss:177600876627",
+   "id": "rss:33888042013",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2749,7 +2749,7 @@
    "breaking": true
   },
   {
-   "id": "rss:919300172991",
+   "id": "rss:516243080968",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2809,7 +2809,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/turXUcu5T58",
    "thumbnail": "https://i1.ytimg.com/vi/turXUcu5T58/hqdefault.jpg",
    "published": "2026-12-08T21:00:13+00:00",
-   "views": 15,
+   "views": 934,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2823,7 +2823,7 @@
    "breaking": true
   },
   {
-   "id": "rss:721405735645",
+   "id": "rss:280208000250",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2857,7 +2857,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/J5a8MpyEek8",
    "thumbnail": "https://i3.ytimg.com/vi/J5a8MpyEek8/hqdefault.jpg",
    "published": "2026-12-08T19:14:11+00:00",
-   "views": 36,
+   "views": 3758,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2872,7 +2872,7 @@
    "breaking": true
   },
   {
-   "id": "rss:955848245700",
+   "id": "rss:954078879489",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2896,7 +2896,7 @@
    "breaking": true
   },
   {
-   "id": "rss:867734733343",
+   "id": "rss:848890225645",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2920,7 +2920,7 @@
    "breaking": true
   },
   {
-   "id": "rss:982358931065",
+   "id": "rss:820840996528",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2944,7 +2944,7 @@
    "breaking": true
   },
   {
-   "id": "rss:524858663862",
+   "id": "rss:188190213953",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2968,6 +2968,29 @@
    "breaking": true
   },
   {
+   "id": "rss:998325613620",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychologists analyzed nearly 1 million Facebook likes and found what truly predicts a movie audience’s personality",
+   "url": "https://www.psypost.org/psychologists-analyzed-nearly-1-million-facebook-likes-and-found-what-truly-predicts-a-movie-audiences-personality/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 09 Dec 2026 11:00:52 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychologists-analyzed-nearly-1-million-facebook-likes-and-found-what-truly-predicts-a-movie-audiences-personality/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:GF34Os1pt80",
    "platform": "youtube",
    "source": "The Cannabist",
@@ -2978,7 +3001,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/GF34Os1pt80",
    "thumbnail": "https://i4.ytimg.com/vi/GF34Os1pt80/hqdefault.jpg",
    "published": "2026-12-08T02:02:34+00:00",
-   "views": 1553,
+   "views": 2223,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2992,7 +3015,7 @@
    "breaking": true
   },
   {
-   "id": "rss:830402661091",
+   "id": "rss:572821635378",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3016,6 +3039,52 @@
    "breaking": true
   },
   {
+   "id": "rss:299462411817",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology explains why putting off sleep hits many people hardest on Monday and Tuesday nights — and it isn’t a lack of self-control",
+   "url": "https://www.psypost.org/psychology-explains-why-putting-off-sleep-hits-many-people-hardest-on-monday-and-tuesday-nights-and-it-isnt-a-lack-of-self-control/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 09 Dec 2026 01:00:42 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-explains-why-putting-off-sleep-hits-many-people-hardest-on-monday-and-tuesday-nights-and-it-isnt-a-lack-of-self-control/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:477812657007",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Martial arts training does not reduce youth aggression, study finds",
+   "url": "https://www.psypost.org/martial-arts-training-does-not-reduce-youth-aggression-study-finds/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 08 Dec 2026 23:00:45 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/martial-arts-training-does-not-reduce-youth-aggression-study-finds/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:f3BFK8zrzDU",
    "platform": "youtube",
    "source": "High Times",
@@ -3026,7 +3095,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/f3BFK8zrzDU",
    "thumbnail": "https://i3.ytimg.com/vi/f3BFK8zrzDU/hqdefault.jpg",
    "published": "2026-12-06T22:00:14+00:00",
-   "views": 445,
+   "views": 471,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3040,7 +3109,7 @@
    "breaking": true
   },
   {
-   "id": "rss:399872622347",
+   "id": "rss:407376613272",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3063,7 +3132,7 @@
    "breaking": false
   },
   {
-   "id": "rss:238214111651",
+   "id": "rss:851658847731",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3087,7 +3156,7 @@
    "breaking": true
   },
   {
-   "id": "rss:267038024823",
+   "id": "rss:193849067845",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3110,30 +3179,7 @@
    "breaking": false
   },
   {
-   "id": "rss:405922824654",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Backlash quickly erupts over new vaccine-autism study as journal vows investigation",
-   "url": "https://www.psypost.org/backlash-quickly-erupts-over-new-vaccine-autism-study-as-journal-vows-investigation/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 08 Dec 2026 17:38:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/backlash-quickly-erupts-over-new-vaccine-autism-study-as-journal-vows-investigation/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:457839128361",
+   "id": "rss:31300452819",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3158,53 +3204,7 @@
    "breaking": true
   },
   {
-   "id": "rss:707439152077",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Do nonbinary pronouns on a resume hurt job applicants? New research suggests it depends on a key factor",
-   "url": "https://www.psypost.org/do-nonbinary-pronouns-on-a-resume-hurt-job-applicants-new-research-suggests-it-depends-on-a-key-factor/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 08 Dec 2026 17:00:34 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/do-nonbinary-pronouns-on-a-resume-hurt-job-applicants-new-research-suggests-it-depends-on-a-key-factor/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:143409026789",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Two unhealthy habits stand out among middle-aged and older adults with ADHD",
-   "url": "https://www.psypost.org/two-unhealthy-habits-stand-out-among-middle-aged-and-older-adults-with-adhd/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 08 Dec 2026 15:00:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/two-unhealthy-habits-stand-out-among-middle-aged-and-older-adults-with-adhd/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:666836829621",
+   "id": "rss:338822461088",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3238,7 +3238,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/H2Sbm-4FkmE",
    "thumbnail": "https://i1.ytimg.com/vi/H2Sbm-4FkmE/hqdefault.jpg",
    "published": "2026-12-06T14:00:27+00:00",
-   "views": 907,
+   "views": 959,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3262,7 +3262,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/y0fQWIVf6ak",
    "thumbnail": "https://i2.ytimg.com/vi/y0fQWIVf6ak/hqdefault.jpg",
    "published": "2026-12-07T03:31:33+00:00",
-   "views": 260,
+   "views": 269,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3276,7 +3276,7 @@
    "breaking": true
   },
   {
-   "id": "rss:577835123008",
+   "id": "rss:16128008805",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3301,7 +3301,7 @@
    "breaking": true
   },
   {
-   "id": "rss:65182175904",
+   "id": "rss:992642846788",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3325,7 +3325,7 @@
    "breaking": true
   },
   {
-   "id": "rss:219811805055",
+   "id": "rss:426232365632",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3350,7 +3350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:547411854846",
+   "id": "rss:692823276783",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3384,7 +3384,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
    "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
    "published": "2026-12-05T14:00:37+00:00",
-   "views": 3680,
+   "views": 3947,
    "score": null,
    "comments": null,
    "vertical": true,
