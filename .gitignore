@@ -17,3 +17,4 @@ media/own/*.ytdl
 media/own/*.f*.mp4
 media/own/*.f*.m4a
 
+.congress-cache/

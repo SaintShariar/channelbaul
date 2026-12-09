@@ -56,6 +56,31 @@
     ["Nov 26, 2026", "The Hemp Ban Starts Dec. 11. Who Actually Enforces It?", "/blogs/news/who-enforces-hemp-ban-december-11"],
   ];
 
+  var SCRIPT = "Hi, my name is [your name] and I'm a constituent from [your city]. I'm calling to ask you to keep hemp legal in the year-end funding bill. Farmers need time to repay their loans. Veterans are asking for the right rules, not rushed rules. The President has asked Congress to fix this. Please keep today's law in place so the rules get finished right. Please ask the Congressman or Senator to raise this with their party's leader this week. Thank you.";
+
+  var STATES = {
+    AL: "Alabama", AK: "Alaska", AS: "American Samoa", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado",
+    CT: "Connecticut", DE: "Delaware", DC: "District of Columbia", FL: "Florida", GA: "Georgia", GU: "Guam", HI: "Hawaii",
+    ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine",
+    MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana",
+    NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico", NY: "New York",
+    NC: "North Carolina", ND: "North Dakota", MP: "Northern Mariana Islands", OH: "Ohio", OK: "Oklahoma", OR: "Oregon",
+    PA: "Pennsylvania", PR: "Puerto Rico", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee",
+    TX: "Texas", UT: "Utah", VT: "Vermont", VI: "U.S. Virgin Islands", VA: "Virginia", WA: "Washington",
+    WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
+  };
+  var CALL_KEY = "cb-hemp-call";
+  var call = (function () {
+    try {
+      var saved = JSON.parse(localStorage.getItem(CALL_KEY) || "{}");
+      return { zip: saved.zip || "", st: saved.st || "", name: saved.name || "", city: saved.city || "", called: saved.called || {} };
+    } catch (e) {
+      return { zip: "", st: "", name: "", city: "", called: {} };
+    }
+  })();
+  var congress = null;
+  var congressLoad = null;
+
   var done = Object.create(null);
   var observer = null;
   var clock = 0;
@@ -112,6 +137,254 @@
       '<a class="hemp-src" href="' + esc(stat.href) + '" target="_blank" rel="noopener">' + esc(stat.src) + "</a></li>";
   }
 
+  function saveCall() {
+    try {
+      localStorage.setItem(CALL_KEY, JSON.stringify(call));
+    } catch (e) {}
+  }
+
+  function loadCongress() {
+    if (congress) return Promise.resolve(congress);
+    if (!congressLoad) {
+      congressLoad = fetch("congress.json?v=1")
+        .then(function (res) {
+          if (!res.ok) throw new Error("congress.json " + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          var byZip = Object.create(null);
+          Object.keys(data.zips).forEach(function (d) {
+            data.zips[d].split(" ").forEach(function (z) {
+              (byZip[z] = byZip[z] || []).push(d);
+            });
+          });
+          data.byZip = byZip;
+          congress = data;
+          return data;
+        })
+        .catch(function (err) {
+          congressLoad = null;
+          throw err;
+        });
+    }
+    return congressLoad;
+  }
+
+  function telHref(phone) {
+    var digits = String(phone || "").replace(/\D/g, "");
+    return digits.length === 10 ? "tel:+1" + digits : "tel:" + digits;
+  }
+
+  function scriptText() {
+    return SCRIPT.replace("[your name]", call.name.trim() || "[your name]").replace("[your city]", call.city.trim() || "[your city]");
+  }
+
+  function scriptHtml() {
+    return esc(SCRIPT)
+      .replace("[your name]", call.name.trim() ? "<mark>" + esc(call.name.trim()) + "</mark>" : "<mark>[your name]</mark>")
+      .replace("[your city]", call.city.trim() ? "<mark>" + esc(call.city.trim()) + "</mark>" : "<mark>[your city]</mark>");
+  }
+
+  function districtLabel(d) {
+    var n = d.slice(2);
+    return n === "00" ? d.slice(0, 2) + " at-large" : d.slice(0, 2) + "-" + n;
+  }
+
+  function memberCard(m, kind) {
+    var key = kind === "senate" ? "S:" + m.s + ":" + m.n : "H:" + m.d;
+    var isCalled = !!call.called[key];
+    var role = kind === "senate" ? "Senator" : m.d && /^(AS|DC|GU|MP|PR|VI)/.test(m.d) ? "Delegate" : "Representative";
+    if (!m.n) {
+      return '<article class="hemp-member is-vacant"><span class="hemp-role">' + esc(role) + " · " + esc(districtLabel(m.d)) + "</span>" +
+        "<h4>Seat vacant</h4><p>No one holds this seat right now. Call the Capitol switchboard and ask for the office of the " + esc(districtLabel(m.d)) + " district.</p>" +
+        '<a class="btn hemp-dial" href="tel:+12022243121">Call (202) 224-3121</a></article>';
+    }
+    var where = kind === "senate" ? m.p + "-" + m.s : m.p + " · " + districtLabel(m.d);
+    return '<article class="hemp-member' + (isCalled ? " is-called" : "") + '">' +
+      '<span class="hemp-role">' + esc(role) + "</span>" +
+      "<h4>" + esc(m.n) + " <small>(" + esc(where) + ")</small></h4>" +
+      (m.o ? "<p>" + esc(m.o) + "</p>" : "") +
+      '<a class="btn hemp-dial" href="' + esc(telHref(m.t)) + '">Call ' + esc(m.t) + "</a>" +
+      '<button type="button" class="btn ghost hemp-done" data-hemp-called="' + esc(key) + '" aria-pressed="' + isCalled + '">' +
+        (isCalled ? "✓ Called" : "I called") + "</button>" +
+      (kind === "senate" && m.w ? '<a class="hemp-src" href="' + esc(m.w) + '" target="_blank" rel="noopener">Email this office</a>' : "") +
+      "</article>";
+  }
+
+  function resultsHtml(data) {
+    var zip = call.zip;
+    var districts = [];
+    var states = [];
+    if (/^\d{5}$/.test(zip)) {
+      districts = data.byZip[zip] || [];
+      if (!districts.length) return '<p class="hemp-call-note">We couldn’t match ZIP ' + esc(zip) + ". Pick your state instead, or call the Capitol switchboard at (202) 224-3121.</p>";
+      districts.forEach(function (d) {
+        if (states.indexOf(d.slice(0, 2)) < 0) states.push(d.slice(0, 2));
+      });
+    } else if (call.st) {
+      states = [call.st];
+    } else {
+      return "";
+    }
+
+    var reps = data.house.filter(function (h) { return districts.indexOf(h.d) >= 0; });
+    var sens = data.senate.filter(function (s) { return states.indexOf(s.s) >= 0; });
+    var shown = reps.concat(sens);
+    var keys = reps.map(function (h) { return "H:" + h.d; }).concat(sens.map(function (s) { return "S:" + s.s + ":" + s.n; }));
+    var made = keys.filter(function (k) { return call.called[k]; }).length;
+    var place = states.map(function (s) { return STATES[s] || s; }).join(" / ");
+
+    var html = '<p class="hemp-call-place"><b>' + esc(zip && districts.length ? "ZIP " + zip + " · " + place : place) + "</b></p>";
+    if (reps.length > 1) {
+      html += '<p class="hemp-call-note">Your ZIP crosses ' + reps.length + ' House districts. Call the one you live in. Not sure? <a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener">Check your street address on house.gov</a>.</p>';
+    }
+    if (!sens.length) {
+      html += '<p class="hemp-call-note">' + esc(place) + " has no U.S. Senators. Call your Delegate, then ask friends in the states to call theirs.</p>";
+    }
+    html += '<div class="hemp-members">' + reps.map(function (m) { return memberCard(m, "house"); }).join("") +
+      sens.map(function (m) { return memberCard(m, "senate"); }).join("") + "</div>";
+
+    if (!districts.length) {
+      var all = data.house.filter(function (h) { return h.s === call.st; });
+      html += '<details class="hemp-reps"><summary>Find your Representative: ' + all.length + " House " + (all.length === 1 ? "seat" : "seats") + " in " + esc(place) + "</summary>" +
+        '<p class="hemp-call-note">Type your ZIP above to pick yours automatically.</p>' +
+        '<div class="hemp-members">' + all.map(function (m) { return memberCard(m, "house"); }).join("") + "</div></details>";
+    }
+
+    if (shown.length) {
+      var total = keys.length;
+      html += '<p class="hemp-progress" role="status">' + (made >= total && total
+        ? "All " + total + " calls made. Thank you. Now send the same offices an email, and share this page so friends call too."
+        : made + " of " + total + " calls made.") + "</p>";
+    }
+    return html;
+  }
+
+  function callHtml() {
+    var stateOpts = '<option value="">Pick your state</option>' + Object.keys(STATES).sort(function (a, b) {
+      return STATES[a].localeCompare(STATES[b]);
+    }).map(function (code) {
+      return '<option value="' + code + '"' + (call.st === code ? " selected" : "") + ">" + esc(STATES[code]) + "</option>";
+    }).join("");
+    return '<section class="hemp-block hemp-call" id="hemp-call" aria-labelledby="hemp-call-title">' +
+      '<h2 class="label" id="hemp-call-title">' + esc(t("hempCallTitle", "Call your Representative and both Senators")) + "</h2>" +
+      '<p class="hemp-big">Type your ZIP code or pick your state. Tap to call, read the script, done in under two minutes.</p>' +
+      '<div class="hemp-find">' +
+        '<label><span>Your ZIP code</span><input type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="e.g. 20001" value="' + esc(call.zip) + '" data-hemp-zip /></label>' +
+        '<span class="hemp-or">or</span>' +
+        '<label><span>Your state</span><select data-hemp-state>' + stateOpts + "</select></label>" +
+      "</div>" +
+      '<div class="hemp-results" data-hemp-results aria-live="polite"></div>' +
+      '<div class="hemp-script">' +
+        "<h3>What to say when you call</h3>" +
+        '<div class="hemp-find">' +
+          '<label><span>Your name</span><input type="text" autocomplete="name" value="' + esc(call.name) + '" data-hemp-name /></label>' +
+          '<label><span>Your city</span><input type="text" autocomplete="address-level2" value="' + esc(call.city) + '" data-hemp-city /></label>' +
+        "</div>" +
+        '<blockquote data-hemp-script>' + scriptHtml() + "</blockquote>" +
+        '<div class="row"><button type="button" class="btn" data-hemp-copy>Copy script</button></div>' +
+        "<h3>Before you call</h3>" +
+        "<ul>" +
+          "<li>A staffer or voicemail picks up. Read the script, give your ZIP code if they ask, and hang up. That’s it.</li>" +
+          "<li>Be kind. Many offices haven’t heard the facts yet, and a friendly caller gets heard. Firm and polite works best.</li>" +
+          "<li>Busy line? Call the Capitol switchboard at <a href=\"tel:+12022243121\">(202) 224-3121</a> and ask for the office by name.</li>" +
+          "<li>Ask them to say so to the four leaders writing the funding bill: Speaker Johnson, Leader Jeffries, Leader Thune, and Leader Schumer.</li>" +
+        "</ul>" +
+      "</div>" +
+      '<p class="hemp-fine" data-hemp-call-src>Call script from the <a href="' + AHAA + '/pages/find-your-rep" target="_blank" rel="noopener">AHAA Keep Hemp Legal campaign</a>. Names and phone numbers from the U.S. Senate (senate.gov) and the Clerk of the House (clerk.house.gov). ZIP-to-district matching uses the U.S. Census Bureau’s 119th Congress district file. Your name, city, and ZIP stay on this device.</p>' +
+    "</section>";
+  }
+
+  function paintResults(main) {
+    var box = main.querySelector("[data-hemp-results]");
+    if (!box) return;
+    if (!/^\d{5}$/.test(call.zip) && !call.st) {
+      box.innerHTML = "";
+      return;
+    }
+    box.innerHTML = '<p class="hemp-call-note">Looking up your members of Congress…</p>';
+    loadCongress().then(function (data) {
+      if (!box.isConnected) return;
+      box.innerHTML = resultsHtml(data);
+      var src = main.querySelector("[data-hemp-call-src]");
+      if (src && data.checked && !src.getAttribute("data-dated")) {
+        src.setAttribute("data-dated", "1");
+        src.insertAdjacentHTML("beforeend", " Offices checked " + esc(data.checked) + ".");
+      }
+    }).catch(function () {
+      if (box.isConnected) box.innerHTML = '<p class="hemp-call-note">Couldn’t load the directory. Call the Capitol switchboard at <a href="tel:+12022243121">(202) 224-3121</a> and ask for your Representative and Senators by name.</p>';
+    });
+  }
+
+  function wireCall(main) {
+    var zip = main.querySelector("[data-hemp-zip]");
+    var st = main.querySelector("[data-hemp-state]");
+    var name = main.querySelector("[data-hemp-name]");
+    var city = main.querySelector("[data-hemp-city]");
+    var script = main.querySelector("[data-hemp-script]");
+    if (!zip || !st) return;
+
+    zip.addEventListener("input", function () {
+      var v = zip.value.replace(/\D/g, "").slice(0, 5);
+      if (v !== zip.value) zip.value = v;
+      if (v.length === 5 || (call.zip.length === 5 && v.length < 5)) {
+        call.zip = v.length === 5 ? v : "";
+        if (call.zip) {
+          call.st = "";
+          st.value = "";
+        }
+        saveCall();
+        paintResults(main);
+      }
+    });
+    st.addEventListener("change", function () {
+      call.st = st.value;
+      call.zip = "";
+      zip.value = "";
+      saveCall();
+      paintResults(main);
+    });
+    [name, city].forEach(function (input) {
+      if (!input) return;
+      input.addEventListener("input", function () {
+        call.name = name.value;
+        call.city = city.value;
+        saveCall();
+        if (script) script.innerHTML = scriptHtml();
+      });
+    });
+    main.addEventListener("click", function (e) {
+      var mark = e.target.closest("[data-hemp-called]");
+      if (mark) {
+        var key = mark.getAttribute("data-hemp-called");
+        if (call.called[key]) delete call.called[key];
+        else call.called[key] = Date.now();
+        saveCall();
+        paintResults(main);
+        return;
+      }
+      if (e.target.closest("[data-hemp-copy]")) {
+        var text = scriptText();
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).then(function () {
+            if (typeof toast === "function") toast("Script copied.");
+          }).catch(function () {});
+        }
+        return;
+      }
+      var jump = e.target.closest("[data-hemp-jump]");
+      if (jump) {
+        var target = main.querySelector("#" + jump.getAttribute("data-hemp-jump"));
+        if (target) {
+          target.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "start" });
+          var first = target.querySelector("[data-hemp-zip]");
+          if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, reduced() ? 0 : 450);
+        }
+      }
+    });
+    paintResults(main);
+  }
+
   function view(opts) {
     opts = opts || {};
     var newsCards = opts.newsHtml || "";
@@ -123,12 +396,14 @@
         '<p class="hemp-lead">On Friday, December 11, 2026, a new federal definition of hemp kicks in before Congress has finished writing the rules. Call your Representative and both Senators today. Ask them to keep hemp legal in the year-end funding bill.</p>' +
         countdownHtml() +
         '<div class="hemp-cta">' +
-          out(AHAA + "/pages/find-your-rep", t("hempCall", "Call Congress now")) +
+          '<button type="button" class="btn" data-hemp-jump="hemp-call">' + esc(t("hempCall", "Call Congress now")) + "</button>" +
           out(AHAA + "/pages/take-action", t("hempSign", "Sign the petition"), "btn ghost") +
           '<button type="button" class="btn ghost" data-hemp-share>' + esc(t("hempShare", "Share this page")) + "</button>" +
         "</div>" +
         '<p class="hemp-slogan">Regulate it. Don’t eliminate it.</p>' +
       "</section>" +
+
+      callHtml() +
 
       '<section class="hemp-letter inv">' +
         "<p><b>240 licensed hemp farms.</b> Delivered to Congress December 3, 2026.</p>" +
@@ -178,7 +453,7 @@
         '<div class="hemp-acts">' +
           '<article><h3>Call Congress</h3><p>Two minutes. Find your Representative and both Senators, call, and say who you are and where you live. Ask them to keep hemp legal in the year-end funding bill and to raise it with their party’s leader this week. Be kind: a friendly caller gets heard.</p>' +
             '<p class="hemp-tel">Capitol switchboard: <a href="tel:+12022243121">(202) 224-3121</a></p>' +
-            '<div class="row">' + out(AHAA + "/pages/find-your-rep", "AHAA call tool + script") + out("https://www.senate.gov/senators/senators-contact.htm", "Senate contacts", "btn ghost") + out("https://www.house.gov/representatives/find-your-representative", "Find your Rep", "btn ghost") + "</div></article>" +
+            '<div class="row"><button type="button" class="btn" data-hemp-jump="hemp-call">Open the call tool</button>' + out("https://www.senate.gov/senators/senators-contact.htm", "Senate contacts", "btn ghost") + out("https://www.house.gov/representatives/find-your-representative", "Find your Rep", "btn ghost") + "</div></article>" +
           '<article><h3>Sign the petition</h3><p>Put your name on the record against elimination.</p><div class="row">' + out(AHAA + "/pages/take-action", "Sign now") + "</div></article>" +
           '<article><h3>Tell your story</h3><p>Four questions, answered on your phone. AHAA edits the clip and puts it in front of the lawmakers deciding. Any adult 21+ affected by hemp policy can take part.</p><div class="row">' + out(AHAA + "/pages/tell-your-story", "Share your voice") + "</div></article>" +
           '<article><h3>Back the farmers</h3><p>Read the letter from 240 licensed hemp farms in all 50 states and send it to your members of Congress.</p><div class="row">' + out(AHAA + "/pages/farmers-letter", "Farmers’ letter") + "</div></article>" +
@@ -267,6 +542,7 @@
     }
     tick();
     if (!clock && !passed()) clock = setInterval(tick, 1000);
+    wireCall(main);
     main.querySelectorAll("[data-hemp-share]").forEach(function (btn) {
       btn.addEventListener("click", share);
     });
