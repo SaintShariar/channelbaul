@@ -1659,13 +1659,32 @@ function ticker() {
     </div>`;
 }
 
+const TITLE_SLANG = [
+  "WHOA", "NAH", "DEADASS", "NO CAP", "SHEESH", "WILDIN", "SAY LESS", "ON GOD", "BRUH", "HOLD UP",
+  "AIN'T NO WAY", "THIS HIM", "SMH", "YIKES", "GAH DAMN", "YOU GOOD?",
+  "KI RE", "AARE BHAI", "ORE BABA", "KI HOLO", "BAPRE BAP", "SHUNE NAO", "KIRE",
+  "ARRE YAAR", "KYA BAAT", "BHAI SAHAB", "SCENE ON", "PAKKA", "OYE HOYE", "MAST",
+  "WAH JI WAH", "KYA SCENE", "SUNO ZARA", "BOHAT", "BILKUL", "YAAR DEKHO", "HAAN BHAI",
+];
+
+function slangKick(clip) {
+  const id = String((clip && (clip.id || clip.title)) || "");
+  let n = 0;
+  for (let i = 0; i < id.length; i += 1) n = (n + id.charCodeAt(i) * (i + 3)) % TITLE_SLANG.length;
+  return TITLE_SLANG[n];
+}
+
+function slangTitle(clip) {
+  return `<b class="wshh">${esc(slangKick(clip))}</b><span class="wshh-rest">${esc(clip.title)}</span>`;
+}
+
 function card(clip, opts = {}) {
   const showViews = opts.views !== false && !isNewsClip(clip);
   return `
     <article class="card">
       <button class="card-hit" type="button" data-open="${esc(clip.id)}">
         ${thumb(clip)}
-        <strong>${esc(clip.title)}</strong>
+        <strong>${slangTitle(clip)}</strong>
         <span class="meta">${meta(clip, { views: showViews })}</span>
       </button>
       ${clipActions(clip)}
@@ -1720,7 +1739,7 @@ function home() {
             ${featurePoster(featured)}
           </div>
           <button class="feature-hit" type="button" data-open="${esc(featured.id)}">
-            <h1>${esc(featured.title)}</h1>
+            <h1>${slangTitle(featured)}</h1>
           </button>
           <p class="byline">${meta(featured, { views: !isNewsClip(featured) })}</p>
           <div class="chips">${["Channel Baul", "News", "Shorts", "Wild", "Music"]
@@ -1738,7 +1757,7 @@ function home() {
                 <button type="button" data-open="${esc(clip.id)}">
                   <span class="n">${i + 1}</span>
                   ${thumb(clip, "mini")}
-                  <span><strong>${esc(clip.title)}</strong><em>${meta(clip, { views: !news.length && !isNewsClip(clip) })}</em></span>
+                  <span><strong>${slangTitle(clip)}</strong><em>${meta(clip, { views: !news.length && !isNewsClip(clip) })}</em></span>
                 </button>
               </li>`,
               )
@@ -1783,7 +1802,7 @@ function home() {
               (clip) => `
             <button type="button" class="tall" data-go="shorts" data-start="${esc(clip.id)}">
               ${thumb(clip, "vert")}
-              <strong>${esc(clip.title)}</strong>
+              <strong>${slangTitle(clip)}</strong>
             </button>`,
             )
             .join("")}
@@ -1837,7 +1856,7 @@ function browse() {
                 <span class="yt-meta">
                   <span class="avatar">${esc(clip.channel.slice(0, 1))}</span>
                   <span>
-                    <strong>${esc(clip.title)}</strong>
+                    <strong>${slangTitle(clip)}</strong>
                     <em>${esc(clip.channel)}<br />${[
                       state.filter !== "News" && !isNewsClip(clip) ? clip.views : "",
                       clip.age,
@@ -1863,7 +1882,7 @@ function safeLocalVideo(src, opts) {
   } catch {
     /* fall through */
   }
-  return `<video src="${esc(src)}" playsinline muted ${opts?.autoplay ? "autoplay" : "controls"} data-own></video>`;
+  return `<video src="${esc(src)}" playsinline ${opts?.sound ? "" : "muted"} ${opts?.autoplay ? "autoplay" : "controls"} data-own></video>`;
 }
 
 function featurePoster(clip) {
@@ -1871,8 +1890,8 @@ function featurePoster(clip) {
 }
 
 function featureLiveHtml(clip) {
-  if (clip.src) return safeLocalVideo(clip.src, { autoplay: true, title: clip.title });
-  if (clip.media) return mediaHtml(clip.media, { autoplay: true, title: clip.title });
+  if (clip.src) return safeLocalVideo(clip.src, { autoplay: true, sound: true, controls: true, title: clip.title });
+  if (clip.media) return mediaHtml(clip.media, { autoplay: true, sound: true, title: clip.title });
   return featurePoster(clip);
 }
 
@@ -2179,6 +2198,71 @@ function wireShorts() {
 }
 
 let featuredObserver;
+let featureUnlockBound = false;
+
+function unmuteFeature(slot, video) {
+  if (!video) return;
+  video.muted = false;
+  video.volume = 1;
+  const pending = video.play();
+  if (pending && typeof pending.then === "function") {
+    pending
+      .then(() => slot.querySelector("[data-feature-sound]")?.remove())
+      .catch(() => {});
+  } else {
+    slot.querySelector("[data-feature-sound]")?.remove();
+  }
+}
+
+function bindFeatureUnlock() {
+  if (featureUnlockBound) return;
+  featureUnlockBound = true;
+  const unlock = () => {
+    const slot = document.querySelector("[data-feature-id]");
+    const video = slot && slot.querySelector("video");
+    if (video) unmuteFeature(slot, video);
+  };
+  window.addEventListener("pointerdown", unlock, { once: true });
+  window.addEventListener("keydown", unlock, { once: true });
+}
+
+function playFeatureWithSound(slot, video) {
+  video.muted = false;
+  video.volume = 1;
+  bindFeatureUnlock();
+  const blocked = () => {
+    video.muted = true;
+    const again = video.play();
+    if (again && typeof again.catch === "function") again.catch(() => {});
+    if (!slot.querySelector("[data-feature-sound]")) {
+      slot.insertAdjacentHTML(
+        "beforeend",
+        `<button type="button" class="feature-sound" data-feature-sound>Tap for sound</button>`,
+      );
+    }
+  };
+  const pending = video.play();
+  if (pending && typeof pending.then === "function") {
+    pending
+      .then(() => {
+        if (!video.muted) slot.querySelector("[data-feature-sound]")?.remove();
+      })
+      .catch(blocked);
+  }
+}
+
+function unmuteEmbed(frame) {
+  const send = () => {
+    try {
+      frame.contentWindow.postMessage(JSON.stringify({ event: "command", func: "unMute", args: [] }), "*");
+      frame.contentWindow.postMessage(JSON.stringify({ event: "command", func: "setVolume", args: [100] }), "*");
+    } catch {
+      /* embed may block the message */
+    }
+  };
+  frame.addEventListener("load", send, { once: true });
+  setTimeout(send, 600);
+}
 
 function wireFeaturedAutoplay() {
   featuredObserver?.disconnect();
@@ -2215,11 +2299,9 @@ function wireFeaturedAutoplay() {
           }
         }
         const v = slot.querySelector("video");
-        if (v) {
-          v.muted = true;
-          const pending = v.play();
-          if (pending && typeof pending.catch === "function") pending.catch(() => {});
-        }
+        if (v) playFeatureWithSound(slot, v);
+        const frame = slot.querySelector("iframe");
+        if (frame) unmuteEmbed(frame);
       });
     },
     { threshold: [0, 0.45, 1] },

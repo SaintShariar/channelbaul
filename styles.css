@@ -624,8 +624,42 @@ body.has-overlay #app {
   margin: 12px 0 8px;
   font-size: clamp(30px, 4vw, 50px);
   line-height: 0.98;
-  color: var(--accent);
+  color: var(--fg);
   text-transform: uppercase;
+}
+
+.wshh {
+  display: inline;
+  background: var(--accent);
+  color: #000;
+  font-weight: 900;
+  padding: 0 0.28em;
+  margin-right: 0.35em;
+  text-transform: uppercase;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.wshh-rest {
+  font-weight: 800;
+}
+
+.feature-player {
+  position: relative;
+}
+
+.feature-sound {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 4;
+  background: var(--accent);
+  color: #000;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 3px solid #000;
+  padding: 8px 12px;
 }
 
 .chips {
@@ -769,7 +803,7 @@ body.has-overlay #app {
 .yt strong {
   display: block;
   margin: 8px 0 4px;
-  color: var(--accent);
+  color: var(--fg);
   font-size: 16px;
   text-transform: uppercase;
   line-height: 1.1;

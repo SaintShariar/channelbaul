@@ -98,16 +98,17 @@ function yt(id, short) {
   };
 }
 
-function embedSrc(media, autoplay) {
+function embedSrc(media, autoplay, sound) {
   const id = encodeURIComponent(media.id);
   const a = autoplay ? 1 : 0;
+  const muted = autoplay && !sound;
   switch (media.platform) {
     case "youtube":
-      return `https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1&modestbranding=1${
-        autoplay ? `&autoplay=1&mute=1&loop=1&playlist=${id}` : ""
+      return `https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1&modestbranding=1&enablejsapi=1${
+        autoplay ? `&autoplay=1&mute=${muted ? 1 : 0}&loop=1&playlist=${id}` : ""
       }`;
     case "vimeo":
-      return `https://player.vimeo.com/video/${id}${autoplay ? "?autoplay=1&muted=1&loop=1" : ""}`;
+      return `https://player.vimeo.com/video/${id}${autoplay ? `?autoplay=1&muted=${muted ? 1 : 0}&loop=1` : ""}`;
     case "tiktok":
       return `https://www.tiktok.com/embed/v2/${id}`;
     case "instagram":
@@ -116,39 +117,40 @@ function embedSrc(media, autoplay) {
       return `https://platform.twitter.com/embed/Tweet.html?id=${id}&theme=dark`;
     case "twitch":
       return media.kind === "clip"
-        ? `https://clips.twitch.tv/embed?clip=${id}&parent=${EMBED_PARENT}&autoplay=${!!a}&muted=${!!a}`
-        : `https://player.twitch.tv/?video=${id}&parent=${EMBED_PARENT}&autoplay=${!!a}&muted=${!!a}`;
+        ? `https://clips.twitch.tv/embed?clip=${id}&parent=${EMBED_PARENT}&autoplay=${!!a}&muted=${muted}`
+        : `https://player.twitch.tv/?video=${id}&parent=${EMBED_PARENT}&autoplay=${!!a}&muted=${muted}`;
     case "streamable":
-      return `https://streamable.com/e/${id}${autoplay ? "?autoplay=1&muted=1&loop=1" : ""}`;
+      return `https://streamable.com/e/${id}${autoplay ? `?autoplay=1&muted=${muted ? 1 : 0}&loop=1` : ""}`;
     case "dailymotion":
-      return `https://www.dailymotion.com/embed/video/${id}${autoplay ? "?autoplay=1&mute=1" : ""}`;
+      return `https://www.dailymotion.com/embed/video/${id}${autoplay ? `?autoplay=1&mute=${muted ? 1 : 0}` : ""}`;
     case "facebook":
       return `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(media.url)}&show_text=false${
-        autoplay ? "&autoplay=1&mute=1" : ""
+        autoplay ? `&autoplay=1&mute=${muted ? 1 : 0}` : ""
       }`;
     default:
       return "";
   }
 }
 
-function mediaHtml(media, { autoplay = false, title = "Video" } = {}) {
+function mediaHtml(media, { autoplay = false, title = "Video", sound = false } = {}) {
   if (media.platform === "article") {
     return `<p class="note"><a href="${escapeHtml(media.url)}" target="_blank" rel="noopener">Open article</a></p>`;
   }
   if (media.platform === "file") {
     return `<video src="${escapeHtml(media.url)}" playsinline preload="metadata" ${
-      autoplay ? "autoplay muted loop" : "controls"
+      autoplay ? `autoplay ${sound ? "" : "muted "}loop` : "controls"
     }></video>`;
   }
-  const src = embedSrc(media, autoplay);
+  const src = embedSrc(media, autoplay, sound);
   if (!src) return "";
   return `<iframe src="${escapeHtml(src)}" title="${escapeHtml(title)}" loading="${autoplay ? "eager" : "lazy"}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
 }
 
 /** Local self-hosted file playback (own Channel Baul / IG downloads). */
-function localVideoHtml(src, { autoplay = false, loop = autoplay, controls = !autoplay, title = "Video" } = {}) {
+function localVideoHtml(src, { autoplay = false, loop = autoplay, controls = !autoplay, title = "Video", sound = false } = {}) {
   const attrs = ["playsinline", `preload="${autoplay ? "auto" : "metadata"}"`, "data-own"];
-  if (autoplay) attrs.push("autoplay", "muted");
+  if (autoplay) attrs.push("autoplay");
+  if (autoplay && !sound) attrs.push("muted");
   if (loop) attrs.push("loop");
   if (controls) attrs.push("controls");
   return `<video src="${escapeHtml(src)}" title="${escapeHtml(title)}" ${attrs.join(" ")}></video>`;
