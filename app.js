@@ -99,8 +99,10 @@ const SAMPLE_CLIPS = [
 }));
 
 const FRIENDS = ["Late Mic", "Court Tape", "Amina", "Jordan", "Street Roll", "After Hours", "Nia", "Diego"];
-const SECTIONS = ["home", "videos", "shorts", "wall", "shop"].concat(window.CBHemp ? ["hemp"] : []);
-const SECTION_TONE = { home: "dark", videos: "light", shorts: "dark", wall: "light", shop: "dark", hemp: "dark" };
+const SECTIONS = ["home", "videos", "shorts", "wall", "shop"]
+  .concat(window.CBHemp ? ["hemp"] : [])
+  .concat(window.CBAbout ? ["about"] : []);
+const SECTION_TONE = { home: "dark", videos: "light", shorts: "dark", wall: "light", shop: "dark", hemp: "dark", about: "dark" };
 const FILTERS = ["All", "Channel Baul", "News", "Shorts", "Links", "Mine", "Wild", "Music", "Sports", "Life"];
 const MAX_UPLOAD = 200 * 1024 * 1024;
 const YT_CHANNEL = "https://www.youtube.com/@ChannelBaul420";
@@ -1396,6 +1398,7 @@ function render() {
     else if (state.section === "wall") body = wall();
     else if (state.section === "shop") body = shop();
     else if (state.section === "hemp" && window.CBHemp) body = window.CBHemp.view({ newsHtml: hempClips(), page: state.hempPage || "" });
+    else if (state.section === "about" && window.CBAbout) body = window.CBAbout.view();
   } catch (err) {
     console.error("Channelbaul render section failed", err);
     state.section = "home";
@@ -1447,6 +1450,7 @@ function render() {
     wireShorts();
     wireFeaturedAutoplay();
     if (window.CBHemp) window.CBHemp.wire(app);
+    if (window.CBAbout) window.CBAbout.wire(app);
   } catch (err) {
     console.error("Channelbaul wire failed", err);
   }
