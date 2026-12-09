@@ -614,6 +614,17 @@ body.has-overlay #app {
   z-index: 1;
 }
 
+.feature-player.is-live img,
+.feature-player.is-live .short-play {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.feature-player video,
+.feature-player iframe {
+  z-index: 2;
+}
+
 .feature-hit {
   display: block;
   width: 100%;
