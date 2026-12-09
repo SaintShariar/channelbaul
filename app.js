@@ -235,6 +235,38 @@ function escapeHtml(value) {
 }
 const esc = escapeHtml;
 
+/* Flag pairs must stay in one element. Uppercase titles and Anton otherwise draw them as letters. */
+const EMOJI_RE =
+  /(?:\p{Regional_Indicator}{2})|(?:\p{Extended_Pictographic}(?:\uFE0F|\uFE0E)?(?:\u200D\p{Extended_Pictographic}(?:\uFE0F|\uFE0E)?)*)/gu;
+
+function flagCode(flag) {
+  const cps = [...String(flag)].map((ch) => ch.codePointAt(0));
+  if (cps.length !== 2) return "";
+  const a = cps[0] - 0x1f1e6;
+  const b = cps[1] - 0x1f1e6;
+  if (a < 0 || a > 25 || b < 0 || b > 25) return "";
+  return String.fromCharCode(65 + a, 65 + b).toLowerCase();
+}
+
+function escRich(value) {
+  const raw = String(value ?? "");
+  if (!raw) return "";
+  EMOJI_RE.lastIndex = 0;
+  let out = "";
+  let last = 0;
+  for (const match of raw.matchAll(EMOJI_RE)) {
+    const i = match.index || 0;
+    out += esc(raw.slice(last, i));
+    const code = flagCode(match[0]);
+    out += code
+      ? `<img class="emoji-flag" alt="${esc(match[0])}" src="media/flags/${code}.svg" width="22" height="16" draggable="false" />`
+      : `<span class="emoji">${esc(match[0])}</span>`;
+    last = i + match[0].length;
+  }
+  out += esc(raw.slice(last));
+  return out;
+}
+
 function fmtNum(n) {
   if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(".0", "")}M`;
   if (n >= 1e3) return `${(n / 1e3).toFixed(1).replace(".0", "")}K`;
@@ -1640,7 +1672,7 @@ function ticker() {
         const badge = isBaul ? `<span class="ticker-baul">BAUL</span>` : "";
         return `<button type="button" class="${isBaul ? "is-baul" : ""}" data-open="${esc(clip.id)}"${
           hidden ? ' tabindex="-1"' : ""
-        }>${badge}${esc(title)}</button>`;
+        }>${badge}${escRich(title)}</button>`;
       })
       .join("");
   const hempItem = (hidden) =>
@@ -1675,7 +1707,7 @@ function slangKick(clip) {
 }
 
 function slangTitle(clip) {
-  return `<b class="wshh">${esc(slangKick(clip))}</b><span class="wshh-rest">${esc(clip.title)}</span>`;
+  return `<b class="wshh">${esc(slangKick(clip))}</b><span class="wshh-rest">${escRich(clip.title)}</span>`;
 }
 
 function card(clip, opts = {}) {
@@ -1813,8 +1845,52 @@ function home() {
     }`;
 }
 
+function ownChannelClip(clip) {
+  return !!(clip && (clip.own || clip.source === "channel"));
+}
+
+function ytCard(clip) {
+  return `
+            <article class="yt">
+              <button class="card-hit" type="button" data-open="${esc(clip.id)}">
+                ${thumb(clip)}
+                <span class="yt-meta">
+                  <span class="avatar">${esc(clip.channel.slice(0, 1))}</span>
+                  <span>
+                    <strong>${slangTitle(clip)}</strong>
+                    <em>${esc(clip.channel)}<br />${[
+                      state.filter !== "News" && !isNewsClip(clip) ? clip.views : "",
+                      clip.age,
+                    ]
+                      .filter(Boolean)
+                      .map(esc)
+                      .join(" · ")}</em>
+                  </span>
+                </span>
+              </button>
+              ${clipActions(clip)}
+            </article>`;
+}
+
+function ytBlock(title, clips) {
+  if (!clips.length) return "";
+  return `<div class="browse-block"><h2 class="label">${esc(title)}</h2><div class="yt-grid">${clips.map(ytCard).join("")}</div></div>`;
+}
+
 function browse() {
   const clips = visibleClips();
+  const splitBaul = state.filter === "All" || state.filter === "Channel Baul";
+  let grid = "";
+  if (clips.length && splitBaul) {
+    const own = clips.filter(ownChannelClip);
+    const other = clips.filter((clip) => !ownChannelClip(clip));
+    grid =
+      ytBlock("Channel Baul", own.filter((clip) => !clip.vertical)) +
+      ytBlock("Channel Baul Shorts", own.filter((clip) => clip.vertical)) +
+      (state.filter === "All" ? ytBlock("News and other clips", other) : "");
+  } else if (clips.length) {
+    grid = `<div class="yt-grid">${clips.map(ytCard).join("")}</div>`;
+  }
   return `
     <section class="channel-banner inv">
       <img src="logo-small.jpg" alt="" width="64" height="64" />
@@ -1846,32 +1922,7 @@ function browse() {
               }</p>`
             : ""
         }
-        <div class="yt-grid">
-          ${clips
-            .map(
-              (clip) => `
-            <article class="yt">
-              <button class="card-hit" type="button" data-open="${esc(clip.id)}">
-                ${thumb(clip)}
-                <span class="yt-meta">
-                  <span class="avatar">${esc(clip.channel.slice(0, 1))}</span>
-                  <span>
-                    <strong>${slangTitle(clip)}</strong>
-                    <em>${esc(clip.channel)}<br />${[
-                      state.filter !== "News" && !isNewsClip(clip) ? clip.views : "",
-                      clip.age,
-                    ]
-                      .filter(Boolean)
-                      .map(esc)
-                      .join(" · ")}</em>
-                  </span>
-                </span>
-              </button>
-              ${clipActions(clip)}
-            </article>`,
-            )
-            .join("")}
-        </div>
+        ${grid}
       </section>
     </main>`;
 }
@@ -1926,7 +1977,7 @@ function watch(clip) {
     <main class="watch base">
       <div>
         ${player(clip)}
-        <h1>${esc(clip.title)}</h1>
+        <h1>${escRich(clip.title)}</h1>
         <div class="watch-row">
           <div>
             <strong>${esc(clip.channel)}</strong>
@@ -1953,7 +2004,7 @@ function watch(clip) {
             (item) => `
           <button type="button" data-open="${esc(item.id)}">
             ${thumb(item, "row")}
-            <span><strong>${esc(item.title)}</strong><em>${meta(item)}</em></span>
+            <span><strong>${escRich(item.title)}</strong><em>${meta(item)}</em></span>
           </button>`,
           )
           .join("")}
@@ -2007,7 +2058,7 @@ function shortPoster(clip) {
       ${bg ? "" : thumbImgTag(clip)}
       <div class="short-article-inner">
         <span class="pill">${esc(shortTopicPill(clip) || "News")}</span>
-        <h2>${esc(clip.title)}</h2>
+        <h2>${escRich(clip.title)}</h2>
         <p>${esc(clip.channel)}</p>
         <a class="btn" href="${esc(clip.href)}" target="_blank" rel="noopener">Open story</a>
       </div>
@@ -2037,7 +2088,7 @@ function shortCard(clip, key) {
       <div class="short-frame">
         <div class="short-media">${shortPoster(clip)}</div>
         <div class="short-info">
-          <p>${esc(clip.title)}</p>
+          <p>${escRich(clip.title)}</p>
           ${pill ? `<span class="pill">${esc(pill)}</span>` : ""}
         </div>
         <div class="rail">
