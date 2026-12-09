@@ -1,0 +1,300 @@
+/* Keep Hemp Legal: Channel Baul's take on the AHAA campaign (https://www.usahaa.org/).
+   Every figure below is taken from usahaa.org as read on December 9, 2026, with its source. */
+(function () {
+  var AHAA = "https://www.usahaa.org";
+  var DEADLINE = Date.parse("2026-12-11T00:00:00-05:00");
+
+  var STATS = [
+    { id: "cap", n: 0.4, d: 1, s: " mg", label: "Total THC allowed per container, not per serving", src: "Section 781, P.L. 119-37 (CRS IF13136), via AHAA", href: AHAA + "/" },
+    { id: "gone", n: 95, p: "~", s: "%", label: "Of hemp products estimated to be wiped out", src: "AHAA estimate", href: AHAA + "/" },
+    { id: "econ", n: 28, p: "$", s: "B", label: "Legal hemp economy on the line", src: "AHAA", href: AHAA + "/" },
+    { id: "jobs", n: 328000, label: "American jobs on the line", src: "AHAA", href: AHAA + "/" },
+    { id: "lost", n: 225861, label: "American jobs lost under the new definition", src: "Whitney Economics, 2026, via AHAA", href: AHAA + "/" },
+    { id: "output", n: 59.6, d: 1, p: "$", s: "B", label: "In lost economic output", src: "Whitney Economics, 2026, via AHAA", href: AHAA + "/" },
+    { id: "close", n: 70, s: "%+", label: "Of hemp businesses close or leave the country", src: "Whitney Economics, 2026, via AHAA", href: AHAA + "/" },
+    { id: "cbd", n: 7, p: "1 in ", label: "American adults use CBD products", src: "Gallup, 2019, via AHAA", href: AHAA + "/" },
+    { id: "farms", n: 240, label: "Licensed hemp farms signed the letter to Congress", src: "Farmers’ letter, Dec 3, 2026", href: AHAA + "/pages/farmers-letter" },
+    { id: "states", n: 50, label: "States with a farm on that letter. All of them.", src: "Farmers’ letter, Dec 3, 2026", href: AHAA + "/pages/farmers-letter" },
+    { id: "retail", n: 28.3, d: 1, p: "$", s: "B", label: "In retail sales projected to disappear", src: "Whitney Economics, via the farmers’ letter", href: AHAA + "/pages/farmers-letter" },
+    { id: "acres", n: 500000, s: "+", label: "Licensed hemp acres in 2019, up from about 78,000 in 2018", src: "Farmers’ letter, Dec 3, 2026", href: AHAA + "/pages/farmers-letter" },
+  ];
+
+  var TIMELINE = [
+    ["Nov 12, 2025", "The ban is signed", "Section 781 of P.L. 119-37 becomes law. It rewrites the federal meaning of hemp and caps finished products at 0.4 mg total THC per container, on a one-year fuse."],
+    ["Apr 1, 2026", "Washington argues with itself", "A Medicare pilot lets eligible patients get up to $500 a year in hemp products for symptom relief, while another part of the government gets ready to outlaw them."],
+    ["Jul 22, 2026", "A fix reaches Congress", "A bipartisan bill offers rules instead of a ban: 21+ sales, required testing, honest labels, child-safe packaging, and American-grown sourcing."],
+    ["Aug 8, 2026", "Senate votes 90 to 6", "The Senate votes to push the deadline back. Pressure works."],
+    ["Sep 1–2, 2026", "House votes 370 to 48", "The House passes H.R. 6500 with the Senate’s text, and the President signs it the next day. Most of Section 781 moves from November 12 to December 11, 2026. Twenty-nine more days."],
+    ["Dec 3, 2026", "240 farms write to Congress", "Licensed hemp farms from all 50 states ask appropriators to replace the ban with regulation in the year-end funding bill."],
+    ["Dec 11, 2026", "The deadline", "Unless Congress keeps hemp legal in the year-end funding bill, the new federal definition takes effect."],
+  ];
+
+  var ASKED = ["21-and-over age limit on every sale", "Required third-party lab testing", "Child-resistant packaging", "Honest, accurate labels", "Limits on marketing", "American-grown sourcing standards"];
+  var GOT = ["A 0.4 mg total-THC cap for the whole container", "About 95% of products gone (AHAA estimate)", "Tested, labeled products treated as contraband", "No path for businesses that follow the rules", "A deadline instead of a rulebook"];
+
+  var FAQ = [
+    ["What happens on December 11, 2026?", "Most of Section 781 of P.L. 119-37 takes effect. Hemp gets a new federal definition, and every finished product is capped at 0.4 mg of total THC per container. AHAA estimates about 95% of hemp products on shelves today would not fit under that line."],
+    ["Wasn’t the deadline November 12?", "It was. In August the Senate voted 90–6 to move it, the House followed 370–48 on September 1 (H.R. 6500), and the President signed it September 2. Most of the restrictions moved to December 11. The part banning cannabinoids the plant cannot make itself did take effect November 12, and the farmers say they are not asking to undo that."],
+    ["Why is 0.4 mg per container such a big deal?", "It counts the whole jar, bottle, or bag, not one serving. AHAA’s illustration: a typical full-spectrum CBD tincture holds about 100 mg total THC and one low-dose gummy about 5 mg. Both blow past the cap no matter how they are tested or labeled."],
+    ["Total THC instead of delta-9. What changes for farmers?", "The 2018 Farm Bill looked at delta-9 THC. The new definition counts total THC, which farmers say hemp cannot reliably meet in the field. Flower that was legal hemp when it was planted can become a controlled substance sitting in the barn."],
+    ["What does the hemp industry want instead?", "Regulate it, don’t eliminate it. That means 21+ sales, third-party testing, child-resistant packaging, honest labels, marketing limits, and American-grown sourcing standards."],
+    ["Is there a fix on the table?", "Yes. A bipartisan bill reached Congress on July 22, 2026. On December 4 Senators Sheehy and Klobuchar released a rewrite that swaps the ban for dose caps, 21+ sales, and a ban on lab-made intoxicants. The White House has also asked Congress to fix the hemp definition in the December funding bill. None of it is law yet."],
+    ["What can I actually do before Friday?", "Call your Representative and both Senators. Ask them to keep hemp legal in the year-end funding bill and to say so to the four leaders negotiating it: Speaker Johnson, Leader Jeffries, Leader Thune, and Leader Schumer. Then sign the petition and share this page."],
+    ["Who is AHAA?", "The American Healthy Alternatives Association, a national 501(c)(6) trade association for the hemp and healthy-alternatives industry. It began as the Florida Healthy Alternatives Association, added chapters in Tennessee, Maryland, and North Carolina, and went national in 2023. Channel Baul is not part of AHAA. We are amplifying their campaign."],
+    ["Does Channel Baul sell hemp?", "No. Hemp items in the Channel Baul shop are not available, and they stay unavailable on and after the federal deadline."],
+  ];
+
+  var NEWS = [
+    ["Dec 8, 2026", "The Farm Bill Helps Hemp Farmers. It Won’t Stop Friday’s Ban", "/blogs/news/farm-bill-2026-hemp-farmers-december-11"],
+    ["Dec 7, 2026", "Hemp Ban Week: What Happens Friday, and What Could Stop It", "/blogs/news/hemp-ban-week-what-happens-friday-december-11"],
+    ["Dec 4, 2026", "Senators Rewrote the Hemp Fix. Here’s What Changes for You", "/blogs/news/hemp-guardrails-act-revised-draft-changes"],
+    ["Dec 3, 2026", "Is HHC Legal Now? What the Court Ruling Doesn’t Change", "/blogs/news/is-hhc-legal-fourth-circuit-ruling-december-11"],
+    ["Dec 2, 2026", "Hemp Farmers to Congress: We Can’t Plant Without an Answer", "/blogs/news/hemp-farmers-letter-congress-2027-planting"],
+    ["Dec 1, 2026", "Your Hemp Shop Lost Its Card Reader Before the Ban Did", "/blogs/news/square-hemp-cbd-payments-cut-off"],
+    ["Nov 30, 2026", "The Hemp Ban Hasn’t Started. The Damage Already Has.", "/blogs/news/hemp-ban-damage-before-december-11"],
+    ["Nov 27, 2026", "Hemp Only for Veterans and Seniors? Where That Leaves You", "/blogs/news/hemp-ban-carve-out-veterans-seniors"],
+    ["Nov 26, 2026", "The Hemp Ban Starts Dec. 11. Who Actually Enforces It?", "/blogs/news/who-enforces-hemp-ban-december-11"],
+  ];
+
+  var done = Object.create(null);
+  var observer = null;
+  var clock = 0;
+
+  function esc(text) {
+    return String(text == null ? "" : text).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function t(key, fallback) {
+    var out = typeof tr === "function" ? tr(key) : key;
+    return out && out !== key ? out : fallback;
+  }
+
+  function fmt(stat, value) {
+    var d = stat.d || 0;
+    var num = Number(value).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+    return (stat.p || "") + num + (stat.s || "");
+  }
+
+  function reduced() {
+    return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }
+
+  function passed(now) {
+    return (now || Date.now()) >= DEADLINE;
+  }
+
+  function out(href, label, cls) {
+    return '<a class="' + (cls || "btn") + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label) + "</a>";
+  }
+
+  function countdownHtml() {
+    if (passed()) {
+      return '<div class="hemp-clock is-past" data-hemp-clock role="status"><strong>' +
+        esc(t("hempPast", "The new federal hemp definition took effect December 11, 2026.")) +
+        "</strong><span>Congress can still fix it. Keep calling.</span></div>";
+    }
+    var cells = [["d", t("hempDays", "Days")], ["h", t("hempHours", "Hours")], ["m", t("hempMinutes", "Minutes")], ["s", t("hempSeconds", "Seconds")]];
+    return '<div class="hemp-clock" data-hemp-clock role="timer" aria-label="' + esc(t("hempUntil", "Time until December 11, 2026")) + '">' +
+      cells.map(function (c) {
+        return '<div class="hemp-cell"><b data-hemp-unit="' + c[0] + '">–</b><span>' + esc(c[1]) + "</span></div>";
+      }).join("") + "</div>";
+  }
+
+  function statHtml(stat) {
+    var final = fmt(stat, stat.n);
+    var shown = done[stat.id] || reduced() ? final : fmt(stat, 0);
+    return '<li class="hemp-stat">' +
+      '<span class="hemp-num" aria-hidden="true" data-hemp-count="' + esc(stat.id) + '">' + esc(shown) + "</span>" +
+      '<span class="sr-only">' + esc(final) + "</span>" +
+      '<span class="hemp-stat-label">' + esc(stat.label) + "</span>" +
+      '<a class="hemp-src" href="' + esc(stat.href) + '" target="_blank" rel="noopener">' + esc(stat.src) + "</a></li>";
+  }
+
+  function view(opts) {
+    opts = opts || {};
+    var newsCards = opts.newsHtml || "";
+    return '<main class="hemp base" aria-labelledby="hemp-title">' +
+      '<section class="hemp-hero">' +
+        '<p class="hemp-kicker">' + esc(t("hempKicker", "Tell Congress before Friday, December 11")) + "</p>" +
+        '<div class="hemp-hero-head"><img src="logo-small.jpg" alt="Channel Baul" width="64" height="64" />' +
+        '<h1 id="hemp-title">' + esc(t("hempTitle", "Keep hemp legal.")) + "</h1></div>" +
+        '<p class="hemp-lead">On Friday, December 11, 2026, a new federal definition of hemp kicks in before Congress has finished writing the rules. Call your Representative and both Senators today. Ask them to keep hemp legal in the year-end funding bill.</p>' +
+        countdownHtml() +
+        '<div class="hemp-cta">' +
+          out(AHAA + "/pages/find-your-rep", t("hempCall", "Call Congress now")) +
+          out(AHAA + "/pages/take-action", t("hempSign", "Sign the petition"), "btn ghost") +
+          '<button type="button" class="btn ghost" data-hemp-share>' + esc(t("hempShare", "Share this page")) + "</button>" +
+        "</div>" +
+        '<p class="hemp-slogan">Regulate it. Don’t eliminate it.</p>' +
+      "</section>" +
+
+      '<section class="hemp-letter inv">' +
+        "<p><b>240 licensed hemp farms.</b> Delivered to Congress December 3, 2026.</p>" +
+        "<h2>Hemp farmers in all 50 states told Congress: regulate it, don’t eliminate it.</h2>" +
+        '<p class="hemp-quote">“The contracts disappear. The notes stay.”</p>' +
+        '<div class="hemp-cta">' + out(AHAA + "/pages/farmers-letter", "Read the farmers’ letter") +
+        out("https://cdn.shopify.com/s/files/1/0871/0720/7455/files/AHAA-Farmers-Letter-to-Congress-2026-12-03.pdf", "Letter PDF", "btn ghost") + "</div>" +
+      "</section>" +
+
+      '<section class="hemp-block" aria-labelledby="hemp-stats-title">' +
+        '<h2 class="label" id="hemp-stats-title">' + esc(t("hempStats", "What the ban deletes")) + "</h2>" +
+        '<ul class="hemp-stats">' + STATS.map(statHtml).join("") + "</ul>" +
+        '<p class="hemp-fine">Figures as published by the American Healthy Alternatives Association on <a href="' + AHAA + '/" target="_blank" rel="noopener">usahaa.org</a>, citing Whitney Economics, Gallup, USDA, and the Congressional Research Service. *The 95% figure is AHAA’s estimate.</p>' +
+      "</section>" +
+
+      '<section class="hemp-block" aria-labelledby="hemp-ask-title">' +
+        '<h2 class="label" id="hemp-ask-title">' + esc(t("hempAsk", "The ask")) + "</h2>" +
+        '<p class="hemp-big">Call your Representative and both Senators. Ask them to keep hemp legal in the year-end funding bill, and to tell the four leaders negotiating it: Speaker Johnson, Leader Jeffries, Leader Thune, and Leader Schumer.</p>' +
+        '<div class="hemp-vs">' +
+          '<div class="hemp-col yes"><h3>What the industry asked for</h3><ul>' + ASKED.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>" +
+          '<div class="hemp-col no"><h3>What Washington wrote instead</h3><ul>' + GOT.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>" +
+        "</div>" +
+      "</section>" +
+
+      '<section class="hemp-block" aria-labelledby="hemp-law-title">' +
+        '<h2 class="label" id="hemp-law-title">' + esc(t("hempLaw", "What the law does")) + "</h2>" +
+        '<p class="hemp-big">0.4 mg per container is a ban dressed up as a number.</p>' +
+        "<p>The new definition caps every finished product at 0.4 mg of total THC for the entire container. Almost every full-spectrum product sold legally since the 2018 Farm Bill is over that line, however carefully it is tested, labeled, or age-gated. Nothing about the products changes on December 11. Their legal status does.</p>" +
+        '<div class="hemp-bars" role="img" aria-label="Total THC per container: typical full-spectrum CBD tincture about 100 mg, one low-dose gummy about 5 mg, new federal cap 0.4 mg">' +
+          '<div class="hemp-bar"><span>Typical full-spectrum CBD tincture</span><i style="--w:100%"></i><b>≈ 100 mg</b></div>' +
+          '<div class="hemp-bar"><span>One low-dose gummy</span><i style="--w:5%"></i><b>≈ 5 mg</b></div>' +
+          '<div class="hemp-bar cap"><span>New federal cap, whole container</span><i style="--w:0.4%"></i><b>0.4 mg</b></div>' +
+        "</div>" +
+        '<p class="hemp-fine">Example products are illustrative, as shown by AHAA. Cap per Section 781 of P.L. 119-37 (CRS IF13136).</p>' +
+        "<p>The farmers’ letter adds that the new rule counts total THC instead of delta-9, a standard they say hemp cannot reliably meet in the field. Floral hemp, the crop grown for cannabinoids, was about $656 million of the $739 million in U.S. hemp production in 2025 (USDA figures cited in the letter), and operators surveyed by Whitney Economics said non-intoxicating products were 29.2% of their revenue on average.</p>" +
+      "</section>" +
+
+      '<section class="hemp-block" aria-labelledby="hemp-time-title">' +
+        '<h2 class="label" id="hemp-time-title">' + esc(t("hempTimeline", "How we got here")) + "</h2>" +
+        '<ol class="hemp-time">' + TIMELINE.map(function (row) {
+          return "<li><time>" + esc(row[0]) + "</time><h3>" + esc(row[1]) + "</h3><p>" + esc(row[2]) + "</p></li>";
+        }).join("") + "</ol>" +
+      "</section>" +
+
+      '<section class="hemp-block" aria-labelledby="hemp-act-title">' +
+        '<h2 class="label" id="hemp-act-title">' + esc(t("hempAct", "Ways you can help")) + "</h2>" +
+        '<div class="hemp-acts">' +
+          '<article><h3>Call Congress</h3><p>Two minutes. Find your Representative and both Senators, call, and say who you are and where you live. Ask them to keep hemp legal in the year-end funding bill and to raise it with their party’s leader this week. Be kind: a friendly caller gets heard.</p>' +
+            '<p class="hemp-tel">Capitol switchboard: <a href="tel:+12022243121">(202) 224-3121</a></p>' +
+            '<div class="row">' + out(AHAA + "/pages/find-your-rep", "AHAA call tool + script") + out("https://www.senate.gov/senators/senators-contact.htm", "Senate contacts", "btn ghost") + out("https://www.house.gov/representatives/find-your-representative", "Find your Rep", "btn ghost") + "</div></article>" +
+          '<article><h3>Sign the petition</h3><p>Put your name on the record against elimination.</p><div class="row">' + out(AHAA + "/pages/take-action", "Sign now") + "</div></article>" +
+          '<article><h3>Tell your story</h3><p>Four questions, answered on your phone. AHAA edits the clip and puts it in front of the lawmakers deciding. Any adult 21+ affected by hemp policy can take part.</p><div class="row">' + out(AHAA + "/pages/tell-your-story", "Share your voice") + "</div></article>" +
+          '<article><h3>Back the farmers</h3><p>Read the letter from 240 licensed hemp farms in all 50 states and send it to your members of Congress.</p><div class="row">' + out(AHAA + "/pages/farmers-letter", "Farmers’ letter") + "</div></article>" +
+          '<article><h3>Write to your paper</h3><p>A short letter to the editor of your local paper, in your own words, about what hemp means where you live. Name your Representative and Senators so their staff see it.</p></article>' +
+          '<article><h3>Share</h3><p>Send this page to friends and family and ask them to call too.</p><div class="row"><button type="button" class="btn" data-hemp-share>' + esc(t("hempShare", "Share this page")) + "</button></div></article>" +
+        "</div>" +
+      "</section>" +
+
+      '<section class="hemp-block" aria-labelledby="hemp-faq-title">' +
+        '<h2 class="label" id="hemp-faq-title">' + esc(t("hempFaq", "Hemp FAQ")) + "</h2>" +
+        '<div class="hemp-faq">' + FAQ.map(function (row) {
+          return "<details><summary>" + esc(row[0]) + "</summary><p>" + esc(row[1]) + "</p></details>";
+        }).join("") + "</div>" +
+      "</section>" +
+
+      '<section class="hemp-block" aria-labelledby="hemp-news-title">' +
+        '<h2 class="label" id="hemp-news-title">' + esc(t("hempNews", "Latest hemp news")) + "</h2>" +
+        '<ul class="hemp-news">' + NEWS.map(function (row) {
+          return '<li><time>' + esc(row[0]) + "</time>" + '<a href="' + AHAA + esc(row[2]) + '" target="_blank" rel="noopener">' + esc(row[1]) + "</a><span>AHAA</span></li>";
+        }).join("") + "</ul>" +
+        (newsCards ? '<h3 class="hemp-sub">On Channel Baul</h3><div class="cards hemp-clips">' + newsCards + "</div>" : "") +
+        '<div class="row">' + out(AHAA + "/pages/news", "All AHAA hemp policy reports", "btn ghost") + "</div>" +
+      "</section>" +
+
+      '<p class="hemp-credit">Source: the <a href="' + AHAA + '/" target="_blank" rel="noopener">American Healthy Alternatives Association (AHAA)</a> Keep Hemp Legal campaign. Wording here is Channel Baul’s. Facts and figures are AHAA’s, with the sources they cite. Not legal advice.</p>' +
+    "</main>";
+  }
+
+  function tick() {
+    var root = document.querySelector("[data-hemp-clock]");
+    if (!root) {
+      clearInterval(clock);
+      clock = 0;
+      return;
+    }
+    var left = DEADLINE - Date.now();
+    if (left <= 0) {
+      root.outerHTML = countdownHtml();
+      clearInterval(clock);
+      clock = 0;
+      return;
+    }
+    var parts = { d: Math.floor(left / 864e5), h: Math.floor(left / 36e5) % 24, m: Math.floor(left / 6e4) % 60, s: Math.floor(left / 1e3) % 60 };
+    Object.keys(parts).forEach(function (k) {
+      var el = root.querySelector('[data-hemp-unit="' + k + '"]');
+      if (el) el.textContent = String(parts[k]).padStart(2, "0");
+    });
+  }
+
+  function animate(el, stat) {
+    done[stat.id] = true;
+    if (reduced()) {
+      el.textContent = fmt(stat, stat.n);
+      return;
+    }
+    var start = performance.now();
+    var ms = 1800;
+    function step(now) {
+      var k = Math.min(1, (now - start) / ms);
+      var eased = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(stat, k < 1 ? stat.n * eased : stat.n);
+      if (k < 1 && el.isConnected) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function share() {
+    var url = location.origin + location.pathname + "#hemp";
+    var data = { title: "Keep hemp legal", text: "The federal hemp ban hits December 11, 2026. Call Congress.", url: url };
+    if (navigator.share) return navigator.share(data).catch(function () {});
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(url).then(function () {
+        if (typeof toast === "function") toast("Link copied.");
+      }).catch(function () {});
+    }
+  }
+
+  function wire(root) {
+    if (observer) observer.disconnect();
+    observer = null;
+    var main = root && root.querySelector(".hemp");
+    if (!main) {
+      clearInterval(clock);
+      clock = 0;
+      return;
+    }
+    tick();
+    if (!clock && !passed()) clock = setInterval(tick, 1000);
+    main.querySelectorAll("[data-hemp-share]").forEach(function (btn) {
+      btn.addEventListener("click", share);
+    });
+    var byId = {};
+    STATS.forEach(function (s) { byId[s.id] = s; });
+    var pending = [].slice.call(main.querySelectorAll("[data-hemp-count]")).filter(function (el) {
+      return !done[el.getAttribute("data-hemp-count")];
+    });
+    if (!pending.length) return;
+    if (reduced() || !("IntersectionObserver" in window)) {
+      pending.forEach(function (el) { animate(el, byId[el.getAttribute("data-hemp-count")]); });
+      return;
+    }
+    observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        animate(entry.target, byId[entry.target.getAttribute("data-hemp-count")]);
+      });
+    }, { threshold: 0.6 });
+    pending.forEach(function (el) { observer.observe(el); });
+  }
+
+  function tickerText() {
+    return passed()
+      ? "Federal hemp ban took effect Dec 11. Congress can still fix it. Keep calling."
+      : "Hemp ban hits Friday, Dec 11: 0.4 mg THC cap per container. Call Congress now.";
+  }
+
+  window.CBHemp = { view: view, wire: wire, tickerText: tickerText, deadline: DEADLINE };
+})();

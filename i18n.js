@@ -288,6 +288,15 @@ var SHOP_UI = {
   ms: { shop: "Kedai", apparel: "Pakaian", goods: "Lain-lain", decor: "Hiasan rumah", shawls: "Selendang", ektara: "Ektara", ask: "Nak ini", asked: "Diminta", dropSoon: "Tidak lama lagi", dropToast: "Drop belum dibuka untuk bayaran. Disimpan pada peranti ini.", shopLead: "Barang Channel Baul. Bayaran belum dibuka." },
   yue: { shop: "舖", apparel: "衫", goods: "其他", decor: "家居", shawls: "披肩", ektara: "埃克塔拉", ask: "想要呢件", asked: "記低咗", dropSoon: "就嚟", dropToast: "呢輪仲未開付款。存咗喺呢部機。", shopLead: "Channel Baul 嘅嘢。付款未開。" },
 };
+var HEMP_UI = {
+  en: { hempNav: "Hemp", hempKicker: "Tell Congress before Friday, December 11", hempTitle: "Keep hemp legal.", hempDays: "Days", hempHours: "Hours", hempMinutes: "Minutes", hempSeconds: "Seconds", hempUntil: "Time until December 11, 2026", hempPast: "The new federal hemp definition took effect December 11, 2026.", hempCall: "Call Congress now", hempSign: "Sign the petition", hempShare: "Share this page", hempStats: "What the ban deletes", hempAsk: "The ask", hempLaw: "What the law does", hempTimeline: "How we got here", hempAct: "Ways you can help", hempFaq: "Hemp FAQ", hempNews: "Latest hemp news", hempSticker: "Keep Hemp Legal: Channel Baul hemp page" },
+  es: { hempNav: "Cáñamo", hempKicker: "Habla con el Congreso antes del viernes 11 de diciembre", hempTitle: "Que el cáñamo siga legal.", hempDays: "Días", hempHours: "Horas", hempMinutes: "Minutos", hempSeconds: "Segundos", hempCall: "Llama al Congreso", hempSign: "Firma la petición", hempShare: "Compartir", hempAsk: "Lo que pedimos", hempFaq: "Preguntas sobre el cáñamo", hempNews: "Noticias del cáñamo" },
+};
+Object.keys(HEMP_UI).forEach(function (code) {
+  var extra = HEMP_UI[code];
+  Object.keys(extra).forEach(function (k) { STRINGS[code][k] = extra[k]; });
+});
+
 Object.keys(SHOP_UI).forEach(function (code) {
   if (!STRINGS[code]) return;
   var extra = SHOP_UI[code];

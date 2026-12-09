@@ -99,8 +99,8 @@ const SAMPLE_CLIPS = [
 }));
 
 const FRIENDS = ["Late Mic", "Court Tape", "Amina", "Jordan", "Street Roll", "After Hours", "Nia", "Diego"];
-const SECTIONS = ["home", "videos", "shorts", "wall", "shop"];
-const SECTION_TONE = { home: "dark", videos: "light", shorts: "dark", wall: "light", shop: "dark" };
+const SECTIONS = ["home", "videos", "shorts", "wall", "shop"].concat(window.CBHemp ? ["hemp"] : []);
+const SECTION_TONE = { home: "dark", videos: "light", shorts: "dark", wall: "light", shop: "dark", hemp: "dark" };
 const FILTERS = ["All", "Channel Baul", "News", "Shorts", "Links", "Mine", "Wild", "Music", "Sports", "Life"];
 const MAX_UPLOAD = 200 * 1024 * 1024;
 const YT_CHANNEL = "https://www.youtube.com/@ChannelBaul420";
@@ -1373,6 +1373,14 @@ function shop() {
   </main>`;
 }
 
+function hempClips() {
+  return (state.channel || [])
+    .filter((clip) => /\bhemp\b|\bCBD\b/i.test(clip.title || ""))
+    .slice(0, 6)
+    .map((clip) => card(clip, { views: false }))
+    .join("");
+}
+
 function siteFinePrint() {
   return `<p class="fineprint">Copyright stays with the people who made the work. Channel Baul does not help anyone get around copyright locks. For a takedown notice, reach the channel through <a href="${YT_CHANNEL}" target="_blank" rel="noopener">YouTube @ChannelBaul420</a> or <a href="${IG_CHANNEL}" target="_blank" rel="noopener">Instagram @baul_international</a>.</p><p class="fineprint">Hemp items are 18+ only and are not available. On and after December 10, 2026 they stay unavailable under this site’s compliance date for the federal hemp ban it is tracking. Clips and posts here are commentary, not legal advice.</p>`;
 }
@@ -1387,6 +1395,7 @@ function render() {
     else if (state.section === "shorts") body = shorts();
     else if (state.section === "wall") body = wall();
     else if (state.section === "shop") body = shop();
+    else if (state.section === "hemp" && window.CBHemp) body = window.CBHemp.view({ newsHtml: hempClips() });
   } catch (err) {
     console.error("Channelbaul render section failed", err);
     state.section = "home";
@@ -1405,10 +1414,15 @@ function render() {
       <nav class="nav">
         ${SECTIONS.map(
           (id) =>
-            `<button type="button" data-go="${id}" class="${state.section === id && !(id === "videos" && active) ? "is-on" : ""}">${tr(id)}</button>`,
+            `<button type="button" data-go="${id}" class="${state.section === id && !(id === "videos" && active) ? "is-on" : ""}">${tr(id === "hemp" ? "hempNav" : id)}</button>`,
         ).join("")}
       </nav>
       <div class="bar-tools">
+        ${
+          window.CBHemp
+            ? `<button type="button" class="cart-sticker-btn" data-go="hemp" title="${esc(tr("hempSticker"))}"><img class="cart-sticker" src="media/shop/weed-sticker.webp?v=102" alt="${esc(tr("hempSticker"))}" width="40" height="40" draggable="false" /></button>`
+            : `<img class="cart-sticker" src="media/shop/weed-sticker.webp?v=102" alt="" aria-hidden="true" width="40" height="40" draggable="false" />`
+        }
         <button type="button" class="btn cart-btn" data-cart-open aria-pressed="${state.cartOpen}">Cart ${cartCount()}</button>
         <button type="button" class="btn" data-upload="device">▲ ${tr("upload")}</button>
         <button type="button" class="btn ghost invert-btn" data-invert aria-pressed="${state.invert}">◐ ${tr("invert")}</button>
@@ -1432,6 +1446,7 @@ function render() {
   try {
     wireShorts();
     wireFeaturedAutoplay();
+    if (window.CBHemp) window.CBHemp.wire(app);
   } catch (err) {
     console.error("Channelbaul wire failed", err);
   }
@@ -1624,13 +1639,17 @@ function ticker() {
         }>${badge}${esc(title)}</button>`;
       })
       .join("");
+  const hempItem = (hidden) =>
+    window.CBHemp
+      ? `<button type="button" class="is-hemp" data-go="hemp"${hidden ? ' tabindex="-1"' : ""}><span class="ticker-baul">HEMP</span>${esc(window.CBHemp.tickerText())}</button>`
+      : "";
   return `
     <div class="ticker inv" role="region" aria-label="${esc(tr("breaking"))}">
       <span class="ticker-tag">${esc(tr("breaking"))}${dialect ? `<span class="ticker-dialect">${esc(dialect)}</span>` : ""}</span>
       <div class="ticker-track">
         <div class="ticker-run">
-          <div>${items(false)}</div>
-          <div aria-hidden="true">${items(true)}</div>
+          <div>${hempItem(false)}${items(false)}</div>
+          <div aria-hidden="true">${hempItem(true)}${items(true)}</div>
         </div>
       </div>
     </div>`;
