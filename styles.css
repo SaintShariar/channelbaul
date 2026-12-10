@@ -294,10 +294,6 @@ body.has-overlay #app {
 .cart-sticker-btn,
 .bar-paper {
   flex: none;
-  width: 40px;
-  height: 40px;
-  min-width: 40px;
-  min-height: 40px;
   padding: 0;
   display: inline-flex;
   align-items: center;
@@ -309,25 +305,46 @@ body.has-overlay #app {
   text-decoration: none;
 }
 
+.cart-sticker-btn {
+  width: 96px;
+  height: 96px;
+  min-width: 96px;
+  min-height: 96px;
+}
+
+.bar-paper {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+}
+
 .cart-sticker,
 .bar-paper-icon {
   flex: none;
-  width: 32px;
-  height: 32px;
   margin: 0;
-  padding: 2px;
-  box-sizing: content-box;
   object-fit: contain;
   object-position: center;
   transform: none;
   overflow: visible;
-  filter: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.55));
   user-select: none;
   pointer-events: none;
   image-rendering: auto;
 }
 
+.cart-sticker {
+  width: 96px;
+  height: 96px;
+  padding: 0;
+  box-sizing: border-box;
+  filter: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.55));
+}
+
 .bar-paper-icon {
+  width: 32px;
+  height: 32px;
+  padding: 2px;
+  box-sizing: content-box;
   filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45));
 }
 
@@ -2291,18 +2308,29 @@ body:has(.shorts) .bar {
     gap: 4px;
   }
 
-  .cart-sticker-btn,
-  .bar-paper {
-    width: 40px;
-    height: 40px;
-    min-width: 40px;
-    min-height: 40px;
+  .cart-sticker-btn {
+    width: 96px;
+    height: 96px;
+    min-width: 96px;
+    min-height: 96px;
   }
 
-  .cart-sticker,
+  .bar-paper {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+  }
+
+  .cart-sticker {
+    width: 96px;
+    height: 96px;
+    padding: 0;
+  }
+
   .bar-paper-icon {
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
   }
 
   .bar-tools .btn {
@@ -2324,11 +2352,12 @@ body:has(.shorts) .bar {
 @media (max-width: 640px) {
   .bar {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-      "logo tools"
-      "nav nav"
-      "search search";
+      "logo"
+      "tools"
+      "nav"
+      "search";
     align-items: center;
     padding: 6px 8px;
     gap: 6px 8px;
@@ -2347,12 +2376,15 @@ body:has(.shorts) .bar {
 
   .bar-tools {
     grid-area: tools;
-    gap: 3px;
-    flex-wrap: nowrap;
+    width: 100%;
+    max-width: 100%;
+    gap: 4px;
+    flex-wrap: wrap;
     margin-left: 0;
-    max-width: none;
+    min-width: 0;
     overflow: visible;
-    justify-self: end;
+    justify-content: flex-start;
+    justify-self: stretch;
   }
 
   .nav {
@@ -2365,15 +2397,26 @@ body:has(.shorts) .bar {
     grid-area: search;
   }
 
-  .cart-sticker-btn,
-  .bar-paper {
-    width: 40px;
-    height: 40px;
-    min-width: 40px;
-    min-height: 40px;
+  .cart-sticker-btn {
+    width: 96px;
+    height: 96px;
+    min-width: 96px;
+    min-height: 96px;
   }
 
-  .cart-sticker,
+  .cart-sticker {
+    width: 96px;
+    height: 96px;
+    padding: 0;
+  }
+
+  .bar-paper {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+  }
+
   .bar-paper-icon {
     width: 28px;
     height: 28px;
