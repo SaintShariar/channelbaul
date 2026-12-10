@@ -480,7 +480,7 @@ function decorateClip(clip) {
 }
 
 function commentTotal(clipId) {
-  const list = state.clipComments?.[clipId] || state.clipComments?.[clipId?.replace?.(/^yt-/, "yt:")] || [];
+  const list = commentsFor(clipId);
   return list.reduce((n, c) => n + 1 + ((c.replies && c.replies.length) || 0), 0);
 }
 
