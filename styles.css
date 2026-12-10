@@ -312,9 +312,11 @@ body.has-overlay #app {
 .cart-sticker,
 .bar-paper-icon {
   flex: none;
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
   margin: 0;
+  padding: 2px;
+  box-sizing: content-box;
   object-fit: contain;
   object-position: center;
   transform: none;
@@ -2441,15 +2443,48 @@ body:has(.shorts) .bar {
 }
 
 @media (max-width: 420px) {
+  .logo {
+    font-size: 15px;
+    gap: 5px;
+  }
+
   .logo span {
-    font-size: 16px;
+    max-width: 9.5ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .bar-tools {
+    gap: 2px;
+  }
+
+  .bar-tools .btn {
+    min-height: 36px;
+    padding: 6px 5px;
+    font-size: 10px;
   }
 
   .bar-tools .btn[data-upload],
   .bar-tools .invert-btn {
-    padding: 8px 6px;
+    padding: 6px 5px;
     font-size: 10px;
     letter-spacing: 0;
+  }
+
+  .flag-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .flag-btn img {
+    width: 26px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 360px) {
+  .logo span {
+    display: none;
   }
 }
 
