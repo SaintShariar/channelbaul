@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 290" role="img" aria-label="KUSHTIA postage stamp">
+  <defs>
+    <mask id="perf">
+      <rect width="220" height="290" fill="#fff"/>
+      <g fill="#000"><circle cx="8.0" cy="0" r="5.2"/><circle cx="8.0" cy="290" r="5.2"/><circle cx="24.0" cy="0" r="5.2"/><circle cx="24.0" cy="290" r="5.2"/><circle cx="40.0" cy="0" r="5.2"/><circle cx="40.0" cy="290" r="5.2"/><circle cx="56.0" cy="0" r="5.2"/><circle cx="56.0" cy="290" r="5.2"/><circle cx="72.0" cy="0" r="5.2"/><circle cx="72.0" cy="290" r="5.2"/><circle cx="88.0" cy="0" r="5.2"/><circle cx="88.0" cy="290" r="5.2"/><circle cx="104.0" cy="0" r="5.2"/><circle cx="104.0" cy="290" r="5.2"/><circle cx="120.0" cy="0" r="5.2"/><circle cx="120.0" cy="290" r="5.2"/><circle cx="136.0" cy="0" r="5.2"/><circle cx="136.0" cy="290" r="5.2"/><circle cx="152.0" cy="0" r="5.2"/><circle cx="152.0" cy="290" r="5.2"/><circle cx="168.0" cy="0" r="5.2"/><circle cx="168.0" cy="290" r="5.2"/><circle cx="184.0" cy="0" r="5.2"/><circle cx="184.0" cy="290" r="5.2"/><circle cx="200.0" cy="0" r="5.2"/><circle cx="200.0" cy="290" r="5.2"/><circle cx="216.0" cy="0" r="5.2"/><circle cx="216.0" cy="290" r="5.2"/><circle cx="0" cy="8.0" r="5.2"/><circle cx="220" cy="8.0" r="5.2"/><circle cx="0" cy="24.0" r="5.2"/><circle cx="220" cy="24.0" r="5.2"/><circle cx="0" cy="40.0" r="5.2"/><circle cx="220" cy="40.0" r="5.2"/><circle cx="0" cy="56.0" r="5.2"/><circle cx="220" cy="56.0" r="5.2"/><circle cx="0" cy="72.0" r="5.2"/><circle cx="220" cy="72.0" r="5.2"/><circle cx="0" cy="88.0" r="5.2"/><circle cx="220" cy="88.0" r="5.2"/><circle cx="0" cy="104.0" r="5.2"/><circle cx="220" cy="104.0" r="5.2"/><circle cx="0" cy="120.0" r="5.2"/><circle cx="220" cy="120.0" r="5.2"/><circle cx="0" cy="136.0" r="5.2"/><circle cx="220" cy="136.0" r="5.2"/><circle cx="0" cy="152.0" r="5.2"/><circle cx="220" cy="152.0" r="5.2"/><circle cx="0" cy="168.0" r="5.2"/><circle cx="220" cy="168.0" r="5.2"/><circle cx="0" cy="184.0" r="5.2"/><circle cx="220" cy="184.0" r="5.2"/><circle cx="0" cy="200.0" r="5.2"/><circle cx="220" cy="200.0" r="5.2"/><circle cx="0" cy="216.0" r="5.2"/><circle cx="220" cy="216.0" r="5.2"/><circle cx="0" cy="232.0" r="5.2"/><circle cx="220" cy="232.0" r="5.2"/><circle cx="0" cy="248.0" r="5.2"/><circle cx="220" cy="248.0" r="5.2"/><circle cx="0" cy="264.0" r="5.2"/><circle cx="220" cy="264.0" r="5.2"/><circle cx="0" cy="280.0" r="5.2"/><circle cx="220" cy="280.0" r="5.2"/></g>
+    </mask>
+  </defs>
+  <g mask="url(#perf)">
+    <rect width="220" height="290" fill="undefined"/>
+    <rect x="16" y="16" width="188" height="258" fill="none" stroke="#6a3014" stroke-width="1.2"/>
+    <rect x="22" y="22" width="176" height="246" fill="none" stroke="#6a3014" stroke-width="0.4" opacity="0.7"/>
+    <text x="110" y="48" text-anchor="middle" fill="#6a3014" font-family="Nirmala UI, Vrinda, 'Noto Sans Bengali', sans-serif" font-size="22">কুষ্টিয়া</text>
+    <g transform="translate(20,36)"><g fill="none" stroke="#6a3014" stroke-width="1.6">
+    <path d="M92 150 c-18 0-28-14-22-28 c6-16 28-22 40-10 c10 10 8 28-6 36"/>
+    <path d="M108 118 v-52"/>
+    <path d="M100 66 h16"/>
+    <path d="M108 118 c-8 8-8 20 2 26"/>
+    <circle cx="108" cy="60" r="3" fill="#6a3014" stroke="none"/>
+  </g></g>
+    <text x="110" y="214" text-anchor="middle" fill="#6a3014" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="1.5">KUSHTIA</text>
+    <text x="28" y="248" fill="#6a3014" font-family="Georgia, 'Times New Roman', serif" font-size="13">4p</text>
+    <text x="192" y="248" text-anchor="end" fill="#6a3014" font-family="Georgia, 'Times New Roman', serif" font-size="11">BANGLADESH</text>
+    <g transform="translate(138,78) rotate(-18)" fill="none" stroke="#6a3014" stroke-width="1.3" opacity="0.78">
+      <circle cx="0" cy="0" r="34"/>
+      <circle cx="0" cy="0" r="27"/>
+      <text x="0" y="-6" text-anchor="middle" fill="#6a3014" stroke="none" font-family="Georgia, 'Times New Roman', serif" font-size="8" letter-spacing="0.6">KUSHTIA</text>
+      <text x="0" y="8" text-anchor="middle" fill="#6a3014" stroke="none" font-family="Georgia, 'Times New Roman', serif" font-size="8">17 OCT 72</text>
+    </g>
+  </g>
+</svg>

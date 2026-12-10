@@ -1834,21 +1834,33 @@ function home() {
       </div>
     </main>
     ${
-      drops.length
-        ? `<section class="latest-band base">
-      <div class="feed-drops">
-        <h2 class="label">Drops</h2>
-        ${drops.map(dropPost).join("")}
-      </div>
-    </section>`
-        : ""
-    }
-    ${
       newsBand.length
         ? `<section class="latest-band inv">
       <div class="latest">
         <div class="strip-head"><h2 class="label">${cannabisBand.length ? tr("hemp") : tr("news")}</h2><button type="button" class="btn ghost" data-chip="${cannabisBand.length ? "Channel Baul" : "News"}">${cannabisBand.length ? tr("channel") : tr("allnews")}</button></div>
         <div class="cards">${newsBand.map((c) => card(c, { views: false })).join("")}</div>
+      </div>
+    </section>`
+        : ""
+    }
+    ${
+      drops.length
+        ? `<section class="latest-band stamp-field">
+      <div class="stamp-scatter" aria-hidden="true">
+        <img src="media/stamps/dhaka.svg" alt="" style="--x:1%;--y:2%;--r:-11deg" />
+        <img src="media/stamps/sylhet.svg" alt="" style="--x:78%;--y:1%;--r:8deg" />
+        <img src="media/stamps/feni.svg" alt="" style="--x:84%;--y:22%;--r:-6deg" />
+        <img src="media/stamps/noakhali.svg" alt="" style="--x:0%;--y:28%;--r:7deg" />
+        <img src="media/stamps/kushtia.svg" alt="" style="--x:80%;--y:46%;--r:12deg" />
+        <img src="media/stamps/dhaka.svg" alt="" style="--x:2%;--y:52%;--r:-8deg" />
+        <img src="media/stamps/feni.svg" alt="" style="--x:76%;--y:68%;--r:-14deg" />
+        <img src="media/stamps/sylhet.svg" alt="" style="--x:1%;--y:74%;--r:10deg" />
+        <img src="media/stamps/noakhali.svg" alt="" style="--x:82%;--y:88%;--r:5deg" />
+        <img src="media/stamps/kushtia.svg" alt="" style="--x:4%;--y:92%;--r:-9deg" />
+      </div>
+      <div class="feed-drops">
+        <h2 class="label">Drops</h2>
+        ${drops.map(dropPost).join("")}
       </div>
     </section>`
         : ""

@@ -855,6 +855,42 @@ body.has-overlay #app {
   padding: 26px 18px 30px;
 }
 
+.stamp-field {
+  position: relative;
+  overflow: hidden;
+  background: #f3ecdf;
+  --bg: #f3ecdf;
+  --fg: #1a140c;
+  --accent: #ffe500;
+  --muted: #5a4e42;
+  --edge: #1a140c;
+  --btn-fg: #1a140c;
+  --btn-bg: #ffe500;
+  color: #1a140c;
+}
+
+.stamp-scatter {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.stamp-scatter img {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: min(168px, 28vw);
+  transform: rotate(var(--r));
+  filter: drop-shadow(2px 8px 0 rgba(40, 28, 12, 0.14));
+}
+
+.stamp-field .feed-drops {
+  position: relative;
+  z-index: 1;
+  background: rgba(243, 236, 223, 0.9);
+  padding: 8px 16px 20px;
+}
+
 .feed-drops {
   max-width: 860px;
   margin: 0 auto;
