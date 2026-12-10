@@ -1790,7 +1790,14 @@ function home() {
   const drops = videoDrops(rest).slice(0, 16);
   const ownFeatured = !!(featured.own || featured.source === "channel");
   return `
-    <main class="home base">
+    <main class="home stamp-field">
+      <div class="stamp-scatter" aria-hidden="true">
+        <img src="media/stamps/dhaka.svg" alt="" style="--x:0%;--y:1%;--r:-12deg" />
+        <img src="media/stamps/feni.svg" alt="" style="--x:82%;--y:0%;--r:9deg" />
+        <img src="media/stamps/noakhali.svg" alt="" style="--x:-1%;--y:46%;--r:7deg" />
+        <img src="media/stamps/sylhet.svg" alt="" style="--x:84%;--y:42%;--r:-8deg" />
+        <img src="media/stamps/kushtia.svg" alt="" style="--x:78%;--y:78%;--r:11deg" />
+      </div>
       <div class="home-layout">
         <article class="feature${ownFeatured ? " is-own" : ""}">
           <p class="kicker">${ownFeatured ? "Channel Baul · Featured" : "Front page"}</p>

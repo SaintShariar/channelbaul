@@ -879,9 +879,15 @@ body.has-overlay #app {
   position: absolute;
   left: var(--x);
   top: var(--y);
-  width: min(168px, 28vw);
+  width: min(190px, 30vw);
   transform: rotate(var(--r));
   filter: drop-shadow(2px 8px 0 rgba(40, 28, 12, 0.14));
+  z-index: 2;
+}
+
+.home.stamp-field .home-layout {
+  position: relative;
+  z-index: 1;
 }
 
 .stamp-field .feed-drops {
