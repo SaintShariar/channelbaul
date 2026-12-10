@@ -1425,7 +1425,7 @@ function shopCells(group, card, hemp) {
     const next = group.items[i + 1];
     const nextId = next ? String(next[0]) : "";
     if (id.indexOf("khufyah-") === 0 && nextId.indexOf("khufyah-") !== 0) {
-      cells.push(`<p class="khufyah-note">Proceeds go into supporting the Palestinian people.</p>`);
+      cells.push(`<p class="khufyah-note">Proceeds of Khufyah go into supporting the Palestinian people. <img class="emoji-flag" src="media/flags/ps.svg?v=126" alt="Palestine" width="22" height="16" /></p>`);
     }
   });
   return cells.join("");
