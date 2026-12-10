@@ -2495,6 +2495,18 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   filter: grayscale(1);
   opacity: 0.45;
 }
+.khufyah-note {
+  grid-column: 1 / -1;
+  margin: 2px 0 0;
+  max-width: 760px;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.45;
+  color: var(--fg);
+}
 .hemp-note {
   max-width: 760px;
   margin-top: 16px;

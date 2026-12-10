@@ -955,6 +955,9 @@ const SHOP_GROUPS = [
       ["rajshahi", "Rajshahi Silk", "Lustrous silk from the Rajshahi weave.", "media/shop/rajshahi-silk.jpg"],
       ["mirpur", "Mirpur Benarasi Katan", "Heavy katan silk with a Mirpur zari field.", "media/shop/mirpur-benarasi.jpg"],
       ["tangail", "Tangail Tant", "Cotton tant with a colored border and small butis.", "media/shop/tangail-tant.jpg"],
+      ["khufyah-traditional", "Khufyah scarf, traditional colors", "A scarf in the classic black-and-white keffiyeh pattern.", "media/shop/khufyah-traditional.jpg"],
+      ["khufyah-channel", "Khufyah scarf, Channel Baul colors", "A scarf in Channel Baul yellow and black.", "media/shop/khufyah-channel.jpg"],
+      ["khufyah-palestinian", "Khufyah scarf, Palestinian colors", "A scarf in black, white, green, and red.", "media/shop/khufyah-palestinian.jpg"],
     ],
   },
   {
@@ -1353,6 +1356,14 @@ function shopSlides(item) {
   return `<div class="shop-slides">${frames}<button type="button" class="slide-prev" data-slide="-1" aria-label="Previous photo">‹</button><button type="button" class="slide-next" data-slide="1" aria-label="Next photo">›</button><div class="slide-dots">${dots}</div></div>`;
 }
 
+function shopCells(group, card, hemp) {
+  const cells = group.items.map((item) => card(item, hemp));
+  if (group.items.some((item) => String(item[0]).indexOf("khufyah-") === 0)) {
+    cells.push(`<p class="khufyah-note">Proceeds go into supporting the Palestinian people.</p>`);
+  }
+  return cells.join("");
+}
+
 function shop() {
   const closed = hempClosed();
   const card = (item, hemp) => {
@@ -1394,7 +1405,7 @@ function shop() {
       const hemp = group.id === "hemp";
       return `<section class="shop-group${hemp ? " shop-hemp" : ""}">
         <h2 class="label">${esc(tr(group.label))}</h2>
-        <div class="shop-grid">${group.items.map((item) => card(item, hemp)).join("")}</div>
+        <div class="shop-grid">${shopCells(group, card, hemp)}</div>
         ${
           hemp
             ? `<div class="hemp-note">
