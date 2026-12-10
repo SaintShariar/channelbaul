@@ -124,7 +124,7 @@
       '<section class="about-band about-band-yellow" aria-labelledby="about-who">' +
         '<p class="about-kicker dark">' + esc(t("aboutBand", "About Channel Baul")) + "</p>" +
         '<h2 id="about-who">' + esc(t("aboutVoice", "A standing voice for hemp legality.")) + "</h2>" +
-        "<p>Channel Baul is an independent media and shop project run by Shariar Payer. We are not a trade association and we do not take membership dues. We amplify the fight to keep hemp legal, and we put the tools in your hands.</p>" +
+        "<p>Channel Baul is an independent media and shop project. We are not a trade association and we do not take membership dues. We amplify the fight to keep hemp legal, and we put the tools in your hands.</p>" +
         '<div class="about-tri">' +
           '<article><h3>What we are</h3><p>A black-and-yellow Channel Baul site for clips, shorts, the Wall, legalization news, and a shop of apparel, shawls, ektaras, and goods.</p></article>' +
           '<article><h3>What we do</h3><p>Publish hemp and cannabis news, keep a live countdown on the federal hemp deadline, and give every visitor a ZIP-based call tool, petition, letter, and share kit.</p></article>' +
@@ -178,7 +178,7 @@
           '<a class="btn ghost" href="https://www.instagram.com/baul_international/" target="_blank" rel="noopener">Instagram</a>' +
           '<a class="btn ghost" href="https://channelbaul.substack.com/" target="_blank" rel="noopener">Substack</a>' +
         "</div>" +
-        '<p class="hemp-fine">Run by Shariar Payer. Map outlines are public-domain U.S. state shapes. Phone numbers from the U.S. Senate and the Clerk of the House.</p>' +
+        '<p class="hemp-fine">Map outlines are public-domain U.S. state shapes. Phone numbers from the U.S. Senate and the Clerk of the House.</p>' +
       "</section>" +
     "</main>";
   }
