@@ -1536,8 +1536,8 @@ function render() {
       <div class="bar-tools">
         ${
           window.CBHemp
-            ? `<button type="button" class="cart-sticker-btn" data-go="hemp" title="${esc(tr("hempSticker"))}"><img class="cart-sticker" src="media/shop/weed-sticker.webp?v=102" alt="${esc(tr("hempSticker"))}" width="40" height="40" draggable="false" /></button>`
-            : `<img class="cart-sticker" src="media/shop/weed-sticker.webp?v=102" alt="" aria-hidden="true" width="40" height="40" draggable="false" />`
+            ? `<button type="button" class="cart-sticker-btn" data-go="hemp" title="${esc(tr("hempSticker"))}"><img class="cart-sticker" src="media/shop/weed-sticker.webp?v=127" alt="${esc(tr("hempSticker"))}" width="40" height="40" draggable="false" /></button>`
+            : `<img class="cart-sticker" src="media/shop/weed-sticker.webp?v=127" alt="" aria-hidden="true" width="40" height="40" draggable="false" />`
         }
         <button type="button" class="btn cart-btn" data-cart-open aria-pressed="${state.cartOpen}">Cart ${cartCount()}</button>
         <button type="button" class="btn" data-upload="device">▲ ${tr("upload")}</button>
