@@ -142,7 +142,9 @@ const state = {
   invert: store.get("cb.invert", false),
   posts: store.get("cb.posts", null) || seedPosts(),
   likes: store.get("cb.likes", {}),
+  sharedLiked: store.get("cb.sharedLikes", {}),
   clipComments: store.get("cb.clipComments", null),
+  community: null,
   links: store.get("cb.links", []),
   uploads: [],
   channel: [],
@@ -517,8 +519,21 @@ function seedCommentsFromEngagement() {
   store.set("cb.clipComments", out);
 }
 
+function communityComments(clipId) {
+  const bag = state.community && state.community.comments;
+  if (!bag || !clipId) return [];
+  return (
+    bag[clipId] ||
+    bag[String(clipId).replace(/^yt-/, "yt:")] ||
+    bag[String(clipId).replace(/^yt:/, "yt-")] ||
+    []
+  );
+}
+
 function commentsFor(clipId) {
-  if (!state.clipComments || !clipId) return [];
+  if (!clipId) return [];
+  if (!state.community || state.community.shared) return communityComments(clipId);
+  if (!state.clipComments) return [];
   return (
     state.clipComments[clipId] ||
     state.clipComments[String(clipId).replace(/^yt-/, "yt:")] ||
@@ -543,6 +558,17 @@ function commentMeta(c) {
   return bits.length ? `<em class="c-meta">${esc(bits.join(" · "))}</em>` : "";
 }
 
+function commentAuthorLabel(c) {
+  const name = String((c && c.author) || "").trim();
+  return name || "Guest";
+}
+
+function commentWhen(c) {
+  const t = Number(c && c.createdAt);
+  if (!Number.isFinite(t) || t <= 0) return "";
+  return `<em class="c-meta">${esc(ago(t))}</em>`;
+}
+
 function renderCommentThread(list) {
   if (!list.length) return `<li class="muted">No comments yet.</li>`;
   return list
@@ -551,14 +577,14 @@ function renderCommentThread(list) {
         .map(
           (r) => `
         <li class="reply">
-          <div class="c-head"><strong>${esc(r.author)}</strong>${commentMeta(r)}</div>
+          <div class="c-head"><strong>${esc(commentAuthorLabel(r))}</strong>${commentMeta(r)}${commentWhen(r)}</div>
           <p>${r.replyTo ? `<span class="reply-to">@${esc(handle(r.replyTo))}</span> ` : ""}${esc(r.text)}</p>
         </li>`,
         )
         .join("");
       return `
       <li>
-        <div class="c-head"><strong>${esc(c.author)}</strong>${commentMeta(c)}</div>
+        <div class="c-head"><strong>${esc(commentAuthorLabel(c))}</strong>${commentMeta(c)}${commentWhen(c)}</div>
         <p>${esc(c.text)}</p>
         ${reps ? `<ul class="replies">${reps}</ul>` : ""}
       </li>`;
@@ -728,7 +754,17 @@ function isReposted(type, id) {
 }
 
 function likeCount(clip) {
+  if (!state.community || state.community.shared) {
+    const n = Number(state.community && state.community.likes && state.community.likes[clip.id]);
+    return Number.isFinite(n) && n > 0 ? n : 0;
+  }
   return (clip.baseLikes || 0) + (state.likes[clip.id] ? 1 : 0);
+}
+
+function clipLiked(id) {
+  if (!state.community) return false;
+  if (state.community.shared) return !!state.sharedLiked[id];
+  return !!state.likes[id];
 }
 
 function repostCount(clip) {
@@ -785,7 +821,7 @@ function thumb(clip, extra = "") {
 }
 
 function clipActions(clip) {
-  const liked = !!state.likes[clip.id];
+  const liked = clipLiked(clip.id);
   const reposted = isReposted("clip", clip.id);
   return `<span class="acts">
       <button type="button" class="act ${liked ? "is-on" : ""}" data-like-clip="${esc(clip.id)}" aria-pressed="${liked}">♥ <span data-n>${fmtNum(likeCount(clip))}</span></button>
@@ -1059,10 +1095,18 @@ function isHempItem(id) {
 // One Pay button posts the priced cart lines to SHOP_CHECKOUT_URL.
 // That host creates one Stripe Checkout Session. This file does not hold a secret.
 // Flower, prerolls, and hash rosin stay off Stripe. Hemp paper is allowed.
-function checkoutEndpoint() {
-  const url = String(window.SHOP_CHECKOUT_URL || "").trim();
+function hostedUrl(value) {
+  const url = String(value || "").trim();
   if (!/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(?:\/[a-z0-9._~:/?#\[\]@!$&'()*+,;=%-]*)?$/i.test(url)) return "";
-  return url;
+  return url.replace(/\/+$/, "");
+}
+
+function checkoutEndpoint() {
+  return hostedUrl(window.SHOP_CHECKOUT_URL);
+}
+
+function apiBase() {
+  return hostedUrl(window.SHOP_API_URL || window.SHOP_CHECKOUT_URL);
 }
 
 function lineCents(row) {
@@ -2592,7 +2636,7 @@ function shortPlayerHtml(clip, autoplay) {
 }
 
 function shortCard(clip, key) {
-  const liked = !!state.likes[clip.id];
+  const liked = clipLiked(clip.id);
   const reposted = isReposted("clip", clip.id);
   const comments = commentTotal(clip.id);
   const pill = shortTopicPill(clip);
@@ -3202,15 +3246,24 @@ function repostSheet(target) {
     </form>`;
 }
 
+function commentsNote() {
+  if (!state.community) return `<p class="muted">Loading comments…</p>`;
+  if (state.community.shared) return "";
+  return `<p class="muted">Only on this device. Other people cannot see these.</p>`;
+}
+
 function commentsSheet(clipId) {
   const clip = clipById(clipId);
   const list = commentsFor(clipId);
   const total = commentTotal(clipId);
+  const body = state.community ? renderCommentThread(list) : `<li class="muted">Loading comments…</li>`;
   return `
     <form class="sheet base" data-clip-comment="${esc(clipId)}" role="dialog" aria-modal="true" aria-label="Comments">
       <header><h2>Comments · ${total}</h2><button type="button" class="x" data-close aria-label="Close">✕</button></header>
       <p class="muted">${esc(clip ? clip.title : "")}</p>
-      <ul class="comments">${renderCommentThread(list)}</ul>
+      ${commentsNote()}
+      <ul class="comments">${body}</ul>
+      <div class="row"><input name="name" maxlength="40" placeholder="Name (optional)" aria-label="Name" autocomplete="nickname" /></div>
       <div class="row"><input name="comment" maxlength="500" placeholder="Write a comment…" aria-label="Comment" data-autofocus /><button type="submit" class="btn">Post</button></div>
     </form>`;
 }
@@ -3313,7 +3366,7 @@ function syncClipButtons(id) {
   const clip = clipById(id);
   if (!clip) return;
   const sel = CSS.escape(id);
-  const liked = !!state.likes[id];
+  const liked = clipLiked(id);
   const reposted = isReposted("clip", id);
   document.querySelectorAll(`[data-like-clip="${sel}"]`).forEach((b) => {
     b.classList.toggle("is-on", liked);
@@ -3727,10 +3780,8 @@ document.addEventListener("click", (event) => {
     return render();
   }
   if (d.likeClip) {
-    if (state.likes[d.likeClip]) delete state.likes[d.likeClip];
-    else state.likes[d.likeClip] = true;
-    persist();
-    return syncClipButtons(d.likeClip);
+    void toggleClipLike(d.likeClip);
+    return;
   }
   if (d.repostClip) return toggleRepost("clip", d.repostClip);
   if (d.repostPost) return toggleRepost("post", d.repostPost);
@@ -3754,7 +3805,9 @@ document.addEventListener("click", (event) => {
   }
   if (d.commentsClip) {
     state.overlay = { type: "comments", clipId: d.commentsClip };
-    return renderOverlay();
+    renderOverlay();
+    void refreshClipComments(d.commentsClip);
+    return;
   }
   if (d.jump) {
     const el = document.getElementById(`post-${d.jump}`);
@@ -3819,15 +3872,14 @@ document.addEventListener("submit", (event) => {
   }
   if (form.dataset.clipComment) {
     const id = form.dataset.clipComment;
-    const text = new FormData(form).get("comment").toString().trim();
+    const data = new FormData(form);
+    const typed = String(data.get("name") || "").trim();
+    const author = cleanCommentAuthor(typed);
+    if (typed && !author) toast("Name skipped. An email is not stored.");
+    const text = String(data.get("comment") || "").trim().slice(0, 500);
     if (!text) return;
-    state.clipComments ||= {};
-    const key = commentsKey(id);
-    const prev = commentsFor(id);
-    state.clipComments[key] = [...prev, { id: uid("c"), author: "You", text, replies: [] }];
-    persist();
-    renderOverlay();
-    return syncClipButtons(id);
+    void submitClipComment(id, text, author);
+    return;
   }
   if (form.matches("[data-repost-confirm]")) {
     const target = state.overlay?.target;
@@ -4106,6 +4158,145 @@ async function confirmCheckoutSuccess(sessionId) {
   }
 }
 
+function cleanCommentAuthor(raw) {
+  const name = String(raw || "").replace(/\s+/g, " ").trim().slice(0, 40);
+  if (!name || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(name)) return "";
+  return name;
+}
+
+function groupSharedComments(list) {
+  const out = {};
+  (list || []).forEach((c) => {
+    const id = c && c.clipId;
+    if (!id) return;
+    if (!out[id]) out[id] = [];
+    out[id].push(c);
+  });
+  return out;
+}
+
+async function loadCommunity() {
+  const base = apiBase();
+  if (!base) {
+    state.community = { shared: false, likes: {}, comments: {} };
+    return;
+  }
+  try {
+    const res = await fetch(base + "/api/community", { cache: "no-store" });
+    const data = await res.json().catch(() => null);
+    if (!res.ok || !data || data.shared !== true) throw new Error("down");
+    state.community = {
+      shared: true,
+      likes: data.likes && typeof data.likes === "object" ? data.likes : {},
+      comments: groupSharedComments(data.comments),
+    };
+  } catch {
+    state.community = { shared: false, likes: {}, comments: {} };
+  }
+}
+
+async function refreshClipComments(clipId) {
+  if (!state.community || !state.community.shared) return;
+  const base = apiBase();
+  if (!base) return;
+  try {
+    const res = await fetch(base + "/api/comments?clip=" + encodeURIComponent(clipId), { cache: "no-store" });
+    const data = await res.json().catch(() => null);
+    if (!res.ok || !data || !Array.isArray(data.comments)) return;
+    state.community.comments[clipId] = data.comments;
+    if (state.overlay && state.overlay.type === "comments" && state.overlay.clipId === clipId) renderOverlay();
+    syncClipButtons(clipId);
+  } catch {
+    /* keep the comments already loaded */
+  }
+}
+
+const likeFlight = new Set();
+
+async function toggleClipLike(id) {
+  if (!id || likeFlight.has(id)) return;
+  if (!state.community) {
+    toast("Likes are still loading.");
+    return;
+  }
+  if (!state.community.shared) {
+    if (state.likes[id]) delete state.likes[id];
+    else state.likes[id] = true;
+    persist();
+    syncClipButtons(id);
+    toast("Saved on this device only.");
+    return;
+  }
+  const was = !!state.sharedLiked[id];
+  const delta = was ? -1 : 1;
+  const prev = Number(state.community.likes[id]) || 0;
+  if (was) delete state.sharedLiked[id];
+  else state.sharedLiked[id] = true;
+  state.community.likes[id] = Math.max(0, prev + delta);
+  store.set("cb.sharedLikes", state.sharedLiked);
+  syncClipButtons(id);
+  likeFlight.add(id);
+  try {
+    const base = apiBase();
+    const res = await fetch(base + "/api/likes", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ clipId: id, delta }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || typeof data.count !== "number") throw new Error("like");
+    state.community.likes[id] = data.count;
+    syncClipButtons(id);
+  } catch {
+    if (was) state.sharedLiked[id] = true;
+    else delete state.sharedLiked[id];
+    state.community.likes[id] = prev;
+    store.set("cb.sharedLikes", state.sharedLiked);
+    syncClipButtons(id);
+    toast("Like was not shared.");
+  } finally {
+    likeFlight.delete(id);
+  }
+}
+
+async function submitClipComment(id, text, author) {
+  if (!text) return;
+  if (!state.community) {
+    toast("Comments are still loading.");
+    return;
+  }
+  if (state.community.shared) {
+    const base = apiBase();
+    try {
+      const res = await fetch(base + "/api/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ clipId: id, author, text }),
+      });
+      const saved = await res.json().catch(() => null);
+      if (!res.ok || !saved || !saved.id) {
+        toast("Comment was not shared.");
+        return;
+      }
+      const prev = communityComments(id).filter((c) => c.id !== saved.id);
+      state.community.comments[id] = [...prev, saved];
+      renderOverlay();
+      syncClipButtons(id);
+    } catch {
+      toast("Comment was not shared.");
+    }
+    return;
+  }
+  state.clipComments ||= {};
+  const key = commentsKey(id);
+  const prev = commentsFor(id);
+  state.clipComments[key] = [...prev, { id: uid("c"), author: author || "You", text, replies: [], createdAt: Date.now() }];
+  persist();
+  renderOverlay();
+  syncClipButtons(id);
+  toast("Saved on this device only.");
+}
+
 applyLang();
 readHash();
 const checkoutReturnSession = readShopReturn();
@@ -4119,6 +4310,12 @@ loadOwnMedia().catch(() => {}).finally(() => {
     .catch(() => {})
     .finally(() => {
       refreshAfterData();
+      loadCommunity()
+        .catch(() => {})
+        .finally(() => {
+          if (state.overlay && state.overlay.type === "comments") renderOverlay();
+          refreshAfterData();
+        });
       loadEngagement()
         .catch(() => {})
         .finally(refreshAfterData);

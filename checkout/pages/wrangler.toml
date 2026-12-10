@@ -2,6 +2,11 @@ name = "channelbaul-checkout"
 pages_build_output_dir = "dist"
 compatibility_date = "2026-12-02"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "channelbaul-community"
+database_id = "c20ac305-3ec9-4288-966e-ae0e804e231e"
+
 [[kv_namespaces]]
 binding = "CHECKOUT_KV"
 id = "52912462c10a4d609779437f70b49972"

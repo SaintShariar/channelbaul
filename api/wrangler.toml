@@ -1,0 +1,9 @@
+name = "channelbaul-api"
+main = "worker.js"
+compatibility_date = "2026-12-02"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "channelbaul-community"
+database_id = "c20ac305-3ec9-4288-966e-ae0e804e231e"
