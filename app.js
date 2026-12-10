@@ -942,13 +942,13 @@ const SHOP_GROUPS = [
     id: "apparel",
     label: "apparel",
     items: [
+      ["khufyah-traditional", "Khufyah, traditional colors", "Classic black-and-white keffiyeh.", "media/shop/khufyah-traditional-worn.webp"],
+      ["khufyah-channel", "Khufyah, Channel Baul colors", "A yellow keffiyeh.", "media/shop/khufyah-channel.webp"],
+      ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian-colors.jpg"],
       ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
       ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
       ["trucker", "Trucker hat", "Foam front, mesh back. Black and yellow.", "media/shop/trucker-hat.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
-      ["khufyah-traditional", "Khufyah, traditional colors", "Classic black-and-white keffiyeh.", "media/shop/khufyah-traditional-folded.webp"],
-      ["khufyah-channel", "Khufyah, Channel Baul colors", "A yellow keffiyeh.", "media/shop/khufyah-channel.jpg"],
-      ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian.jpg"],
       ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
       ["jeans", "Jeans", "Black denim. Thick contrast stitch. An ektara on the back pocket.", "media/shop/jeans.jpg"],
@@ -1340,6 +1340,7 @@ const SHOP_GALLERIES = {
     "media/shop/khufyah-traditional-folded.webp",
     "media/shop/khufyah-traditional-worn.webp",
     "media/shop/khufyah-traditional-patterns.jpg",
+    "media/shop/khufyah-traditional-loom.jpg",
   ],
 };
 
@@ -1401,15 +1402,16 @@ function wireShopSlides() {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=124" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=125" alt="${esc(item[1])}" />`;
   const auto = item[0] === "khufyah-traditional";
+  const start = auto ? 1 : 0;
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=124" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=125" alt="${esc(item[1])}"${i === start ? "" : " hidden"} />`)
     .join("");
   const dots = shots
     .map((_, i) => {
       const label = shots.length === 2 ? (i ? "Front" : "Back") : "Photo " + (i + 1);
-      return `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${label}"></button>`;
+      return `<button type="button" class="slide-dot${i === start ? " is-on" : ""}" data-slide-to="${i}" aria-label="${label}"></button>`;
     })
     .join("");
   return `<div class="shop-slides${auto ? " is-fit" : ""}"${auto ? ' data-auto="1"' : ""}>${frames}<button type="button" class="slide-prev" data-slide="-1" aria-label="Previous photo">‹</button><button type="button" class="slide-next" data-slide="1" aria-label="Next photo">›</button><div class="slide-dots">${dots}</div></div>`;
@@ -1441,7 +1443,7 @@ function shop() {
       <h3>${esc(item[1])}</h3>
       ${!hemp && priceCents(item[0]) != null ? `<p class="price">${formatCents(priceCents(item[0]))}</p>` : ""}
       <p>${esc(item[2])}</p>
-      ${String(item[0]).indexOf("khufyah-") === 0 ? `<p class="khufyah-seal"><span class="seal-mark" aria-hidden="true">✓</span> Authentic Palestine. Made by Palestinians.</p>` : ""}
+      ${String(item[0]).indexOf("khufyah-") === 0 ? `<p class="khufyah-seal"><span class="seal-mark" aria-hidden="true">✓</span> Authentic Palestine Made Product, Made by Palestinians <img class="emoji-flag" src="media/flags/ps.svg?v=125" alt="Palestine" width="22" height="16" /></p>` : ""}
       ${item[4] ? `<p class="terps"><span>All terps</span>${esc(item[4])}</p>${terpNotes(item[4])}` : ""}
       ${item[6] ? `<p class="times">${esc(item[6])}</p>` : ""}
       ${item[5] ? starRow(item[5]) : ""}

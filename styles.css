@@ -2591,6 +2591,15 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   text-transform: none;
   line-height: 1.35;
 }
+.shop-card .khufyah-seal .emoji-flag {
+  width: 22px;
+  height: 16px;
+  aspect-ratio: auto;
+  object-fit: cover;
+  flex: none;
+  display: inline-block;
+  background: transparent;
+}
 .khufyah-seal .seal-mark {
   flex: none;
   width: 22px;
