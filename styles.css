@@ -858,15 +858,16 @@ body.has-overlay #app {
 .stamp-field {
   position: relative;
   overflow: hidden;
-  background: #f3ecdf;
-  --bg: #f3ecdf;
-  --fg: #1a140c;
+  background: #000;
+  --bg: #000;
+  --fg: #ffe500;
   --accent: #ffe500;
-  --muted: #5a4e42;
-  --edge: #1a140c;
-  --btn-fg: #1a140c;
+  --muted: #c9b800;
+  --edge: #ffe500;
+  --btn-fg: #000;
   --btn-bg: #ffe500;
-  color: #1a140c;
+  color: #ffe500;
+  padding: 26px 0 32px;
 }
 
 .stamp-scatter {
@@ -879,22 +880,20 @@ body.has-overlay #app {
   position: absolute;
   left: var(--x);
   top: var(--y);
-  width: min(190px, 30vw);
+  width: min(168px, 28vw);
   transform: rotate(var(--r));
-  filter: drop-shadow(2px 8px 0 rgba(40, 28, 12, 0.14));
-  z-index: 2;
-}
-
-.home.stamp-field .home-layout {
-  position: relative;
-  z-index: 1;
+  filter: drop-shadow(2px 6px 0 rgba(255, 229, 0, 0.18));
+  opacity: 0.88;
+  z-index: 0;
 }
 
 .stamp-field .feed-drops {
   position: relative;
   z-index: 1;
-  background: rgba(243, 236, 223, 0.9);
+  background: rgba(0, 0, 0, 0.62);
   padding: 8px 16px 20px;
+  border-top: 4px solid var(--fg);
+  border-bottom: 4px solid var(--fg);
 }
 
 .feed-drops {

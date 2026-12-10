@@ -1769,6 +1769,30 @@ function dropPost(clip) {
     </article>`;
 }
 
+const DROP_STAMP_PHOTOS = [
+  { src: "media/stamps/dhaka.jpg", x: "0%", y: "1%", r: "-12deg" },
+  { src: "media/stamps/photo-01.webp", x: "78%", y: "0%", r: "9deg" },
+  { src: "media/stamps/feni.jpg", x: "-2%", y: "22%", r: "7deg" },
+  { src: "media/stamps/photo-03.webp", x: "72%", y: "18%", r: "-8deg" },
+  { src: "media/stamps/noakhali.jpg", x: "4%", y: "38%", r: "11deg" },
+  { src: "media/stamps/photo-05.webp", x: "80%", y: "34%", r: "-6deg" },
+  { src: "media/stamps/sylhet.jpg", x: "-1%", y: "54%", r: "-9deg" },
+  { src: "media/stamps/photo-06.webp", x: "76%", y: "50%", r: "12deg" },
+  { src: "media/stamps/kushtia.jpg", x: "6%", y: "72%", r: "8deg" },
+  { src: "media/stamps/photo-07.webp", x: "82%", y: "68%", r: "-14deg" },
+  { src: "media/stamps/photo-02.webp", x: "2%", y: "88%", r: "5deg" },
+  { src: "media/stamps/photo-08.webp", x: "70%", y: "86%", r: "-7deg" },
+];
+
+function stampScatterHtml(photos) {
+  return `<div class="stamp-scatter" aria-hidden="true">${photos
+    .map(
+      (s) =>
+        `<img src="${s.src}" alt="" loading="lazy" decoding="async" style="--x:${s.x};--y:${s.y};--r:${s.r}" />`,
+    )
+    .join("")}</div>`;
+}
+
 function home() {
   const clips = sortedHomeClips(allClips().filter((c) => c.own || isLatinEnglishTitle(c.title)));
   const featured = pickFeaturedClip(clips);
@@ -1790,14 +1814,7 @@ function home() {
   const drops = videoDrops(rest).slice(0, 16);
   const ownFeatured = !!(featured.own || featured.source === "channel");
   return `
-    <main class="home stamp-field">
-      <div class="stamp-scatter" aria-hidden="true">
-        <img src="media/stamps/dhaka.svg" alt="" style="--x:0%;--y:1%;--r:-12deg" />
-        <img src="media/stamps/feni.svg" alt="" style="--x:82%;--y:0%;--r:9deg" />
-        <img src="media/stamps/noakhali.svg" alt="" style="--x:-1%;--y:46%;--r:7deg" />
-        <img src="media/stamps/sylhet.svg" alt="" style="--x:84%;--y:42%;--r:-8deg" />
-        <img src="media/stamps/kushtia.svg" alt="" style="--x:78%;--y:78%;--r:11deg" />
-      </div>
+    <main class="home base">
       <div class="home-layout">
         <article class="feature${ownFeatured ? " is-own" : ""}">
           <p class="kicker">${ownFeatured ? "Channel Baul · Featured" : "Front page"}</p>
@@ -1852,19 +1869,8 @@ function home() {
     }
     ${
       drops.length
-        ? `<section class="latest-band stamp-field">
-      <div class="stamp-scatter" aria-hidden="true">
-        <img src="media/stamps/dhaka.svg" alt="" style="--x:1%;--y:2%;--r:-11deg" />
-        <img src="media/stamps/sylhet.svg" alt="" style="--x:78%;--y:1%;--r:8deg" />
-        <img src="media/stamps/feni.svg" alt="" style="--x:84%;--y:22%;--r:-6deg" />
-        <img src="media/stamps/noakhali.svg" alt="" style="--x:0%;--y:28%;--r:7deg" />
-        <img src="media/stamps/kushtia.svg" alt="" style="--x:80%;--y:46%;--r:12deg" />
-        <img src="media/stamps/dhaka.svg" alt="" style="--x:2%;--y:52%;--r:-8deg" />
-        <img src="media/stamps/feni.svg" alt="" style="--x:76%;--y:68%;--r:-14deg" />
-        <img src="media/stamps/sylhet.svg" alt="" style="--x:1%;--y:74%;--r:10deg" />
-        <img src="media/stamps/noakhali.svg" alt="" style="--x:82%;--y:88%;--r:5deg" />
-        <img src="media/stamps/kushtia.svg" alt="" style="--x:4%;--y:92%;--r:-9deg" />
-      </div>
+        ? `<section class="latest-band stamp-field base">
+      ${stampScatterHtml(DROP_STAMP_PHOTOS)}
       <div class="feed-drops">
         <h2 class="label">Drops</h2>
         ${drops.map(dropPost).join("")}
