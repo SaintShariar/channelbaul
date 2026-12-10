@@ -1485,6 +1485,8 @@ function render() {
     wireFeaturedAutoplay();
     if (window.CBHemp) window.CBHemp.wire(app);
     if (window.CBAbout) window.CBAbout.wire(app);
+    bindDropStampDrift();
+    moveDropStamps();
   } catch (err) {
     console.error("Channelbaul wire failed", err);
   }
@@ -1769,28 +1771,105 @@ function dropPost(clip) {
     </article>`;
 }
 
-const DROP_STAMP_PHOTOS = [
-  { src: "media/stamps/dhaka.jpg", x: "0%", y: "1%", r: "-12deg" },
-  { src: "media/stamps/photo-01.webp", x: "78%", y: "0%", r: "9deg" },
-  { src: "media/stamps/feni.jpg", x: "-2%", y: "22%", r: "7deg" },
-  { src: "media/stamps/photo-03.webp", x: "72%", y: "18%", r: "-8deg" },
-  { src: "media/stamps/noakhali.jpg", x: "4%", y: "38%", r: "11deg" },
-  { src: "media/stamps/photo-05.webp", x: "80%", y: "34%", r: "-6deg" },
-  { src: "media/stamps/sylhet.jpg", x: "-1%", y: "54%", r: "-9deg" },
-  { src: "media/stamps/photo-06.webp", x: "76%", y: "50%", r: "12deg" },
-  { src: "media/stamps/kushtia.jpg", x: "6%", y: "72%", r: "8deg" },
-  { src: "media/stamps/photo-07.webp", x: "82%", y: "68%", r: "-14deg" },
-  { src: "media/stamps/photo-02.webp", x: "2%", y: "88%", r: "5deg" },
-  { src: "media/stamps/photo-08.webp", x: "70%", y: "86%", r: "-7deg" },
+const DROP_STAMP_FILES = [
+  "media/stamps/dhaka.jpg",
+  "media/stamps/feni.jpg",
+  "media/stamps/noakhali.jpg",
+  "media/stamps/sylhet.jpg",
+  "media/stamps/kushtia.jpg",
+  "media/stamps/photo-01.webp",
+  "media/stamps/photo-02.webp",
+  "media/stamps/photo-03.webp",
+  "media/stamps/photo-04.webp",
+  "media/stamps/photo-05.webp",
+  "media/stamps/photo-06.webp",
+  "media/stamps/photo-07.webp",
+  "media/stamps/photo-08.webp",
 ];
+
+function dropStampPhotos() {
+  const cols = [
+    { x: "0%", drift: "0.42", spin: "0.04" },
+    { x: "14%", drift: "1", spin: "-0.05" },
+    { x: "68%", drift: "0.82", spin: "0.045" },
+    { x: "78%", drift: "0.46", spin: "-0.04" },
+  ];
+  const photos = [];
+  const rows = 12;
+  for (let i = 0; i < rows; i++) {
+    cols.forEach((col, c) => {
+      const n = i * cols.length + c;
+      const file = DROP_STAMP_FILES[n % DROP_STAMP_FILES.length];
+      const tall = /photo-0[35678]\.webp$/.test(file);
+      const y = Math.min(86, 1 + i * (80 / (rows - 1)) + (c % 2 ? 3.1 : 0));
+      const rot = ((n * 17) % 21) - 10;
+      const w = (tall ? 118 : 136) + ((n * 13) % (tall ? 36 : 52));
+      photos.push({
+        src: `${file}?v=114`,
+        x: col.x,
+        y: `${y.toFixed(2)}%`,
+        r: `${rot}deg`,
+        w,
+        drift: col.drift,
+        spin: col.spin,
+      });
+    });
+  }
+  return photos;
+}
+
+const DROP_STAMP_PHOTOS = dropStampPhotos();
 
 function stampScatterHtml(photos) {
   return `<div class="stamp-scatter" aria-hidden="true">${photos
     .map(
       (s) =>
-        `<img src="${s.src}" alt="" loading="lazy" decoding="async" style="--x:${s.x};--y:${s.y};--r:${s.r}" />`,
+        `<img src="${s.src}" alt="postage stamp" loading="lazy" decoding="async" style="--x:${s.x};--y:${s.y};--r:${s.r};--w:${s.w}" data-drift="${s.drift}" data-spin="${s.spin}" />`,
     )
     .join("")}</div>`;
+}
+
+let stampDriftRaf = 0;
+
+function moveDropStamps() {
+  stampDriftRaf = 0;
+  const scroller = document.getElementById("app");
+  const field = scroller && scroller.querySelector(".stamp-field");
+  if (!field) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const imgs = field.querySelectorAll(".stamp-scatter img");
+  if (reduce) {
+    imgs.forEach((img) => {
+      img.style.transform = "";
+    });
+    return;
+  }
+  const view = scroller.getBoundingClientRect();
+  const rect = field.getBoundingClientRect();
+  const travel = rect.height + view.height || 1;
+  const basis = ((view.bottom - rect.top) / travel - 0.5) * 56;
+  imgs.forEach((img) => {
+    const speed = Number(img.dataset.drift) || 0.5;
+    const spin = Number(img.dataset.spin) || 0;
+    const dy = Math.max(-22, Math.min(22, basis * speed));
+    img.style.transform = `translate3d(0,${dy.toFixed(2)}px,0) rotate(calc(var(--r) + ${(dy * spin).toFixed(3)}deg))`;
+  });
+}
+
+function bindDropStampDrift() {
+  const scroller = document.getElementById("app");
+  if (!scroller || scroller.dataset.stampDrift === "1") return;
+  scroller.dataset.stampDrift = "1";
+  scroller.addEventListener(
+    "scroll",
+    () => {
+      if (stampDriftRaf) return;
+      stampDriftRaf = requestAnimationFrame(moveDropStamps);
+    },
+    { passive: true },
+  );
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (motion.addEventListener) motion.addEventListener("change", moveDropStamps);
 }
 
 function home() {

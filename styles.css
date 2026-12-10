@@ -855,45 +855,75 @@ body.has-overlay #app {
   padding: 26px 18px 30px;
 }
 
-.stamp-field {
-  position: relative;
-  overflow: hidden;
-  background: #000;
+/* Wins over body[data-polarity] .base so this band stays black and yellow. */
+body[data-polarity="dark"] .latest-band.stamp-field,
+body[data-polarity="light"] .latest-band.stamp-field {
   --bg: #000;
   --fg: #ffe500;
   --accent: #ffe500;
   --muted: #c9b800;
   --edge: #ffe500;
+  --panel: #000;
+  --line: #ffe500;
   --btn-fg: #000;
   --btn-bg: #ffe500;
+  background: #000;
   color: #ffe500;
-  padding: 26px 0 32px;
+}
+
+.stamp-field {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+  color: #ffe500;
+  padding: 28px 0 36px;
 }
 
 .stamp-scatter {
   position: absolute;
-  inset: 0;
+  inset: 72px 3vw 88px;
   pointer-events: none;
+  overflow: visible;
 }
 
 .stamp-scatter img {
   position: absolute;
   left: var(--x);
   top: var(--y);
-  width: min(168px, 28vw);
+  width: min(calc(var(--w) * 1px), 20vw);
+  height: auto;
+  object-fit: contain;
   transform: rotate(var(--r));
-  filter: drop-shadow(2px 6px 0 rgba(255, 229, 0, 0.18));
-  opacity: 0.88;
+  transform-origin: center center;
+  filter: drop-shadow(2px 5px 0 rgba(255, 229, 0, 0.22));
+  opacity: 0.92;
   z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-scatter img {
+    transform: rotate(var(--r));
+  }
 }
 
 .stamp-field .feed-drops {
   position: relative;
   z-index: 1;
-  background: rgba(0, 0, 0, 0.62);
+  background: rgba(0, 0, 0, 0.78);
   padding: 8px 16px 20px;
-  border-top: 4px solid var(--fg);
-  border-bottom: 4px solid var(--fg);
+  border-top: 4px solid #ffe500;
+  border-bottom: 4px solid #ffe500;
+}
+
+.stamp-field .feed-drop {
+  border-bottom-color: #ffe500;
+}
+
+.stamp-field .label {
+  background: #ffe500;
+  color: #000 !important;
 }
 
 .feed-drops {
