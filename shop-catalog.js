@@ -12,6 +12,7 @@
     jeans: { name: "Channel Baul Jeans", cents: 39999, sized: true },
     belt: { name: "Channel Baul Zodiac belt", cents: 39999 },
     tshirts: { name: "Channel Baul T-shirts", cents: 2999, sized: true },
+    "tshirt-cannabis": { name: "Channel Baul Cannabis plant t-shirt", cents: 4999, sized: true },
     punjabi: { name: "Channel Baul Punjabi", cents: 49999, sized: true },
     jamdani: { name: "Channel Baul Dhakai Jamdani", cents: 99999 },
     rajshahi: { name: "Channel Baul Rajshahi Silk", cents: 99999 },

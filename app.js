@@ -946,6 +946,7 @@ const SHOP_GROUPS = [
       ["khufyah-channel", "Khufyah, Channel Baul colors", "A yellow keffiyeh.", "media/shop/khufyah-channel.webp"],
       ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian-colors.jpg"],
       ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
+      ["tshirt-cannabis", "Cannabis plant t-shirt", "Pop art plant with soil. Channel Baul mark at the bottom.", "media/shop/tshirt-cannabis-pop.jpg"],
       ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
       ["trucker", "Trucker hat", "Foam front, mesh back. Black and yellow.", "media/shop/trucker-hat.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
