@@ -1565,10 +1565,10 @@ function render() {
       <div class="bar-tools">
         ${
           window.CBHemp
-            ? `<button type="button" class="cart-sticker-btn" data-go="hemp" title="${esc(tr("hempSticker"))}"><img class="cart-sticker" src="media/shop/weed-sticker.webp?v=136" alt="${esc(tr("hempSticker"))}" width="40" height="40" draggable="false" /></button>`
-            : `<img class="cart-sticker" src="media/shop/weed-sticker.webp?v=136" alt="" aria-hidden="true" width="40" height="40" draggable="false" />`
+            ? `<button type="button" class="cart-sticker-btn" data-go="hemp" title="${esc(tr("hempSticker"))}"><img class="cart-sticker" src="media/shop/weed-sticker.webp?v=137" alt="${esc(tr("hempSticker"))}" width="40" height="40" draggable="false" /></button>`
+            : `<img class="cart-sticker" src="media/shop/weed-sticker.webp?v=137" alt="" aria-hidden="true" width="40" height="40" draggable="false" />`
         }
-        <a class="bar-paper" href="#puran-patrika" title="Puran Patrika" aria-label="Puran Patrika"><img class="bar-paper-icon" src="media/icons/newspaper.svg?v=136" alt="" width="40" height="40" draggable="false" /></a>
+        <a class="bar-paper" href="#puran-patrika" title="Puran Patrika" aria-label="Puran Patrika"><img class="bar-paper-icon" src="media/icons/newspaper.svg?v=137" alt="" width="40" height="40" draggable="false" /></a>
         <button type="button" class="btn cart-btn" data-cart-open aria-pressed="${state.cartOpen}">Cart ${cartCount()}</button>
         <button type="button" class="btn" data-upload="device">▲ ${tr("upload")}</button>
         <button type="button" class="btn ghost invert-btn" data-invert aria-pressed="${state.invert}">◐ ${tr("invert")}</button>
