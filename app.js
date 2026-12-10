@@ -948,7 +948,7 @@ const SHOP_GROUPS = [
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
       ["khufyah-traditional", "Khufyah, traditional colors", "Classic black-and-white keffiyeh.", "media/shop/khufyah-traditional-folded.webp"],
       ["khufyah-channel", "Khufyah, Channel Baul colors", "A yellow keffiyeh.", "media/shop/khufyah-channel.jpg"],
-      ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian.jpg"],
+      ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian-colors.jpg"],
       ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
       ["jeans", "Jeans", "Black denim. Thick contrast stitch. An ektara on the back pocket.", "media/shop/jeans.jpg"],
@@ -1340,6 +1340,7 @@ const SHOP_GALLERIES = {
     "media/shop/khufyah-traditional-folded.webp",
     "media/shop/khufyah-traditional-worn.webp",
     "media/shop/khufyah-traditional-patterns.jpg",
+    "media/shop/khufyah-traditional-loom.jpg",
   ],
 };
 
@@ -1401,10 +1402,10 @@ function wireShopSlides() {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=122" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=123" alt="${esc(item[1])}" />`;
   const auto = item[0] === "khufyah-traditional";
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=122" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=123" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
     .map((_, i) => {
