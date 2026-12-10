@@ -2322,11 +2322,19 @@ body:has(.shorts) .bar {
 
 @media (max-width: 640px) {
   .bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "logo tools"
+      "nav nav"
+      "search search";
+    align-items: center;
     padding: 6px 8px;
     gap: 6px 8px;
   }
 
   .logo {
+    grid-area: logo;
     font-size: 18px;
     gap: 6px;
   }
@@ -2337,22 +2345,23 @@ body:has(.shorts) .bar {
   }
 
   .bar-tools {
-    order: 2;
+    grid-area: tools;
     gap: 3px;
     flex-wrap: nowrap;
-    margin-left: auto;
+    margin-left: 0;
     max-width: none;
     overflow: visible;
+    justify-self: end;
   }
 
   .nav {
-    order: 3;
+    grid-area: nav;
     width: 100%;
     flex-wrap: wrap;
   }
 
   .search {
-    order: 4;
+    grid-area: search;
   }
 
   .cart-sticker-btn,
