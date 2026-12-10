@@ -1490,6 +1490,7 @@ function render() {
   } catch (err) {
     console.error("Channelbaul wire failed", err);
   }
+  syncKnow();
   updateHash(active);
 }
 
@@ -1872,10 +1873,254 @@ function bindDropStampDrift() {
   if (motion.addEventListener) motion.addEventListener("change", moveDropStamps);
 }
 
+/* Channel Baul Substack posts (channelbaul.substack.com), newest first. */
+const PATRIKA_POSTS = [
+  { t: "USA 🇺🇸 vs Corporate Cannabis", u: "https://channelbaul.substack.com/p/usa-vs-corporate-cannabis", d: "2026-12-05T00:48:00.000Z", k: "Protect the millions of families dependent on the hemp industry, the veterans, our military who is seeking a healthy alternative as opposed to expensive pharmaceuticals,", i: "https://substackcdn.com/image/fetch/$s_!x0Jr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadec05c2-9f22-46be-90fe-33a227c757cb_1370x1788.jpeg" },
+  { t: "🚨 BLACK PEOPLE GOT BUSTED. CORPORATIONS GOT THE KEYS. 🌿 Georgia’s Corporate Cannabis Gold Rush: Black Politicians, Corruption, Law Enforcement and the Business of Selling Black Struggle.", u: "https://channelbaul.substack.com/p/black-people-got-busted-corporations", d: "2026-12-03T01:26:26.000Z", k: "Georgia’s Corporate Cannabis Gold Rush: Black Politicians, Corruption, Law Enforcement and the Business of Selling Black Struggle.", i: "" },
+  { t: "Men can be seen risking his life for some alcohol. However marijuana continues to be shown disfavorly in conservative news media 🍀", u: "https://channelbaul.substack.com/p/men-can-be-seen-risking-his-life", d: "2026-11-26T18:13:22.000Z", k: "Unfortunate when accessible opportunities for youth are metricated by 5 panel pre-employment testing procedures and beaucratic discrepancies in legislation where industries large corporations are shown favor rather than protecting worker rights, are the cause of reckless behavior", i: "" },
+  { t: "And today TCI says thank you, out loud, to the 17 Tennessee legislators who have carried pro-cannabis bills in the Tennessee General Assembly.", u: "https://channelbaul.substack.com/p/and-today-tci-says-thank-you-out", d: "2026-11-26T16:18:10.000Z", k: "These are the legislators who put their names on full legalization, decriminalization, home grow, and medical bills for Tennesseans.", i: "https://substackcdn.com/image/fetch/$s_!oFsV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2537e01b-a444-449a-ba5d-b8d3e4eb75bb_1080x1350.jpeg" },
+  { t: "Italian lawmakers have introduced two proposals to legalize recreational marijuana,", u: "https://channelbaul.substack.com/p/italian-lawmakers-have-introduced", d: "2026-11-26T14:13:34.000Z", k: "Including one that would establish a state-controlled marijuana market and allow home cultivation of up to five plants.", i: "https://substackcdn.com/image/fetch/$s_!cKbJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49dacc21-e90a-419b-ac12-af75a7e19d8b_989x527.jpeg" },
+  { t: "Cannabis 10X Stronger than Steel 🍀 Can Composite Armor Save Lives? Can it improve quality of life for military veterans 🇺🇸", u: "https://channelbaul.substack.com/p/cannabis-10x-stronger-than-steel", d: "2026-11-26T14:08:21.000Z", k: "Can it improve quality of life for military veterans 🇺🇸", i: "" },
+  { t: "Curaleaf CEO on Corporate Cannabis 🍀 says he will use the First Black Republican Governor Byron Donald's to Ban Black Hemp Business 🇺🇸", u: "https://channelbaul.substack.com/p/curaleaf-ceo-on-corporate-cannabis-929", d: "2026-11-25T23:30:18.000Z", k: "Many anti hemp lobbyists use black community leaders against the black community itself, and destroy black owned hemp business that allow a cheap inexpensive entry to the hemp business 🍀", i: "" },
+  { t: "Curaleaf CEO on Corporate Cannabis 🍀 says he will the First Black Republican Governor Byron Donald's to Ban Black Hemp Business 🇺🇸", u: "https://channelbaul.substack.com/p/curaleaf-ceo-on-corporate-cannabis", d: "2026-11-25T23:23:28.000Z", k: "Many anti hemp lobbyists use black community leaders against the black community itself, and destroy black owned hemp business that allow a cheap inexpensive entry to the hemp business 🍀", i: "" },
+  { t: "A recent survey of U.S. military veterans found 87% support for federally legalizing medical cannabis", u: "https://channelbaul.substack.com/p/a-recent-survey-of-us-military-veterans", d: "2026-11-25T13:51:31.000Z", k: "", i: "https://substackcdn.com/image/fetch/$s_!oZtr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8785aac4-e8fe-4909-9d6a-a6de307cad65_1080x1356.jpeg" },
+  { t: "Police have arrested Sheikh Aslam, better known as “Sweden Aslam” and described as one of Dhaka’s top criminals in Bangladesh, at Hazrat Shahjalal International Airport.", u: "https://channelbaul.substack.com/p/police-have-arrested-sheikh-aslam", d: "2026-11-23T05:09:16.000Z", k: "Despite his criminal records, He has a affinity for his love of sugary american candy snack: \"Swedish Fish\".", i: "https://substackcdn.com/image/fetch/$s_!AGU0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0ead25b-c30b-4736-8e43-007816e1532e_1080x1282.jpeg" },
+  { t: "Bangladesh Students stop a Female Terrorist from Awami League,", u: "https://channelbaul.substack.com/p/bangladesh-students-stop-a-female", d: "2026-11-22T22:49:52.000Z", k: "Under the Leadership of Sheikh Hasina, Labeled by Media as \"December Sheikh Hasina Returns For Revenge\"", i: "" },
+  { t: "Nizam Hazari is considered the current \"Godfather of Feni\",", u: "https://channelbaul.substack.com/p/nizam-hazari-is-considered-the-current", d: "2026-11-22T21:11:55.000Z", k: "Nizam Uddin Hazari (born 1 January 1966) is an Awami League politician, He is the nephew of the Jayinal Hazari nicknamed the \"The Godfather\",", i: "" },
+  { t: "Shamim Osman is seen walking around with a AR-15 Firearm as the members of Awami League Gang Murder Innocent Civilians, Students and Law Enforcement.", u: "https://channelbaul.substack.com/p/shamim-osman-is-seen-walking-around", d: "2026-11-21T18:06:41.000Z", k: "He is a former belongs to Awami League a member representing the Narayanganj-4 constituency,", i: "" },
+  { t: "Muammar Gaddafi takes on CNN's Larry King over 9/11 and questions whether Al Qaeda chief Osama bin Laden was responsible and who benefitted from the War 🇮🇱🇺🇸", u: "https://channelbaul.substack.com/p/muammar-gaddafi-takes-on-cnns-larry", d: "2026-11-21T16:14:45.000Z", k: "The former Libyan leader gave this interview in 2009, two years before he was killed by NATO-backed militias near his hometown of Sirte.", i: "" },
+  { t: "ছাত্রলীগ ছুটাতে এসে ... খিলগাঁও থানায় এসে বিএনপির নেতা পরিচয় দিয়ে, রমনা থানা ছাত্রলীগের সহ-সভাপতিকে ছুটাতে এসে তোঁপের মুখে এই ...", u: "https://channelbaul.substack.com/p/133", d: "2026-11-21T06:50:40.000Z", k: "", i: "" },
+  { t: "Ground breaking Muslim Cannabis Ceremony in Bangladesh", u: "https://channelbaul.substack.com/p/ground-breaking-muslim-cannabis-ceremony", d: "2026-11-21T05:18:55.000Z", k: "A Ground breaking Muslim Cannabis Ceremony, sparks debates, as the video shows Bangladesh singing and enjoying after indulging in Cannabis.", i: "" },
+  { t: "1563 the year europe met bhang", u: "https://channelbaul.substack.com/p/1563-the-year-europe-met-bhang", d: "2026-11-18T02:30:17.000Z", k: "Goa, 1563. Garcie Orta, a Portuguese doctor who had lived in present day Bangladesh almost 30 years, prints one of the first books in Bangladesh. Chapter 8 is cannabis, \"do bangue.\" It is Europe's first detailed eyewitness account of bhang.", i: "https://substackcdn.com/image/fetch/$s_!SnGE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2951b821-9ac9-4bf3-a50c-cf170ad3e6c0_1080x1210.jpeg" },
+];
+
+function patrikaDate(iso) {
+  const t = Date.parse(iso);
+  if (!Number.isFinite(t)) return "";
+  return new Date(t).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+}
+
+function patrikaDek(post) {
+  const k = String(post.k || "").replace(/\s+/g, " ").trim();
+  if (!k || (k.match(/#/g) || []).length >= 3) return "";
+  const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+  const kt = norm(k);
+  const tt = norm(post.t);
+  if (!kt || !tt || tt.includes(kt) || kt.includes(tt)) return "";
+  return k;
+}
+
+function patrikaStory(post, lead) {
+  const dek = patrikaDek(post);
+  const when = patrikaDate(post.d);
+  const photo =
+    lead && /^https:\/\//.test(post.i)
+      ? `<img class="patrika-photo" src="${esc(post.i)}" alt="" />`
+      : "";
+  return `<a class="patrika-story${lead ? " is-lead" : ""}" href="${esc(post.u)}" target="_blank" rel="noopener">
+      <h3>${escRich(post.t)}</h3>
+      <p class="patrika-by">By Channel Baul${when ? ` · ${esc(when)}` : ""}</p>
+      ${photo}
+      ${dek ? `<p class="patrika-dek">${escRich(dek)}</p>` : ""}
+    </a>`;
+}
+
+function patrikaHtml() {
+  const posts = PATRIKA_POSTS.filter((p) => p && p.u && p.t);
+  if (!posts.length) return "";
+  const lead = posts[0];
+  const left = posts.slice(1, 4);
+  const right = posts.slice(4, 7);
+  const more = posts.slice(7);
+  const edition = patrikaDate(lead.d) || patrikaDate(new Date().toISOString());
+  return `<section class="patrika" id="puran-patrika" aria-label="Puran Patrika" data-patrika-count="${posts.length}">
+    <div class="patrika-sheet">
+      <header class="patrika-mast">
+        <span class="patrika-no">No. 1</span>
+        <span class="patrika-date">${esc(edition)}</span>
+        <h2>Puran Patrika</h2>
+      </header>
+      <div class="patrika-grid">
+        <div class="patrika-col">${left.map((p) => patrikaStory(p, false)).join("")}</div>
+        <div class="patrika-lead">${patrikaStory(lead, true)}</div>
+        <div class="patrika-col">${right.map((p) => patrikaStory(p, false)).join("")}</div>
+      </div>
+      ${
+        more.length
+          ? `<div class="patrika-more">
+        <p class="patrika-more-label">More from this edition</p>
+        <div class="patrika-more-grid">${more.map((p) => patrikaStory(p, false)).join("")}</div>
+      </div>`
+          : ""
+      }
+    </div>
+  </section>`;
+}
+
+function knowHtml() {
+  return `<button type="button" class="know-backdrop" data-know-close aria-label="Close"></button>
+    <div class="know" role="dialog" aria-modal="false" aria-labelledby="know-title">
+      <button type="button" class="know-x" data-know-close aria-label="Close">×</button>
+      <p class="know-kicker">Channel Baul</p>
+      <h2 id="know-title">Be in the know</h2>
+      <p class="know-line">Sign up now. Hemp, cannabis, psychedelics, the paper, and the drops.</p>
+      <form data-know novalidate action="https://channelbaul.substack.com/api/v1/free?nojs=true" method="post" target="cb-know-frame">
+        <input type="hidden" name="source" value="channelbaul.com" />
+        <input type="hidden" name="current_url" value="https://channelbaul.com/" />
+        <label class="sr-only" for="know-email">Email</label>
+        <input id="know-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="200" placeholder="Email address" />
+        <button type="submit">Sign up</button>
+        <p class="know-msg" data-know-msg role="status"></p>
+      </form>
+      <iframe class="know-frame" name="cb-know-frame" title="" hidden></iframe>
+    </div>`;
+}
+
+const KNOW_EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function submitKnow(form) {
+  const msg = form.querySelector("[data-know-msg]");
+  const btn = form.querySelector("button");
+  const email = String(new FormData(form).get("email") || "").trim();
+  const say = (text, state) => {
+    if (!msg) return;
+    msg.textContent = text;
+    msg.dataset.state = state;
+  };
+  if (!KNOW_EMAIL_RE.test(email)) {
+    say("Enter an email address.", "error");
+    return;
+  }
+  const frame = form.parentElement?.querySelector("iframe[name='cb-know-frame']") || document.querySelector("iframe[name='cb-know-frame']");
+  if (!frame) {
+    say("That email didn't go through. Try again.", "error");
+    return;
+  }
+  const current = form.querySelector("[name=current_url]");
+  if (current) current.value = location.href;
+  if (btn) btn.disabled = true;
+  say("", "");
+  let settled = false;
+  const finish = (ok) => {
+    if (settled) return;
+    settled = true;
+    if (btn) btn.disabled = false;
+    if (ok) {
+      say("You're on the list.", "ok");
+      knowStoreSet("cb.knowSubscribed", "1");
+      knowStoreSet("cb.knowSeen", "1");
+      form.reset();
+    } else {
+      say("That email didn't go through. Try again.", "error");
+    }
+  };
+  const timer = setTimeout(() => finish(false), 15000);
+  frame.addEventListener(
+    "load",
+    () => {
+      clearTimeout(timer);
+      finish(true);
+    },
+    { once: true },
+  );
+  form.submit();
+}
+
+const KNOW_WAIT_MS = 1800000;
+const KNOW_SEEN_KEY = "cb.knowSeen";
+const KNOW_SUB_KEY = "cb.knowSubscribed";
+const KNOW_ARRIVAL_KEY = "cb.knowArrival";
+let knowVisible = false;
+let knowTimer = 0;
+let knowArmed = false;
+let knowFocused = false;
+
+function knowStoreGet(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function knowStoreSet(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    /* private browsing */
+  }
+}
+
+function knowFinished() {
+  return knowStoreGet(KNOW_SEEN_KEY) === "1" || knowStoreGet(KNOW_SUB_KEY) === "1";
+}
+
+function knowArrival() {
+  try {
+    const saved = Number(sessionStorage.getItem(KNOW_ARRIVAL_KEY));
+    if (Number.isFinite(saved) && saved > 0) return saved;
+    const now = Date.now();
+    sessionStorage.setItem(KNOW_ARRIVAL_KEY, String(now));
+    return now;
+  } catch {
+    return Date.now();
+  }
+}
+
+function knowHolding() {
+  return !!(state.checkoutOpen || state.cartOpen);
+}
+
+function mountKnow() {
+  if (document.getElementById("know-pop")) return;
+  const pop = document.createElement("div");
+  pop.id = "know-pop";
+  pop.hidden = true;
+  pop.innerHTML = knowHtml();
+  document.body.appendChild(pop);
+}
+
+function syncKnow() {
+  mountKnow();
+  const pop = document.getElementById("know-pop");
+  if (!pop) return;
+  const show = knowVisible && !knowHolding();
+  pop.hidden = !show;
+  if (!show) return;
+  knowStoreSet(KNOW_SEEN_KEY, "1");
+  if (!knowFocused) {
+    knowFocused = true;
+    pop.querySelector("#know-email")?.focus();
+  }
+}
+
+function dismissKnow() {
+  knowVisible = false;
+  knowStoreSet(KNOW_SEEN_KEY, "1");
+  const pop = document.getElementById("know-pop");
+  if (pop) pop.hidden = true;
+}
+
+function openKnow() {
+  if (knowFinished()) return;
+  knowVisible = true;
+  syncKnow();
+}
+
+function armKnow() {
+  mountKnow();
+  if (knowArmed) return;
+  knowArmed = true;
+  if (knowFinished()) return;
+  const wait = Math.max(0, knowArrival() + KNOW_WAIT_MS - Date.now());
+  clearTimeout(knowTimer);
+  knowTimer = setTimeout(openKnow, wait);
+}
+
 function home() {
   const clips = sortedHomeClips(allClips().filter((c) => c.own || isLatinEnglishTitle(c.title)));
   const featured = pickFeaturedClip(clips);
-  if (!featured) return `<main class="home base"><p class="empty">No clips yet.</p></main>`;
+  if (!featured) return `<main class="home base"><p class="empty">No clips yet.</p></main>${patrikaHtml()}`;
   const rest = clips.filter((c) => c !== featured);
   const flat = rest.filter((c) => !c.vertical);
   const tall = rest
@@ -1983,7 +2228,8 @@ function home() {
       </div>
     </section>`
         : ""
-    }`;
+    }
+    ${patrikaHtml()}`;
 }
 
 function ownChannelClip(clip) {
@@ -3225,6 +3471,10 @@ document.addEventListener("input", (event) => {
 });
 
 document.addEventListener("click", (event) => {
+  if (event.target.closest("[data-know-close]")) {
+    dismissKnow();
+    return;
+  }
   const slide = event.target.closest("[data-slide],[data-slide-to]");
   if (slide) {
     const box = slide.closest(".shop-slides");
@@ -3400,6 +3650,7 @@ document.addEventListener("click", (event) => {
 document.addEventListener("submit", (event) => {
   const form = event.target;
   event.preventDefault();
+  if (form.matches("[data-know]")) return submitKnow(form);
   if (form.matches("[data-search]")) {
     state.query = new FormData(form).get("q").toString();
     state.filter = "All";
@@ -3500,6 +3751,13 @@ document.addEventListener("drop", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    const pop = document.getElementById("know-pop");
+    if (pop && !pop.hidden) {
+      dismissKnow();
+      return;
+    }
+  }
   if (event.key === "Escape" && state.overlay) return closeOverlay();
   if (state.section !== "shorts" || state.overlay) return;
   if (event.target instanceof Element && event.target.closest("input, textarea, select, [contenteditable]")) return;
@@ -3707,6 +3965,7 @@ applyLang();
 readHash();
 const checkoutReturnSession = readShopReturn();
 safeRender();
+armKnow();
 if (cartDroppedAtLoad.length) toast("No longer sold, removed from cart: " + cartDroppedAtLoad.join(", ") + ".");
 if (checkoutReturnSession) void confirmCheckoutSuccess(checkoutReturnSession);
 // Progressive boot: paint Home/Shorts as soon as feed is ready — never wait on huge engagement.json.
