@@ -942,13 +942,13 @@ const SHOP_GROUPS = [
     id: "apparel",
     label: "apparel",
     items: [
-      ["khufyah-traditional", "Khufyah, traditional colors", "Classic black-and-white keffiyeh.", "media/shop/khufyah-traditional.jpg"],
-      ["khufyah-channel", "Khufyah, Channel Baul colors", "A yellow keffiyeh.", "media/shop/khufyah-channel.jpg"],
-      ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian.jpg"],
       ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
       ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
       ["trucker", "Trucker hat", "Foam front, mesh back. Black and yellow.", "media/shop/trucker-hat.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
+      ["khufyah-traditional", "Khufyah, traditional colors", "Classic black-and-white keffiyeh.", "media/shop/khufyah-traditional-folded.webp"],
+      ["khufyah-channel", "Khufyah, Channel Baul colors", "A yellow keffiyeh.", "media/shop/khufyah-channel.jpg"],
+      ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian.jpg"],
       ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
       ["jeans", "Jeans", "Black denim. Thick contrast stitch. An ektara on the back pocket.", "media/shop/jeans.jpg"],
@@ -1336,18 +1336,83 @@ function checkoutPanel() {
 
 const SHOP_GALLERIES = {
   jeans: ["media/shop/jeans.jpg", "media/shop/jeans-front.jpg"],
+  "khufyah-traditional": [
+    "media/shop/khufyah-traditional-folded.webp",
+    "media/shop/khufyah-traditional-worn.webp",
+    "media/shop/khufyah-traditional-patterns.jpg",
+  ],
 };
+
+const SHOP_SLIDE_MS = 4000;
+let shopSlideTimer = 0;
+
+function shopSlideBoxes() {
+  return [...app.querySelectorAll(".shop-slides[data-auto]")];
+}
+
+function clearShopSlideTimer() {
+  if (shopSlideTimer) {
+    clearInterval(shopSlideTimer);
+    shopSlideTimer = 0;
+  }
+}
+
+function setShopSlide(box, index) {
+  const imgs = [...box.querySelectorAll("img")];
+  const dots = [...box.querySelectorAll("[data-slide-to]")];
+  if (!imgs.length) return;
+  const next = ((index % imgs.length) + imgs.length) % imgs.length;
+  imgs.forEach((img, n) => {
+    img.hidden = n !== next;
+  });
+  dots.forEach((dot, n) => dot.classList.toggle("is-on", n === next));
+}
+
+function advanceShopSlides() {
+  shopSlideBoxes().forEach((box) => {
+    if (box.dataset.paused === "1") return;
+    const imgs = [...box.querySelectorAll("img")];
+    let index = imgs.findIndex((img) => !img.hidden);
+    if (index < 0) index = 0;
+    setShopSlide(box, index + 1);
+  });
+}
+
+function armShopSlides() {
+  clearShopSlideTimer();
+  if (!shopSlideBoxes().length) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  shopSlideTimer = window.setInterval(advanceShopSlides, SHOP_SLIDE_MS);
+}
+
+function wireShopSlides() {
+  shopSlideBoxes().forEach((box) => {
+    box.addEventListener("pointerenter", () => {
+      box.dataset.paused = "1";
+      clearShopSlideTimer();
+    });
+    box.addEventListener("pointerleave", () => {
+      box.dataset.paused = "";
+      armShopSlides();
+    });
+  });
+  armShopSlides();
+}
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=119" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=122" alt="${esc(item[1])}" />`;
+  const auto = item[0] === "khufyah-traditional";
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=119" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=122" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
-    .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
+    .map((_, i) => {
+      const label = shots.length === 2 ? (i ? "Front" : "Back") : "Photo " + (i + 1);
+      return `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${label}"></button>`;
+    })
     .join("");
-  return `<div class="shop-slides">${frames}<button type="button" class="slide-prev" data-slide="-1" aria-label="Previous photo">‹</button><button type="button" class="slide-next" data-slide="1" aria-label="Next photo">›</button><div class="slide-dots">${dots}</div></div>`;
+  return `<div class="shop-slides${auto ? " is-fit" : ""}"${auto ? ' data-auto="1"' : ""}>${frames}<button type="button" class="slide-prev" data-slide="-1" aria-label="Previous photo">‹</button><button type="button" class="slide-next" data-slide="1" aria-label="Next photo">›</button><div class="slide-dots">${dots}</div></div>`;
 }
 
 function shopCells(group, card, hemp) {
@@ -1376,6 +1441,7 @@ function shop() {
       <h3>${esc(item[1])}</h3>
       ${!hemp && priceCents(item[0]) != null ? `<p class="price">${formatCents(priceCents(item[0]))}</p>` : ""}
       <p>${esc(item[2])}</p>
+      ${String(item[0]).indexOf("khufyah-") === 0 ? `<p class="khufyah-seal"><span class="seal-mark" aria-hidden="true">✓</span> Authentic Palestine. Made by Palestinians.</p>` : ""}
       ${item[4] ? `<p class="terps"><span>All terps</span>${esc(item[4])}</p>${terpNotes(item[4])}` : ""}
       ${item[6] ? `<p class="times">${esc(item[6])}</p>` : ""}
       ${item[5] ? starRow(item[5]) : ""}
@@ -1494,6 +1560,7 @@ function render() {
   try {
     wireShorts();
     wireFeaturedAutoplay();
+    wireShopSlides();
     if (window.CBHemp) window.CBHemp.wire(app);
     if (window.CBAbout) window.CBAbout.wire(app);
     bindDropStampDrift();
@@ -3508,15 +3575,12 @@ document.addEventListener("click", (event) => {
     const box = slide.closest(".shop-slides");
     if (!box) return;
     const imgs = [...box.querySelectorAll("img")];
-    const dots = [...box.querySelectorAll("[data-slide-to]")];
     let index = imgs.findIndex((img) => !img.hidden);
     if (index < 0) index = 0;
     if (slide.dataset.slideTo !== undefined) index = Number(slide.dataset.slideTo);
-    else index = (index + Number(slide.dataset.slide) + imgs.length) % imgs.length;
-    imgs.forEach((img, n) => {
-      img.hidden = n !== index;
-    });
-    dots.forEach((dot, n) => dot.classList.toggle("is-on", n === index));
+    else index = index + Number(slide.dataset.slide);
+    setShopSlide(box, index);
+    if (box.dataset.auto) armShopSlides();
     return;
   }
   const inLang = event.target.closest("[data-lang-panel],[data-lang-toggle]");

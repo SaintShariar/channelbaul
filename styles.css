@@ -2460,6 +2460,16 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   aspect-ratio: 3 / 4;
   object-fit: contain;
 }
+.shop-slides.is-fit,
+.shop-slides.is-fit img {
+  background: #e4dad0;
+}
+.shop-slides.is-fit img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+}
 .age-badge {
   position: absolute;
   top: 8px;
@@ -2566,6 +2576,34 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
 .shop-card.is-closed {
   filter: grayscale(1);
   opacity: 0.45;
+}
+.shop-card .khufyah-seal {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  flex: none;
+  color: #3ddc84;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.35;
+}
+.khufyah-seal .seal-mark {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #1f9d4a;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1;
 }
 .khufyah-note {
   grid-column: 1 / -1;
