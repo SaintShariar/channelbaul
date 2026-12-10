@@ -799,6 +799,78 @@ body.has-overlay #app {
   font-size: 14px;
 }
 
+.baul-define {
+  position: relative;
+  height: clamp(420px, 62vh, 720px);
+  overflow: hidden;
+  background: #e6dcc8;
+  border-top: 4px solid var(--fg);
+}
+.baul-define-track {
+  display: flex;
+  height: 100%;
+  width: max-content;
+  animation: baul-pan 70s linear infinite;
+}
+.baul-define-track img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+  flex: none;
+  display: block;
+}
+@keyframes baul-pan {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.baul-define-card {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  pointer-events: none;
+}
+.baul-define-card > div {
+  pointer-events: auto;
+  max-width: 36rem;
+  padding: 22px 28px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.74);
+  color: #3a3a3a;
+}
+.baul-define-card h2 {
+  margin: 0;
+  font-family: "Nirmala UI", "Noto Sans Bengali", Inter, system-ui, sans-serif;
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.2;
+  color: #2a2a2a;
+}
+.baul-define-card .baul-pos,
+.baul-define-card .baul-gloss {
+  margin: 8px 0 0;
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.45;
+}
+.baul-define-card .baul-pos {
+  font-size: 14px;
+  opacity: 0.8;
+}
+.baul-define-card .baul-gloss {
+  font-size: 16px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .baul-define-track { animation: none; }
+}
+
 .latest-band {
   padding: 26px 18px 30px;
   border-top: 4px solid var(--fg);

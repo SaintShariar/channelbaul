@@ -942,22 +942,26 @@ const SHOP_GROUPS = [
     id: "apparel",
     label: "apparel",
     items: [
+      ["khufyah-traditional", "Khufyah, traditional colors", "Classic black-and-white keffiyeh.", "media/shop/khufyah-traditional.jpg"],
+      ["khufyah-channel", "Khufyah, Channel Baul colors", "A yellow keffiyeh.", "media/shop/khufyah-channel.jpg"],
+      ["khufyah-palestinian", "Khufyah, Palestinian colors", "A red-and-white keffiyeh.", "media/shop/khufyah-palestinian.jpg"],
+      ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
       ["hats", "Hats", "Black and yellow. Sits low.", "media/shop/hat.jpg"],
       ["trucker", "Trucker hat", "Foam front, mesh back. Black and yellow.", "media/shop/trucker-hat.jpg"],
-      ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
-      ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
       ["sweatpants", "Sweatpants", "Loose, with yellow stitch on black.", "media/shop/sweatpants.jpg"],
+      ["shirts", "Shirts", "Button front. Cut for a night out.", "media/shop/shirt.jpg"],
+      ["hoodies", "Hoodies", "Heavy cotton. Channel Baul across the chest.", "media/shop/hoodie.jpg"],
       ["jeans", "Jeans", "Black denim. Thick contrast stitch. An ektara on the back pocket.", "media/shop/jeans.jpg"],
       ["belt", "Zodiac belt", "Black strap, yellow sparkle. Ektara studs. The Channel Baul mark on the buckle.", "media/shop/crystal-belt.jpg"],
-      ["tshirts", "T-shirts", "The daily shirt. Logo on the back.", "media/shop/tshirt.jpg"],
+      ["cotton-shawl", "Cotton shawl", "A men's cotton shawl, black with a yellow edge.", "media/shop/cotton-shawl.jpg"],
+      ["jamdani-shawl", "Jamdani shawl", "Fine cotton jamdani, small woven figures on black.", "media/shop/jamdani-shawl.jpg"],
+      ["silk-shawl", "Silk shawl", "A light silk shawl with a yellow border.", "media/shop/silk-shawl.jpg"],
+      ["wool-shawl", "Wool shawl", "Thick wool for a cool night. Black, yellow stitch.", "media/shop/wool-shawl.jpg"],
       ["punjabi", "Punjabi", "A panjabi cut in the Channel Baul colors.", "media/shop/punjabi.jpg"],
       ["jamdani", "Dhakai Jamdani", "Fine cotton with the woven floral figures of Dhaka.", "media/shop/dhakai-jamdani.jpg"],
       ["rajshahi", "Rajshahi Silk", "Lustrous silk from the Rajshahi weave.", "media/shop/rajshahi-silk.jpg"],
       ["mirpur", "Mirpur Benarasi Katan", "Heavy katan silk with a Mirpur zari field.", "media/shop/mirpur-benarasi.jpg"],
       ["tangail", "Tangail Tant", "Cotton tant with a colored border and small butis.", "media/shop/tangail-tant.jpg"],
-      ["khufyah-traditional", "Khufyah scarf, traditional colors", "A scarf in the classic black-and-white keffiyeh pattern.", "media/shop/khufyah-traditional.jpg"],
-      ["khufyah-channel", "Khufyah scarf, Channel Baul colors", "A scarf in Channel Baul yellow and black.", "media/shop/khufyah-channel.jpg"],
-      ["khufyah-palestinian", "Khufyah scarf, Palestinian colors", "A scarf in black, white, green, and red.", "media/shop/khufyah-palestinian.jpg"],
     ],
   },
   {
@@ -1007,16 +1011,6 @@ const SHOP_GROUPS = [
       ["basket", "Basket", "Woven cane, black, with a yellow rim.", "media/shop/basket.jpg"],
       ["candle-holder", "Candle holder", "A small clay cup and one unlit candle.", "media/shop/candle-holder.jpg"],
       ["rickshaw", "Iron rickshaw", "A small wrought-iron rickshaw, hand-painted black and yellow. For the shelf.", "media/shop/rickshaw.jpg"],
-    ],
-  },
-  {
-    id: "shawls",
-    label: "shawls",
-    items: [
-      ["cotton-shawl", "Cotton shawl", "A men's cotton shawl, black with a yellow edge.", "media/shop/cotton-shawl.jpg"],
-      ["jamdani-shawl", "Jamdani shawl", "Fine cotton jamdani, small woven figures on black.", "media/shop/jamdani-shawl.jpg"],
-      ["silk-shawl", "Silk shawl", "A light silk shawl with a yellow border.", "media/shop/silk-shawl.jpg"],
-      ["wool-shawl", "Wool shawl", "Thick wool for a cool night. Black, yellow stitch.", "media/shop/wool-shawl.jpg"],
     ],
   },
   {
@@ -1346,9 +1340,9 @@ const SHOP_GALLERIES = {
 
 function shopSlides(item) {
   const shots = SHOP_GALLERIES[item[0]];
-  if (!shots) return `<img src="${esc(item[3])}?v=55" alt="${esc(item[1])}" />`;
+  if (!shots) return `<img src="${esc(item[3])}?v=119" alt="${esc(item[1])}" />`;
   const frames = shots
-    .map((src, i) => `<img src="${esc(src)}?v=55" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
+    .map((src, i) => `<img src="${esc(src)}?v=119" alt="${esc(item[1])}"${i ? " hidden" : ""} />`)
     .join("");
   const dots = shots
     .map((_, i) => `<button type="button" class="slide-dot${i ? "" : " is-on"}" data-slide-to="${i}" aria-label="${i ? "Front" : "Back"}"></button>`)
@@ -1357,10 +1351,16 @@ function shopSlides(item) {
 }
 
 function shopCells(group, card, hemp) {
-  const cells = group.items.map((item) => card(item, hemp));
-  if (group.items.some((item) => String(item[0]).indexOf("khufyah-") === 0)) {
-    cells.push(`<p class="khufyah-note">Proceeds go into supporting the Palestinian people.</p>`);
-  }
+  const cells = [];
+  group.items.forEach((item, i) => {
+    cells.push(card(item, hemp));
+    const id = String(item[0]);
+    const next = group.items[i + 1];
+    const nextId = next ? String(next[0]) : "";
+    if (id.indexOf("khufyah-") === 0 && nextId.indexOf("khufyah-") !== 0) {
+      cells.push(`<p class="khufyah-note">Proceeds go into supporting the Palestinian people.</p>`);
+    }
+  });
   return cells.join("");
 }
 
@@ -2128,6 +2128,22 @@ function armKnow() {
   knowTimer = setTimeout(openKnow, wait);
 }
 
+function baulDefine() {
+  return `<section class="baul-define" aria-label="Baul">
+    <div class="baul-define-track" aria-hidden="true">
+      <img src="media/baul-salon.jpg?v=119" alt="" width="1280" height="720" />
+      <img src="media/baul-salon.jpg?v=119" alt="" width="1280" height="720" />
+    </div>
+    <div class="baul-define-card">
+      <div>
+        <h2><span lang="bn">বাউল</span> | Baul</h2>
+        <p class="baul-pos">noun</p>
+        <p class="baul-gloss">A mystical bard of Bengal. The name of this channel.</p>
+      </div>
+    </div>
+  </section>`;
+}
+
 function home() {
   const clips = sortedHomeClips(allClips().filter((c) => c.own || isLatinEnglishTitle(c.title)));
   const featured = pickFeaturedClip(clips);
@@ -2192,6 +2208,7 @@ function home() {
         </aside>
       </div>
     </main>
+    ${baulDefine()}
     ${
       newsBand.length
         ? `<section class="latest-band inv">
