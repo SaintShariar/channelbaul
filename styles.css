@@ -276,12 +276,25 @@ body.has-overlay #app {
 
 .cart-sticker {
   flex: none;
-  width: 40px;
-  height: 40px;
-  margin-right: -2px;
-  transform: rotate(-8deg);
+  width: 44px;
+  height: 44px;
+  margin-right: 0;
+  object-fit: contain;
+  transform: none;
   filter: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.55));
   user-select: none;
+}
+
+.bar-paper {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  line-height: 1;
+  text-decoration: none;
 }
 
 .cart-sticker:hover {
@@ -866,6 +879,12 @@ body.has-overlay #app {
 }
 .baul-define-card .baul-gloss {
   font-size: 16px;
+}
+.baul-define-card .baul-credit {
+  margin: 10px 0 0;
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.7;
 }
 @media (prefers-reduced-motion: reduce) {
   .baul-define-track { animation: none; }
@@ -2227,23 +2246,37 @@ body:has(.shorts) .bar {
     width: 100%;
   }
 
-  .nav button {
-    flex: 1;
-    padding: 8px 4px;
-  }
-
   .search {
     order: 4;
   }
 
-  .bar-tools .btn {
-    padding: 6px 8px;
-    font-size: 13px;
+  .cart-sticker,
+  .bar-paper,
+  .cart-sticker-btn {
+    width: 44px;
+    height: 44px;
   }
 
-  .cart-sticker {
-    width: 32px;
-    height: 32px;
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .nav button {
+    flex: 1 1 calc(33% - 6px);
+    min-height: 44px;
+    padding: 10px 8px;
+  }
+
+  .bar-tools {
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .bar-tools .btn {
+    min-height: 44px;
+    padding: 10px 12px;
+    font-size: 14px;
   }
 
   .invert-btn {
@@ -2579,6 +2612,7 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
 }
 .shop-card .khufyah-seal {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   margin: 0;
@@ -3172,6 +3206,7 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
   background: #e4dccb;
   color: #2c2c2c;
   padding: 28px 16px 36px;
+  scroll-margin-top: calc(var(--bar-h, 70px) + 8px);
 }
 .patrika-sheet {
   max-width: 1100px;
@@ -3405,3 +3440,114 @@ h1 .vcheck, .wall-head > .vcheck, strong .vcheck { margin-left: 6px; vertical-al
 .know-msg[data-state="error"] { color: #fff; }
 .know-msg[data-state="ok"] { color: #ffe500; }
 .know-frame { display: none; }
+
+/* Screens: phone through television. Keep the black and yellow bar readable. */
+html,
+body {
+  overflow-x: clip;
+}
+
+.shop,
+.hemp,
+.about,
+.home-layout,
+.watch,
+.patrika-sheet,
+.feed-drops {
+  min-width: 0;
+}
+
+.shop {
+  padding: 16px clamp(12px, 3vw, 28px) 48px;
+}
+
+.shop-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+}
+
+.shop-card {
+  min-width: 0;
+}
+
+.shop-card h3,
+.feed-drop strong,
+.feature h1 {
+  overflow-wrap: anywhere;
+}
+
+.feed-drop strong {
+  line-height: 1.05;
+}
+
+.stamp-scatter {
+  inset: 64px 4vw 100px;
+}
+
+.stamp-scatter img {
+  width: min(calc(var(--w) * 1px), 16vw, 150px);
+}
+
+.site-foot {
+  padding-left: clamp(12px, 3vw, 28px);
+  padding-right: clamp(12px, 3vw, 28px);
+}
+
+@media (max-width: 760px) {
+  .stamp-scatter {
+    inset: 56px 14px 88px;
+  }
+
+  .stamp-scatter img {
+    width: min(calc(var(--w) * 0.62px), 28vw, 92px);
+  }
+
+  .feature,
+  .rise,
+  .latest-band,
+  .shorts-strip,
+  .patrika {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .shop-card h3 {
+    font-size: 24px;
+  }
+
+  .site-foot a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 12px;
+  }
+}
+
+@media (pointer: coarse) {
+  .nav button,
+  .bar-tools .btn,
+  .bar-paper,
+  .cart-sticker-btn {
+    min-height: 44px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .bar {
+    padding-left: max(24px, calc((100vw - 1440px) / 2));
+    padding-right: max(24px, calc((100vw - 1440px) / 2));
+  }
+
+  body {
+    font-size: 18px;
+  }
+
+  .home-layout,
+  .watch,
+  .shop,
+  .hemp,
+  .about,
+  .patrika-sheet,
+  .feed-drops {
+    max-width: 1200px;
+  }
+}

@@ -1309,11 +1309,39 @@ async function startCheckout() {
   }
 }
 
+function confirmCashOrder() {
+  if (state.checkoutBusy) return;
+  const dropped = syncCart();
+  if (dropped.length) {
+    render();
+    toast("No longer sold, removed from cart: " + dropped.join(", ") + ". Check the cart, then Pay.");
+    return;
+  }
+  const rows = cartEntries();
+  if (!rows.length) {
+    toast("Cart is empty.");
+    return;
+  }
+  const blocked = unpayableRows();
+  if (blocked.length) {
+    toast("Cannot be paid here: " + blocked.map((row) => row.item[1]).join(", ") + ". Remove it to Pay.");
+    return;
+  }
+  saveCart({});
+  state.cartOpen = false;
+  state.checkoutOpen = false;
+  render();
+  toast("Cash order confirmed. Pay in cash. Nothing was charged online.");
+}
+
 function checkoutPanel() {
   const rows = cartEntries();
   const priced = rows.length > 0 && unpayableRows().length === 0;
   const pay = priced
     ? `<button type="button" class="btn cart-pay" data-checkout-pay${state.checkoutBusy ? " disabled" : ""}>${state.checkoutBusy ? "Opening Stripe…" : "Pay"}</button>`
+    : "";
+  const cash = priced
+    ? `<button type="button" class="btn cart-pay" data-checkout-cash${state.checkoutBusy ? " disabled" : ""}>Cash</button>`
     : "";
   return `<button type="button" class="cart-backdrop" data-cart-close aria-label="Close checkout"></button>
     <aside class="cart-panel" role="dialog" aria-label="Checkout">
@@ -1329,6 +1357,7 @@ function checkoutPanel() {
       ${priced ? `<p class="cart-total">Total ${formatCents(orderTotalCents(rows))}</p>` : ""}
       <div class="cart-actions">
         <button type="button" class="btn ghost" data-checkout-back>Back</button>
+        ${cash}
         ${pay}
       </div>
     </aside>`;
@@ -1536,9 +1565,10 @@ function render() {
       <div class="bar-tools">
         ${
           window.CBHemp
-            ? `<button type="button" class="cart-sticker-btn" data-go="hemp" title="${esc(tr("hempSticker"))}"><img class="cart-sticker" src="media/shop/weed-sticker.webp?v=128" alt="${esc(tr("hempSticker"))}" width="40" height="40" draggable="false" /></button>`
-            : `<img class="cart-sticker" src="media/shop/weed-sticker.webp?v=128" alt="" aria-hidden="true" width="40" height="40" draggable="false" />`
+            ? `<button type="button" class="cart-sticker-btn" data-go="hemp" title="${esc(tr("hempSticker"))}"><img class="cart-sticker" src="media/shop/weed-sticker.webp?v=130" alt="${esc(tr("hempSticker"))}" width="44" height="44" draggable="false" /></button>`
+            : `<img class="cart-sticker" src="media/shop/weed-sticker.webp?v=130" alt="" aria-hidden="true" width="44" height="44" draggable="false" />`
         }
+        <a class="bar-paper" href="#puran-patrika" title="Puran Patrika" aria-label="Puran Patrika">📰</a>
         <button type="button" class="btn cart-btn" data-cart-open aria-pressed="${state.cartOpen}">Cart ${cartCount()}</button>
         <button type="button" class="btn" data-upload="device">▲ ${tr("upload")}</button>
         <button type="button" class="btn ghost invert-btn" data-invert aria-pressed="${state.invert}">◐ ${tr("invert")}</button>
@@ -1572,6 +1602,7 @@ function render() {
   }
   syncKnow();
   updateHash(active);
+  scrollPatrikaIntoView();
 }
 
 function applyTone() {
@@ -1587,6 +1618,7 @@ function measureBar() {
 }
 
 function updateHash(active) {
+  if (!active && state.section === "home" && location.hash === "#puran-patrika") return;
   const hash = active ? `#v=${active.id}` : state.section === "home" ? "" : state.section === "hemp" && state.hempPage ? `#hemp/${state.hempPage}` : `#${state.section}`;
   if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
 }
@@ -2200,14 +2232,15 @@ function armKnow() {
 function baulDefine() {
   return `<section class="baul-define" aria-label="Baul">
     <div class="baul-define-track" aria-hidden="true">
-      <img src="media/baul-salon.jpg?v=119" alt="" width="1280" height="720" />
-      <img src="media/baul-salon.jpg?v=119" alt="" width="1280" height="720" />
+      <img src="media/baul-salon.jpg?v=129" alt="" width="1800" height="1200" />
+      <img src="media/baul-salon.jpg?v=129" alt="" width="1800" height="1200" />
     </div>
     <div class="baul-define-card">
       <div>
         <h2><span lang="bn">বাউল</span> | Baul</h2>
         <p class="baul-pos">noun</p>
-        <p class="baul-gloss">A mystical bard of Bengal. The name of this channel.</p>
+        <p class="baul-gloss">One of a class of a syncretic religious sect of hardy, mystic minstrels from rural Bengal.</p>
+        <p class="baul-credit">Photograph: Ardour art, Wikimedia Commons, CC BY-SA 4.0.</p>
       </div>
     </div>
   </section>`;
@@ -3589,7 +3622,7 @@ document.addEventListener("click", (event) => {
   const wasLang = state.langOpen;
   if (state.langOpen && !inLang) state.langOpen = false;
   const t = event.target.closest(
-    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip],[data-lang-toggle],[data-expand-nation],[data-set-lang],[data-friend],[data-wall-back],[data-ask],[data-cart-open],[data-cart-close],[data-cart-add],[data-cart-remove],[data-checkout-open],[data-checkout-back],[data-checkout-pay]",
+    "[data-backdrop],[data-close],[data-go],[data-open],[data-filter],[data-chip],[data-play],[data-like],[data-comment],[data-like-clip],[data-repost-clip],[data-repost-post],[data-undo-repost],[data-share],[data-delete],[data-invert],[data-upload],[data-tab],[data-jump],[data-comments-clip],[data-lang-toggle],[data-expand-nation],[data-set-lang],[data-friend],[data-wall-back],[data-ask],[data-cart-open],[data-cart-close],[data-cart-add],[data-cart-remove],[data-checkout-open],[data-checkout-back],[data-checkout-pay],[data-checkout-cash]",
   );
   if (!t) {
     if (wasLang) render();
@@ -3649,6 +3682,10 @@ document.addEventListener("click", (event) => {
   }
   if (d.checkoutPay !== undefined) {
     startCheckout();
+    return;
+  }
+  if (d.checkoutCash !== undefined) {
+    confirmCashOrder();
     return;
   }
   if (d.cartAdd) {
@@ -3882,10 +3919,22 @@ function readHash() {
     state.section = "hemp";
     state.activeId = null;
     state.hempPage = h.slice(5).replace(/[^a-z0-9/-]/gi, "").replace(/\/+$/, "");
+  } else if (h === "puran-patrika") {
+    state.section = "home";
+    state.activeId = null;
+    state.hempPage = "";
+    state.scrollPatrika = true;
   } else if (SECTIONS.includes(h)) {
     state.section = h;
     state.activeId = null;
   }
+}
+
+function scrollPatrikaIntoView() {
+  if (!state.scrollPatrika) return;
+  state.scrollPatrika = false;
+  const el = document.getElementById("puran-patrika");
+  if (el) el.scrollIntoView({ block: "start" });
 }
 
 function fetchJson(url, ms = 8000) {
@@ -3977,8 +4026,9 @@ async function loadUploads() {
 window.addEventListener("hashchange", () => {
   const before = `${state.section}|${state.hempPage || ""}|${state.activeId || ""}`;
   readHash();
+  const patrika = !!state.scrollPatrika;
   safeRender();
-  if (`${state.section}|${state.hempPage || ""}|${state.activeId || ""}` !== before && app) app.scrollTop = 0;
+  if (!patrika && `${state.section}|${state.hempPage || ""}|${state.activeId || ""}` !== before && app) app.scrollTop = 0;
 });
 
 async function refreshAfterData() {
