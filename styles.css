@@ -855,6 +855,52 @@ body.has-overlay #app {
   padding: 26px 18px 30px;
 }
 
+.feed-drops {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.feed-drop {
+  padding: 16px 0;
+  border-bottom: 4px solid var(--fg);
+}
+
+.feed-drop-hit {
+  display: grid;
+  grid-template-columns: minmax(160px, 280px) minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  align-items: start;
+}
+
+.feed-drop strong {
+  display: block;
+  font-family: Anton, Impact, sans-serif;
+  font-size: clamp(26px, 4vw, 42px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  color: var(--fg);
+}
+
+.feed-drop em {
+  display: block;
+  margin-top: 8px;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.feed-drop .acts {
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .feed-drop-hit {
+    grid-template-columns: 1fr;
+  }
+}
+
 .strip-head {
   display: flex;
   align-items: center;

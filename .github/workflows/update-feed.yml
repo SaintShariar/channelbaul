@@ -2,8 +2,8 @@ name: Update full feed
 
 on:
   schedule:
-    # Daily ~09:17 UTC
-    - cron: "17 9 * * *"
+    # Every 3 hours, so a new Channel Baul upload shows the same day
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:

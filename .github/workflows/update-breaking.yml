@@ -2,8 +2,8 @@ name: Update breaking news
 
 on:
   schedule:
-    # Every 4 hours
-    - cron: "17 */4 * * *"
+    # Every 4 hours, offset from the full feed so the two jobs do not push at once
+    - cron: "47 */4 * * *"
   workflow_dispatch:
 
 permissions:

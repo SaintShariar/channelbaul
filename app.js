@@ -330,6 +330,7 @@ function channelClip(v) {
     channel: "Channel Baul",
     views: typeof v.views === "number" ? `${fmtNum(v.views)} view${v.views === 1 ? "" : "s"}` : "",
     age: ago(Date.parse(v.published)),
+    published: Date.parse(v.published) || 0,
     length: short ? "Short" : "",
     category: short ? "Short" : "Channel Baul",
     topic: "own",
@@ -407,6 +408,7 @@ function feedClip(item) {
     channel: own && isIg ? "baul_international" : sourceName,
     views,
     age: ago(Date.parse(item.published)),
+    published: Date.parse(item.published) || 0,
     length: vertical ? "Short" : articleOnly ? "Article" : "",
     category: own ? "Channel Baul" : cannabis ? topic : isNews ? "News" : topic,
     topic,
@@ -1743,6 +1745,30 @@ function pickFeaturedClip(clips) {
   );
 }
 
+function videoDrops(clips) {
+  return clips
+    .filter((clip) => clip && !clip.article && clip.platform !== "article" && (clip.src || (clip.media && clip.media.platform !== "article")))
+    .sort((a, b) => {
+      const ownA = a.own || a.source === "channel" ? 1 : 0;
+      const ownB = b.own || b.source === "channel" ? 1 : 0;
+      if (ownB !== ownA) return ownB - ownA;
+      return (b.published || 0) - (a.published || 0);
+    });
+}
+
+function dropPost(clip) {
+  return `<article class="feed-drop">
+      <button type="button" class="feed-drop-hit" data-open="${esc(clip.id)}">
+        ${thumb(clip)}
+        <span>
+          <strong>${slangTitle(clip)}</strong>
+          <em>${meta(clip, { views: !isNewsClip(clip) })}</em>
+        </span>
+      </button>
+      ${clipActions(clip)}
+    </article>`;
+}
+
 function home() {
   const clips = sortedHomeClips(allClips().filter((c) => c.own || isLatinEnglishTitle(c.title)));
   const featured = pickFeaturedClip(clips);
@@ -1761,6 +1787,7 @@ function home() {
   const rise = risePool.slice(0, 5);
   const latest = flat.filter((c) => !rise.includes(c)).slice(0, 8);
   const newsBand = (cannabisBand.length ? cannabisBand : news).slice(0, 8);
+  const drops = videoDrops(rest).slice(0, 16);
   const ownFeatured = !!(featured.own || featured.source === "channel");
   return `
     <main class="home base">
@@ -1806,6 +1833,16 @@ function home() {
         </aside>
       </div>
     </main>
+    ${
+      drops.length
+        ? `<section class="latest-band base">
+      <div class="feed-drops">
+        <h2 class="label">Drops</h2>
+        ${drops.map(dropPost).join("")}
+      </div>
+    </section>`
+        : ""
+    }
     ${
       newsBand.length
         ? `<section class="latest-band inv">
