@@ -324,6 +324,7 @@ body.has-overlay #app {
   filter: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.55));
   user-select: none;
   pointer-events: none;
+  image-rendering: auto;
 }
 
 .bar-paper-icon {
