@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T02:03:01Z",
- "mode": "breaking",
+ "generated": "2026-12-11T02:37:27Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:H46StTJ-NUI",
@@ -227,7 +227,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 384,
+   "views": 391,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -345,7 +345,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uK5aA4yNFa8",
    "thumbnail": "https://i2.ytimg.com/vi/uK5aA4yNFa8/hqdefault.jpg",
    "published": "2026-11-21T18:10:51+00:00",
-   "views": 10,
+   "views": 15,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -1964,7 +1964,7 @@
    "breaking": false
   },
   {
-   "id": "rss:128732155769",
+   "id": "rss:160181455399",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1991,7 +1991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:573147855054",
+   "id": "rss:243538646310",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2018,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:511768952512",
+   "id": "rss:50600997013",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2044,7 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:775587825029",
+   "id": "rss:77360228572",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2070,33 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:326341270486",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Hemp Industry Sues the Feds Hours Before THC Ban Takes Effect",
-   "url": "https://hightimes.com/news/hemp-lawsuit-block-federal-thc-ban-section-781/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-lawsuit-block-federal-thc-ban-section-781",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 19:05:46 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/hemp-lawsuit-block-federal-thc-ban-section-781/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-lawsuit-block-federal-thc-ban-section-781",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "breaking",
-    "legalization"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:169045248975",
+   "id": "rss:461514888282",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2123,7 +2097,7 @@
    "breaking": true
   },
   {
-   "id": "rss:42288976982",
+   "id": "rss:269244234854",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2149,7 +2123,7 @@
    "breaking": true
   },
   {
-   "id": "rss:4525091898",
+   "id": "rss:420020282117",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2175,7 +2149,7 @@
    "breaking": true
   },
   {
-   "id": "rss:316828161599",
+   "id": "rss:929115742743",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2201,7 +2175,7 @@
    "breaking": true
   },
   {
-   "id": "rss:381859393088",
+   "id": "rss:700565801206",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2227,7 +2201,7 @@
    "breaking": true
   },
   {
-   "id": "rss:233119641569",
+   "id": "rss:710888254697",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2253,7 +2227,7 @@
    "breaking": true
   },
   {
-   "id": "rss:629514451146",
+   "id": "rss:226344853387",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2279,7 +2253,7 @@
    "breaking": true
   },
   {
-   "id": "rss:131554344998",
+   "id": "rss:614008239569",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2305,7 +2279,7 @@
    "breaking": true
   },
   {
-   "id": "rss:803429379709",
+   "id": "rss:978239033632",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2330,7 +2304,7 @@
    "breaking": true
   },
   {
-   "id": "rss:134220314982",
+   "id": "rss:849546650724",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2355,32 +2329,7 @@
    "breaking": true
   },
   {
-   "id": "rss:799906032256",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Problem With ‘Just Surrender’ in Psychedelic Spaces",
-   "url": "https://hightimes.com/psychedelics/problem-with-surrender-in-psychedelic-spaces/?utm_source=rss&utm_medium=rss&utm_campaign=problem-with-surrender-in-psychedelic-spaces",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 08 Dec 2026 13:40:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/psychedelics/problem-with-surrender-in-psychedelic-spaces/?utm_source=rss&utm_medium=rss&utm_campaign=problem-with-surrender-in-psychedelic-spaces",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:8298658760",
+   "id": "rss:100695966080",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2405,7 +2354,7 @@
    "breaking": true
   },
   {
-   "id": "rss:662319329378",
+   "id": "rss:204249355179",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2455,7 +2404,7 @@
    "breaking": true
   },
   {
-   "id": "rss:717530930037",
+   "id": "rss:951492041822",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2480,7 +2429,7 @@
    "breaking": true
   },
   {
-   "id": "rss:976035927732",
+   "id": "rss:446367540642",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2505,7 +2454,7 @@
    "breaking": true
   },
   {
-   "id": "rss:2856211360",
+   "id": "rss:328459253802",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2555,7 +2504,7 @@
    "breaking": true
   },
   {
-   "id": "rss:260730699914",
+   "id": "rss:44847693637",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2580,7 +2529,7 @@
    "breaking": true
   },
   {
-   "id": "rss:901486825352",
+   "id": "rss:254161539960",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2605,7 +2554,7 @@
    "breaking": true
   },
   {
-   "id": "rss:775563908375",
+   "id": "rss:997276205854",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2630,7 +2579,7 @@
    "breaking": true
   },
   {
-   "id": "rss:254767173754",
+   "id": "rss:795610487778",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2655,7 +2604,7 @@
    "breaking": true
   },
   {
-   "id": "rss:122425915373",
+   "id": "rss:416115834405",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2705,7 +2654,7 @@
    "breaking": true
   },
   {
-   "id": "rss:606279827855",
+   "id": "rss:340345284288",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2740,7 +2689,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 489,
+   "views": 530,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2754,102 +2703,7 @@
    "breaking": true
   },
   {
-   "id": "rss:501409959966",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "At the UN, Russia Blames Legal Weed for the World’s Cannabis Problem",
-   "url": "https://hightimes.com/news/russia-un-cnd-cannabis-legalization/?utm_source=rss&utm_medium=rss&utm_campaign=russia-un-cnd-cannabis-legalization",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 19:18:32 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/russia-un-cnd-cannabis-legalization/?utm_source=rss&utm_medium=rss&utm_campaign=russia-un-cnd-cannabis-legalization",
-   "lang": "en",
-   "tags": [
-    "cannabis"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:931790608541",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Brad Leone Likes His Weed Strong and His Food Close to Home",
-   "url": "https://hightimes.com/culture/brad-leone-cannabis-fatherhood-nature/?utm_source=rss&utm_medium=rss&utm_campaign=brad-leone-cannabis-fatherhood-nature",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 17:34:16 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/brad-leone-cannabis-fatherhood-nature/?utm_source=rss&utm_medium=rss&utm_campaign=brad-leone-cannabis-fatherhood-nature",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:70779070296",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The First Black Hippie? The Wild Life of White Panther Hiawatha Bailey",
-   "url": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 17:25:25 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:595633830423",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Weed Is Down, Meds Are Up: What’s Going On in Spain?",
-   "url": "https://hightimes.com/news/weed-is-down-meds-are-up-whats-going-on-in-spain/?utm_source=rss&utm_medium=rss&utm_campaign=weed-is-down-meds-are-up-whats-going-on-in-spain",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 14:04:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/weed-is-down-meds-are-up-whats-going-on-in-spain/?utm_source=rss&utm_medium=rss&utm_campaign=weed-is-down-meds-are-up-whats-going-on-in-spain",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:283830410761",
+   "id": "rss:389865870897",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2873,79 +2727,7 @@
    "breaking": true
   },
   {
-   "id": "rss:516391489678",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Cannabis Industry Built Facilities Faster Than It Built Leaders",
-   "url": "https://hightimes.com/analysis/cannabis-industry-built-facilities-faster-than-it-built-leaders/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-industry-built-facilities-faster-than-it-built-leaders",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 23:37:04 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/analysis/cannabis-industry-built-facilities-faster-than-it-built-leaders/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-industry-built-facilities-faster-than-it-built-leaders",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:477930349718",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Does Smoking Cannabis Cause Cancer? Breaking Down the WHO’s New Classification",
-   "url": "https://hightimes.com/analysis/does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification/?utm_source=rss&utm_medium=rss&utm_campaign=does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 16:08:53 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/analysis/does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification/?utm_source=rss&utm_medium=rss&utm_campaign=does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:509444458633",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Flying Weed Pipe That Almost Took Off, Until a Defense Contractor Got in the Way, Its Maker Says",
-   "url": "https://hightimes.com/culture/buzzbee-flying-weed-pipe-history/?utm_source=rss&utm_medium=rss&utm_campaign=buzzbee-flying-weed-pipe-history",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 15:56:54 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/buzzbee-flying-weed-pipe-history/?utm_source=rss&utm_medium=rss&utm_campaign=buzzbee-flying-weed-pipe-history",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:598504158932",
+   "id": "rss:3179936125",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2970,7 +2752,7 @@
    "breaking": true
   },
   {
-   "id": "rss:275406416990",
+   "id": "rss:449988502697",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3019,7 +2801,7 @@
    "breaking": true
   },
   {
-   "id": "rss:310890870620",
+   "id": "rss:905031358831",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3053,7 +2835,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
    "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
    "published": "2026-12-10T08:00:30+00:00",
-   "views": 40,
+   "views": 41,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3091,7 +2873,7 @@
    "breaking": true
   },
   {
-   "id": "rss:640500029572",
+   "id": "rss:119140547415",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3116,7 +2898,7 @@
    "breaking": true
   },
   {
-   "id": "rss:908855444930",
+   "id": "rss:273436951506",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3139,7 +2921,7 @@
    "breaking": false
   },
   {
-   "id": "rss:569215728720",
+   "id": "rss:629525113392",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3186,7 +2968,7 @@
    "breaking": true
   },
   {
-   "id": "rss:188256885012",
+   "id": "rss:630198413642",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3209,7 +2991,7 @@
    "breaking": false
   },
   {
-   "id": "rss:333340980804",
+   "id": "rss:858590018597",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3232,7 +3014,7 @@
    "breaking": false
   },
   {
-   "id": "rss:628196785945",
+   "id": "rss:84004141435",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3255,31 +3037,7 @@
    "breaking": false
   },
   {
-   "id": "rss:385258752482",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "What Happens When Healers Die Without Successors?",
-   "url": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 13:33:30 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:717264647196",
+   "id": "rss:676255226298",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3313,7 +3071,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/J5a8MpyEek8",
    "thumbnail": "https://i3.ytimg.com/vi/J5a8MpyEek8/hqdefault.jpg",
    "published": "2026-12-08T19:14:11+00:00",
-   "views": 5652,
+   "views": 5676,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3328,31 +3086,7 @@
    "breaking": true
   },
   {
-   "id": "rss:638494950665",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Lost in Translation: Pedro Pascal Got High to Watch Bad Bunny’s Halftime Show. He Ended Up in It.",
-   "url": "https://hightimes.com/news/lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it/?utm_source=rss&utm_medium=rss&utm_campaign=lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 16:41:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it/?utm_source=rss&utm_medium=rss&utm_campaign=lost-in-translation-pedro-pascal-got-high-to-watch-bad-bunnys-halftime-show-he-ended-up-in-it",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:623973062378",
+   "id": "rss:610761120788",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3391,6 +3125,270 @@
    "comments": null,
    "vertical": false,
    "author": "The Cannabist",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:824834821210",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Getting Lit for the Festival of Lights: Hanukkah and Cannabis",
+   "url": "https://cannabisnow.com/hanukkah-cannabis/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 18:47:27 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/hanukkah-cannabis/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:f3BFK8zrzDU",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Too Much Sobriety? Not on Higher Times 😮‍💨",
+   "url": "https://www.youtube.com/shorts/f3BFK8zrzDU",
+   "embed": "https://www.youtube-nocookie.com/embed/f3BFK8zrzDU",
+   "thumbnail": "https://i3.ytimg.com/vi/f3BFK8zrzDU/hqdefault.jpg",
+   "published": "2026-12-06T22:00:14+00:00",
+   "views": 483,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:399313059634",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
+   "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-07T19:15:02Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:H2Sbm-4FkmE",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Arrested for Cannabis: The Ben & Jerry’s Co-Founder’s Story",
+   "url": "https://www.youtube.com/shorts/H2Sbm-4FkmE",
+   "embed": "https://www.youtube-nocookie.com/embed/H2Sbm-4FkmE",
+   "thumbnail": "https://i1.ytimg.com/vi/H2Sbm-4FkmE/hqdefault.jpg",
+   "published": "2026-12-06T14:00:27+00:00",
+   "views": 1067,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:y0fQWIVf6ak",
+   "platform": "youtube",
+   "source": "The Cannabist",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Broncos crush Dolphins, 41-10, in most complete game of season",
+   "url": "https://www.youtube.com/watch?v=y0fQWIVf6ak",
+   "embed": "https://www.youtube-nocookie.com/embed/y0fQWIVf6ak",
+   "thumbnail": "https://i2.ytimg.com/vi/y0fQWIVf6ak/hqdefault.jpg",
+   "published": "2026-12-07T03:31:33+00:00",
+   "views": 297,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "The Cannabist",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:124644494391",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "10 Strains for the Holiday Season",
+   "url": "https://cannabisnow.com/10-strains-for-the-holiday-season/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 06 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/10-strains-for-the-holiday-season/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:GrEKr9jQlSU",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Growing Old, Staying High | High Times",
+   "url": "https://www.youtube.com/shorts/GrEKr9jQlSU",
+   "embed": "https://www.youtube-nocookie.com/embed/GrEKr9jQlSU",
+   "thumbnail": "https://i4.ytimg.com/vi/GrEKr9jQlSU/hqdefault.jpg",
+   "published": "2026-12-05T14:00:37+00:00",
+   "views": 4038,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:774640019453",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "What Does the Future Hold for the Global Cannabis Industry?",
+   "url": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 11:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:FBbNlYIJGOE",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Cannabis Christmas Tree Is Real",
+   "url": "https://www.youtube.com/shorts/FBbNlYIJGOE",
+   "embed": "https://www.youtube-nocookie.com/embed/FBbNlYIJGOE",
+   "thumbnail": "https://i3.ytimg.com/vi/FBbNlYIJGOE/hqdefault.jpg",
+   "published": "2026-12-04T15:30:24+00:00",
+   "views": 1742,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:278368217594",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Indigenous Cannabis Leaders Take Their Case to Congress",
+   "url": "https://cannabisnow.com/indigenous-cannabis-industry-association-capitol-hill/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 04 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/indigenous-cannabis-industry-association-capitol-hill/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:sJIghdyre7s",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Ben Cohen: \"Too much of it has got taken over by Wall Street\" | Planted with Sara Payan",
+   "url": "https://www.youtube.com/watch?v=sJIghdyre7s",
+   "embed": "https://www.youtube-nocookie.com/embed/sJIghdyre7s",
+   "thumbnail": "https://i4.ytimg.com/vi/sJIghdyre7s/hqdefault.jpg",
+   "published": "2026-12-03T21:00:14+00:00",
+   "views": 1203,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
    "permalink": null,
    "lang": "en",
    "tags": [
