@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T19:30:34Z",
- "mode": "full",
+ "generated": "2026-12-11T21:29:54Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:H46StTJ-NUI",
@@ -1964,22 +1964,22 @@
    "breaking": false
   },
   {
-   "id": "rss:595454322264",
+   "id": "rss:574732609637",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "North Carolina Military Veterans Criticize Federal Ban On Hemp THC Products",
-   "url": "https://www.marijuanamoment.net/north-carolina-military-veterans-criticize-federal-ban-on-hemp-thc-products/",
+   "title": "Kentucky Governor Signs Executive Order To Keep Hemp Industry Operating Within State As Federal THC Ban Takes Effect",
+   "url": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 19:48:20 +0000",
+   "published": "Fri, 11 Dec 2026 21:18:28 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/north-carolina-military-veterans-criticize-federal-ban-on-hemp-thc-products/",
+   "permalink": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/",
    "lang": "en",
    "tags": [
     "legalization",
@@ -1991,7 +1991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:146035081956",
+   "id": "rss:471082369445",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2017,7 +2017,7 @@
    "breaking": true
   },
   {
-   "id": "rss:511730525722",
+   "id": "rss:438422763088",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2043,7 +2043,7 @@
    "breaking": true
   },
   {
-   "id": "rss:404405270442",
+   "id": "rss:187139429699",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2069,7 +2069,7 @@
    "breaking": true
   },
   {
-   "id": "rss:720411695531",
+   "id": "rss:562175686504",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2095,7 +2095,7 @@
    "breaking": true
   },
   {
-   "id": "rss:991671970988",
+   "id": "rss:775008576018",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2121,7 +2121,7 @@
    "breaking": true
   },
   {
-   "id": "rss:562416240827",
+   "id": "rss:880987783953",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2147,7 +2147,7 @@
    "breaking": true
   },
   {
-   "id": "rss:5651659603",
+   "id": "rss:447955533405",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2173,7 +2173,7 @@
    "breaking": true
   },
   {
-   "id": "rss:803301867472",
+   "id": "rss:885574293711",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2199,7 +2199,7 @@
    "breaking": true
   },
   {
-   "id": "rss:281363760819",
+   "id": "rss:83408536113",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2225,7 +2225,7 @@
    "breaking": true
   },
   {
-   "id": "rss:235395240503",
+   "id": "rss:755209637934",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2251,7 +2251,32 @@
    "breaking": true
   },
   {
-   "id": "rss:997164568890",
+   "id": "rss:15145949586",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Medical Marijuana Companies File Emergency Petition Urging Full D.C. Circuit To Halt DEA Supply Chain Restrictions",
+   "url": "https://www.marijuanamoment.net/medical-marijuana-companies-file-emergency-petition-urging-full-d-c-circuit-to-halt-dea-supply-chain-restrictions/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 19:58:35 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/medical-marijuana-companies-file-emergency-petition-urging-full-d-c-circuit-to-halt-dea-supply-chain-restrictions/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:870333695053",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2276,7 +2301,32 @@
    "breaking": true
   },
   {
-   "id": "rss:520686008360",
+   "id": "rss:245223828556",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "Federal Survey: Cannabis Use By Teens at Lowest Levels Ever Reported",
+   "url": "https://norml.org/blog/2026/12/11/federal-survey-cannabis-use-by-teens-at-lowest-levels-ever-reported/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 19:38:54 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/12/11/federal-survey-cannabis-use-by-teens-at-lowest-levels-ever-reported/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:479142883182",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2301,7 +2351,7 @@
    "breaking": true
   },
   {
-   "id": "rss:954572546162",
+   "id": "rss:165615225098",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2326,32 +2376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:836616587798",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Frequent Marijuana Consumers Have Greater Muscle Strength Than Non-Users, Contrary To Researchers’ Expectations, Study Shows",
-   "url": "https://www.marijuanamoment.net/frequent-marijuana-consumers-have-greater-muscle-strength-than-non-users-contrary-to-researchers-expectations-study-shows/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 18:23:47 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/frequent-marijuana-consumers-have-greater-muscle-strength-than-non-users-contrary-to-researchers-expectations-study-shows/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:847648859234",
+   "id": "rss:578716076973",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2376,7 +2401,7 @@
    "breaking": true
   },
   {
-   "id": "rss:271558051761",
+   "id": "rss:804299323135",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2402,7 +2427,7 @@
    "breaking": true
   },
   {
-   "id": "rss:563929399336",
+   "id": "rss:131206010513",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2427,7 +2452,7 @@
    "breaking": true
   },
   {
-   "id": "rss:63996325490",
+   "id": "rss:881804450945",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2462,7 +2487,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1178,
+   "views": 1190,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2477,7 +2502,7 @@
    "breaking": true
   },
   {
-   "id": "rss:190741907859",
+   "id": "rss:297693335819",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2502,7 +2527,7 @@
    "breaking": true
   },
   {
-   "id": "rss:936667870871",
+   "id": "rss:925430857954",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2552,7 +2577,7 @@
    "breaking": true
   },
   {
-   "id": "rss:661125640179",
+   "id": "rss:83862351154",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2577,7 +2602,7 @@
    "breaking": true
   },
   {
-   "id": "rss:747371668493",
+   "id": "rss:444423022838",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2602,7 +2627,7 @@
    "breaking": true
   },
   {
-   "id": "rss:865078385072",
+   "id": "rss:897790694708",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2627,32 +2652,7 @@
    "breaking": true
   },
   {
-   "id": "rss:287056332518",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "Congressional Shake-Up Bolsters Prospects for Future Federal Marijuana Policy Reforms",
-   "url": "https://norml.org/blog/2026/11/04/congressional-shake-up-bolsters-prospects-for-future-federal-marijuana-policy-reforms/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 04 Nov 2026 13:41:58 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/11/04/congressional-shake-up-bolsters-prospects-for-future-federal-marijuana-policy-reforms/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:624326866959",
+   "id": "rss:871160519367",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2702,7 +2702,7 @@
    "breaking": true
   },
   {
-   "id": "rss:716432644802",
+   "id": "rss:863259344041",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2727,7 +2727,7 @@
    "breaking": true
   },
   {
-   "id": "rss:335918562561",
+   "id": "rss:263028522493",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2761,7 +2761,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
    "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
    "published": "2026-12-11T14:00:25+00:00",
-   "views": 163,
+   "views": 227,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2775,7 +2775,7 @@
    "breaking": true
   },
   {
-   "id": "rss:998367004658",
+   "id": "rss:917201599014",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2799,7 +2799,7 @@
    "breaking": true
   },
   {
-   "id": "rss:741236950521",
+   "id": "rss:614636444828",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2834,7 +2834,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 946,
+   "views": 992,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2848,7 +2848,7 @@
    "breaking": true
   },
   {
-   "id": "rss:221245096550",
+   "id": "rss:455614826635",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2871,7 +2871,7 @@
    "breaking": false
   },
   {
-   "id": "rss:566282724074",
+   "id": "rss:970005038091",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2895,7 +2895,7 @@
    "breaking": true
   },
   {
-   "id": "rss:164498034813",
+   "id": "rss:296670501978",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2919,7 +2919,7 @@
    "breaking": true
   },
   {
-   "id": "rss:379962315931",
+   "id": "rss:304932870288",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2943,7 +2943,7 @@
    "breaking": true
   },
   {
-   "id": "rss:120245998238",
+   "id": "rss:832943898544",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2967,7 +2967,7 @@
    "breaking": true
   },
   {
-   "id": "rss:625427178897",
+   "id": "rss:629577634698",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2991,7 +2991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:845991649700",
+   "id": "rss:705423635262",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3015,7 +3015,30 @@
    "breaking": true
   },
   {
-   "id": "rss:68974444869",
+   "id": "rss:618163052763",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says better rest isn’t tied to how much sun you get all day, but to a time of day most people spend indoors",
+   "url": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 21:00:13 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:361270743842",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3038,7 +3061,7 @@
    "breaking": false
   },
   {
-   "id": "rss:343382702857",
+   "id": "rss:880933130667",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3061,7 +3084,7 @@
    "breaking": false
   },
   {
-   "id": "rss:661386338226",
+   "id": "rss:613940354243",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3085,7 +3108,7 @@
    "breaking": true
   },
   {
-   "id": "rss:802317545331",
+   "id": "rss:211854106495",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3108,7 +3131,7 @@
    "breaking": false
   },
   {
-   "id": "rss:400711304957",
+   "id": "rss:681228178091",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3131,7 +3154,7 @@
    "breaking": false
   },
   {
-   "id": "rss:416681883595",
+   "id": "rss:225381735254",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3156,7 +3179,7 @@
    "breaking": true
   },
   {
-   "id": "rss:595399708560",
+   "id": "rss:300013767733",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3191,7 +3214,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
    "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
    "published": "2026-12-09T14:00:35+00:00",
-   "views": 1402,
+   "views": 1419,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3205,31 +3228,7 @@
    "breaking": true
   },
   {
-   "id": "rss:792348513065",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "A 2025 study of 446 U.S. adults initially linked harsh or controlling parenting to psychopathic traits and daily adult struggles — until researchers factored in basic personality, when the psychopathy link vanished and low conscientiousness took its place, with even a small dip tied to 20 percent more everyday problems",
-   "url": "https://www.psypost.org/a-2025-study-of-446-u-s-adults-initially-linked-harsh-or-controlling-parenting-to-psychopathic-traits-and-daily-adult-struggles-until-researchers-factored-in-basic-personality-when-the-psy/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 14:00:01 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/a-2025-study-of-446-u-s-adults-initially-linked-harsh-or-controlling-parenting-to-psychopathic-traits-and-daily-adult-struggles-until-researchers-factored-in-basic-personality-when-the-psy/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "usa"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:611886705665",
+   "id": "rss:279881965651",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3263,7 +3262,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
    "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
    "published": "2026-12-10T08:00:30+00:00",
-   "views": 55,
+   "views": 58,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3287,7 +3286,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/LnpUtFxuHus",
    "thumbnail": "https://i1.ytimg.com/vi/LnpUtFxuHus/hqdefault.jpg",
    "published": "2026-12-09T19:18:05+00:00",
-   "views": 63,
+   "views": 64,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3301,7 +3300,7 @@
    "breaking": true
   },
   {
-   "id": "rss:767896807657",
+   "id": "rss:981234679983",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3336,7 +3335,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/turXUcu5T58",
    "thumbnail": "https://i1.ytimg.com/vi/turXUcu5T58/hqdefault.jpg",
    "published": "2026-12-08T21:00:13+00:00",
-   "views": 1399,
+   "views": 1409,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3350,7 +3349,7 @@
    "breaking": true
   },
   {
-   "id": "rss:557680954555",
+   "id": "rss:552439387038",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3374,7 +3373,7 @@
    "breaking": true
   },
   {
-   "id": "rss:624086527082",
+   "id": "rss:885922252641",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
