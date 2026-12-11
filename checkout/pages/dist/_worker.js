@@ -1,3 +1,4 @@
+// Channel Baul hosted API + checkout. Built 2026-12-10T19:14:11.3167071-05:00.
 var __create = Object.create;
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
