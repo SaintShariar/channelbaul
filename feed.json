@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-11T21:29:54Z",
- "mode": "breaking",
+ "generated": "2026-12-12T11:03:30Z",
+ "mode": "full",
  "items": [
+  {
+   "id": "yt:Hx4F9vY8kAo",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Vaiya Vaiya Theke, Chaiya Chaiya",
+   "url": "https://www.youtube.com/watch?v=Hx4F9vY8kAo",
+   "embed": "https://www.youtube-nocookie.com/embed/Hx4F9vY8kAo",
+   "thumbnail": "https://i1.ytimg.com/vi/Hx4F9vY8kAo/hqdefault.jpg",
+   "published": "2026-12-11T20:05:11+00:00",
+   "views": 1,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
   {
    "id": "yt:H46StTJ-NUI",
    "platform": "youtube",
@@ -227,7 +250,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 394,
+   "views": 400,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -331,29 +354,6 @@
    "tags": [
     "own",
     "bangladesh"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:uK5aA4yNFa8",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "Gaddafi takes on CNN's  questions who was responsible and who actually benefitted from the War 🇮🇱🇺🇸",
-   "url": "https://www.youtube.com/shorts/uK5aA4yNFa8",
-   "embed": "https://www.youtube-nocookie.com/embed/uK5aA4yNFa8",
-   "thumbnail": "https://i2.ytimg.com/vi/uK5aA4yNFa8/hqdefault.jpg",
-   "published": "2026-11-21T18:10:51+00:00",
-   "views": 15,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own"
    ],
    "breaking": false
   },
@@ -623,20 +623,20 @@
    "breaking": false
   },
   {
-   "id": "yt:WSofHOCyULA",
+   "id": "yt:uK5aA4yNFa8",
    "platform": "youtube",
    "source": "Channel Baul",
    "topic": "own",
    "own": true,
-   "title": "Vlog 001: PTA Moms pissed at me 🤦‍♂️",
-   "url": "https://www.youtube.com/watch?v=WSofHOCyULA",
-   "embed": "https://www.youtube-nocookie.com/embed/WSofHOCyULA",
-   "thumbnail": "https://i.ytimg.com/vi/WSofHOCyULA/hqdefault.jpg",
+   "title": "Gaddafi takes on CNN's  questions who was responsible and who actually benefitted from the War 🇮🇱🇺🇸",
+   "url": "https://www.youtube.com/shorts/uK5aA4yNFa8",
+   "embed": "https://www.youtube-nocookie.com/embed/uK5aA4yNFa8",
+   "thumbnail": "https://i.ytimg.com/vi/uK5aA4yNFa8/hqdefault.jpg",
    "published": "",
    "views": null,
    "score": null,
    "comments": null,
-   "vertical": false,
+   "vertical": true,
    "author": "Channel Baul",
    "permalink": null,
    "lang": "en",
@@ -1964,7 +1964,7 @@
    "breaking": false
   },
   {
-   "id": "rss:574732609637",
+   "id": "rss:830355475205",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1991,7 +1991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:471082369445",
+   "id": "rss:917759106817",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2017,7 +2017,7 @@
    "breaking": true
   },
   {
-   "id": "rss:438422763088",
+   "id": "rss:486561838922",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2043,7 +2043,33 @@
    "breaking": true
   },
   {
-   "id": "rss:187139429699",
+   "id": "rss:497562151536",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Final Pour? Hemp Drinkers Pick Their Favorites as the Federal Ban Hits",
+   "url": "https://hightimes.com/news/hemp-beverage-peoples-choice-federal-ban/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-beverage-peoples-choice-federal-ban",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 21:55:36 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/hemp-beverage-peoples-choice-federal-ban/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-beverage-peoples-choice-federal-ban",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking",
+    "legalization"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:350593552614",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2069,7 +2095,33 @@
    "breaking": true
   },
   {
-   "id": "rss:562175686504",
+   "id": "rss:736375867992",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Federal Hemp THC Ban Takes Effect: Here’s What It Means",
+   "url": "https://cannabisnow.com/hemp-thc-ban-takes-effect/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 23:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/hemp-thc-ban-takes-effect/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking",
+    "legalization"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:987555107512",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2095,7 +2147,7 @@
    "breaking": true
   },
   {
-   "id": "rss:775008576018",
+   "id": "rss:296635112375",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2121,7 +2173,7 @@
    "breaking": true
   },
   {
-   "id": "rss:880987783953",
+   "id": "rss:642022842322",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2147,7 +2199,7 @@
    "breaking": true
   },
   {
-   "id": "rss:447955533405",
+   "id": "rss:137827214540",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2173,7 +2225,7 @@
    "breaking": true
   },
   {
-   "id": "rss:885574293711",
+   "id": "rss:589981639482",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2199,7 +2251,7 @@
    "breaking": true
   },
   {
-   "id": "rss:83408536113",
+   "id": "rss:530764822058",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2225,7 +2277,7 @@
    "breaking": true
   },
   {
-   "id": "rss:755209637934",
+   "id": "rss:253050716078",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2251,7 +2303,32 @@
    "breaking": true
   },
   {
-   "id": "rss:15145949586",
+   "id": "rss:591888095479",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Hemp Isn’t Going Down Without a Fight. New Lawsuits Are Already in the Works.",
+   "url": "https://hightimes.com/news/hemp-ban-lawsuits-florida-round-two/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-lawsuits-florida-round-two",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 23:22:46 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/hemp-ban-lawsuits-florida-round-two/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-lawsuits-florida-round-two",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:953076369272",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2276,7 +2353,7 @@
    "breaking": true
   },
   {
-   "id": "rss:870333695053",
+   "id": "rss:952195146701",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2301,7 +2378,7 @@
    "breaking": true
   },
   {
-   "id": "rss:245223828556",
+   "id": "rss:764104887985",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2326,7 +2403,7 @@
    "breaking": true
   },
   {
-   "id": "rss:479142883182",
+   "id": "rss:879478505521",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2351,32 +2428,33 @@
    "breaking": true
   },
   {
-   "id": "rss:165615225098",
+   "id": "rss:181309991601",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Feds Issue New Marijuana Banking Guidance, Pledging Not To Penalize Institutions Serving DEA-Registered Businesses",
-   "url": "https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/",
+   "title": "Colorado Governor And Willie Nelson Team Up To Slam New Federal Hemp Ban",
+   "url": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 22:10:18 +0000",
+   "published": "Sat, 12 Dec 2026 01:28:03 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/",
+   "permalink": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
    "lang": "en",
    "tags": [
     "legalization",
-    "cannabis",
+    "hemp",
+    "usa",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:578716076973",
+   "id": "rss:228631147909",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2401,7 +2479,7 @@
    "breaking": true
   },
   {
-   "id": "rss:804299323135",
+   "id": "rss:381394940033",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2427,7 +2505,7 @@
    "breaking": true
   },
   {
-   "id": "rss:131206010513",
+   "id": "rss:389212878155",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2452,7 +2530,7 @@
    "breaking": true
   },
   {
-   "id": "rss:881804450945",
+   "id": "rss:705089383544",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2487,7 +2565,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1190,
+   "views": 1204,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2502,32 +2580,7 @@
    "breaking": true
   },
   {
-   "id": "rss:297693335819",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "IND Hemp & The Fight at Capitol Hill",
-   "url": "https://cannabisnow.com/ind-hemp-the-fight-at-capitol-hill/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 04 Dec 2026 07:23:39 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/ind-hemp-the-fight-at-capitol-hill/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:925430857954",
+   "id": "rss:769252965102",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2577,7 +2630,7 @@
    "breaking": true
   },
   {
-   "id": "rss:83862351154",
+   "id": "rss:625180406134",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2602,7 +2655,7 @@
    "breaking": true
   },
   {
-   "id": "rss:444423022838",
+   "id": "rss:870468642880",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2627,7 +2680,7 @@
    "breaking": true
   },
   {
-   "id": "rss:897790694708",
+   "id": "rss:395506036020",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2652,7 +2705,7 @@
    "breaking": true
   },
   {
-   "id": "rss:871160519367",
+   "id": "rss:218474208113",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2702,7 +2755,7 @@
    "breaking": true
   },
   {
-   "id": "rss:863259344041",
+   "id": "rss:519607265085",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2727,7 +2780,7 @@
    "breaking": true
   },
   {
-   "id": "rss:263028522493",
+   "id": "rss:64661547832",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2761,7 +2814,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
    "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
    "published": "2026-12-11T14:00:25+00:00",
-   "views": 227,
+   "views": 390,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2775,7 +2828,7 @@
    "breaking": true
   },
   {
-   "id": "rss:917201599014",
+   "id": "rss:549771089297",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2799,7 +2852,7 @@
    "breaking": true
   },
   {
-   "id": "rss:614636444828",
+   "id": "rss:877362869195",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2834,7 +2887,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 992,
+   "views": 1184,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2848,7 +2901,7 @@
    "breaking": true
   },
   {
-   "id": "rss:455614826635",
+   "id": "rss:261445930267",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2871,7 +2924,7 @@
    "breaking": false
   },
   {
-   "id": "rss:970005038091",
+   "id": "rss:85680563191",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2895,7 +2948,7 @@
    "breaking": true
   },
   {
-   "id": "rss:296670501978",
+   "id": "rss:644960234721",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2919,7 +2972,7 @@
    "breaking": true
   },
   {
-   "id": "rss:304932870288",
+   "id": "rss:981301309407",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2943,7 +2996,7 @@
    "breaking": true
   },
   {
-   "id": "rss:832943898544",
+   "id": "rss:265500963171",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2967,7 +3020,7 @@
    "breaking": true
   },
   {
-   "id": "rss:629577634698",
+   "id": "rss:16689977000",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2991,31 +3044,30 @@
    "breaking": true
   },
   {
-   "id": "rss:705423635262",
+   "id": "rss:203364146554",
    "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
+   "source": "PsyPost",
+   "topic": "psychedelics",
    "own": false,
-   "title": "The Cannabis Industry Built Facilities Faster Than It Built Leaders",
-   "url": "https://hightimes.com/analysis/cannabis-industry-built-facilities-faster-than-it-built-leaders/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-industry-built-facilities-faster-than-it-built-leaders",
+   "title": "Environmental cues rapidly alter women’s preferences for masculine faces",
+   "url": "https://www.psypost.org/environmental-cues-rapidly-alter-women-s-preferences-for-masculine-faces/",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 23:37:04 +0000",
+   "published": "Fri, 11 Dec 2026 23:00:17 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/analysis/cannabis-industry-built-facilities-faster-than-it-built-leaders/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-industry-built-facilities-faster-than-it-built-leaders",
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/environmental-cues-rapidly-alter-women-s-preferences-for-masculine-faces/",
    "lang": "en",
    "tags": [
-    "cannabis",
-    "breaking"
+    "psychedelics"
    ],
-   "breaking": true
+   "breaking": false
   },
   {
-   "id": "rss:618163052763",
+   "id": "rss:871267747786",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3038,7 +3090,7 @@
    "breaking": false
   },
   {
-   "id": "rss:361270743842",
+   "id": "rss:779066133096",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3061,7 +3113,7 @@
    "breaking": false
   },
   {
-   "id": "rss:880933130667",
+   "id": "rss:208112804129",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3084,31 +3136,7 @@
    "breaking": false
   },
   {
-   "id": "rss:613940354243",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Does Smoking Cannabis Cause Cancer? Breaking Down the WHO’s New Classification",
-   "url": "https://hightimes.com/analysis/does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification/?utm_source=rss&utm_medium=rss&utm_campaign=does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 16:08:53 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/analysis/does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification/?utm_source=rss&utm_medium=rss&utm_campaign=does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:211854106495",
+   "id": "rss:320554442202",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3131,30 +3159,7 @@
    "breaking": false
   },
   {
-   "id": "rss:681228178091",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "New psychology research on 609,000 people challenges the idea that women are more emotionally intelligent across the board",
-   "url": "https://www.psypost.org/new-psychology-research-on-609000-people-challenges-the-idea-that-women-are-more-emotionally-intelligent-across-the-board/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 15:00:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/new-psychology-research-on-609000-people-challenges-the-idea-that-women-are-more-emotionally-intelligent-across-the-board/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:225381735254",
+   "id": "rss:654446364149",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3179,7 +3184,7 @@
    "breaking": true
   },
   {
-   "id": "rss:300013767733",
+   "id": "rss:110888422731",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3214,7 +3219,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
    "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
    "published": "2026-12-09T14:00:35+00:00",
-   "views": 1419,
+   "views": 1500,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3228,7 +3233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:279881965651",
+   "id": "rss:568804655525",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3262,7 +3267,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
    "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
    "published": "2026-12-10T08:00:30+00:00",
-   "views": 58,
+   "views": 66,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3286,7 +3291,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/LnpUtFxuHus",
    "thumbnail": "https://i1.ytimg.com/vi/LnpUtFxuHus/hqdefault.jpg",
    "published": "2026-12-09T19:18:05+00:00",
-   "views": 64,
+   "views": 70,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3300,7 +3305,7 @@
    "breaking": true
   },
   {
-   "id": "rss:981234679983",
+   "id": "rss:528764694426",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3335,7 +3340,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/turXUcu5T58",
    "thumbnail": "https://i1.ytimg.com/vi/turXUcu5T58/hqdefault.jpg",
    "published": "2026-12-08T21:00:13+00:00",
-   "views": 1409,
+   "views": 1457,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3349,7 +3354,7 @@
    "breaking": true
   },
   {
-   "id": "rss:552439387038",
+   "id": "rss:151144680938",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3373,7 +3378,7 @@
    "breaking": true
   },
   {
-   "id": "rss:885922252641",
+   "id": "rss:43339016290",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
