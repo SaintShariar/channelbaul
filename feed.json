@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T11:03:30Z",
- "mode": "full",
+ "generated": "2026-12-12T15:07:49Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:Hx4F9vY8kAo",
@@ -1964,7 +1964,34 @@
    "breaking": false
   },
   {
-   "id": "rss:830355475205",
+   "id": "rss:148741398605",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Texas Regulators Will Keep Enforcing State Hemp Laws As Federal Ban Takes Effect, With New Lieutenant Governor Reiterating Support For THC Industry",
+   "url": "https://www.marijuanamoment.net/texas-regulators-will-keep-enforcing-state-hemp-laws-as-federal-ban-takes-effect-with-new-lieutenant-governor-reiterating-support-for-thc-industry/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 13:45:42 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/texas-regulators-will-keep-enforcing-state-hemp-laws-as-federal-ban-takes-effect-with-new-lieutenant-governor-reiterating-support-for-thc-industry/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:913986149833",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1991,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:917759106817",
+   "id": "rss:780837701726",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2017,7 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:486561838922",
+   "id": "rss:376373202024",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2043,7 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:497562151536",
+   "id": "rss:432914600677",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2069,7 +2096,7 @@
    "breaking": true
   },
   {
-   "id": "rss:350593552614",
+   "id": "rss:671408612607",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2095,7 +2122,7 @@
    "breaking": true
   },
   {
-   "id": "rss:736375867992",
+   "id": "rss:843616349998",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2121,7 +2148,7 @@
    "breaking": true
   },
   {
-   "id": "rss:987555107512",
+   "id": "rss:490460900440",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2147,7 +2174,7 @@
    "breaking": true
   },
   {
-   "id": "rss:296635112375",
+   "id": "rss:517168259481",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2173,7 +2200,7 @@
    "breaking": true
   },
   {
-   "id": "rss:642022842322",
+   "id": "rss:835491135221",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2199,7 +2226,7 @@
    "breaking": true
   },
   {
-   "id": "rss:137827214540",
+   "id": "rss:540920267974",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2225,7 +2252,7 @@
    "breaking": true
   },
   {
-   "id": "rss:589981639482",
+   "id": "rss:786323078632",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2251,7 +2278,7 @@
    "breaking": true
   },
   {
-   "id": "rss:530764822058",
+   "id": "rss:18933476962",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2277,7 +2304,7 @@
    "breaking": true
   },
   {
-   "id": "rss:253050716078",
+   "id": "rss:800539379324",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2303,7 +2330,7 @@
    "breaking": true
   },
   {
-   "id": "rss:591888095479",
+   "id": "rss:678172158794",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2328,7 +2355,7 @@
    "breaking": true
   },
   {
-   "id": "rss:953076369272",
+   "id": "rss:283228205206",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2353,7 +2380,7 @@
    "breaking": true
   },
   {
-   "id": "rss:952195146701",
+   "id": "rss:854851474449",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2378,7 +2405,7 @@
    "breaking": true
   },
   {
-   "id": "rss:764104887985",
+   "id": "rss:317135389031",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2403,32 +2430,7 @@
    "breaking": true
   },
   {
-   "id": "rss:879478505521",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "New federal cannabis banking guidance (Newsletter: December 11, 2026)",
-   "url": "https://www.marijuanamoment.net/new-federal-cannabis-banking-guidance-newsletter-december-11-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 11:13:03 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/new-federal-cannabis-banking-guidance-newsletter-december-11-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:181309991601",
+   "id": "rss:667362805361",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2454,7 +2456,7 @@
    "breaking": true
   },
   {
-   "id": "rss:228631147909",
+   "id": "rss:683743716083",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2479,7 +2481,7 @@
    "breaking": true
   },
   {
-   "id": "rss:381394940033",
+   "id": "rss:311428633173",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2505,7 +2507,7 @@
    "breaking": true
   },
   {
-   "id": "rss:389212878155",
+   "id": "rss:468092779024",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2530,7 +2532,7 @@
    "breaking": true
   },
   {
-   "id": "rss:705089383544",
+   "id": "rss:931985807624",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2580,7 +2582,7 @@
    "breaking": true
   },
   {
-   "id": "rss:769252965102",
+   "id": "rss:852140252048",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2630,7 +2632,7 @@
    "breaking": true
   },
   {
-   "id": "rss:625180406134",
+   "id": "rss:433911448440",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2655,7 +2657,7 @@
    "breaking": true
   },
   {
-   "id": "rss:870468642880",
+   "id": "rss:709071108878",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2680,7 +2682,7 @@
    "breaking": true
   },
   {
-   "id": "rss:395506036020",
+   "id": "rss:380094165287",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2705,7 +2707,7 @@
    "breaking": true
   },
   {
-   "id": "rss:218474208113",
+   "id": "rss:387269857645",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2755,7 +2757,55 @@
    "breaking": true
   },
   {
-   "id": "rss:519607265085",
+   "id": "rss:317664214134",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Easiest Way to Grow Weed: Ed Rosenthal’s Once-a-Week Setup",
+   "url": "https://hightimes.com/grow/easiest-way-to-grow-weed-ed-rosenthal/?utm_source=rss&utm_medium=rss&utm_campaign=easiest-way-to-grow-weed-ed-rosenthal",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/grow/easiest-way-to-grow-weed-ed-rosenthal/?utm_source=rss&utm_medium=rss&utm_campaign=easiest-way-to-grow-weed-ed-rosenthal",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:fBrWMTaIR3Q",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
+   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
+   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
+   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
+   "published": "2026-12-12T14:00:19+00:00",
+   "views": 4,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:980983568528",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2780,7 +2830,31 @@
    "breaking": true
   },
   {
-   "id": "rss:64661547832",
+   "id": "rss:173338219915",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "MJBizCon 2026 Recap: Rescheduling, New Stages and Afterparties",
+   "url": "https://cannabisnow.com/mjbizcon-2026-recap/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/mjbizcon-2026-recap/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:726121188257",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2814,7 +2888,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
    "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
    "published": "2026-12-11T14:00:25+00:00",
-   "views": 390,
+   "views": 406,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2828,7 +2902,7 @@
    "breaking": true
   },
   {
-   "id": "rss:549771089297",
+   "id": "rss:90930312842",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2852,7 +2926,7 @@
    "breaking": true
   },
   {
-   "id": "rss:877362869195",
+   "id": "rss:567112506594",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2887,7 +2961,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 1184,
+   "views": 1212,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2901,7 +2975,7 @@
    "breaking": true
   },
   {
-   "id": "rss:261445930267",
+   "id": "rss:398065080421",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2924,7 +2998,7 @@
    "breaking": false
   },
   {
-   "id": "rss:85680563191",
+   "id": "rss:595740751869",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2948,7 +3022,7 @@
    "breaking": true
   },
   {
-   "id": "rss:644960234721",
+   "id": "rss:935139318048",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2972,7 +3046,7 @@
    "breaking": true
   },
   {
-   "id": "rss:981301309407",
+   "id": "rss:659128873101",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2996,31 +3070,99 @@
    "breaking": true
   },
   {
-   "id": "rss:265500963171",
+   "id": "rss:260018411433",
    "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
+   "source": "PsyPost",
+   "topic": "psychedelics",
    "own": false,
-   "title": "Weed Is Down, Meds Are Up: What’s Going On in Spain?",
-   "url": "https://hightimes.com/news/weed-is-down-meds-are-up-whats-going-on-in-spain/?utm_source=rss&utm_medium=rss&utm_campaign=weed-is-down-meds-are-up-whats-going-on-in-spain",
+   "title": "Certain narcissistic traits appear stronger in immigrants and fade in later generations",
+   "url": "https://www.psypost.org/certain-narcissistic-traits-appear-stronger-in-immigrants-and-fade-in-later-generations/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 14:04:10 +0000",
+   "published": "Sat, 12 Dec 2026 15:00:08 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/weed-is-down-meds-are-up-whats-going-on-in-spain/?utm_source=rss&utm_medium=rss&utm_campaign=weed-is-down-meds-are-up-whats-going-on-in-spain",
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/certain-narcissistic-traits-appear-stronger-in-immigrants-and-fade-in-later-generations/",
    "lang": "en",
    "tags": [
-    "cannabis",
-    "breaking"
+    "psychedelics"
    ],
-   "breaking": true
+   "breaking": false
   },
   {
-   "id": "rss:16689977000",
+   "id": "rss:662911550300",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "52 years after The Brady Bunch, Eve Plumb says “the power to say no” is everything, and psychology says she is right",
+   "url": "https://www.psypost.org/52-years-after-the-brady-bunch-eve-plumb-says-the-power-to-say-no-is-everything-and-psychology-says-she-is-right/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 13:00:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/52-years-after-the-brady-bunch-eve-plumb-says-the-power-to-say-no-is-everything-and-psychology-says-she-is-right/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:149310788099",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Do women experience more gaslighting than men? New study of young adults complicates the picture",
+   "url": "https://www.psypost.org/do-women-experience-more-gaslighting-than-men-new-study-of-young-adults-complicates-the-picture/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 12:00:02 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/do-women-experience-more-gaslighting-than-men-new-study-of-young-adults-complicates-the-picture/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:153977218142",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychologists tested five types of childhood maltreatment against two sides of narcissism and found a wide gender divide",
+   "url": "https://www.psypost.org/psychologists-tested-five-types-of-childhood-maltreatment-against-two-sides-of-narcissism-and-found-a-wide-gender-divide/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 11:00:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychologists-tested-five-types-of-childhood-maltreatment-against-two-sides-of-narcissism-and-found-a-wide-gender-divide/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:605074491412",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3044,7 +3186,7 @@
    "breaking": true
   },
   {
-   "id": "rss:203364146554",
+   "id": "rss:334303225766",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3067,99 +3209,7 @@
    "breaking": false
   },
   {
-   "id": "rss:871267747786",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says better rest isn’t tied to how much sun you get all day, but to a time of day most people spend indoors",
-   "url": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 21:00:13 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:779066133096",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "People tend to have better relationships when their good thoughts about their partner fit together a certain way, study finds",
-   "url": "https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 19:00:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:208112804129",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "People who have consulted a psychic or had a paranormal experience show a distinct well-being profile",
-   "url": "https://www.psypost.org/people-who-have-consulted-a-psychic-or-had-a-paranormal-experience-show-a-distinct-well-being-profile/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 17:00:08 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/people-who-have-consulted-a-psychic-or-had-a-paranormal-experience-show-a-distinct-well-being-profile/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:320554442202",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Trying to get a study retracted over “social harm” makes people view you as more neurotic, new study suggests",
-   "url": "https://www.psypost.org/trying-to-get-a-study-retracted-over-social-harm-makes-people-view-you-as-more-neurotic-new-study-suggests/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 16:00:07 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/trying-to-get-a-study-retracted-over-social-harm-makes-people-view-you-as-more-neurotic-new-study-suggests/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:654446364149",
+   "id": "rss:317720305280",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3184,7 +3234,7 @@
    "breaking": true
   },
   {
-   "id": "rss:110888422731",
+   "id": "rss:579236701566",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3219,7 +3269,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
    "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
    "published": "2026-12-09T14:00:35+00:00",
-   "views": 1500,
+   "views": 1503,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3233,7 +3283,7 @@
    "breaking": true
   },
   {
-   "id": "rss:568804655525",
+   "id": "rss:637733766569",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3267,7 +3317,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
    "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
    "published": "2026-12-10T08:00:30+00:00",
-   "views": 66,
+   "views": 67,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3305,7 +3355,7 @@
    "breaking": true
   },
   {
-   "id": "rss:528764694426",
+   "id": "rss:719150636280",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3340,60 +3390,12 @@
    "embed": "https://www.youtube-nocookie.com/embed/turXUcu5T58",
    "thumbnail": "https://i1.ytimg.com/vi/turXUcu5T58/hqdefault.jpg",
    "published": "2026-12-08T21:00:13+00:00",
-   "views": 1457,
+   "views": 1463,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "High Times",
    "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:151144680938",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "What Happens When Healers Die Without Successors?",
-   "url": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 13:33:30 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:43339016290",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Q&A: mfused’s Joseph Janus on What Cannabis Can Learn From Fashion",
-   "url": "https://cannabisnow.com/joseph-janus-mfused-cannabis-brand-fashion/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 08 Dec 2026 15:50:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/joseph-janus-mfused-cannabis-brand-fashion/",
    "lang": "en",
    "tags": [
     "cannabis",
