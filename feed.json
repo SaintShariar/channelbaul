@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-13T06:39:58Z",
- "mode": "breaking",
+ "generated": "2026-12-13T21:30:22Z",
+ "mode": "full",
  "items": [
+  {
+   "id": "yt:XL4H4h7aQTI",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "হাসিনার গোপন প্রেমিক মৃণালের কারণে জয় কেন তার বাবা ওয়াজেদকে সহ্য করতে পারতেন না—সামনে এল আসল সত্য...",
+   "url": "https://www.youtube.com/watch?v=XL4H4h7aQTI",
+   "embed": "https://www.youtube-nocookie.com/embed/XL4H4h7aQTI",
+   "thumbnail": "https://i1.ytimg.com/vi/XL4H4h7aQTI/hqdefault.jpg",
+   "published": "2026-12-13T10:29:26+00:00",
+   "views": 0,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "bn",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
   {
    "id": "yt:Hx4F9vY8kAo",
    "platform": "youtube",
@@ -250,7 +273,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 408,
+   "views": 415,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -342,9 +365,9 @@
    "title": "Bangladesh Students stop a Female Terrorist from Awami League,",
    "url": "https://www.youtube.com/watch?v=R5ykRxfs2bQ",
    "embed": "https://www.youtube-nocookie.com/embed/R5ykRxfs2bQ",
-   "thumbnail": "https://i3.ytimg.com/vi/R5ykRxfs2bQ/hqdefault.jpg",
-   "published": "2026-11-22T22:50:56+00:00",
-   "views": 36,
+   "thumbnail": "https://i.ytimg.com/vi/R5ykRxfs2bQ/hqdefault.jpg",
+   "published": "",
+   "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -609,6 +632,29 @@
    "url": "https://www.youtube.com/watch?v=ghbXGVnrT4w",
    "embed": "https://www.youtube-nocookie.com/embed/ghbXGVnrT4w",
    "thumbnail": "https://i.ytimg.com/vi/ghbXGVnrT4w/hqdefault.jpg",
+   "published": "",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:WSofHOCyULA",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Vlog 001: PTA Moms pissed at me 🤦‍♂️",
+   "url": "https://www.youtube.com/watch?v=WSofHOCyULA",
+   "embed": "https://www.youtube-nocookie.com/embed/WSofHOCyULA",
+   "thumbnail": "https://i.ytimg.com/vi/WSofHOCyULA/hqdefault.jpg",
    "published": "",
    "views": null,
    "score": null,
@@ -1964,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:17378919091",
+   "id": "rss:106447304505",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1991,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:564185176342",
+   "id": "rss:896578867865",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2018,7 +2064,7 @@
    "breaking": true
   },
   {
-   "id": "rss:961028455526",
+   "id": "rss:256270495281",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2044,7 +2090,7 @@
    "breaking": true
   },
   {
-   "id": "rss:18119204129",
+   "id": "rss:765495403365",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2070,7 +2116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:647009616377",
+   "id": "rss:593897024809",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2096,7 +2142,7 @@
    "breaking": true
   },
   {
-   "id": "rss:924405837568",
+   "id": "rss:320526243760",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2122,7 +2168,7 @@
    "breaking": true
   },
   {
-   "id": "rss:155906812665",
+   "id": "rss:735973477930",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2148,7 +2194,7 @@
    "breaking": true
   },
   {
-   "id": "rss:82627677056",
+   "id": "rss:689762977767",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2175,33 +2221,7 @@
    "breaking": true
   },
   {
-   "id": "rss:851120712186",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Congress Will ‘Circle Back Immediately’ On Hemp Ban, GOP Senator Says, As Another Lawmaker Pushes Trump For Executive Order",
-   "url": "https://www.marijuanamoment.net/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-says-as-another-lawmaker-pushes-trump-for-executive-order/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 14:17:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-says-as-another-lawmaker-pushes-trump-for-executive-order/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:742565679749",
+   "id": "rss:613489486023",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2227,7 +2247,7 @@
    "breaking": true
   },
   {
-   "id": "rss:59299460738",
+   "id": "rss:652462894095",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2253,7 +2273,7 @@
    "breaking": true
   },
   {
-   "id": "rss:512450154540",
+   "id": "rss:88538023227",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2279,7 +2299,7 @@
    "breaking": true
   },
   {
-   "id": "rss:928836978689",
+   "id": "rss:455885370460",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2305,7 +2325,83 @@
    "breaking": true
   },
   {
-   "id": "rss:813870679165",
+   "id": "rss:194733864493",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "I Enjoyed Dying. It’s Very Relaxing: My Trip to the Other Side on DMT",
+   "url": "https://hightimes.com/psychedelics/i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt/?utm_source=rss&utm_medium=rss&utm_campaign=i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/psychedelics/i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt/?utm_source=rss&utm_medium=rss&utm_campaign=i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:920406146032",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Virginia Launches Screening Portal For Marijuana Social Equity Business Licenses",
+   "url": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 17:34:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:15661790113",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Newsom Pledges To Legalize Marijuana Nationally If Elected President, Crediting Snoop Dogg With Normalizing Cannabis Culture",
+   "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 15:40:51 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:476069981699",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2331,7 +2427,7 @@
    "breaking": true
   },
   {
-   "id": "rss:134759351826",
+   "id": "rss:390353215644",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2357,7 +2453,7 @@
    "breaking": true
   },
   {
-   "id": "rss:103305633038",
+   "id": "rss:344440746804",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2382,7 +2478,7 @@
    "breaking": true
   },
   {
-   "id": "rss:315539140400",
+   "id": "rss:174302219767",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2407,7 +2503,7 @@
    "breaking": true
   },
   {
-   "id": "rss:68161945198",
+   "id": "rss:686352715601",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2432,7 +2528,7 @@
    "breaking": true
   },
   {
-   "id": "rss:923395986209",
+   "id": "rss:790819740686",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2457,7 +2553,7 @@
    "breaking": true
   },
   {
-   "id": "rss:397234927032",
+   "id": "rss:903915986565",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2483,32 +2579,7 @@
    "breaking": true
   },
   {
-   "id": "rss:886009596218",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "House Passes Farm Bill That Would Change Rules For Hemp Crop Testing And Industry Participation",
-   "url": "https://www.marijuanamoment.net/house-passes-farm-bill-that-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 16:04:11 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/house-passes-farm-bill-that-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:901982138013",
+   "id": "rss:137326515370",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2533,7 +2604,7 @@
    "breaking": true
   },
   {
-   "id": "rss:108996766489",
+   "id": "rss:654922015855",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2558,7 +2629,32 @@
    "breaking": true
   },
   {
-   "id": "rss:230131731014",
+   "id": "yt:uWQBqpIOKZk",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Chile’s Medical Cannabis Crisis: What Javier Hasse Saw Coming",
+   "url": "https://www.youtube.com/shorts/uWQBqpIOKZk",
+   "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
+   "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
+   "published": "2026-12-07T22:00:27+00:00",
+   "views": 1228,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:465572313778",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2608,7 +2704,7 @@
    "breaking": true
   },
   {
-   "id": "rss:614842613227",
+   "id": "rss:869083734186",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2633,7 +2729,7 @@
    "breaking": true
   },
   {
-   "id": "rss:328625558302",
+   "id": "rss:826087847531",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2658,7 +2754,7 @@
    "breaking": true
   },
   {
-   "id": "rss:407850619302",
+   "id": "rss:881138853184",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2683,7 +2779,7 @@
    "breaking": true
   },
   {
-   "id": "rss:235421673310",
+   "id": "rss:636917368883",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2733,7 +2829,31 @@
    "breaking": true
   },
   {
-   "id": "rss:198207938614",
+   "id": "rss:773706867373",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "How to Make Ganja Gingerbread Christmas Cookies",
+   "url": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:121203697647",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2757,7 +2877,31 @@
    "breaking": true
   },
   {
-   "id": "rss:208411244398",
+   "id": "yt:fBrWMTaIR3Q",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
+   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
+   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
+   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
+   "published": "2026-12-12T14:00:19+00:00",
+   "views": 206,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:909889784796",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2782,7 +2926,7 @@
    "breaking": true
   },
   {
-   "id": "rss:729283515575",
+   "id": "rss:479300912972",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2806,7 +2950,30 @@
    "breaking": true
   },
   {
-   "id": "rss:902402101005",
+   "id": "rss:408618175081",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Touching grass may lower blood pressure and reduce anxiety in young adults, study finds",
+   "url": "https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 21:00:53 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:183143573714",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2830,22 +2997,22 @@
    "breaking": true
   },
   {
-   "id": "rss:292057824533",
+   "id": "rss:687620190537",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
    "own": false,
-   "title": "Feeling left out at school used to hit teenage boys harder, but a new study finds the pattern flipped",
-   "url": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/",
+   "title": "Psychology says parents who keep the same holiday traditions alive every year may be driven by something researchers only recently uncovered",
+   "url": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
    "embed": "",
    "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 01:00:40 +0000",
+   "published": "Sun, 13 Dec 2026 19:00:10 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "PsyPost",
-   "permalink": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/",
+   "permalink": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -2853,7 +3020,100 @@
    "breaking": false
   },
   {
-   "id": "rss:112383496384",
+   "id": "rss:474482666543",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology reveals why parents who ran a tight ship often turn into calmer, warmer grandparents: What brain scans and aging studies show",
+   "url": "https://www.psypost.org/psychology-reveals-why-parents-who-ran-a-tight-ship-often-turn-into-calmer-warmer-grandparents-what-brain-scans-and-aging-studies-show/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 17:00:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-reveals-why-parents-who-ran-a-tight-ship-often-turn-into-calmer-warmer-grandparents-what-brain-scans-and-aging-studies-show/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:778411136632",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "When daughters describe sexism, an unexpected emotion aligns with fathers’ support for equality, new psychology research finds",
+   "url": "https://www.psypost.org/when-daughters-describe-sexism-an-unexpected-emotion-aligns-with-fathers-support-for-equality-new-psychology-research-finds/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 16:00:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/when-daughters-describe-sexism-an-unexpected-emotion-aligns-with-fathers-support-for-equality-new-psychology-research-finds/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:344671706679",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Parents who experience bonding difficulties are better at recognizing their child’s scent",
+   "url": "https://www.psypost.org/parents-who-experience-bonding-difficulties-are-better-at-recognizing-their-childs-scent/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 15:00:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/parents-who-experience-bonding-difficulties-are-better-at-recognizing-their-childs-scent/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:G3aqqPDMivU",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "You Know You Want One 😉🎄 | Limited-Edition Cannabis Christmas Tree",
+   "url": "https://www.youtube.com/shorts/G3aqqPDMivU",
+   "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
+   "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
+   "published": "2026-12-11T14:00:25+00:00",
+   "views": 584,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:901209443486",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2877,7 +3137,7 @@
    "breaking": true
   },
   {
-   "id": "rss:595262974607",
+   "id": "rss:770552595796",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2902,53 +3162,31 @@
    "breaking": true
   },
   {
-   "id": "rss:938068791662",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
+   "id": "yt:50veao4h7GQ",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
    "own": false,
-   "title": "A small cash reward for winning a debate is enough to make people less open to persuasion",
-   "url": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 23:00:17 +0000",
-   "views": null,
+   "title": "Tommy Chong — From Cannabis Comedy to Criminalization | Planted with Sara Payan",
+   "url": "https://www.youtube.com/watch?v=50veao4h7GQ",
+   "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
+   "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
+   "published": "2026-12-10T21:00:22+00:00",
+   "views": 1432,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
+   "author": "High Times",
+   "permalink": null,
    "lang": "en",
    "tags": [
-    "psychedelics"
+    "cannabis",
+    "breaking"
    ],
-   "breaking": false
+   "breaking": true
   },
   {
-   "id": "rss:351068575301",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Nearly 30% of early-career researchers screen positive for depressive symptoms, 2 to 3 times the rate in the general public",
-   "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 21:00:13 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:472050822883",
+   "id": "rss:863562952859",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2971,30 +3209,7 @@
    "breaking": false
   },
   {
-   "id": "rss:604661367688",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Jack Nicholson was 54 when his son Ray was born. Here is what psychology says about the emotional benefits and challenges of older fatherhood",
-   "url": "https://www.psypost.org/jack-nicholson-was-54-when-his-son-ray-was-born-here-is-what-psychology-says-about-the-emotional-benefits-and-challenges-of-older-fatherhood/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 19:00:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/jack-nicholson-was-54-when-his-son-ray-was-born-here-is-what-psychology-says-about-the-emotional-benefits-and-challenges-of-older-fatherhood/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:673700470057",
+   "id": "rss:250120322261",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3018,7 +3233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:89544230793",
+   "id": "rss:565525649629",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3042,54 +3257,7 @@
    "breaking": true
   },
   {
-   "id": "rss:229891321803",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The First Black Hippie? The Wild Life of White Panther Hiawatha Bailey",
-   "url": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 17:25:25 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:752523916940",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says mothers who talk about their kids with more warmth tend to have children who are more conscientious than genes predict",
-   "url": "https://www.psypost.org/psychology-says-mothers-who-talk-about-their-kids-with-more-warmth-tend-to-have-children-who-are-more-conscientious-than-genes-predict/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 17:00:11 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-mothers-who-talk-about-their-kids-with-more-warmth-tend-to-have-children-who-are-more-conscientious-than-genes-predict/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:475467252827",
+   "id": "rss:454052998705",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3113,7 +3281,7 @@
    "breaking": true
   },
   {
-   "id": "rss:17979530635",
+   "id": "rss:482684336584",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3138,7 +3306,7 @@
    "breaking": true
   },
   {
-   "id": "rss:801789756332",
+   "id": "rss:921143337250",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3163,7 +3331,31 @@
    "breaking": true
   },
   {
-   "id": "rss:801298301614",
+   "id": "yt:cl942O7CRlw",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Do small stems and leftover leaves affect the flavor of cannabis flower?",
+   "url": "https://www.youtube.com/shorts/cl942O7CRlw",
+   "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
+   "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
+   "published": "2026-12-09T14:00:35+00:00",
+   "views": 1591,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:223509233547",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3187,219 +3379,25 @@
    "breaking": true
   },
   {
-   "id": "rss:217646274228",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Portland, Oregon to Consider Restructuring Cannabis Licensing and Late Fees",
-   "url": "https://ganjapreneur.com/portland-oregon-to-consider-restructuring-cannabis-licensing-and-late-fees/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 15:33:16 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/portland-oregon-to-consider-restructuring-cannabis-licensing-and-late-fees/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:622368553811",
-   "platform": "article",
-   "source": "DoubleBlind",
+   "id": "yt:Dj8UUWWsV70",
+   "platform": "youtube",
+   "source": "Third Wave",
    "topic": "psychedelics",
    "own": false,
-   "title": "What Happens When Healers Die Without Successors?",
-   "url": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 13:33:30 +0000",
-   "views": null,
+   "title": "How Close Are We to Legal Psychedelic Therapy? w Lynn Marie Morski, MD| Psychedelic Medicine Podcast",
+   "url": "https://www.youtube.com/watch?v=Dj8UUWWsV70",
+   "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
+   "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
+   "published": "2026-12-10T08:00:30+00:00",
+   "views": 74,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
+   "author": "Third Wave",
+   "permalink": null,
    "lang": "en",
    "tags": [
     "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:797262904774",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Q&A: mfused’s Joseph Janus on What Cannabis Can Learn From Fashion",
-   "url": "https://cannabisnow.com/joseph-janus-mfused-cannabis-brand-fashion/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 08 Dec 2026 15:50:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/joseph-janus-mfused-cannabis-brand-fashion/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:734083480958",
-   "platform": "article",
-   "source": "Talking Drugs",
-   "topic": "legalization",
-   "own": false,
-   "title": "Strangling NGOs In Malaysia Will Not Win The War on Drugs",
-   "url": "https://www.talkingdrugs.org/strangling-ngos-in-malaysia-will-not-win-the-war-on-drugs/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 01:40:40 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Talking Drugs",
-   "permalink": "https://www.talkingdrugs.org/strangling-ngos-in-malaysia-will-not-win-the-war-on-drugs/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:398822860104",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Getting Lit for the Festival of Lights: Hanukkah and Cannabis",
-   "url": "https://cannabisnow.com/hanukkah-cannabis/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 18:47:27 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/hanukkah-cannabis/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:537570865378",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
-   "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-12-07T19:15:02Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:648031230906",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Congo’s First Iboga Export Permit Goes to a US Drug Developer",
-   "url": "https://doubleblindmag.com/congos-first-iboga-export-permit-goes-to-a-us-drug-developer/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 13:33:31 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/congos-first-iboga-export-permit-goes-to-a-us-drug-developer/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:500871333887",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "10 Strains for the Holiday Season",
-   "url": "https://cannabisnow.com/10-strains-for-the-holiday-season/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 06 Dec 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/10-strains-for-the-holiday-season/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:9557972509",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "What Does the Future Hold for the Global Cannabis Industry?",
-   "url": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 05 Dec 2026 11:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
     "breaking"
    ],
    "breaking": true
