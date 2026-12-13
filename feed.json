@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T15:07:49Z",
- "mode": "breaking",
+ "generated": "2026-12-13T04:23:39Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:Hx4F9vY8kAo",
@@ -250,7 +250,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 400,
+   "views": 408,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -1964,7 +1964,7 @@
    "breaking": false
   },
   {
-   "id": "rss:148741398605",
+   "id": "rss:546531886918",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1991,7 +1991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:913986149833",
+   "id": "rss:254966307829",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2018,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:780837701726",
+   "id": "rss:818609670904",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2044,33 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:376373202024",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Federal Hemp THC Ban Takes Effect After Congress Fails To Act And Judge Rejects Industry’s Last-Minute Bid To Block It",
-   "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 12:45:59 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:432914600677",
+   "id": "rss:37738302701",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2096,7 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:671408612607",
+   "id": "rss:899676064824",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2122,7 +2096,7 @@
    "breaking": true
   },
   {
-   "id": "rss:843616349998",
+   "id": "rss:996286880053",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2148,7 +2122,7 @@
    "breaking": true
   },
   {
-   "id": "rss:490460900440",
+   "id": "rss:608433322591",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2174,7 +2148,34 @@
    "breaking": true
   },
   {
-   "id": "rss:517168259481",
+   "id": "rss:947924352869",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Pennsylvania GOP Senator Says There’s ‘Greater Willingness’ To Legalize Marijuana Now That Democrats Have A Majority",
+   "url": "https://www.marijuanamoment.net/pennsylvania-gop-senator-says-theres-greater-willingness-to-legalize-marijuana-now-that-democrats-have-a-majority/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 18:07:29 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/pennsylvania-gop-senator-says-theres-greater-willingness-to-legalize-marijuana-now-that-democrats-have-a-majority/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:314995059270",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2200,7 +2201,7 @@
    "breaking": true
   },
   {
-   "id": "rss:835491135221",
+   "id": "rss:706918536500",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2226,7 +2227,7 @@
    "breaking": true
   },
   {
-   "id": "rss:540920267974",
+   "id": "rss:713746477842",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2252,7 +2253,7 @@
    "breaking": true
   },
   {
-   "id": "rss:786323078632",
+   "id": "rss:326078409658",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2278,7 +2279,7 @@
    "breaking": true
   },
   {
-   "id": "rss:18933476962",
+   "id": "rss:104862414319",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2304,7 +2305,7 @@
    "breaking": true
   },
   {
-   "id": "rss:800539379324",
+   "id": "rss:87843166728",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2330,7 +2331,33 @@
    "breaking": true
   },
   {
-   "id": "rss:678172158794",
+   "id": "rss:941652220158",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "New Jersey Regulators Double Marijuana Equity Tax, But Stop Short Of Maximum Rate",
+   "url": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 15:14:42 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:306817629454",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2355,7 +2382,7 @@
    "breaking": true
   },
   {
-   "id": "rss:283228205206",
+   "id": "rss:308264746841",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2380,7 +2407,7 @@
    "breaking": true
   },
   {
-   "id": "rss:854851474449",
+   "id": "rss:823340957646",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2405,7 +2432,7 @@
    "breaking": true
   },
   {
-   "id": "rss:317135389031",
+   "id": "rss:748903215523",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2430,7 +2457,7 @@
    "breaking": true
   },
   {
-   "id": "rss:667362805361",
+   "id": "rss:660432554811",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2456,7 +2483,7 @@
    "breaking": true
   },
   {
-   "id": "rss:683743716083",
+   "id": "rss:677553908376",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2481,33 +2508,7 @@
    "breaking": true
   },
   {
-   "id": "rss:311428633173",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Wisconsin Senate Leader Pledges State-Level Action To Help Hemp Businesses Hurt By Federal Ban",
-   "url": "https://www.marijuanamoment.net/wisconsin-senate-leader-pledges-state-level-action-to-help-hemp-businesses-hurt-by-federal-ban/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 13:28:09 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/wisconsin-senate-leader-pledges-state-level-action-to-help-hemp-businesses-hurt-by-federal-ban/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:468092779024",
+   "id": "rss:567242209495",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2532,7 +2533,7 @@
    "breaking": true
   },
   {
-   "id": "rss:931985807624",
+   "id": "rss:24830024942",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2567,7 +2568,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1204,
+   "views": 1212,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2582,7 +2583,7 @@
    "breaking": true
   },
   {
-   "id": "rss:852140252048",
+   "id": "rss:289876026071",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2632,7 +2633,7 @@
    "breaking": true
   },
   {
-   "id": "rss:433911448440",
+   "id": "rss:933125316750",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2657,7 +2658,7 @@
    "breaking": true
   },
   {
-   "id": "rss:709071108878",
+   "id": "rss:279914245374",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2682,7 +2683,7 @@
    "breaking": true
   },
   {
-   "id": "rss:380094165287",
+   "id": "rss:246268833098",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2707,7 +2708,7 @@
    "breaking": true
   },
   {
-   "id": "rss:387269857645",
+   "id": "rss:437273597593",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2757,7 +2758,7 @@
    "breaking": true
   },
   {
-   "id": "rss:317664214134",
+   "id": "rss:489576309228",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2791,7 +2792,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
    "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
    "published": "2026-12-12T14:00:19+00:00",
-   "views": 4,
+   "views": 133,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2805,7 +2806,7 @@
    "breaking": true
   },
   {
-   "id": "rss:980983568528",
+   "id": "rss:856072099843",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2830,7 +2831,7 @@
    "breaking": true
   },
   {
-   "id": "rss:173338219915",
+   "id": "rss:282960527999",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2854,7 +2855,7 @@
    "breaking": true
   },
   {
-   "id": "rss:726121188257",
+   "id": "rss:223289902408",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2888,7 +2889,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
    "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
    "published": "2026-12-11T14:00:25+00:00",
-   "views": 406,
+   "views": 516,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2902,7 +2903,30 @@
    "breaking": true
   },
   {
-   "id": "rss:90930312842",
+   "id": "rss:221554792421",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Feeling left out at school used to hit teenage boys harder, but a new study finds the pattern flipped",
+   "url": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 01:00:40 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:990933503060",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2926,7 +2950,7 @@
    "breaking": true
   },
   {
-   "id": "rss:567112506594",
+   "id": "rss:279555629825",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2951,6 +2975,29 @@
    "breaking": true
   },
   {
+   "id": "rss:212193664242",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "A small cash reward for winning a debate is enough to make people less open to persuasion",
+   "url": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 23:00:17 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:50veao4h7GQ",
    "platform": "youtube",
    "source": "High Times",
@@ -2961,7 +3008,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 1212,
+   "views": 1321,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2975,7 +3022,30 @@
    "breaking": true
   },
   {
-   "id": "rss:398065080421",
+   "id": "rss:15018573896",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Nearly 30% of early-career researchers screen positive for depressive symptoms, 2 to 3 times the rate in the general public",
+   "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 21:00:13 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:398755734587",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2998,7 +3068,30 @@
    "breaking": false
   },
   {
-   "id": "rss:595740751869",
+   "id": "rss:249461096547",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Jack Nicholson was 54 when his son Ray was born. Here is what psychology says about the emotional benefits and challenges of older fatherhood",
+   "url": "https://www.psypost.org/jack-nicholson-was-54-when-his-son-ray-was-born-here-is-what-psychology-says-about-the-emotional-benefits-and-challenges-of-older-fatherhood/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 19:00:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/jack-nicholson-was-54-when-his-son-ray-was-born-here-is-what-psychology-says-about-the-emotional-benefits-and-challenges-of-older-fatherhood/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:190106424227",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3022,7 +3115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:935139318048",
+   "id": "rss:671906425116",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3046,7 +3139,7 @@
    "breaking": true
   },
   {
-   "id": "rss:659128873101",
+   "id": "rss:304933031976",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3070,22 +3163,22 @@
    "breaking": true
   },
   {
-   "id": "rss:260018411433",
+   "id": "rss:691757325234",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
    "own": false,
-   "title": "Certain narcissistic traits appear stronger in immigrants and fade in later generations",
-   "url": "https://www.psypost.org/certain-narcissistic-traits-appear-stronger-in-immigrants-and-fade-in-later-generations/",
+   "title": "Psychology says mothers who talk about their kids with more warmth tend to have children who are more conscientious than genes predict",
+   "url": "https://www.psypost.org/psychology-says-mothers-who-talk-about-their-kids-with-more-warmth-tend-to-have-children-who-are-more-conscientious-than-genes-predict/",
    "embed": "",
    "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 15:00:08 +0000",
+   "published": "Sat, 12 Dec 2026 17:00:11 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "PsyPost",
-   "permalink": "https://www.psypost.org/certain-narcissistic-traits-appear-stronger-in-immigrants-and-fade-in-later-generations/",
+   "permalink": "https://www.psypost.org/psychology-says-mothers-who-talk-about-their-kids-with-more-warmth-tend-to-have-children-who-are-more-conscientious-than-genes-predict/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -3093,76 +3186,7 @@
    "breaking": false
   },
   {
-   "id": "rss:662911550300",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "52 years after The Brady Bunch, Eve Plumb says “the power to say no” is everything, and psychology says she is right",
-   "url": "https://www.psypost.org/52-years-after-the-brady-bunch-eve-plumb-says-the-power-to-say-no-is-everything-and-psychology-says-she-is-right/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 13:00:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/52-years-after-the-brady-bunch-eve-plumb-says-the-power-to-say-no-is-everything-and-psychology-says-she-is-right/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:149310788099",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Do women experience more gaslighting than men? New study of young adults complicates the picture",
-   "url": "https://www.psypost.org/do-women-experience-more-gaslighting-than-men-new-study-of-young-adults-complicates-the-picture/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 12:00:02 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/do-women-experience-more-gaslighting-than-men-new-study-of-young-adults-complicates-the-picture/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:153977218142",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychologists tested five types of childhood maltreatment against two sides of narcissism and found a wide gender divide",
-   "url": "https://www.psypost.org/psychologists-tested-five-types-of-childhood-maltreatment-against-two-sides-of-narcissism-and-found-a-wide-gender-divide/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 11:00:58 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychologists-tested-five-types-of-childhood-maltreatment-against-two-sides-of-narcissism-and-found-a-wide-gender-divide/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:605074491412",
+   "id": "rss:818502041315",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3186,30 +3210,7 @@
    "breaking": true
   },
   {
-   "id": "rss:334303225766",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Environmental cues rapidly alter women’s preferences for masculine faces",
-   "url": "https://www.psypost.org/environmental-cues-rapidly-alter-women-s-preferences-for-masculine-faces/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 23:00:17 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/environmental-cues-rapidly-alter-women-s-preferences-for-masculine-faces/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:317720305280",
+   "id": "rss:890544251065",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3234,7 +3235,7 @@
    "breaking": true
   },
   {
-   "id": "rss:579236701566",
+   "id": "rss:811318723103",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3269,7 +3270,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
    "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
    "published": "2026-12-09T14:00:35+00:00",
-   "views": 1503,
+   "views": 1543,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3283,7 +3284,7 @@
    "breaking": true
   },
   {
-   "id": "rss:637733766569",
+   "id": "rss:64839154409",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3317,7 +3318,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
    "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
    "published": "2026-12-10T08:00:30+00:00",
-   "views": 67,
+   "views": 70,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3341,7 +3342,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/LnpUtFxuHus",
    "thumbnail": "https://i1.ytimg.com/vi/LnpUtFxuHus/hqdefault.jpg",
    "published": "2026-12-09T19:18:05+00:00",
-   "views": 70,
+   "views": 71,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3355,7 +3356,7 @@
    "breaking": true
   },
   {
-   "id": "rss:719150636280",
+   "id": "rss:826947587993",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3390,7 +3391,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/turXUcu5T58",
    "thumbnail": "https://i1.ytimg.com/vi/turXUcu5T58/hqdefault.jpg",
    "published": "2026-12-08T21:00:13+00:00",
-   "views": 1463,
+   "views": 1488,
    "score": null,
    "comments": null,
    "vertical": false,
