@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T04:23:39Z",
- "mode": "full",
+ "generated": "2026-12-13T06:39:58Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:Hx4F9vY8kAo",
@@ -1964,7 +1964,7 @@
    "breaking": false
   },
   {
-   "id": "rss:546531886918",
+   "id": "rss:17378919091",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -1991,7 +1991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:254966307829",
+   "id": "rss:564185176342",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2018,7 +2018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:818609670904",
+   "id": "rss:961028455526",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2044,7 +2044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:37738302701",
+   "id": "rss:18119204129",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2070,7 +2070,7 @@
    "breaking": true
   },
   {
-   "id": "rss:899676064824",
+   "id": "rss:647009616377",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2096,7 +2096,7 @@
    "breaking": true
   },
   {
-   "id": "rss:996286880053",
+   "id": "rss:924405837568",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2122,7 +2122,7 @@
    "breaking": true
   },
   {
-   "id": "rss:608433322591",
+   "id": "rss:155906812665",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2148,7 +2148,7 @@
    "breaking": true
   },
   {
-   "id": "rss:947924352869",
+   "id": "rss:82627677056",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2175,7 +2175,7 @@
    "breaking": true
   },
   {
-   "id": "rss:314995059270",
+   "id": "rss:851120712186",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2201,7 +2201,7 @@
    "breaking": true
   },
   {
-   "id": "rss:706918536500",
+   "id": "rss:742565679749",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2227,7 +2227,7 @@
    "breaking": true
   },
   {
-   "id": "rss:713746477842",
+   "id": "rss:59299460738",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2253,7 +2253,7 @@
    "breaking": true
   },
   {
-   "id": "rss:326078409658",
+   "id": "rss:512450154540",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2279,7 +2279,7 @@
    "breaking": true
   },
   {
-   "id": "rss:104862414319",
+   "id": "rss:928836978689",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2305,7 +2305,7 @@
    "breaking": true
   },
   {
-   "id": "rss:87843166728",
+   "id": "rss:813870679165",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2331,7 +2331,7 @@
    "breaking": true
   },
   {
-   "id": "rss:941652220158",
+   "id": "rss:134759351826",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2357,7 +2357,7 @@
    "breaking": true
   },
   {
-   "id": "rss:306817629454",
+   "id": "rss:103305633038",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2382,7 +2382,7 @@
    "breaking": true
   },
   {
-   "id": "rss:308264746841",
+   "id": "rss:315539140400",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2407,7 +2407,7 @@
    "breaking": true
   },
   {
-   "id": "rss:823340957646",
+   "id": "rss:68161945198",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2432,7 +2432,7 @@
    "breaking": true
   },
   {
-   "id": "rss:748903215523",
+   "id": "rss:923395986209",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2457,7 +2457,7 @@
    "breaking": true
   },
   {
-   "id": "rss:660432554811",
+   "id": "rss:397234927032",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2483,7 +2483,7 @@
    "breaking": true
   },
   {
-   "id": "rss:677553908376",
+   "id": "rss:886009596218",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2508,7 +2508,7 @@
    "breaking": true
   },
   {
-   "id": "rss:567242209495",
+   "id": "rss:901982138013",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2533,7 +2533,7 @@
    "breaking": true
   },
   {
-   "id": "rss:24830024942",
+   "id": "rss:108996766489",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2558,32 +2558,7 @@
    "breaking": true
   },
   {
-   "id": "yt:uWQBqpIOKZk",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Chile’s Medical Cannabis Crisis: What Javier Hasse Saw Coming",
-   "url": "https://www.youtube.com/shorts/uWQBqpIOKZk",
-   "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
-   "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
-   "published": "2026-12-07T22:00:27+00:00",
-   "views": 1212,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:289876026071",
+   "id": "rss:230131731014",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2633,7 +2608,7 @@
    "breaking": true
   },
   {
-   "id": "rss:933125316750",
+   "id": "rss:614842613227",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2658,7 +2633,7 @@
    "breaking": true
   },
   {
-   "id": "rss:279914245374",
+   "id": "rss:328625558302",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2683,7 +2658,7 @@
    "breaking": true
   },
   {
-   "id": "rss:246268833098",
+   "id": "rss:407850619302",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2708,7 +2683,7 @@
    "breaking": true
   },
   {
-   "id": "rss:437273597593",
+   "id": "rss:235421673310",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2758,7 +2733,7 @@
    "breaking": true
   },
   {
-   "id": "rss:489576309228",
+   "id": "rss:198207938614",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2782,31 +2757,7 @@
    "breaking": true
   },
   {
-   "id": "yt:fBrWMTaIR3Q",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
-   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
-   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
-   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
-   "published": "2026-12-12T14:00:19+00:00",
-   "views": 133,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:856072099843",
+   "id": "rss:208411244398",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2831,7 +2782,7 @@
    "breaking": true
   },
   {
-   "id": "rss:282960527999",
+   "id": "rss:729283515575",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2855,7 +2806,7 @@
    "breaking": true
   },
   {
-   "id": "rss:223289902408",
+   "id": "rss:902402101005",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2879,31 +2830,7 @@
    "breaking": true
   },
   {
-   "id": "yt:G3aqqPDMivU",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "You Know You Want One 😉🎄 | Limited-Edition Cannabis Christmas Tree",
-   "url": "https://www.youtube.com/shorts/G3aqqPDMivU",
-   "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
-   "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
-   "published": "2026-12-11T14:00:25+00:00",
-   "views": 516,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:221554792421",
+   "id": "rss:292057824533",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2926,7 +2853,7 @@
    "breaking": false
   },
   {
-   "id": "rss:990933503060",
+   "id": "rss:112383496384",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2950,7 +2877,7 @@
    "breaking": true
   },
   {
-   "id": "rss:279555629825",
+   "id": "rss:595262974607",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2975,7 +2902,7 @@
    "breaking": true
   },
   {
-   "id": "rss:212193664242",
+   "id": "rss:938068791662",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2998,31 +2925,7 @@
    "breaking": false
   },
   {
-   "id": "yt:50veao4h7GQ",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Tommy Chong — From Cannabis Comedy to Criminalization | Planted with Sara Payan",
-   "url": "https://www.youtube.com/watch?v=50veao4h7GQ",
-   "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
-   "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
-   "published": "2026-12-10T21:00:22+00:00",
-   "views": 1321,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:15018573896",
+   "id": "rss:351068575301",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3045,7 +2948,7 @@
    "breaking": false
   },
   {
-   "id": "rss:398755734587",
+   "id": "rss:472050822883",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3068,7 +2971,7 @@
    "breaking": false
   },
   {
-   "id": "rss:249461096547",
+   "id": "rss:604661367688",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3091,7 +2994,7 @@
    "breaking": false
   },
   {
-   "id": "rss:190106424227",
+   "id": "rss:673700470057",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3115,7 +3018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:671906425116",
+   "id": "rss:89544230793",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3139,7 +3042,7 @@
    "breaking": true
   },
   {
-   "id": "rss:304933031976",
+   "id": "rss:229891321803",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3163,7 +3066,7 @@
    "breaking": true
   },
   {
-   "id": "rss:691757325234",
+   "id": "rss:752523916940",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3186,7 +3089,7 @@
    "breaking": false
   },
   {
-   "id": "rss:818502041315",
+   "id": "rss:475467252827",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3210,7 +3113,7 @@
    "breaking": true
   },
   {
-   "id": "rss:890544251065",
+   "id": "rss:17979530635",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3235,7 +3138,7 @@
    "breaking": true
   },
   {
-   "id": "rss:811318723103",
+   "id": "rss:801789756332",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3260,31 +3163,7 @@
    "breaking": true
   },
   {
-   "id": "yt:cl942O7CRlw",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Do small stems and leftover leaves affect the flavor of cannabis flower?",
-   "url": "https://www.youtube.com/shorts/cl942O7CRlw",
-   "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
-   "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
-   "published": "2026-12-09T14:00:35+00:00",
-   "views": 1543,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:64839154409",
+   "id": "rss:801298301614",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3308,55 +3187,7 @@
    "breaking": true
   },
   {
-   "id": "yt:Dj8UUWWsV70",
-   "platform": "youtube",
-   "source": "Third Wave",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "How Close Are We to Legal Psychedelic Therapy? w Lynn Marie Morski, MD| Psychedelic Medicine Podcast",
-   "url": "https://www.youtube.com/watch?v=Dj8UUWWsV70",
-   "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
-   "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
-   "published": "2026-12-10T08:00:30+00:00",
-   "views": 70,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Third Wave",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:LnpUtFxuHus",
-   "platform": "youtube",
-   "source": "The Cannabist",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Broncos dominate Dolphins + Jamar Cain's legacy and AFC playoff picture",
-   "url": "https://www.youtube.com/watch?v=LnpUtFxuHus",
-   "embed": "https://www.youtube-nocookie.com/embed/LnpUtFxuHus",
-   "thumbnail": "https://i1.ytimg.com/vi/LnpUtFxuHus/hqdefault.jpg",
-   "published": "2026-12-09T19:18:05+00:00",
-   "views": 71,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "The Cannabist",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:826947587993",
+   "id": "rss:217646274228",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3381,22 +3212,191 @@
    "breaking": true
   },
   {
-   "id": "yt:turXUcu5T58",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
+   "id": "rss:622368553811",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
    "own": false,
-   "title": "Scott Storch on Cannabis, Music and His Most Memorable Session | Spitfire with Shirley Ju",
-   "url": "https://www.youtube.com/watch?v=turXUcu5T58",
-   "embed": "https://www.youtube-nocookie.com/embed/turXUcu5T58",
-   "thumbnail": "https://i1.ytimg.com/vi/turXUcu5T58/hqdefault.jpg",
-   "published": "2026-12-08T21:00:13+00:00",
-   "views": 1488,
+   "title": "What Happens When Healers Die Without Successors?",
+   "url": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 09 Dec 2026 13:33:30 +0000",
+   "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "High Times",
-   "permalink": null,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/what-happens-when-healers-die-without-successors/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:797262904774",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Q&A: mfused’s Joseph Janus on What Cannabis Can Learn From Fashion",
+   "url": "https://cannabisnow.com/joseph-janus-mfused-cannabis-brand-fashion/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 08 Dec 2026 15:50:21 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/joseph-janus-mfused-cannabis-brand-fashion/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:734083480958",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "Strangling NGOs In Malaysia Will Not Win The War on Drugs",
+   "url": "https://www.talkingdrugs.org/strangling-ngos-in-malaysia-will-not-win-the-war-on-drugs/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 01:40:40 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/strangling-ngos-in-malaysia-will-not-win-the-war-on-drugs/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:398822860104",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Getting Lit for the Festival of Lights: Hanukkah and Cannabis",
+   "url": "https://cannabisnow.com/hanukkah-cannabis/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 18:47:27 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/hanukkah-cannabis/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:537570865378",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
+   "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-07T19:15:02Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:648031230906",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Congo’s First Iboga Export Permit Goes to a US Drug Developer",
+   "url": "https://doubleblindmag.com/congos-first-iboga-export-permit-goes-to-a-us-drug-developer/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 13:33:31 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/congos-first-iboga-export-permit-goes-to-a-us-drug-developer/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:500871333887",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "10 Strains for the Holiday Season",
+   "url": "https://cannabisnow.com/10-strains-for-the-holiday-season/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 06 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/10-strains-for-the-holiday-season/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:9557972509",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "What Does the Future Hold for the Global Cannabis Industry?",
+   "url": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 05 Dec 2026 11:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/what-does-the-future-hold-for-the-global-cannabis-industry/",
    "lang": "en",
    "tags": [
     "cannabis",
