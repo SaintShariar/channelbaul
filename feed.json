@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T13:59:49Z",
- "mode": "full",
+ "generated": "2026-12-14T14:57:59Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:853277210721",
+   "id": "rss:238831322957",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,34 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:487399213932",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Kentucky Governor Signs Executive Order To Keep Hemp Industry Operating Within State As Federal THC Ban Takes Effect",
-   "url": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 21:18:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:853210262985",
+   "id": "rss:555104030489",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2090,7 +2063,7 @@
    "breaking": true
   },
   {
-   "id": "rss:522354259816",
+   "id": "rss:868404367596",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2116,7 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:404803822007",
+   "id": "rss:89770319563",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2142,7 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:786906577451",
+   "id": "rss:769471467385",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2168,7 +2141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:934571698426",
+   "id": "rss:490820922757",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2194,7 +2167,7 @@
    "breaking": true
   },
   {
-   "id": "rss:808148013567",
+   "id": "rss:458272032712",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2221,7 +2194,7 @@
    "breaking": true
   },
   {
-   "id": "rss:169058543150",
+   "id": "rss:365991226524",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2247,7 +2220,7 @@
    "breaking": true
   },
   {
-   "id": "rss:644322514295",
+   "id": "rss:969928965500",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2273,7 +2246,7 @@
    "breaking": true
   },
   {
-   "id": "rss:48158556069",
+   "id": "rss:921292519443",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2299,7 +2272,7 @@
    "breaking": true
   },
   {
-   "id": "rss:235659578934",
+   "id": "rss:348337058014",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2325,7 +2298,7 @@
    "breaking": true
   },
   {
-   "id": "rss:417561637802",
+   "id": "rss:681982157280",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2350,7 +2323,32 @@
    "breaking": true
   },
   {
-   "id": "rss:141714529911",
+   "id": "rss:812626553690",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Feds Calls Out Medical Marijuana Business Suing DEA Over Out-Of-State Patient Ban For Having ‘Buyers’ Remorse’",
+   "url": "https://www.marijuanamoment.net/feds-calls-out-medical-marijuana-business-suing-dea-over-out-of-state-patient-ban-for-having-buyers-remorse/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 14:49:28 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/feds-calls-out-medical-marijuana-business-suing-dea-over-out-of-state-patient-ban-for-having-buyers-remorse/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:198962391211",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2375,7 +2373,7 @@
    "breaking": true
   },
   {
-   "id": "rss:182065535891",
+   "id": "rss:778530207818",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2401,7 +2399,7 @@
    "breaking": true
   },
   {
-   "id": "rss:859512333286",
+   "id": "rss:726273369108",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2426,7 +2424,7 @@
    "breaking": true
   },
   {
-   "id": "rss:263783082008",
+   "id": "rss:277163259658",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2451,7 +2449,7 @@
    "breaking": true
   },
   {
-   "id": "rss:960485318687",
+   "id": "rss:761902784206",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2477,7 +2475,7 @@
    "breaking": true
   },
   {
-   "id": "rss:405328467895",
+   "id": "rss:834148927147",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2502,7 +2500,7 @@
    "breaking": true
   },
   {
-   "id": "rss:180021521040",
+   "id": "rss:639999395826",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2528,7 +2526,7 @@
    "breaking": true
   },
   {
-   "id": "rss:348412971235",
+   "id": "rss:476508691827",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2553,7 +2551,7 @@
    "breaking": true
   },
   {
-   "id": "rss:330616851743",
+   "id": "rss:427237453394",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2578,7 +2576,7 @@
    "breaking": true
   },
   {
-   "id": "rss:521997040853",
+   "id": "rss:500519103345",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2604,7 +2602,7 @@
    "breaking": true
   },
   {
-   "id": "rss:306864204986",
+   "id": "rss:348622738342",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2629,7 +2627,7 @@
    "breaking": true
   },
   {
-   "id": "rss:638128519284",
+   "id": "rss:337394414301",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2679,7 +2677,7 @@
    "breaking": true
   },
   {
-   "id": "rss:561965959784",
+   "id": "rss:365347004592",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2729,7 +2727,7 @@
    "breaking": true
   },
   {
-   "id": "rss:438714177766",
+   "id": "rss:583308609221",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2754,7 +2752,7 @@
    "breaking": true
   },
   {
-   "id": "rss:857229258891",
+   "id": "rss:840828805388",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2779,7 +2777,7 @@
    "breaking": true
   },
   {
-   "id": "rss:653203526373",
+   "id": "rss:368980761070",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2804,7 +2802,7 @@
    "breaking": true
   },
   {
-   "id": "rss:67642818507",
+   "id": "rss:164819367610",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2864,7 +2862,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
    "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
    "published": "2026-12-13T22:00:25+00:00",
-   "views": 447,
+   "views": 457,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2878,7 +2876,7 @@
    "breaking": true
   },
   {
-   "id": "rss:575672425027",
+   "id": "rss:643882687220",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2912,7 +2910,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
    "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
    "published": "2026-12-14T11:31:38+00:00",
-   "views": 1,
+   "views": 3,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2926,7 +2924,7 @@
    "breaking": true
   },
   {
-   "id": "rss:510614190010",
+   "id": "rss:520970462349",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2950,7 +2948,7 @@
    "breaking": true
   },
   {
-   "id": "rss:150267291818",
+   "id": "rss:370446762004",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2974,7 +2972,7 @@
    "breaking": true
   },
   {
-   "id": "rss:929726389737",
+   "id": "rss:969065409031",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3008,7 +3006,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
    "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
    "published": "2026-12-12T14:00:19+00:00",
-   "views": 258,
+   "views": 270,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3022,7 +3020,30 @@
    "breaking": true
   },
   {
-   "id": "rss:821212011195",
+   "id": "rss:670091217747",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says people who dress their dogs in matching outfits may be revealing something deeper about how they see themselves",
+   "url": "https://www.psypost.org/psychology-says-people-who-dress-their-dogs-in-matching-outfits-may-be-revealing-something-deeper-about-how-they-see-themselves/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 14:00:30 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-people-who-dress-their-dogs-in-matching-outfits-may-be-revealing-something-deeper-about-how-they-see-themselves/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:827950571459",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3045,7 +3066,7 @@
    "breaking": false
   },
   {
-   "id": "rss:135557114465",
+   "id": "rss:842176650111",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3070,7 +3091,7 @@
    "breaking": true
   },
   {
-   "id": "rss:281150578006",
+   "id": "rss:206185252174",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3093,7 +3114,7 @@
    "breaking": false
   },
   {
-   "id": "rss:964788608858",
+   "id": "rss:447963698864",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3116,7 +3137,7 @@
    "breaking": false
   },
   {
-   "id": "rss:513369112069",
+   "id": "rss:991743042969",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3140,7 +3161,7 @@
    "breaking": true
   },
   {
-   "id": "rss:564109079666",
+   "id": "rss:657281588157",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3163,30 +3184,7 @@
    "breaking": false
   },
   {
-   "id": "rss:275984859189",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Touching grass may lower blood pressure and reduce anxiety in young adults, study finds",
-   "url": "https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 21:00:53 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:399237779606",
+   "id": "rss:746544116968",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3220,7 +3218,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
    "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
    "published": "2026-12-11T14:00:25+00:00",
-   "views": 621,
+   "views": 625,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3234,7 +3232,7 @@
    "breaking": true
   },
   {
-   "id": "rss:780559220655",
+   "id": "rss:534869198130",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3258,7 +3256,7 @@
    "breaking": true
   },
   {
-   "id": "rss:518535133072",
+   "id": "rss:174979699337",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3293,7 +3291,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 1508,
+   "views": 1511,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3307,7 +3305,7 @@
    "breaking": true
   },
   {
-   "id": "rss:297007772569",
+   "id": "rss:83554822039",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3330,7 +3328,7 @@
    "breaking": false
   },
   {
-   "id": "rss:541953566309",
+   "id": "rss:430743024123",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3354,7 +3352,7 @@
    "breaking": true
   },
   {
-   "id": "rss:284732210751",
+   "id": "rss:291519526094",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3378,7 +3376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:929097574289",
+   "id": "rss:614990506883",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
