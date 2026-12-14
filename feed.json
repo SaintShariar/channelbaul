@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T21:30:22Z",
- "mode": "full",
+ "generated": "2026-12-14T00:12:25Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:106447304505",
+   "id": "rss:630815230258",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:896578867865",
+   "id": "rss:983010915130",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2064,7 +2064,7 @@
    "breaking": true
   },
   {
-   "id": "rss:256270495281",
+   "id": "rss:66598062968",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2090,7 +2090,7 @@
    "breaking": true
   },
   {
-   "id": "rss:765495403365",
+   "id": "rss:36531780779",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2116,7 +2116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:593897024809",
+   "id": "rss:441283647086",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2142,7 +2142,7 @@
    "breaking": true
   },
   {
-   "id": "rss:320526243760",
+   "id": "rss:89449629327",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2168,7 +2168,7 @@
    "breaking": true
   },
   {
-   "id": "rss:735973477930",
+   "id": "rss:191679530752",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2194,7 +2194,7 @@
    "breaking": true
   },
   {
-   "id": "rss:689762977767",
+   "id": "rss:93770487668",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2221,7 +2221,7 @@
    "breaking": true
   },
   {
-   "id": "rss:613489486023",
+   "id": "rss:144233129514",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2247,7 +2247,7 @@
    "breaking": true
   },
   {
-   "id": "rss:652462894095",
+   "id": "rss:871545162567",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2273,7 +2273,7 @@
    "breaking": true
   },
   {
-   "id": "rss:88538023227",
+   "id": "rss:26884118875",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2299,7 +2299,7 @@
    "breaking": true
   },
   {
-   "id": "rss:455885370460",
+   "id": "rss:833780155147",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2325,7 +2325,7 @@
    "breaking": true
   },
   {
-   "id": "rss:194733864493",
+   "id": "rss:696117334885",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2350,7 +2350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:920406146032",
+   "id": "rss:766141175616",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2376,7 +2376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:15661790113",
+   "id": "rss:397973244797",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2401,7 +2401,7 @@
    "breaking": true
   },
   {
-   "id": "rss:476069981699",
+   "id": "rss:137818109602",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2427,7 +2427,7 @@
    "breaking": true
   },
   {
-   "id": "rss:390353215644",
+   "id": "rss:28482384845",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2453,7 +2453,7 @@
    "breaking": true
   },
   {
-   "id": "rss:344440746804",
+   "id": "rss:827518950703",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2478,7 +2478,7 @@
    "breaking": true
   },
   {
-   "id": "rss:174302219767",
+   "id": "rss:724856956654",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2503,7 +2503,7 @@
    "breaking": true
   },
   {
-   "id": "rss:686352715601",
+   "id": "rss:617845286948",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2528,7 +2528,7 @@
    "breaking": true
   },
   {
-   "id": "rss:790819740686",
+   "id": "rss:607203454162",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2553,7 +2553,7 @@
    "breaking": true
   },
   {
-   "id": "rss:903915986565",
+   "id": "rss:585640049558",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2579,7 +2579,7 @@
    "breaking": true
   },
   {
-   "id": "rss:137326515370",
+   "id": "rss:364987419127",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2604,7 +2604,7 @@
    "breaking": true
   },
   {
-   "id": "rss:654922015855",
+   "id": "rss:858637871248",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2639,7 +2639,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1228,
+   "views": 1232,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2654,7 +2654,7 @@
    "breaking": true
   },
   {
-   "id": "rss:465572313778",
+   "id": "rss:516341576702",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2704,7 +2704,7 @@
    "breaking": true
   },
   {
-   "id": "rss:869083734186",
+   "id": "rss:155444388563",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2729,7 +2729,7 @@
    "breaking": true
   },
   {
-   "id": "rss:826087847531",
+   "id": "rss:846085668486",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2754,7 +2754,7 @@
    "breaking": true
   },
   {
-   "id": "rss:881138853184",
+   "id": "rss:60267263229",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2779,7 +2779,7 @@
    "breaking": true
   },
   {
-   "id": "rss:636917368883",
+   "id": "rss:110150311416",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2829,7 +2829,31 @@
    "breaking": true
   },
   {
-   "id": "rss:773706867373",
+   "id": "yt:RUf-2OJAJq0",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Role of Mindset in Cannabis Cultivation",
+   "url": "https://www.youtube.com/shorts/RUf-2OJAJq0",
+   "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
+   "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
+   "published": "2026-12-13T22:00:25+00:00",
+   "views": 263,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:963983240436",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2853,7 +2877,7 @@
    "breaking": true
   },
   {
-   "id": "rss:121203697647",
+   "id": "rss:491391615291",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2887,7 +2911,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
    "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
    "published": "2026-12-12T14:00:19+00:00",
-   "views": 206,
+   "views": 208,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2901,7 +2925,7 @@
    "breaking": true
   },
   {
-   "id": "rss:909889784796",
+   "id": "rss:245391272352",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2926,7 +2950,7 @@
    "breaking": true
   },
   {
-   "id": "rss:479300912972",
+   "id": "rss:559760847825",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2950,7 +2974,30 @@
    "breaking": true
   },
   {
-   "id": "rss:408618175081",
+   "id": "rss:885965482493",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Archaeologists unearthed a two-headed snake handle at a Roman villa in Spain. The 9-inch clay vessel points to an eastern household cult about 2,000 years ago",
+   "url": "https://www.psypost.org/archaeologists-unearthed-a-two-headed-snake-handle-at-a-roman-villa-in-spain-the-9-inch-clay-vessel-points-to-an-eastern-household-cult-about-2000-years-ago/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 23:00:53 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/archaeologists-unearthed-a-two-headed-snake-handle-at-a-roman-villa-in-spain-the-9-inch-clay-vessel-points-to-an-eastern-household-cult-about-2000-years-ago/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:609346322581",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2973,7 +3020,7 @@
    "breaking": false
   },
   {
-   "id": "rss:183143573714",
+   "id": "rss:660130025878",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2997,7 +3044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:687620190537",
+   "id": "rss:33663004870",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3020,7 +3067,7 @@
    "breaking": false
   },
   {
-   "id": "rss:474482666543",
+   "id": "rss:814678026470",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3043,7 +3090,7 @@
    "breaking": false
   },
   {
-   "id": "rss:778411136632",
+   "id": "rss:664284130962",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3066,29 +3113,6 @@
    "breaking": false
   },
   {
-   "id": "rss:344671706679",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Parents who experience bonding difficulties are better at recognizing their child’s scent",
-   "url": "https://www.psypost.org/parents-who-experience-bonding-difficulties-are-better-at-recognizing-their-childs-scent/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 15:00:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/parents-who-experience-bonding-difficulties-are-better-at-recognizing-their-childs-scent/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:G3aqqPDMivU",
    "platform": "youtube",
    "source": "High Times",
@@ -3099,7 +3123,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
    "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
    "published": "2026-12-11T14:00:25+00:00",
-   "views": 584,
+   "views": 590,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3113,7 +3137,7 @@
    "breaking": true
   },
   {
-   "id": "rss:901209443486",
+   "id": "rss:751912881830",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3137,7 +3161,7 @@
    "breaking": true
   },
   {
-   "id": "rss:770552595796",
+   "id": "rss:257931552684",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3172,7 +3196,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 1432,
+   "views": 1447,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3186,7 +3210,7 @@
    "breaking": true
   },
   {
-   "id": "rss:863562952859",
+   "id": "rss:373501189529",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3209,7 +3233,7 @@
    "breaking": false
   },
   {
-   "id": "rss:250120322261",
+   "id": "rss:807846809202",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3233,7 +3257,7 @@
    "breaking": true
   },
   {
-   "id": "rss:565525649629",
+   "id": "rss:746440123437",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3257,7 +3281,7 @@
    "breaking": true
   },
   {
-   "id": "rss:454052998705",
+   "id": "rss:979962022769",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3281,7 +3305,7 @@
    "breaking": true
   },
   {
-   "id": "rss:482684336584",
+   "id": "rss:443111536085",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3306,7 +3330,7 @@
    "breaking": true
   },
   {
-   "id": "rss:921143337250",
+   "id": "rss:232141416445",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3341,7 +3365,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
    "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
    "published": "2026-12-09T14:00:35+00:00",
-   "views": 1591,
+   "views": 1592,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3355,7 +3379,7 @@
    "breaking": true
   },
   {
-   "id": "rss:223509233547",
+   "id": "rss:236630525033",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3374,30 +3398,6 @@
    "lang": "en",
    "tags": [
     "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:Dj8UUWWsV70",
-   "platform": "youtube",
-   "source": "Third Wave",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "How Close Are We to Legal Psychedelic Therapy? w Lynn Marie Morski, MD| Psychedelic Medicine Podcast",
-   "url": "https://www.youtube.com/watch?v=Dj8UUWWsV70",
-   "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
-   "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
-   "published": "2026-12-10T08:00:30+00:00",
-   "views": 74,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Third Wave",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
     "breaking"
    ],
    "breaking": true
