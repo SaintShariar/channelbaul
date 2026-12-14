@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T00:12:25Z",
- "mode": "breaking",
+ "generated": "2026-12-14T13:59:49Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -13,7 +13,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/XL4H4h7aQTI",
    "thumbnail": "https://i1.ytimg.com/vi/XL4H4h7aQTI/hqdefault.jpg",
    "published": "2026-12-13T10:29:26+00:00",
-   "views": 0,
+   "views": 1,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -107,7 +107,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/V0RfdlBN-vI",
    "thumbnail": "https://i3.ytimg.com/vi/V0RfdlBN-vI/hqdefault.jpg",
    "published": "2026-12-07T04:01:43+00:00",
-   "views": 0,
+   "views": 1,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -273,7 +273,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 415,
+   "views": 416,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:630815230258",
+   "id": "rss:853277210721",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:983010915130",
+   "id": "rss:487399213932",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2064,22 +2064,22 @@
    "breaking": true
   },
   {
-   "id": "rss:66598062968",
+   "id": "rss:853210262985",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Congress Should Reverse The Hemp Ban And Prepare To More Broadly Regulate Cannabis (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/congress-should-reverse-the-hemp-ban-and-prepare-to-more-broadly-regulate-cannabis-op-ed/",
+   "title": "‘Personal Intervention’ From Trump Can Help Save Full-Spectrum CBD From Hemp Ban, Charlotte’s Web CEO Says",
+   "url": "https://www.marijuanamoment.net/personal-intervention-from-trump-can-help-save-full-spectrum-cbd-from-hemp-ban-charlottes-web-ceo-says/",
    "embed": "",
    "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 16:38:20 +0000",
+   "published": "Mon, 14 Dec 2026 13:38:46 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/congress-should-reverse-the-hemp-ban-and-prepare-to-more-broadly-regulate-cannabis-op-ed/",
+   "permalink": "https://www.marijuanamoment.net/personal-intervention-from-trump-can-help-save-full-spectrum-cbd-from-hemp-ban-charlottes-web-ceo-says/",
    "lang": "en",
    "tags": [
     "legalization",
@@ -2090,7 +2090,7 @@
    "breaking": true
   },
   {
-   "id": "rss:36531780779",
+   "id": "rss:522354259816",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2116,7 +2116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:441283647086",
+   "id": "rss:404803822007",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2142,7 +2142,7 @@
    "breaking": true
   },
   {
-   "id": "rss:89449629327",
+   "id": "rss:786906577451",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2168,7 +2168,7 @@
    "breaking": true
   },
   {
-   "id": "rss:191679530752",
+   "id": "rss:934571698426",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2194,7 +2194,7 @@
    "breaking": true
   },
   {
-   "id": "rss:93770487668",
+   "id": "rss:808148013567",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2221,7 +2221,7 @@
    "breaking": true
   },
   {
-   "id": "rss:144233129514",
+   "id": "rss:169058543150",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2247,7 +2247,7 @@
    "breaking": true
   },
   {
-   "id": "rss:871545162567",
+   "id": "rss:644322514295",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2273,7 +2273,7 @@
    "breaking": true
   },
   {
-   "id": "rss:26884118875",
+   "id": "rss:48158556069",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2299,7 +2299,7 @@
    "breaking": true
   },
   {
-   "id": "rss:833780155147",
+   "id": "rss:235659578934",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2325,7 +2325,7 @@
    "breaking": true
   },
   {
-   "id": "rss:696117334885",
+   "id": "rss:417561637802",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2350,7 +2350,32 @@
    "breaking": true
   },
   {
-   "id": "rss:766141175616",
+   "id": "rss:141714529911",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "States Earned $3.6 Billion In Marijuana Taxes Over The Last Year, New Federal Data Shows",
+   "url": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 13:10:14 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:182065535891",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2376,7 +2401,7 @@
    "breaking": true
   },
   {
-   "id": "rss:397973244797",
+   "id": "rss:859512333286",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2401,7 +2426,32 @@
    "breaking": true
   },
   {
-   "id": "rss:137818109602",
+   "id": "rss:263783082008",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "Two Models, Same Question: How The Netherlands and Catalonia Approach Cannabis",
+   "url": "https://www.talkingdrugs.org/two-models-same-question-how-the-netherlands-and-catalonia-approach-cannabis/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 01:58:01 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/two-models-same-question-how-the-netherlands-and-catalonia-approach-cannabis/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:960485318687",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2427,7 +2477,32 @@
    "breaking": true
   },
   {
-   "id": "rss:28482384845",
+   "id": "rss:405328467895",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Lawmakers eye hemp action following federal ban’s enactment (Newsletter: December 14, 2026)",
+   "url": "https://www.marijuanamoment.net/lawmakers-eye-hemp-action-following-federal-bans-enactment-newsletter-december-14-2026/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 11:10:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/lawmakers-eye-hemp-action-following-federal-bans-enactment-newsletter-december-14-2026/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:180021521040",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2453,7 +2528,7 @@
    "breaking": true
   },
   {
-   "id": "rss:827518950703",
+   "id": "rss:348412971235",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2478,57 +2553,7 @@
    "breaking": true
   },
   {
-   "id": "rss:724856956654",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Medical Marijuana Companies File Emergency Petition Urging Full D.C. Circuit To Halt DEA Supply Chain Restrictions",
-   "url": "https://www.marijuanamoment.net/medical-marijuana-companies-file-emergency-petition-urging-full-d-c-circuit-to-halt-dea-supply-chain-restrictions/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 19:58:35 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/medical-marijuana-companies-file-emergency-petition-urging-full-d-c-circuit-to-halt-dea-supply-chain-restrictions/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:617845286948",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Teen Marijuana Use Keeps Falling As More States Legalize It For Adults, Annual Federally Funded Survey Shows",
-   "url": "https://www.marijuanamoment.net/teen-marijuana-use-keeps-falling-as-more-states-legalize-it-for-adults-annual-federally-funded-survey-shows/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 17:10:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/teen-marijuana-use-keeps-falling-as-more-states-legalize-it-for-adults-annual-federally-funded-survey-shows/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:607203454162",
+   "id": "rss:330616851743",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2553,7 +2578,7 @@
    "breaking": true
   },
   {
-   "id": "rss:585640049558",
+   "id": "rss:521997040853",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2579,7 +2604,7 @@
    "breaking": true
   },
   {
-   "id": "rss:364987419127",
+   "id": "rss:306864204986",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2604,7 +2629,7 @@
    "breaking": true
   },
   {
-   "id": "rss:858637871248",
+   "id": "rss:638128519284",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2639,7 +2664,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1232,
+   "views": 1251,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2654,7 +2679,7 @@
    "breaking": true
   },
   {
-   "id": "rss:516341576702",
+   "id": "rss:561965959784",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2704,7 +2729,7 @@
    "breaking": true
   },
   {
-   "id": "rss:155444388563",
+   "id": "rss:438714177766",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2729,7 +2754,7 @@
    "breaking": true
   },
   {
-   "id": "rss:846085668486",
+   "id": "rss:857229258891",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2754,7 +2779,7 @@
    "breaking": true
   },
   {
-   "id": "rss:60267263229",
+   "id": "rss:653203526373",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2779,7 +2804,7 @@
    "breaking": true
   },
   {
-   "id": "rss:110150311416",
+   "id": "rss:67642818507",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2839,7 +2864,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
    "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
    "published": "2026-12-13T22:00:25+00:00",
-   "views": 263,
+   "views": 447,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2853,7 +2878,79 @@
    "breaking": true
   },
   {
-   "id": "rss:963983240436",
+   "id": "rss:575672425027",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "“Faces of Ecstasy” Is a History of Pressed Pills as Pop Art",
+   "url": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 13:33:30 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:10D4bKoXCzI",
+   "platform": "youtube",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises...",
+   "url": "https://www.youtube.com/watch?v=10D4bKoXCzI",
+   "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
+   "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
+   "published": "2026-12-14T11:31:38+00:00",
+   "views": 1,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:510614190010",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
+   "url": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-14T11:27:39Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:150267291818",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2877,7 +2974,7 @@
    "breaking": true
   },
   {
-   "id": "rss:491391615291",
+   "id": "rss:929726389737",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2911,7 +3008,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
    "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
    "published": "2026-12-12T14:00:19+00:00",
-   "views": 208,
+   "views": 258,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2925,7 +3022,30 @@
    "breaking": true
   },
   {
-   "id": "rss:245391272352",
+   "id": "rss:821212011195",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychedelic users tend to have better executive functioning compared to non-users, study finds",
+   "url": "https://www.psypost.org/psychedelic-users-tend-to-have-better-executive-functioning-compared-to-non-users-study-finds/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 13:00:26 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychedelic-users-tend-to-have-better-executive-functioning-compared-to-non-users-study-finds/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:135557114465",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2950,7 +3070,53 @@
    "breaking": true
   },
   {
-   "id": "rss:559760847825",
+   "id": "rss:281150578006",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "After nearly a century of debate, psychologists analyzed 42,000 kids to test whether IQ works the same for everyone",
+   "url": "https://www.psypost.org/after-nearly-a-century-of-debate-psychologists-analyzed-42000-kids-to-test-whether-iq-works-the-same-for-everyone/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 12:00:23 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/after-nearly-a-century-of-debate-psychologists-analyzed-42000-kids-to-test-whether-iq-works-the-same-for-everyone/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:964788608858",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "An approved dry-eye drug eased autism-related behaviors in adult mice by targeting an unexpected cell type",
+   "url": "https://www.psypost.org/an-approved-dry-eye-drug-eased-autism-related-behaviors-in-adult-mice-by-targeting-an-unexpected-cell-type/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 11:00:20 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/an-approved-dry-eye-drug-eased-autism-related-behaviors-in-adult-mice-by-targeting-an-unexpected-cell-type/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:513369112069",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2974,7 +3140,7 @@
    "breaking": true
   },
   {
-   "id": "rss:885965482493",
+   "id": "rss:564109079666",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2997,7 +3163,7 @@
    "breaking": false
   },
   {
-   "id": "rss:609346322581",
+   "id": "rss:275984859189",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3020,7 +3186,7 @@
    "breaking": false
   },
   {
-   "id": "rss:660130025878",
+   "id": "rss:399237779606",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3044,75 +3210,6 @@
    "breaking": true
   },
   {
-   "id": "rss:33663004870",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says parents who keep the same holiday traditions alive every year may be driven by something researchers only recently uncovered",
-   "url": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 19:00:10 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:814678026470",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology reveals why parents who ran a tight ship often turn into calmer, warmer grandparents: What brain scans and aging studies show",
-   "url": "https://www.psypost.org/psychology-reveals-why-parents-who-ran-a-tight-ship-often-turn-into-calmer-warmer-grandparents-what-brain-scans-and-aging-studies-show/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 17:00:09 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-reveals-why-parents-who-ran-a-tight-ship-often-turn-into-calmer-warmer-grandparents-what-brain-scans-and-aging-studies-show/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:664284130962",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "When daughters describe sexism, an unexpected emotion aligns with fathers’ support for equality, new psychology research finds",
-   "url": "https://www.psypost.org/when-daughters-describe-sexism-an-unexpected-emotion-aligns-with-fathers-support-for-equality-new-psychology-research-finds/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 16:00:09 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/when-daughters-describe-sexism-an-unexpected-emotion-aligns-with-fathers-support-for-equality-new-psychology-research-finds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:G3aqqPDMivU",
    "platform": "youtube",
    "source": "High Times",
@@ -3123,7 +3220,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
    "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
    "published": "2026-12-11T14:00:25+00:00",
-   "views": 590,
+   "views": 621,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3137,7 +3234,7 @@
    "breaking": true
   },
   {
-   "id": "rss:751912881830",
+   "id": "rss:780559220655",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3161,7 +3258,7 @@
    "breaking": true
   },
   {
-   "id": "rss:257931552684",
+   "id": "rss:518535133072",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3196,7 +3293,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
    "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
    "published": "2026-12-10T21:00:22+00:00",
-   "views": 1447,
+   "views": 1508,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3210,7 +3307,7 @@
    "breaking": true
   },
   {
-   "id": "rss:373501189529",
+   "id": "rss:297007772569",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3233,7 +3330,7 @@
    "breaking": false
   },
   {
-   "id": "rss:807846809202",
+   "id": "rss:541953566309",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3257,7 +3354,7 @@
    "breaking": true
   },
   {
-   "id": "rss:746440123437",
+   "id": "rss:284732210751",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3281,7 +3378,7 @@
    "breaking": true
   },
   {
-   "id": "rss:979962022769",
+   "id": "rss:929097574289",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3297,104 +3394,6 @@
    "vertical": false,
    "author": "Cannabis Now",
    "permalink": "https://cannabisnow.com/igniteit-dc-cannabis-policy-summit-2026/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:443111536085",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Q2 2026: Oregon Psilocybin Services Update",
-   "url": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-12-10T14:01:52Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:232141416445",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "New Minnesota Cannabis Industry Rules to Take Effect Jan. 1",
-   "url": "https://ganjapreneur.com/new-minnesota-cannabis-industry-rules-to-take-effect-jan-1/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 06:01:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/new-minnesota-cannabis-industry-rules-to-take-effect-jan-1/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:cl942O7CRlw",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Do small stems and leftover leaves affect the flavor of cannabis flower?",
-   "url": "https://www.youtube.com/shorts/cl942O7CRlw",
-   "embed": "https://www.youtube-nocookie.com/embed/cl942O7CRlw",
-   "thumbnail": "https://i4.ytimg.com/vi/cl942O7CRlw/hqdefault.jpg",
-   "published": "2026-12-09T14:00:35+00:00",
-   "views": 1592,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:236630525033",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The 2026 Cannabis Now Holiday Gift Guide",
-   "url": "https://cannabisnow.com/cannabis-holiday-gift-guide-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 23:40:06 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/cannabis-holiday-gift-guide-2026/",
    "lang": "en",
    "tags": [
     "cannabis",
