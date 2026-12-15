@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T12:00:51Z",
- "mode": "full",
+ "generated": "2026-12-15T13:03:27Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:112373209724",
+   "id": "rss:603631632524",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,33 @@
    "breaking": true
   },
   {
-   "id": "rss:81147014800",
+   "id": "rss:235408777485",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "With Federal Hemp Ban In Effect, It’s Time For Cannabis Reformers To Unite Behind A One-Plant Solution (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/with-federal-hemp-ban-in-effect-its-time-for-cannabis-reformers-to-unite-behind-a-one-plant-solution-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 12:49:44 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/with-federal-hemp-ban-in-effect-its-time-for-cannabis-reformers-to-unite-behind-a-one-plant-solution-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:64356755486",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2063,7 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:577100032447",
+   "id": "rss:113468312817",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2089,33 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:911163125259",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "‘Personal Intervention’ From Trump Can Help Save Full-Spectrum CBD From Hemp Ban, Charlotte’s Web CEO Says",
-   "url": "https://www.marijuanamoment.net/personal-intervention-from-trump-can-help-save-full-spectrum-cbd-from-hemp-ban-charlottes-web-ceo-says/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 13:38:46 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/personal-intervention-from-trump-can-help-save-full-spectrum-cbd-from-hemp-ban-charlottes-web-ceo-says/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:615519592456",
+   "id": "rss:515590392925",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2141,7 +2141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:671697198000",
+   "id": "rss:339783706616",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2167,7 +2167,7 @@
    "breaking": true
   },
   {
-   "id": "rss:112032382687",
+   "id": "rss:905796864294",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2193,7 +2193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:238256082689",
+   "id": "rss:2518752977",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2219,7 +2219,7 @@
    "breaking": true
   },
   {
-   "id": "rss:893225990107",
+   "id": "rss:832733549303",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2245,7 +2245,7 @@
    "breaking": true
   },
   {
-   "id": "rss:389898372147",
+   "id": "rss:477640274763",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2271,7 +2271,7 @@
    "breaking": true
   },
   {
-   "id": "rss:728843024309",
+   "id": "rss:624982336588",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2297,7 +2297,33 @@
    "breaking": true
   },
   {
-   "id": "rss:822504757970",
+   "id": "rss:888635123145",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "New York Governor Signs Bill Cracking Down On ‘Cannabis Inversion’ Of Illicit Products Into Legal Market",
+   "url": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 12:59:50 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:196769369301",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2322,7 +2348,7 @@
    "breaking": true
   },
   {
-   "id": "rss:833422056463",
+   "id": "rss:215160903533",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2347,7 +2373,7 @@
    "breaking": true
   },
   {
-   "id": "rss:639830317795",
+   "id": "rss:624963215439",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2372,7 +2398,7 @@
    "breaking": true
   },
   {
-   "id": "rss:115490002047",
+   "id": "rss:248366351045",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2397,7 +2423,7 @@
    "breaking": true
   },
   {
-   "id": "rss:876573289122",
+   "id": "rss:917131137440",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2422,32 +2448,7 @@
    "breaking": true
   },
   {
-   "id": "rss:89484082188",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "States Earned $3.6 Billion In Marijuana Taxes Over The Last Year, New Federal Data Shows",
-   "url": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 13:10:14 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:690911194994",
+   "id": "rss:601532845867",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2472,7 +2473,7 @@
    "breaking": true
   },
   {
-   "id": "rss:577380445864",
+   "id": "rss:375558307245",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2497,7 +2498,7 @@
    "breaking": true
   },
   {
-   "id": "rss:135389887688",
+   "id": "rss:417486384381",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2522,7 +2523,7 @@
    "breaking": true
   },
   {
-   "id": "rss:396006640670",
+   "id": "rss:126964770690",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2548,7 +2549,7 @@
    "breaking": true
   },
   {
-   "id": "rss:652807183890",
+   "id": "rss:69730284612",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2573,7 +2574,7 @@
    "breaking": true
   },
   {
-   "id": "rss:213749734573",
+   "id": "rss:808038598770",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2598,7 +2599,7 @@
    "breaking": true
   },
   {
-   "id": "rss:499184105676",
+   "id": "rss:851491083719",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2623,7 +2624,7 @@
    "breaking": true
   },
   {
-   "id": "rss:188523234480",
+   "id": "rss:208834362738",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2673,7 +2674,7 @@
    "breaking": true
   },
   {
-   "id": "rss:182249562616",
+   "id": "rss:654112014749",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2723,7 +2724,7 @@
    "breaking": true
   },
   {
-   "id": "rss:675923639768",
+   "id": "rss:923433793924",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2748,7 +2749,7 @@
    "breaking": true
   },
   {
-   "id": "rss:787775087022",
+   "id": "rss:674201139643",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2773,7 +2774,7 @@
    "breaking": true
   },
   {
-   "id": "rss:855440290026",
+   "id": "rss:168859193562",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2798,7 +2799,7 @@
    "breaking": true
   },
   {
-   "id": "rss:69733090529",
+   "id": "rss:847030183347",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2848,7 +2849,7 @@
    "breaking": true
   },
   {
-   "id": "rss:6101211292",
+   "id": "rss:523483463748",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2873,7 +2874,7 @@
    "breaking": true
   },
   {
-   "id": "rss:881185875331",
+   "id": "rss:646307802306",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2908,7 +2909,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/mZctWlzJ1PY",
    "thumbnail": "https://i2.ytimg.com/vi/mZctWlzJ1PY/hqdefault.jpg",
    "published": "2026-12-14T23:30:31+00:00",
-   "views": 278,
+   "views": 297,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2922,7 +2923,7 @@
    "breaking": true
   },
   {
-   "id": "rss:979241983027",
+   "id": "rss:755690659338",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2946,7 +2947,7 @@
    "breaking": true
   },
   {
-   "id": "rss:176114058600",
+   "id": "rss:689276806053",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2970,7 +2971,7 @@
    "breaking": true
   },
   {
-   "id": "rss:569231026467",
+   "id": "rss:566177592627",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2994,7 +2995,7 @@
    "breaking": true
   },
   {
-   "id": "rss:390110299325",
+   "id": "rss:820891036599",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3018,7 +3019,7 @@
    "breaking": true
   },
   {
-   "id": "rss:289634850982",
+   "id": "rss:592189581078",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3052,7 +3053,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
    "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
    "published": "2026-12-13T22:00:25+00:00",
-   "views": 817,
+   "views": 831,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3066,7 +3067,7 @@
    "breaking": true
   },
   {
-   "id": "rss:294888505024",
+   "id": "rss:557997481661",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3090,6 +3091,29 @@
    "breaking": true
   },
   {
+   "id": "rss:732333792445",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Childhood trauma is linked to adolescent sleep problems through everyday stress, study suggests",
+   "url": "https://www.psypost.org/childhood-trauma-is-linked-to-adolescent-sleep-problems-through-everyday-stress-study-suggests/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 12:00:46 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/childhood-trauma-is-linked-to-adolescent-sleep-problems-through-everyday-stress-study-suggests/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:10D4bKoXCzI",
    "platform": "youtube",
    "source": "Psychedelic Alpha",
@@ -3100,7 +3124,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
    "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
    "published": "2026-12-14T11:31:38+00:00",
-   "views": 12,
+   "views": 16,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3114,7 +3138,7 @@
    "breaking": true
   },
   {
-   "id": "rss:98984677390",
+   "id": "rss:64227937957",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3138,7 +3162,7 @@
    "breaking": true
   },
   {
-   "id": "rss:186958299849",
+   "id": "rss:220786177147",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3161,7 +3185,7 @@
    "breaking": false
   },
   {
-   "id": "rss:779018446481",
+   "id": "rss:95649387649",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -3185,7 +3209,7 @@
    "breaking": true
   },
   {
-   "id": "rss:863756820405",
+   "id": "rss:518164655062",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3209,7 +3233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:776193277557",
+   "id": "rss:22187060610",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3232,7 +3256,7 @@
    "breaking": false
   },
   {
-   "id": "rss:441033812244",
+   "id": "rss:898382002410",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3255,7 +3279,7 @@
    "breaking": false
   },
   {
-   "id": "rss:997037202519",
+   "id": "rss:77881728614",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3278,30 +3302,7 @@
    "breaking": false
   },
   {
-   "id": "rss:800540975352",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Preterm birth shifts how the human cerebellum matures at the cellular and genetic level",
-   "url": "https://www.psypost.org/preterm-birth-shifts-how-the-human-cerebellum-matures-at-the-cellular-and-genetic-level/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 16:00:39 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/preterm-birth-shifts-how-the-human-cerebellum-matures-at-the-cellular-and-genetic-level/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:200980134117",
+   "id": "rss:182547885848",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3335,7 +3336,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
    "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
    "published": "2026-12-12T14:00:19+00:00",
-   "views": 317,
+   "views": 322,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3349,7 +3350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:664733683728",
+   "id": "rss:35720508399",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3373,7 +3374,7 @@
    "breaking": true
   },
   {
-   "id": "rss:567122377482",
+   "id": "rss:35109723995",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
