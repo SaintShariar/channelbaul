@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:12:38Z",
- "mode": "full",
+ "generated": "2026-12-16T19:10:45Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:340413163192",
+   "id": "rss:812628861966",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:886358104214",
+   "id": "rss:282892499654",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2064,7 +2064,7 @@
    "breaking": true
   },
   {
-   "id": "rss:278724554312",
+   "id": "rss:627482609396",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2090,7 +2090,7 @@
    "breaking": true
   },
   {
-   "id": "rss:740502058454",
+   "id": "rss:847576441281",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2116,7 +2116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:380307510437",
+   "id": "rss:983195518970",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2142,7 +2142,7 @@
    "breaking": true
   },
   {
-   "id": "rss:836238894471",
+   "id": "rss:93509647155",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2168,7 +2168,33 @@
    "breaking": true
   },
   {
-   "id": "rss:149473786685",
+   "id": "rss:489963189578",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "After Two Hemp Bans, Tennessee’s Snapdragon Keeps Building",
+   "url": "https://cannabisnow.com/tennessee-hemp-snapdragon/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 19:08:28 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/tennessee-hemp-snapdragon/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:662280718267",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2194,7 +2220,7 @@
    "breaking": true
   },
   {
-   "id": "rss:561759035686",
+   "id": "rss:127758256655",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2220,7 +2246,7 @@
    "breaking": true
   },
   {
-   "id": "rss:577947605313",
+   "id": "rss:968187984221",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2246,7 +2272,7 @@
    "breaking": true
   },
   {
-   "id": "rss:650722322305",
+   "id": "rss:186254894331",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2272,7 +2298,7 @@
    "breaking": true
   },
   {
-   "id": "rss:32700302791",
+   "id": "rss:205832341881",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2298,7 +2324,7 @@
    "breaking": true
   },
   {
-   "id": "rss:581801378177",
+   "id": "rss:331596304085",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2324,7 +2350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:306609180120",
+   "id": "rss:233287899708",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2350,7 +2376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:542353634611",
+   "id": "rss:122102198164",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2375,22 +2401,22 @@
    "breaking": true
   },
   {
-   "id": "rss:818048268964",
+   "id": "rss:738284807709",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Feds Urge Court To Reject Medical Marijuana Companies’ Request To Fast-Track Lawsuit On DEA Supply Chain Rules",
-   "url": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
+   "title": "Medical Marijuana Companies Say Faster Ruling In DEA Lawsuit Is Difference Between Businesses ‘Damaged’ And ‘Gone For Good’",
+   "url": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
    "embed": "",
    "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 15:49:14 +0000",
+   "published": "Wed, 16 Dec 2026 17:15:21 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
+   "permalink": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
    "lang": "en",
    "tags": [
     "legalization",
@@ -2400,7 +2426,7 @@
    "breaking": true
   },
   {
-   "id": "rss:917034328425",
+   "id": "rss:970822124422",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2425,7 +2451,7 @@
    "breaking": true
   },
   {
-   "id": "rss:169422757967",
+   "id": "rss:701823092013",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2450,7 +2476,7 @@
    "breaking": true
   },
   {
-   "id": "rss:554172968142",
+   "id": "rss:135200137427",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2475,7 +2501,7 @@
    "breaking": true
   },
   {
-   "id": "rss:282782958272",
+   "id": "rss:413979368103",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2500,7 +2526,7 @@
    "breaking": true
   },
   {
-   "id": "rss:886550644302",
+   "id": "rss:436184195476",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2525,7 +2551,7 @@
    "breaking": true
   },
   {
-   "id": "rss:661723465475",
+   "id": "rss:218626425792",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2550,7 +2576,7 @@
    "breaking": true
   },
   {
-   "id": "rss:231074518911",
+   "id": "rss:407900145957",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2585,7 +2611,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1280,
+   "views": 1281,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2625,7 +2651,7 @@
    "breaking": true
   },
   {
-   "id": "rss:80561778775",
+   "id": "rss:344430671703",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2650,7 +2676,7 @@
    "breaking": true
   },
   {
-   "id": "rss:441650283300",
+   "id": "rss:336802314708",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2675,7 +2701,7 @@
    "breaking": true
   },
   {
-   "id": "rss:539063334811",
+   "id": "rss:522119039251",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2700,7 +2726,7 @@
    "breaking": true
   },
   {
-   "id": "rss:839546386902",
+   "id": "rss:356145720873",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2725,7 +2751,7 @@
    "breaking": true
   },
   {
-   "id": "rss:779907566529",
+   "id": "rss:945965539907",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2775,7 +2801,7 @@
    "breaking": true
   },
   {
-   "id": "rss:316213722536",
+   "id": "rss:421656842412",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2800,7 +2826,7 @@
    "breaking": true
   },
   {
-   "id": "rss:457979009150",
+   "id": "rss:377647964709",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2825,7 +2851,7 @@
    "breaking": true
   },
   {
-   "id": "rss:469559933064",
+   "id": "rss:108490169092",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2850,7 +2876,31 @@
    "breaking": true
   },
   {
-   "id": "rss:580800209362",
+   "id": "rss:345071569336",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Legalize All Drugs? Trump Says He’s ‘Very in the Middle.’ He Also Wants the Death Penalty for Traffickers.",
+   "url": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 18:31:43 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:882893289180",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2874,7 +2924,7 @@
    "breaking": true
   },
   {
-   "id": "rss:920884467140",
+   "id": "rss:183887888757",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2898,7 +2948,7 @@
    "breaking": true
   },
   {
-   "id": "rss:716960360269",
+   "id": "rss:595706323396",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2932,7 +2982,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 757,
+   "views": 818,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2946,7 +2996,7 @@
    "breaking": true
   },
   {
-   "id": "rss:913956383096",
+   "id": "rss:184383778922",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2970,7 +3020,7 @@
    "breaking": true
   },
   {
-   "id": "rss:723229208995",
+   "id": "rss:408113451186",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2994,7 +3044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:771192951920",
+   "id": "rss:733028702761",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3028,7 +3078,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/xdAjL-64W-M",
    "thumbnail": "https://i1.ytimg.com/vi/xdAjL-64W-M/hqdefault.jpg",
    "published": "2026-12-15T19:39:37+00:00",
-   "views": 56,
+   "views": 57,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3066,7 +3116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:506260166993",
+   "id": "rss:90783738936",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3090,7 +3140,30 @@
    "breaking": true
   },
   {
-   "id": "rss:139994014520",
+   "id": "rss:223533620737",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says a kid acting wise beyond their years after divorce isn’t proof they’re fine, and it comes with something far heavier",
+   "url": "https://www.psypost.org/psychology-says-a-kid-acting-wise-beyond-their-years-after-divorce-isnt-proof-theyre-fine-and-it-comes-with-something-far-heavier/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 19:00:55 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-a-kid-acting-wise-beyond-their-years-after-divorce-isnt-proof-theyre-fine-and-it-comes-with-something-far-heavier/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:939194733178",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3113,7 +3186,7 @@
    "breaking": false
   },
   {
-   "id": "rss:850371323977",
+   "id": "rss:665620290631",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3136,7 +3209,7 @@
    "breaking": false
   },
   {
-   "id": "rss:722911835275",
+   "id": "rss:754900947351",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3160,7 +3233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:623956810378",
+   "id": "rss:849627551365",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3183,7 +3256,7 @@
    "breaking": false
   },
   {
-   "id": "rss:992831877389",
+   "id": "rss:537974762544",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3206,7 +3279,7 @@
    "breaking": false
   },
   {
-   "id": "rss:249836524515",
+   "id": "rss:588617883482",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3230,7 +3303,7 @@
    "breaking": true
   },
   {
-   "id": "rss:956161670838",
+   "id": "rss:656090841735",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3254,30 +3327,7 @@
    "breaking": true
   },
   {
-   "id": "rss:871357812641",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Fascinating psychology research shows rapidly skipping through videos to escape boredom often leaves you even more bored",
-   "url": "https://www.psypost.org/fascinating-psychology-research-shows-rapidly-skipping-through-videos-to-escape-boredom-often-leaves-you-even-more-bored/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 13:00:56 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/fascinating-psychology-research-shows-rapidly-skipping-through-videos-to-escape-boredom-often-leaves-you-even-more-bored/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:305615859444",
+   "id": "rss:461595139055",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -3301,7 +3351,7 @@
    "breaking": true
   },
   {
-   "id": "rss:984885269677",
+   "id": "rss:88804272281",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3335,7 +3385,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
    "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
    "published": "2026-12-13T22:00:25+00:00",
-   "views": 906,
+   "views": 915,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3344,54 +3394,6 @@
    "lang": "en",
    "tags": [
     "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:474666061509",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "“Faces of Ecstasy” Is a History of Pressed Pills as Pop Art",
-   "url": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 13:33:30 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:10D4bKoXCzI",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises...",
-   "url": "https://www.youtube.com/watch?v=10D4bKoXCzI",
-   "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
-   "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
-   "published": "2026-12-14T11:31:38+00:00",
-   "views": 17,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
     "breaking"
    ],
    "breaking": true
