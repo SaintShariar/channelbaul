@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T19:45:22Z",
- "mode": "full",
+ "generated": "2026-12-17T23:55:35Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:218058362106",
+   "id": "rss:35323342135",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:366322558839",
+   "id": "rss:770645356929",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2063,7 +2063,7 @@
    "breaking": true
   },
   {
-   "id": "rss:221596611129",
+   "id": "rss:950805587090",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2089,7 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:735555527336",
+   "id": "rss:555188461214",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2115,7 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:20392222365",
+   "id": "rss:93873514903",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2141,7 +2141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:680504026005",
+   "id": "rss:590747139815",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2167,7 +2167,7 @@
    "breaking": true
   },
   {
-   "id": "rss:357104309363",
+   "id": "rss:410895778720",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2193,7 +2193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:52594134538",
+   "id": "rss:387604182907",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2219,7 +2219,7 @@
    "breaking": true
   },
   {
-   "id": "rss:239163726265",
+   "id": "rss:309715902519",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2245,7 +2245,7 @@
    "breaking": true
   },
   {
-   "id": "rss:131805262049",
+   "id": "rss:63638350430",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2271,7 +2271,7 @@
    "breaking": true
   },
   {
-   "id": "rss:423383531221",
+   "id": "rss:839257810585",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2297,7 +2297,56 @@
    "breaking": true
   },
   {
-   "id": "rss:104904068273",
+   "id": "rss:435299728525",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Chronic cannabis use linked to weaker brain connections in middle-aged adults",
+   "url": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 23:00:40 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "cannabis"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:880181077399",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Full Federal Appeals Court Rejects Medical Marijuana Companies’ Emergency Bid To Halt DEA Supply Chain Restrictions",
+   "url": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 22:33:24 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:222075041328",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2323,7 +2372,7 @@
    "breaking": true
   },
   {
-   "id": "rss:247938885039",
+   "id": "rss:134232260168",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2348,7 +2397,7 @@
    "breaking": true
   },
   {
-   "id": "rss:419375265954",
+   "id": "rss:371945571561",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2373,32 +2422,7 @@
    "breaking": true
   },
   {
-   "id": "rss:418523519101",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Medical Marijuana Companies Say Faster Ruling In DEA Lawsuit Is Difference Between Businesses ‘Damaged’ And ‘Gone For Good’",
-   "url": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 17:15:21 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:885986227150",
+   "id": "rss:386912003226",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2423,7 +2447,7 @@
    "breaking": true
   },
   {
-   "id": "rss:933329887533",
+   "id": "rss:164232137310",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2448,7 +2472,7 @@
    "breaking": true
   },
   {
-   "id": "rss:98639454369",
+   "id": "rss:285692752851",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2473,7 +2497,7 @@
    "breaking": true
   },
   {
-   "id": "rss:460507808028",
+   "id": "rss:916175902961",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2498,7 +2522,7 @@
    "breaking": true
   },
   {
-   "id": "rss:259839240295",
+   "id": "rss:820674979629",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2523,7 +2547,7 @@
    "breaking": true
   },
   {
-   "id": "rss:292509163199",
+   "id": "rss:130605733215",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2573,7 +2597,7 @@
    "breaking": true
   },
   {
-   "id": "rss:499742347394",
+   "id": "rss:507799869517",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2598,7 +2622,7 @@
    "breaking": true
   },
   {
-   "id": "rss:236788039779",
+   "id": "rss:914997052685",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2623,7 +2647,7 @@
    "breaking": true
   },
   {
-   "id": "rss:610218644384",
+   "id": "rss:834520906490",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2648,7 +2672,7 @@
    "breaking": true
   },
   {
-   "id": "rss:931335460497",
+   "id": "rss:435666859823",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2698,7 +2722,7 @@
    "breaking": true
   },
   {
-   "id": "rss:724886090187",
+   "id": "rss:711113009783",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2723,7 +2747,7 @@
    "breaking": true
   },
   {
-   "id": "rss:528078251018",
+   "id": "rss:214787966498",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2748,7 +2772,7 @@
    "breaking": true
   },
   {
-   "id": "rss:483678599515",
+   "id": "rss:441942952442",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2773,7 +2797,7 @@
    "breaking": true
   },
   {
-   "id": "rss:428301766691",
+   "id": "rss:23965228285",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2823,7 +2847,7 @@
    "breaking": true
   },
   {
-   "id": "rss:890966221517",
+   "id": "rss:550849018385",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2848,7 +2872,7 @@
    "breaking": true
   },
   {
-   "id": "rss:942706025435",
+   "id": "rss:229601602012",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2873,7 +2897,31 @@
    "breaking": true
   },
   {
-   "id": "rss:372179437603",
+   "id": "yt:8QPvgqDc2lE",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Dale Sky Jones — Is Weed Really Stronger Today? | Planted with Sara Payan",
+   "url": "https://www.youtube.com/watch?v=8QPvgqDc2lE",
+   "embed": "https://www.youtube-nocookie.com/embed/8QPvgqDc2lE",
+   "thumbnail": "https://i1.ytimg.com/vi/8QPvgqDc2lE/hqdefault.jpg",
+   "published": "2026-12-17T21:00:23+00:00",
+   "views": 163,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:325349503978",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2897,7 +2945,7 @@
    "breaking": true
   },
   {
-   "id": "rss:278605712091",
+   "id": "rss:988657365531",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -2921,7 +2969,7 @@
    "breaking": true
   },
   {
-   "id": "rss:511788343436",
+   "id": "rss:762042431203",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2945,7 +2993,7 @@
    "breaking": true
   },
   {
-   "id": "rss:718987531596",
+   "id": "rss:149845028540",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2969,6 +3017,29 @@
    "breaking": true
   },
   {
+   "id": "rss:774439816156",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "A new report shows 24 of the 25 priciest celebrity divorces share one striking trait",
+   "url": "https://www.psypost.org/a-new-report-shows-24-of-the-25-priciest-celebrity-divorces-share-one-striking-trait/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 22:00:13 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/a-new-report-shows-24-of-the-25-priciest-celebrity-divorces-share-one-striking-trait/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:p5q89FI8zew",
    "platform": "youtube",
    "source": "High Times",
@@ -2979,7 +3050,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 1055,
+   "views": 1088,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2993,7 +3064,53 @@
    "breaking": true
   },
   {
-   "id": "rss:217044247143",
+   "id": "rss:8470659115",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says keeping unworn clothes isn’t just about waste — it often protects something more personal",
+   "url": "https://www.psypost.org/psychology-says-keeping-unworn-clothes-isnt-just-about-waste-it-often-protects-something-more-personal/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 21:00:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-keeping-unworn-clothes-isnt-just-about-waste-it-often-protects-something-more-personal/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:651370249906",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Bruce Willis has frontotemporal dementia – here’s what we know about the disease",
+   "url": "https://www.psypost.org/bruce-willis-has-frontotemporal-dementia-heres-what-we-know-about-the-disease/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 20:00:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/bruce-willis-has-frontotemporal-dementia-heres-what-we-know-about-the-disease/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:930548802662",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3016,98 +3133,6 @@
    "breaking": false
   },
   {
-   "id": "rss:439248260977",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Fear conditioning damage reversed by psilocybin in animal model",
-   "url": "https://www.psypost.org/psilocybin-reduces-fear-memory-in-mice-by-altering-brain-structure/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 18:00:56 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psilocybin-reduces-fear-memory-in-mice-by-altering-brain-structure/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:177428426756",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Does Donald Trump have dementia?",
-   "url": "https://www.psypost.org/does-donald-trump-have-dementia/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 17:00:37 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/does-donald-trump-have-dementia/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:736299921538",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Teens who play music lean slightly further left as adults, and psychologists point to a specific personality trait",
-   "url": "https://www.psypost.org/teens-who-play-music-lean-slightly-further-left-as-adults-and-psychologists-point-to-a-specific-personality-trait/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 16:00:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/teens-who-play-music-lean-slightly-further-left-as-adults-and-psychologists-point-to-a-specific-personality-trait/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:104956388555",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Even one caffeinated drink a week linked to subtle brain structure differences in 9- to 11-year-olds",
-   "url": "https://www.psypost.org/even-one-caffeinated-drink-a-week-linked-to-subtle-brain-structure-differences-in-9-to-11-year-olds/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 15:00:06 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/even-one-caffeinated-drink-a-week-linked-to-subtle-brain-structure-differences-in-9-to-11-year-olds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:xdAjL-64W-M",
    "platform": "youtube",
    "source": "The Cannabist",
@@ -3118,7 +3143,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/xdAjL-64W-M",
    "thumbnail": "https://i1.ytimg.com/vi/xdAjL-64W-M/hqdefault.jpg",
    "published": "2026-12-15T19:39:37+00:00",
-   "views": 98,
+   "views": 99,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3142,7 +3167,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/mZctWlzJ1PY",
    "thumbnail": "https://i2.ytimg.com/vi/mZctWlzJ1PY/hqdefault.jpg",
    "published": "2026-12-14T23:30:31+00:00",
-   "views": 687,
+   "views": 694,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3156,7 +3181,7 @@
    "breaking": true
   },
   {
-   "id": "rss:702408082578",
+   "id": "rss:307734708792",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3180,7 +3205,7 @@
    "breaking": true
   },
   {
-   "id": "rss:642215269027",
+   "id": "rss:606929347684",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3215,7 +3240,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
    "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
    "published": "2026-12-13T22:00:25+00:00",
-   "views": 971,
+   "views": 983,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3239,7 +3264,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
    "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
    "published": "2026-12-14T11:31:38+00:00",
-   "views": 21,
+   "views": 22,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3253,7 +3278,7 @@
    "breaking": true
   },
   {
-   "id": "rss:744736407863",
+   "id": "rss:151103387604",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3277,7 +3302,7 @@
    "breaking": true
   },
   {
-   "id": "rss:780948895960",
+   "id": "rss:679320748528",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3325,7 +3350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:106090622984",
+   "id": "rss:891428335605",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3349,7 +3374,7 @@
    "breaking": true
   },
   {
-   "id": "rss:211404069061",
+   "id": "rss:560650385391",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3365,30 +3390,6 @@
    "vertical": false,
    "author": "Cannabis Now",
    "permalink": "https://cannabisnow.com/mjbizcon-2026-recap/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:G3aqqPDMivU",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "You Know You Want One 😉🎄 | Limited-Edition Cannabis Christmas Tree",
-   "url": "https://www.youtube.com/shorts/G3aqqPDMivU",
-   "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
-   "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
-   "published": "2026-12-11T14:00:25+00:00",
-   "views": 751,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
    "lang": "en",
    "tags": [
     "cannabis",
