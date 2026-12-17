@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T11:17:31Z",
- "mode": "breaking",
+ "generated": "2026-12-17T12:59:32Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -11,9 +11,9 @@
    "title": "হাসিনার গোপন প্রেমিক মৃণালের কারণে জয় কেন তার বাবা ওয়াজেদকে সহ্য করতে পারতেন না—সামনে এল আসল সত্য...",
    "url": "https://www.youtube.com/watch?v=XL4H4h7aQTI",
    "embed": "https://www.youtube-nocookie.com/embed/XL4H4h7aQTI",
-   "thumbnail": "https://i.ytimg.com/vi/XL4H4h7aQTI/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i1.ytimg.com/vi/XL4H4h7aQTI/hqdefault.jpg",
+   "published": "2026-12-13T10:29:26+00:00",
+   "views": 1,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -34,9 +34,9 @@
    "title": "Vaiya Vaiya Theke, Chaiya Chaiya",
    "url": "https://www.youtube.com/watch?v=Hx4F9vY8kAo",
    "embed": "https://www.youtube-nocookie.com/embed/Hx4F9vY8kAo",
-   "thumbnail": "https://i.ytimg.com/vi/Hx4F9vY8kAo/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i1.ytimg.com/vi/Hx4F9vY8kAo/hqdefault.jpg",
+   "published": "2026-12-11T20:05:11+00:00",
+   "views": 1,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -57,9 +57,9 @@
    "title": "তরুনী ফারহিন রহমান তারান্নুমকে নিজ...#bangladesh #dhaka #fyp #instagram #malaysia",
    "url": "https://www.youtube.com/watch?v=H46StTJ-NUI",
    "embed": "https://www.youtube-nocookie.com/embed/H46StTJ-NUI",
-   "thumbnail": "https://i.ytimg.com/vi/H46StTJ-NUI/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i1.ytimg.com/vi/H46StTJ-NUI/hqdefault.jpg",
+   "published": "2026-12-09T07:43:48+00:00",
+   "views": 7,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -81,9 +81,9 @@
    "title": "বাংলাদেশের প্রাতিষ্ঠানিক দুর্নীতি ভেঙে ফেলা , Breaking Down Bangladesh Institutional Corruption",
    "url": "https://www.youtube.com/watch?v=l_DCsNQorgE",
    "embed": "https://www.youtube-nocookie.com/embed/l_DCsNQorgE",
-   "thumbnail": "https://i.ytimg.com/vi/l_DCsNQorgE/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i1.ytimg.com/vi/l_DCsNQorgE/hqdefault.jpg",
+   "published": "2026-12-07T21:12:59+00:00",
+   "views": 1,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -105,9 +105,9 @@
    "title": "Bangla Girls Catch Female Awami League Bully 🇧🇩 #fyp #awamileague #dhaka",
    "url": "https://www.youtube.com/watch?v=V0RfdlBN-vI",
    "embed": "https://www.youtube-nocookie.com/embed/V0RfdlBN-vI",
-   "thumbnail": "https://i.ytimg.com/vi/V0RfdlBN-vI/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i3.ytimg.com/vi/V0RfdlBN-vI/hqdefault.jpg",
+   "published": "2026-12-07T04:01:43+00:00",
+   "views": 4,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -121,6 +121,31 @@
    "breaking": false
   },
   {
+   "id": "yt:lGyuMPcCriU",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "USA 🇺🇸 vs Coporate Cannabis",
+   "url": "https://www.youtube.com/shorts/lGyuMPcCriU",
+   "embed": "https://www.youtube-nocookie.com/embed/lGyuMPcCriU",
+   "thumbnail": "https://i1.ytimg.com/vi/lGyuMPcCriU/hqdefault.jpg",
+   "published": "2026-12-03T23:35:20+00:00",
+   "views": 4,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own",
+    "cannabis",
+    "usa"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:n44_zYe0PLE",
    "platform": "youtube",
    "source": "Channel Baul",
@@ -129,9 +154,9 @@
    "title": "GenZ pulled up to Town Hall to protest police brutality, the Election Commission, CEC Gyanesh Kumar",
    "url": "https://www.youtube.com/watch?v=n44_zYe0PLE",
    "embed": "https://www.youtube-nocookie.com/embed/n44_zYe0PLE",
-   "thumbnail": "https://i.ytimg.com/vi/n44_zYe0PLE/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i3.ytimg.com/vi/n44_zYe0PLE/hqdefault.jpg",
+   "published": "2026-12-03T23:12:51+00:00",
+   "views": 4,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -140,6 +165,100 @@
    "lang": "en",
    "tags": [
     "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:D3vyZdZqX4c",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "December 3",
+   "url": "https://www.youtube.com/shorts/D3vyZdZqX4c",
+   "embed": "https://www.youtube-nocookie.com/embed/D3vyZdZqX4c",
+   "thumbnail": "https://i1.ytimg.com/vi/D3vyZdZqX4c/hqdefault.jpg",
+   "published": "2026-12-03T20:51:58+00:00",
+   "views": 1,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:jI3-xGwLDvE",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "December 2",
+   "url": "https://www.youtube.com/shorts/jI3-xGwLDvE",
+   "embed": "https://www.youtube-nocookie.com/embed/jI3-xGwLDvE",
+   "thumbnail": "https://i3.ytimg.com/vi/jI3-xGwLDvE/hqdefault.jpg",
+   "published": "2026-12-03T00:53:18+00:00",
+   "views": 1,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:C7Ddus9lhRM",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Men can be seen risking his life for some alcohol",
+   "url": "https://www.youtube.com/shorts/C7Ddus9lhRM",
+   "embed": "https://www.youtube-nocookie.com/embed/C7Ddus9lhRM",
+   "thumbnail": "https://i4.ytimg.com/vi/C7Ddus9lhRM/hqdefault.jpg",
+   "published": "2026-11-26T18:21:44+00:00",
+   "views": 0,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:r6-4LNuFCJA",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Cannabis 10X Stronger than Steel 🍀 Can Composite Armor Save Lives? #hemp #fypシ #military  #marijuana",
+   "url": "https://www.youtube.com/shorts/r6-4LNuFCJA",
+   "embed": "https://www.youtube-nocookie.com/embed/r6-4LNuFCJA",
+   "thumbnail": "https://i3.ytimg.com/vi/r6-4LNuFCJA/hqdefault.jpg",
+   "published": "2026-11-26T14:05:39+00:00",
+   "views": 3,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "other",
+   "tags": [
+    "own",
+    "cannabis",
+    "hemp"
    ],
    "breaking": false
   },
@@ -152,9 +271,9 @@
    "title": "TRIPLE FORCE MIAMI - The Movie",
    "url": "https://www.youtube.com/watch?v=9YcYgB4VCww",
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
-   "thumbnail": "https://i.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
+   "published": "2026-11-26T02:04:29+00:00",
+   "views": 430,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -167,6 +286,31 @@
    "breaking": false
   },
   {
+   "id": "yt:kX3asMeSA8Y",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Curaleaf CEO on Corporate Weed 🍀 will use Governor Byron Donald to Ban Black Hemp Business  #hemp",
+   "url": "https://www.youtube.com/shorts/kX3asMeSA8Y",
+   "embed": "https://www.youtube-nocookie.com/embed/kX3asMeSA8Y",
+   "thumbnail": "https://i4.ytimg.com/vi/kX3asMeSA8Y/hqdefault.jpg",
+   "published": "2026-11-25T23:09:38+00:00",
+   "views": 7,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own",
+    "cannabis",
+    "hemp"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:AZw-o2POXuU",
    "platform": "youtube",
    "source": "Channel Baul",
@@ -175,15 +319,38 @@
    "title": "Daughter tries to Steal Sick Father Signature, Daughter gets caught trying to steal her fathers land",
    "url": "https://www.youtube.com/watch?v=AZw-o2POXuU",
    "embed": "https://www.youtube-nocookie.com/embed/AZw-o2POXuU",
-   "thumbnail": "https://i.ytimg.com/vi/AZw-o2POXuU/hqdefault.jpg",
-   "published": "",
-   "views": null,
+   "thumbnail": "https://i2.ytimg.com/vi/AZw-o2POXuU/hqdefault.jpg",
+   "published": "2026-11-25T23:00:13+00:00",
+   "views": 1,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Channel Baul",
    "permalink": null,
    "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:gsIz9jNVf7w",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "রাতভর হোটেল ঘেরাও",
+   "url": "https://www.youtube.com/shorts/gsIz9jNVf7w",
+   "embed": "https://www.youtube-nocookie.com/embed/gsIz9jNVf7w",
+   "thumbnail": "https://i4.ytimg.com/vi/gsIz9jNVf7w/hqdefault.jpg",
+   "published": "2026-11-25T21:31:54+00:00",
+   "views": 5,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "bn",
    "tags": [
     "own"
    ],
@@ -496,173 +663,6 @@
    "author": "Channel Baul",
    "permalink": null,
    "lang": "en",
-   "tags": [
-    "own"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:lGyuMPcCriU",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "USA 🇺🇸 vs Coporate Cannabis",
-   "url": "https://www.youtube.com/shorts/lGyuMPcCriU",
-   "embed": "https://www.youtube-nocookie.com/embed/lGyuMPcCriU",
-   "thumbnail": "https://i.ytimg.com/vi/lGyuMPcCriU/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own",
-    "cannabis",
-    "usa"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:D3vyZdZqX4c",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "December 3",
-   "url": "https://www.youtube.com/shorts/D3vyZdZqX4c",
-   "embed": "https://www.youtube-nocookie.com/embed/D3vyZdZqX4c",
-   "thumbnail": "https://i.ytimg.com/vi/D3vyZdZqX4c/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:jI3-xGwLDvE",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "December 2",
-   "url": "https://www.youtube.com/shorts/jI3-xGwLDvE",
-   "embed": "https://www.youtube-nocookie.com/embed/jI3-xGwLDvE",
-   "thumbnail": "https://i.ytimg.com/vi/jI3-xGwLDvE/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:C7Ddus9lhRM",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "Men can be seen risking his life for some alcohol",
-   "url": "https://www.youtube.com/shorts/C7Ddus9lhRM",
-   "embed": "https://www.youtube-nocookie.com/embed/C7Ddus9lhRM",
-   "thumbnail": "https://i.ytimg.com/vi/C7Ddus9lhRM/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:r6-4LNuFCJA",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "Cannabis 10X Stronger than Steel 🍀 Can Composite Armor Save Lives? #hemp #fypシ #military  #marijuana",
-   "url": "https://www.youtube.com/shorts/r6-4LNuFCJA",
-   "embed": "https://www.youtube-nocookie.com/embed/r6-4LNuFCJA",
-   "thumbnail": "https://i.ytimg.com/vi/r6-4LNuFCJA/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "other",
-   "tags": [
-    "own",
-    "cannabis",
-    "hemp"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:kX3asMeSA8Y",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "Curaleaf CEO on Corporate Weed 🍀 will use Governor Byron Donald to Ban Black Hemp Business  #hemp",
-   "url": "https://www.youtube.com/shorts/kX3asMeSA8Y",
-   "embed": "https://www.youtube-nocookie.com/embed/kX3asMeSA8Y",
-   "thumbnail": "https://i.ytimg.com/vi/kX3asMeSA8Y/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "own",
-    "cannabis",
-    "hemp"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "yt:gsIz9jNVf7w",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "রাতভর হোটেল ঘেরাও",
-   "url": "https://www.youtube.com/shorts/gsIz9jNVf7w",
-   "embed": "https://www.youtube-nocookie.com/embed/gsIz9jNVf7w",
-   "thumbnail": "https://i.ytimg.com/vi/gsIz9jNVf7w/hqdefault.jpg",
-   "published": "",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "bn",
    "tags": [
     "own"
    ],
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:529396340166",
+   "id": "rss:37210913972",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,33 @@
    "breaking": true
   },
   {
-   "id": "rss:740815295618",
+   "id": "rss:298033090911",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Congress Pushes VA To Study Medical Marijuana As Opioid Alternative For Veterans And Prioritize Psychedelic Research",
+   "url": "https://www.marijuanamoment.net/congress-pushes-va-to-study-medical-marijuana-as-opioid-alternative-for-veterans-and-prioritize-psychedelic-research/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 12:45:45 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/congress-pushes-va-to-study-medical-marijuana-as-opioid-alternative-for-veterans-and-prioritize-psychedelic-research/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:38246139832",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2063,7 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:609387089278",
+   "id": "rss:685828198402",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2089,7 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:388661071599",
+   "id": "rss:288829158470",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2115,7 +2141,33 @@
    "breaking": true
   },
   {
-   "id": "rss:590792898798",
+   "id": "rss:704164524230",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Big Weed Lobbied Against Hemp. The Week Hemp Got Banned, Medical Marijuana Got a Banking Break.",
+   "url": "https://hightimes.com/opinion/hemp-ban-medical-marijuana-banking-break-same-week/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-medical-marijuana-banking-break-same-week",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 17:34:19 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/opinion/hemp-ban-medical-marijuana-banking-break-same-week/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-medical-marijuana-banking-break-same-week",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:876662870949",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2141,7 +2193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:848237829308",
+   "id": "rss:837559160175",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2167,7 +2219,7 @@
    "breaking": true
   },
   {
-   "id": "rss:511943222671",
+   "id": "rss:29180539948",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2193,7 +2245,7 @@
    "breaking": true
   },
   {
-   "id": "rss:259605996036",
+   "id": "rss:256932859016",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2219,7 +2271,7 @@
    "breaking": true
   },
   {
-   "id": "rss:83180224658",
+   "id": "rss:851445874321",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2245,7 +2297,7 @@
    "breaking": true
   },
   {
-   "id": "rss:238573276561",
+   "id": "rss:220172918361",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2271,7 +2323,7 @@
    "breaking": true
   },
   {
-   "id": "rss:634960999800",
+   "id": "rss:139950493687",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2297,7 +2349,7 @@
    "breaking": true
   },
   {
-   "id": "rss:557219936083",
+   "id": "rss:46111827484",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2323,7 +2375,32 @@
    "breaking": true
   },
   {
-   "id": "rss:244825784088",
+   "id": "rss:439425990071",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "I Enjoyed Dying. It’s Very Relaxing: My Trip to the Other Side on DMT",
+   "url": "https://hightimes.com/psychedelics/i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt/?utm_source=rss&utm_medium=rss&utm_campaign=i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 16:35:08 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/psychedelics/i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt/?utm_source=rss&utm_medium=rss&utm_campaign=i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:173116133062",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2348,7 +2425,7 @@
    "breaking": true
   },
   {
-   "id": "rss:923955903162",
+   "id": "rss:19419640469",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2372,7 +2449,7 @@
    "breaking": false
   },
   {
-   "id": "rss:628824660937",
+   "id": "rss:190434397630",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2397,7 +2474,7 @@
    "breaking": true
   },
   {
-   "id": "rss:274735585668",
+   "id": "rss:675244133868",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2422,7 +2499,32 @@
    "breaking": true
   },
   {
-   "id": "rss:584554484996",
+   "id": "rss:792647940225",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Is the Hemp THC You Already Bought Illegal Now? Here’s What a Lawyer Says",
+   "url": "https://hightimes.com/news/hemp-thc-bought-before-ban-legal-hoban/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-thc-bought-before-ban-legal-hoban",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 19:58:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/hemp-thc-bought-before-ban-legal-hoban/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-thc-bought-before-ban-legal-hoban",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:688494522398",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2447,7 +2549,7 @@
    "breaking": true
   },
   {
-   "id": "rss:494141645325",
+   "id": "rss:827842303654",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2472,7 +2574,7 @@
    "breaking": true
   },
   {
-   "id": "rss:821690260070",
+   "id": "rss:460318508136",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2497,7 +2599,7 @@
    "breaking": true
   },
   {
-   "id": "rss:559712959935",
+   "id": "rss:155545741330",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2522,7 +2624,7 @@
    "breaking": true
   },
   {
-   "id": "rss:319400308168",
+   "id": "rss:924835345126",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2547,7 +2649,7 @@
    "breaking": true
   },
   {
-   "id": "rss:531592277799",
+   "id": "rss:259853952461",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2622,7 +2724,7 @@
    "breaking": true
   },
   {
-   "id": "rss:371915380630",
+   "id": "rss:627507523358",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2647,7 +2749,7 @@
    "breaking": true
   },
   {
-   "id": "rss:38824633079",
+   "id": "rss:692553291740",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2672,7 +2774,7 @@
    "breaking": true
   },
   {
-   "id": "rss:624186651643",
+   "id": "rss:665305638463",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2697,7 +2799,7 @@
    "breaking": true
   },
   {
-   "id": "rss:27647241426",
+   "id": "rss:715719429359",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2722,7 +2824,7 @@
    "breaking": true
   },
   {
-   "id": "rss:941196471334",
+   "id": "rss:935730467654",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2747,7 +2849,7 @@
    "breaking": true
   },
   {
-   "id": "rss:871548363709",
+   "id": "rss:369083576991",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2772,7 +2874,7 @@
    "breaking": true
   },
   {
-   "id": "rss:125384179160",
+   "id": "rss:428552789062",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2822,7 +2924,7 @@
    "breaking": true
   },
   {
-   "id": "rss:525998448751",
+   "id": "rss:418893902842",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2847,7 +2949,7 @@
    "breaking": true
   },
   {
-   "id": "rss:660743600776",
+   "id": "rss:92284587351",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2872,7 +2974,31 @@
    "breaking": true
   },
   {
-   "id": "rss:174914249773",
+   "id": "rss:404015517901",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Legalize All Drugs? Trump Says He’s ‘Very in the Middle.’ He Also Wants the Death Penalty for Traffickers.",
+   "url": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 18:31:43 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:383749293580",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2896,7 +3022,31 @@
    "breaking": true
   },
   {
-   "id": "rss:265312965705",
+   "id": "rss:215140563585",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "American Basketball Player Who Faced a Possible Death Sentence Over Cannabis Gummies Is Finally Home",
+   "url": "https://hightimes.com/news/jarred-shaw-indonesia-release-coming-home/?utm_source=rss&utm_medium=rss&utm_campaign=jarred-shaw-indonesia-release-coming-home",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 02:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/jarred-shaw-indonesia-release-coming-home/?utm_source=rss&utm_medium=rss&utm_campaign=jarred-shaw-indonesia-release-coming-home",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:165601651839",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2920,6 +3070,30 @@
    "breaking": true
   },
   {
+   "id": "rss:296466597163",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Cannabis Industry Is Innovating. Who Is It Innovating For?",
+   "url": "https://hightimes.com/analysis/who-is-the-cannabis-industry-innovating-for/?utm_source=rss&utm_medium=rss&utm_campaign=who-is-the-cannabis-industry-innovating-for",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 22:41:28 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/analysis/who-is-the-cannabis-industry-innovating-for/?utm_source=rss&utm_medium=rss&utm_campaign=who-is-the-cannabis-industry-innovating-for",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
    "id": "yt:p5q89FI8zew",
    "platform": "youtube",
    "source": "High Times",
@@ -2930,7 +3104,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 1014,
+   "views": 1025,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2944,7 +3118,102 @@
    "breaking": true
   },
   {
-   "id": "rss:85935387478",
+   "id": "rss:654567441554",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Grandma’s CBD Balm Could Technically Be a Federal Crime Now. Thank Mitch McConnell.",
+   "url": "https://hightimes.com/news/politics/grandma-cbd-balm-hemp-ban/?utm_source=rss&utm_medium=rss&utm_campaign=grandma-cbd-balm-hemp-ban",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 17:47:30 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/politics/grandma-cbd-balm-hemp-ban/?utm_source=rss&utm_medium=rss&utm_campaign=grandma-cbd-balm-hemp-ban",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:803032726431",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Learning From the Rise, Fall, and Resale of Haight-Ashbury",
+   "url": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 13:33:28 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:523452557893",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Latino Power 100: The Growers, Founders, Doctors and Activists Shaping Cannabis Around the World",
+   "url": "https://hightimes.com/culture/latino-power-100-cannabis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=latino-power-100-cannabis-2026",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/latino-power-100-cannabis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=latino-power-100-cannabis-2026",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:110056619040",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Nudging a shy child past their comfort zone isn’t automatically harmful — psychology says the real divide between encouragement and pressure comes down to choice and warmth",
+   "url": "https://www.psypost.org/nudging-a-shy-child-past-their-comfort-zone-isnt-automatically-harmful-psychology-says-the-real-divide-between-encouragement-and-pressure-comes-down-to-choice-and-warmth/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 12:00:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/nudging-a-shy-child-past-their-comfort-zone-isnt-automatically-harmful-psychology-says-the-real-divide-between-encouragement-and-pressure-comes-down-to-choice-and-warmth/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:809506242512",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2991,7 +3260,7 @@
    "breaking": true
   },
   {
-   "id": "rss:534511245208",
+   "id": "rss:276884479607",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3038,7 +3307,7 @@
    "breaking": true
   },
   {
-   "id": "rss:167805971115",
+   "id": "rss:30955337908",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3061,54 +3330,55 @@
    "breaking": false
   },
   {
-   "id": "rss:11655627329",
+   "id": "rss:217833246656",
    "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
+   "source": "High Times",
+   "topic": "cannabis",
    "own": false,
-   "title": "Newer blood thinners linked to slightly slower cognitive decline in people with Alzheimer’s and atrial fibrillation",
-   "url": "https://www.psypost.org/newer-blood-thinners-linked-to-slightly-slower-cognitive-decline-in-people-with-alzheimers-and-atrial-fibrillation/",
+   "title": "Smoked Weed and Drank Beer? You Might Be a Mosquito Magnet",
+   "url": "https://hightimes.com/health/smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet/?utm_source=rss&utm_medium=rss&utm_campaign=smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 21:00:58 +0000",
+   "published": "Mon, 14 Dec 2026 20:42:38 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/newer-blood-thinners-linked-to-slightly-slower-cognitive-decline-in-people-with-alzheimers-and-atrial-fibrillation/",
+   "author": "High Times",
+   "permalink": "https://hightimes.com/health/smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet/?utm_source=rss&utm_medium=rss&utm_campaign=smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet",
    "lang": "en",
    "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:598821706629",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Trump talks drug legalization (Newsletter: December 16, 2026)",
-   "url": "https://www.marijuanamoment.net/trump-talks-drug-legalization-newsletter-december-16-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 11:10:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/trump-talks-drug-legalization-newsletter-december-16-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
+    "cannabis",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:233175936254",
+   "id": "rss:123032046904",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The First Black Hippie? The Wild Life of White Panther Hiawatha Bailey",
+   "url": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 15:25:25 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:439900369034",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3124,271 +3394,6 @@
    "vertical": false,
    "author": "Cannabis Now",
    "permalink": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:570239775063",
-   "platform": "article",
-   "source": "Talking Drugs",
-   "topic": "legalization",
-   "own": false,
-   "title": "Drugs and Disability in the US: Locked Out of Support",
-   "url": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 01:50:40 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Talking Drugs",
-   "permalink": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:RUf-2OJAJq0",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Role of Mindset in Cannabis Cultivation",
-   "url": "https://www.youtube.com/shorts/RUf-2OJAJq0",
-   "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
-   "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
-   "published": "2026-12-13T22:00:25+00:00",
-   "views": 959,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:10D4bKoXCzI",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises...",
-   "url": "https://www.youtube.com/watch?v=10D4bKoXCzI",
-   "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
-   "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
-   "published": "2026-12-14T11:31:38+00:00",
-   "views": 19,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:667910044991",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
-   "url": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-12-14T11:27:39Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:703318240025",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "How to Make Ganja Gingerbread Christmas Cookies",
-   "url": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:fBrWMTaIR3Q",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
-   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
-   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
-   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
-   "published": "2026-12-12T14:00:19+00:00",
-   "views": 351,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:611343355554",
-   "platform": "article",
-   "source": "Talking Drugs",
-   "topic": "legalization",
-   "own": false,
-   "title": "African Union Adopts New Drug Strategy Behind Closed Doors",
-   "url": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 01:28:26 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Talking Drugs",
-   "permalink": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:342467108433",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "MJBizCon 2026 Recap: Rescheduling, New Stages and Afterparties",
-   "url": "https://cannabisnow.com/mjbizcon-2026-recap/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sat, 12 Dec 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/mjbizcon-2026-recap/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:G3aqqPDMivU",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "You Know You Want One 😉🎄 | Limited-Edition Cannabis Christmas Tree",
-   "url": "https://www.youtube.com/shorts/G3aqqPDMivU",
-   "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
-   "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
-   "published": "2026-12-11T14:00:25+00:00",
-   "views": 744,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:50veao4h7GQ",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Tommy Chong — From Cannabis Comedy to Criminalization | Planted with Sara Payan",
-   "url": "https://www.youtube.com/watch?v=50veao4h7GQ",
-   "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
-   "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
-   "published": "2026-12-10T21:00:22+00:00",
-   "views": 1663,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:827793811763",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "IgniteIt’s D.C. Summit Moves Cannabis From Hope to Action",
-   "url": "https://cannabisnow.com/igniteit-dc-cannabis-policy-summit-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 10 Dec 2026 16:38:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/igniteit-dc-cannabis-policy-summit-2026/",
    "lang": "en",
    "tags": [
     "cannabis",
