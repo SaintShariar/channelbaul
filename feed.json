@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T18:05:46Z",
- "mode": "breaking",
+ "generated": "2026-12-17T19:45:22Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:883295217303",
+   "id": "rss:218058362106",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:218757247443",
+   "id": "rss:366322558839",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2063,7 +2063,33 @@
    "breaking": true
   },
   {
-   "id": "rss:281242917934",
+   "id": "rss:221596611129",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "One Plant, One Bill: How Hemp And Marijuana Reform Can Get To 60 Votes In The Senate (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-votes-in-the-senate-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 18:55:37 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-votes-in-the-senate-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:735555527336",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2089,59 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:263877034819",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Marijuana Opponents Say Trump’s Hemp CBD Medicare Plan Creates A ‘Cartel’ Of ‘Federally Sanctioned Cannabinoid Dealers’",
-   "url": "https://www.marijuanamoment.net/marijuana-opponents-say-trumps-hemp-cbd-medicare-plan-creates-a-cartel-of-federally-sanctioned-cannabinoid-dealers/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 16:21:04 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/marijuana-opponents-say-trumps-hemp-cbd-medicare-plan-creates-a-cartel-of-federally-sanctioned-cannabinoid-dealers/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:574195026892",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Big Weed Lobbied Against Hemp. The Week Hemp Got Banned, Medical Marijuana Got a Banking Break.",
-   "url": "https://hightimes.com/opinion/hemp-ban-medical-marijuana-banking-break-same-week/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-medical-marijuana-banking-break-same-week",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 17:34:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/opinion/hemp-ban-medical-marijuana-banking-break-same-week/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-medical-marijuana-banking-break-same-week",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:805196835159",
+   "id": "rss:20392222365",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2167,7 +2141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:305479523300",
+   "id": "rss:680504026005",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2193,7 +2167,7 @@
    "breaking": true
   },
   {
-   "id": "rss:19744432142",
+   "id": "rss:357104309363",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2219,7 +2193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:258680861303",
+   "id": "rss:52594134538",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2245,7 +2219,7 @@
    "breaking": true
   },
   {
-   "id": "rss:783631618257",
+   "id": "rss:239163726265",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2271,7 +2245,7 @@
    "breaking": true
   },
   {
-   "id": "rss:729418911264",
+   "id": "rss:131805262049",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2297,7 +2271,7 @@
    "breaking": true
   },
   {
-   "id": "rss:850339254943",
+   "id": "rss:423383531221",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2323,57 +2297,7 @@
    "breaking": true
   },
   {
-   "id": "rss:511372475674",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Feds Banned Hemp THC. What Happens If Everyone Just Ignores Them?",
-   "url": "https://hightimes.com/opinion/feds-banned-hemp-thc-states-ignore-civil-disobedience/?utm_source=rss&utm_medium=rss&utm_campaign=feds-banned-hemp-thc-states-ignore-civil-disobedience",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 17:17:26 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/opinion/feds-banned-hemp-thc-states-ignore-civil-disobedience/?utm_source=rss&utm_medium=rss&utm_campaign=feds-banned-hemp-thc-states-ignore-civil-disobedience",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:117295944647",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "I Enjoyed Dying. It’s Very Relaxing: My Trip to the Other Side on DMT",
-   "url": "https://hightimes.com/psychedelics/i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt/?utm_source=rss&utm_medium=rss&utm_campaign=i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 16:35:08 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/psychedelics/i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt/?utm_source=rss&utm_medium=rss&utm_campaign=i-enjoyed-dying-its-very-relaxing-my-trip-to-the-other-side-on-dmt",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:904637195740",
+   "id": "rss:104904068273",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2399,7 +2323,7 @@
    "breaking": true
   },
   {
-   "id": "rss:792780123553",
+   "id": "rss:247938885039",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2424,7 +2348,7 @@
    "breaking": true
   },
   {
-   "id": "rss:768222898597",
+   "id": "rss:419375265954",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2449,7 +2373,7 @@
    "breaking": true
   },
   {
-   "id": "rss:528551437407",
+   "id": "rss:418523519101",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2474,7 +2398,7 @@
    "breaking": true
   },
   {
-   "id": "rss:821397456745",
+   "id": "rss:885986227150",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2499,7 +2423,7 @@
    "breaking": true
   },
   {
-   "id": "rss:5361252212",
+   "id": "rss:933329887533",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2524,7 +2448,7 @@
    "breaking": true
   },
   {
-   "id": "rss:231757071122",
+   "id": "rss:98639454369",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2549,7 +2473,7 @@
    "breaking": true
   },
   {
-   "id": "rss:175952460275",
+   "id": "rss:460507808028",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2574,7 +2498,7 @@
    "breaking": true
   },
   {
-   "id": "rss:478091874402",
+   "id": "rss:259839240295",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2599,7 +2523,7 @@
    "breaking": true
   },
   {
-   "id": "rss:618756758455",
+   "id": "rss:292509163199",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2618,31 +2542,6 @@
    "lang": "en",
    "tags": [
     "psychedelics",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:104561992088",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "Meta-Analysis: No Differences in Overall Neurocognitive Performance Between Cannabis Consumers and Abstainers",
-   "url": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 07 Dec 2026 20:24:23 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
-   "lang": "en",
-   "tags": [
-    "legalization",
     "cannabis",
     "breaking"
    ],
@@ -2674,7 +2573,32 @@
    "breaking": true
   },
   {
-   "id": "rss:996069304682",
+   "id": "rss:499742347394",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "Meta-Analysis: No Differences in Overall Neurocognitive Performance Between Cannabis Consumers and Abstainers",
+   "url": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 07 Dec 2026 20:24:23 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:236788039779",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2699,7 +2623,7 @@
    "breaking": true
   },
   {
-   "id": "rss:490005116186",
+   "id": "rss:610218644384",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2724,7 +2648,7 @@
    "breaking": true
   },
   {
-   "id": "rss:482956254142",
+   "id": "rss:931335460497",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2774,7 +2698,7 @@
    "breaking": true
   },
   {
-   "id": "rss:88345637300",
+   "id": "rss:724886090187",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2799,7 +2723,7 @@
    "breaking": true
   },
   {
-   "id": "rss:469454088257",
+   "id": "rss:528078251018",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2824,7 +2748,7 @@
    "breaking": true
   },
   {
-   "id": "rss:348511694235",
+   "id": "rss:483678599515",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2849,7 +2773,7 @@
    "breaking": true
   },
   {
-   "id": "rss:484751051834",
+   "id": "rss:428301766691",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2899,7 +2823,7 @@
    "breaking": true
   },
   {
-   "id": "rss:105845021029",
+   "id": "rss:890966221517",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2924,7 +2848,7 @@
    "breaking": true
   },
   {
-   "id": "rss:200274569278",
+   "id": "rss:942706025435",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2949,79 +2873,7 @@
    "breaking": true
   },
   {
-   "id": "rss:163033493640",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Spain Is Flooded With Cocaine: Narco-Subs and a Wholesale Price Collapse",
-   "url": "https://hightimes.com/news/world/spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse/?utm_source=rss&utm_medium=rss&utm_campaign=spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 17:26:30 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/world/spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse/?utm_source=rss&utm_medium=rss&utm_campaign=spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:532049373439",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "DeSantis Just Made the Best Case for Legal Weed. He Didn’t Mean To.",
-   "url": "https://hightimes.com/opinion/desantis-hemp-ban-legal-weed-hirsh-jain/?utm_source=rss&utm_medium=rss&utm_campaign=desantis-hemp-ban-legal-weed-hirsh-jain",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 15:26:46 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/opinion/desantis-hemp-ban-legal-weed-hirsh-jain/?utm_source=rss&utm_medium=rss&utm_campaign=desantis-hemp-ban-legal-weed-hirsh-jain",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:328643939127",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Weed Got Cheaper on the East Coast in 2026, Exclusive High Times Data Shows: Here’s Where Prices Fell Most",
-   "url": "https://hightimes.com/business/weed-prices-east-coast-2026-htmq/?utm_source=rss&utm_medium=rss&utm_campaign=weed-prices-east-coast-2026-htmq",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/business/weed-prices-east-coast-2026-htmq/?utm_source=rss&utm_medium=rss&utm_campaign=weed-prices-east-coast-2026-htmq",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:100297849152",
+   "id": "rss:372179437603",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3045,31 +2897,31 @@
    "breaking": true
   },
   {
-   "id": "rss:270042269544",
+   "id": "rss:278605712091",
    "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
    "own": false,
-   "title": "Legalize All Drugs? Trump Says He’s ‘Very in the Middle.’ He Also Wants the Death Penalty for Traffickers.",
-   "url": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
+   "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
+   "url": "https://psychedelicalpha.com/news/breaking-arpa-h-seeks-to-fund-phase-3-psychedelic-trials-for-addiction-with-cost-plus-pricing-strings-attached/",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 18:31:43 +0000",
+   "published": "2026-12-17T18:07:25Z",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/breaking-arpa-h-seeks-to-fund-phase-3-psychedelic-trials-for-addiction-with-cost-plus-pricing-strings-attached/",
    "lang": "en",
    "tags": [
-    "cannabis",
+    "psychedelics",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:635114602339",
+   "id": "rss:511788343436",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3093,31 +2945,7 @@
    "breaking": true
   },
   {
-   "id": "rss:427295392553",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "American Basketball Player Who Faced a Possible Death Sentence Over Cannabis Gummies Is Finally Home",
-   "url": "https://hightimes.com/news/jarred-shaw-indonesia-release-coming-home/?utm_source=rss&utm_medium=rss&utm_campaign=jarred-shaw-indonesia-release-coming-home",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 02:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/jarred-shaw-indonesia-release-coming-home/?utm_source=rss&utm_medium=rss&utm_campaign=jarred-shaw-indonesia-release-coming-home",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:36767119735",
+   "id": "rss:718987531596",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3133,30 +2961,6 @@
    "vertical": false,
    "author": "Ganjapreneur",
    "permalink": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:335536866708",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Cannabis Industry Is Innovating. Who Is It Innovating For?",
-   "url": "https://hightimes.com/analysis/who-is-the-cannabis-industry-innovating-for/?utm_source=rss&utm_medium=rss&utm_campaign=who-is-the-cannabis-industry-innovating-for",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 22:41:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/analysis/who-is-the-cannabis-industry-innovating-for/?utm_source=rss&utm_medium=rss&utm_campaign=who-is-the-cannabis-industry-innovating-for",
    "lang": "en",
    "tags": [
     "cannabis",
@@ -3189,7 +2993,30 @@
    "breaking": true
   },
   {
-   "id": "rss:832562630129",
+   "id": "rss:217044247143",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Elite basketball players’ brains show a distinct pattern at rest that scientists link to more efficient thinking",
+   "url": "https://www.psypost.org/elite-basketball-players-brains-show-a-distinct-pattern-at-rest-that-scientists-link-to-more-efficient-thinking/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 19:00:11 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/elite-basketball-players-brains-show-a-distinct-pattern-at-rest-that-scientists-link-to-more-efficient-thinking/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:439248260977",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3212,55 +3039,7 @@
    "breaking": false
   },
   {
-   "id": "rss:581597669858",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Grandma’s CBD Balm Could Technically Be a Federal Crime Now. Thank Mitch McConnell.",
-   "url": "https://hightimes.com/news/politics/grandma-cbd-balm-hemp-ban/?utm_source=rss&utm_medium=rss&utm_campaign=grandma-cbd-balm-hemp-ban",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 17:47:30 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/politics/grandma-cbd-balm-hemp-ban/?utm_source=rss&utm_medium=rss&utm_campaign=grandma-cbd-balm-hemp-ban",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:869342449526",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Learning From the Rise, Fall, and Resale of Haight-Ashbury",
-   "url": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 13:33:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:437164799492",
+   "id": "rss:177428426756",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3283,7 +3062,7 @@
    "breaking": false
   },
   {
-   "id": "rss:314876931597",
+   "id": "rss:736299921538",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3306,7 +3085,7 @@
    "breaking": false
   },
   {
-   "id": "rss:289506229580",
+   "id": "rss:104956388555",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3322,29 +3101,6 @@
    "vertical": false,
    "author": "PsyPost",
    "permalink": "https://www.psypost.org/even-one-caffeinated-drink-a-week-linked-to-subtle-brain-structure-differences-in-9-to-11-year-olds/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:110261223725",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says when parents tell kids to clean their plates, it isn’t harmless coaxing — it tends to dull the signal that matters most",
-   "url": "https://www.psypost.org/psychology-says-when-parents-tell-kids-to-clean-their-plates-it-isnt-harmless-coaxing-it-tends-to-dull-the-signal-that-matters-most/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 14:00:04 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-when-parents-tell-kids-to-clean-their-plates-it-isnt-harmless-coaxing-it-tends-to-dull-the-signal-that-matters-most/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -3386,7 +3142,248 @@
    "embed": "https://www.youtube-nocookie.com/embed/mZctWlzJ1PY",
    "thumbnail": "https://i2.ytimg.com/vi/mZctWlzJ1PY/hqdefault.jpg",
    "published": "2026-12-14T23:30:31+00:00",
-   "views": 685,
+   "views": 687,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:702408082578",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Broadway’s ‘Wanted’ Teams Up With Times Square Dispensary The Daily Green",
+   "url": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 16:42:51 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:642215269027",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "Drugs and Disability in the US: Locked Out of Support",
+   "url": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 01:50:40 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:RUf-2OJAJq0",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Role of Mindset in Cannabis Cultivation",
+   "url": "https://www.youtube.com/shorts/RUf-2OJAJq0",
+   "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
+   "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
+   "published": "2026-12-13T22:00:25+00:00",
+   "views": 971,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:10D4bKoXCzI",
+   "platform": "youtube",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises...",
+   "url": "https://www.youtube.com/watch?v=10D4bKoXCzI",
+   "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
+   "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
+   "published": "2026-12-14T11:31:38+00:00",
+   "views": 21,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:744736407863",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
+   "url": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-14T11:27:39Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:780948895960",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "How to Make Ganja Gingerbread Christmas Cookies",
+   "url": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:fBrWMTaIR3Q",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
+   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
+   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
+   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
+   "published": "2026-12-12T14:00:19+00:00",
+   "views": 355,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:106090622984",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "African Union Adopts New Drug Strategy Behind Closed Doors",
+   "url": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 01:28:26 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:211404069061",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "MJBizCon 2026 Recap: Rescheduling, New Stages and Afterparties",
+   "url": "https://cannabisnow.com/mjbizcon-2026-recap/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 12 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/mjbizcon-2026-recap/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:G3aqqPDMivU",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "You Know You Want One 😉🎄 | Limited-Edition Cannabis Christmas Tree",
+   "url": "https://www.youtube.com/shorts/G3aqqPDMivU",
+   "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
+   "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
+   "published": "2026-12-11T14:00:25+00:00",
+   "views": 751,
    "score": null,
    "comments": null,
    "vertical": true,
