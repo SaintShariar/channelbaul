@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T00:03:19Z",
- "mode": "full",
+ "generated": "2026-12-17T01:38:46Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:604391833779",
+   "id": "rss:72064256906",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:403939271993",
+   "id": "rss:101036338655",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2064,7 +2064,7 @@
    "breaking": true
   },
   {
-   "id": "rss:465515433427",
+   "id": "rss:204020359475",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2090,7 +2090,7 @@
    "breaking": true
   },
   {
-   "id": "rss:780462021080",
+   "id": "rss:143742335899",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2116,7 +2116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:443709228553",
+   "id": "rss:154618828878",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2142,7 +2142,7 @@
    "breaking": true
   },
   {
-   "id": "rss:661171641689",
+   "id": "rss:550102099897",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2168,7 +2168,7 @@
    "breaking": true
   },
   {
-   "id": "rss:977930682799",
+   "id": "rss:929931677180",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2194,7 +2194,7 @@
    "breaking": true
   },
   {
-   "id": "rss:294433757337",
+   "id": "rss:910220735492",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2220,7 +2220,7 @@
    "breaking": true
   },
   {
-   "id": "rss:69380090430",
+   "id": "rss:454608284197",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2246,7 +2246,7 @@
    "breaking": true
   },
   {
-   "id": "rss:129449856024",
+   "id": "rss:607602200932",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2272,7 +2272,7 @@
    "breaking": true
   },
   {
-   "id": "rss:801519533326",
+   "id": "rss:575539760940",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2298,7 +2298,7 @@
    "breaking": true
   },
   {
-   "id": "rss:266926057776",
+   "id": "rss:1325281959",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2324,7 +2324,7 @@
    "breaking": true
   },
   {
-   "id": "rss:601650800363",
+   "id": "rss:439242607756",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2350,7 +2350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:72844135909",
+   "id": "rss:544860747664",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2376,7 +2376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:886705121598",
+   "id": "rss:939034971320",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2401,7 +2401,31 @@
    "breaking": true
   },
   {
-   "id": "rss:523481033914",
+   "id": "rss:230556671354",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Researchers test the psychological effects of consumer-level CBD doses",
+   "url": "https://www.psypost.org/a-200-milligram-dose-of-cbd-produces-mild-pleasant-effects-in-healthy-adults/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 01:00:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/a-200-milligram-dose-of-cbd-produces-mild-pleasant-effects-in-healthy-adults/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "cannabis"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:517831378859",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2426,7 +2450,7 @@
    "breaking": true
   },
   {
-   "id": "rss:467537122299",
+   "id": "rss:42837458991",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2451,7 +2475,7 @@
    "breaking": true
   },
   {
-   "id": "rss:84889936872",
+   "id": "rss:536026791425",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2476,7 +2500,7 @@
    "breaking": true
   },
   {
-   "id": "rss:251547472065",
+   "id": "rss:920861417635",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2501,7 +2525,7 @@
    "breaking": true
   },
   {
-   "id": "rss:814370632118",
+   "id": "rss:263259342218",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2526,7 +2550,7 @@
    "breaking": true
   },
   {
-   "id": "rss:171988246412",
+   "id": "rss:317879398997",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2551,7 +2575,7 @@
    "breaking": true
   },
   {
-   "id": "rss:264432601510",
+   "id": "rss:280852000544",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2576,7 +2600,7 @@
    "breaking": true
   },
   {
-   "id": "rss:734744196578",
+   "id": "rss:991824740683",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2651,7 +2675,7 @@
    "breaking": true
   },
   {
-   "id": "rss:825679517252",
+   "id": "rss:887074128888",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2676,7 +2700,7 @@
    "breaking": true
   },
   {
-   "id": "rss:944587182605",
+   "id": "rss:525542974934",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2701,7 +2725,7 @@
    "breaking": true
   },
   {
-   "id": "rss:193047956406",
+   "id": "rss:83094854408",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2726,7 +2750,7 @@
    "breaking": true
   },
   {
-   "id": "rss:810177580841",
+   "id": "rss:759122309886",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2746,6 +2770,31 @@
    "tags": [
     "legalization",
     "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:78680048572",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "North Carolina Gov.’s Council Approves Final Cannabis Legalization Recommendations",
+   "url": "https://ganjapreneur.com/north-carolina-gov-s-council-approves-final-cannabis-legalization-recommendations/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 15:22:54 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/north-carolina-gov-s-council-approves-final-cannabis-legalization-recommendations/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "red_states",
     "breaking"
    ],
    "breaking": true
@@ -2776,7 +2825,32 @@
    "breaking": true
   },
   {
-   "id": "rss:235286480506",
+   "id": "rss:373624824015",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "New York Gov. Signs Bill Cracking Down on Cannabis Product Inversion",
+   "url": "https://ganjapreneur.com/new-york-gov-signs-bill-cracking-down-on-cannabis-product-inversion/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 15:23:08 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/new-york-gov-signs-bill-cracking-down-on-cannabis-product-inversion/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:653688100300",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2801,7 +2875,32 @@
    "breaking": true
   },
   {
-   "id": "rss:215311349384",
+   "id": "rss:944348156788",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "New York Judge Tosses Lawsuit Challenging State Cannabis Regulations",
+   "url": "https://ganjapreneur.com/new-york-judge-tosses-lawsuit-challenging-state-cannabis-regulations/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 05:25:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/new-york-judge-tosses-lawsuit-challenging-state-cannabis-regulations/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:369197657149",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2825,7 +2924,7 @@
    "breaking": true
   },
   {
-   "id": "rss:417217655685",
+   "id": "rss:284994577837",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2849,7 +2948,31 @@
    "breaking": true
   },
   {
-   "id": "rss:668140198675",
+   "id": "rss:289882361105",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "ACTIVE Appoints Ari Turgel as VP of Signature Design",
+   "url": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 15:23:19 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:492595267233",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2883,7 +3006,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 920,
+   "views": 927,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2897,7 +3020,7 @@
    "breaking": true
   },
   {
-   "id": "rss:139497515213",
+   "id": "rss:214125170368",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2921,7 +3044,7 @@
    "breaking": true
   },
   {
-   "id": "rss:583373215795",
+   "id": "rss:111996679452",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2945,7 +3068,7 @@
    "breaking": true
   },
   {
-   "id": "rss:984556036098",
+   "id": "rss:917148494669",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2979,7 +3102,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/xdAjL-64W-M",
    "thumbnail": "https://i1.ytimg.com/vi/xdAjL-64W-M/hqdefault.jpg",
    "published": "2026-12-15T19:39:37+00:00",
-   "views": 66,
+   "views": 77,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2993,7 +3116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:302108206546",
+   "id": "rss:854558715237",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3040,7 +3163,7 @@
    "breaking": true
   },
   {
-   "id": "rss:434463489702",
+   "id": "rss:685659278318",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3063,7 +3186,7 @@
    "breaking": false
   },
   {
-   "id": "rss:66600411553",
+   "id": "rss:817059724250",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3086,7 +3209,7 @@
    "breaking": false
   },
   {
-   "id": "rss:610018721541",
+   "id": "rss:442916836718",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3110,7 +3233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:522196893543",
+   "id": "rss:835171637922",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3133,30 +3256,7 @@
    "breaking": false
   },
   {
-   "id": "rss:550929423991",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says a kid acting wise beyond their years after divorce isn’t proof they’re fine, and it comes with something far heavier",
-   "url": "https://www.psypost.org/psychology-says-a-kid-acting-wise-beyond-their-years-after-divorce-isnt-proof-theyre-fine-and-it-comes-with-something-far-heavier/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 19:00:55 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-a-kid-acting-wise-beyond-their-years-after-divorce-isnt-proof-theyre-fine-and-it-comes-with-something-far-heavier/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:927298460831",
+   "id": "rss:902167349284",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3180,7 +3280,55 @@
    "breaking": true
   },
   {
-   "id": "rss:924597697769",
+   "id": "rss:47735510876",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "FinCEN No Longer Requires Banks to Report Suspicious Activity Solely for Cannabis Industry Involvement",
+   "url": "https://ganjapreneur.com/fincen-no-longer-requires-banks-to-report-suspicious-activity-solely-for-cannabis-industry-involvement/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 05:26:52 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/fincen-no-longer-requires-banks-to-report-suspicious-activity-solely-for-cannabis-industry-involvement/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:887670778569",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "UNLV Lifelong Learning and Green Flower Launch Cannabis Cultivation Certificate Program",
+   "url": "https://ganjapreneur.com/unlv-lifelong-learning-and-green-flower-launch-cannabis-cultivation-certificate-program/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 05:25:01 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/unlv-lifelong-learning-and-green-flower-launch-cannabis-cultivation-certificate-program/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:400284282054",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -3204,7 +3352,7 @@
    "breaking": true
   },
   {
-   "id": "rss:443459651375",
+   "id": "rss:379825072637",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3238,7 +3386,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
    "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
    "published": "2026-12-13T22:00:25+00:00",
-   "views": 922,
+   "views": 933,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3247,150 +3395,6 @@
    "lang": "en",
    "tags": [
     "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:710919540344",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "“Faces of Ecstasy” Is a History of Pressed Pills as Pop Art",
-   "url": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 13:33:30 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:10D4bKoXCzI",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises...",
-   "url": "https://www.youtube.com/watch?v=10D4bKoXCzI",
-   "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
-   "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
-   "published": "2026-12-14T11:31:38+00:00",
-   "views": 19,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:386572682386",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
-   "url": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-12-14T11:27:39Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:378784142748",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "How to Make Ganja Gingerbread Christmas Cookies",
-   "url": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Sun, 13 Dec 2026 12:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:fBrWMTaIR3Q",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
-   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
-   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
-   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
-   "published": "2026-12-12T14:00:19+00:00",
-   "views": 348,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:555557198418",
-   "platform": "article",
-   "source": "Talking Drugs",
-   "topic": "legalization",
-   "own": false,
-   "title": "African Union Adopts New Drug Strategy Behind Closed Doors",
-   "url": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 01:28:26 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Talking Drugs",
-   "permalink": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
-   "lang": "en",
-   "tags": [
-    "legalization",
     "breaking"
    ],
    "breaking": true
