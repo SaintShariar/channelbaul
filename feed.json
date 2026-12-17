@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:10:45Z",
- "mode": "breaking",
+ "generated": "2026-12-17T00:03:19Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -273,7 +273,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 427,
+   "views": 428,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:812628861966",
+   "id": "rss:604391833779",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:282892499654",
+   "id": "rss:403939271993",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2064,7 +2064,33 @@
    "breaking": true
   },
   {
-   "id": "rss:627482609396",
+   "id": "rss:465515433427",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
+   "url": "https://www.marijuanamoment.net/hemp-and-marijuana-industries-should-unite-to-ask-congress-to-regulate-thc-by-dose-not-by-source-op-ed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 19:39:47 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/hemp-and-marijuana-industries-should-unite-to-ask-congress-to-regulate-thc-by-dose-not-by-source-op-ed/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:780462021080",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2090,7 +2116,7 @@
    "breaking": true
   },
   {
-   "id": "rss:847576441281",
+   "id": "rss:443709228553",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2116,7 +2142,7 @@
    "breaking": true
   },
   {
-   "id": "rss:983195518970",
+   "id": "rss:661171641689",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2142,7 +2168,7 @@
    "breaking": true
   },
   {
-   "id": "rss:93509647155",
+   "id": "rss:977930682799",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2168,7 +2194,7 @@
    "breaking": true
   },
   {
-   "id": "rss:489963189578",
+   "id": "rss:294433757337",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2194,7 +2220,7 @@
    "breaking": true
   },
   {
-   "id": "rss:662280718267",
+   "id": "rss:69380090430",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2220,7 +2246,7 @@
    "breaking": true
   },
   {
-   "id": "rss:127758256655",
+   "id": "rss:129449856024",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2246,7 +2272,7 @@
    "breaking": true
   },
   {
-   "id": "rss:968187984221",
+   "id": "rss:801519533326",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2272,33 +2298,7 @@
    "breaking": true
   },
   {
-   "id": "rss:186254894331",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "North Carolina Governor’s Cannabis Council Approves Final Legalization Recommendations, Including State-Run Stores",
-   "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 18:59:42 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:205832341881",
+   "id": "rss:266926057776",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2324,7 +2324,7 @@
    "breaking": true
   },
   {
-   "id": "rss:331596304085",
+   "id": "rss:601650800363",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2350,7 +2350,7 @@
    "breaking": true
   },
   {
-   "id": "rss:233287899708",
+   "id": "rss:72844135909",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2376,7 +2376,7 @@
    "breaking": true
   },
   {
-   "id": "rss:122102198164",
+   "id": "rss:886705121598",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2401,7 +2401,7 @@
    "breaking": true
   },
   {
-   "id": "rss:738284807709",
+   "id": "rss:523481033914",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2426,7 +2426,7 @@
    "breaking": true
   },
   {
-   "id": "rss:970822124422",
+   "id": "rss:467537122299",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2451,7 +2451,7 @@
    "breaking": true
   },
   {
-   "id": "rss:701823092013",
+   "id": "rss:84889936872",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2476,7 +2476,7 @@
    "breaking": true
   },
   {
-   "id": "rss:135200137427",
+   "id": "rss:251547472065",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2501,7 +2501,7 @@
    "breaking": true
   },
   {
-   "id": "rss:413979368103",
+   "id": "rss:814370632118",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2526,7 +2526,7 @@
    "breaking": true
   },
   {
-   "id": "rss:436184195476",
+   "id": "rss:171988246412",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2551,7 +2551,7 @@
    "breaking": true
   },
   {
-   "id": "rss:218626425792",
+   "id": "rss:264432601510",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2576,7 +2576,7 @@
    "breaking": true
   },
   {
-   "id": "rss:407900145957",
+   "id": "rss:734744196578",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2611,7 +2611,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1281,
+   "views": 1285,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2651,7 +2651,7 @@
    "breaking": true
   },
   {
-   "id": "rss:344430671703",
+   "id": "rss:825679517252",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2676,7 +2676,7 @@
    "breaking": true
   },
   {
-   "id": "rss:336802314708",
+   "id": "rss:944587182605",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2701,7 +2701,7 @@
    "breaking": true
   },
   {
-   "id": "rss:522119039251",
+   "id": "rss:193047956406",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2726,7 +2726,7 @@
    "breaking": true
   },
   {
-   "id": "rss:356145720873",
+   "id": "rss:810177580841",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2746,31 +2746,6 @@
    "tags": [
     "legalization",
     "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:945965539907",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "North Carolina Gov.’s Council Approves Final Cannabis Legalization Recommendations",
-   "url": "https://ganjapreneur.com/north-carolina-gov-s-council-approves-final-cannabis-legalization-recommendations/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:22:54 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/north-carolina-gov-s-council-approves-final-cannabis-legalization-recommendations/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "red_states",
     "breaking"
    ],
    "breaking": true
@@ -2801,32 +2776,7 @@
    "breaking": true
   },
   {
-   "id": "rss:421656842412",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "New York Gov. Signs Bill Cracking Down on Cannabis Product Inversion",
-   "url": "https://ganjapreneur.com/new-york-gov-signs-bill-cracking-down-on-cannabis-product-inversion/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:23:08 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/new-york-gov-signs-bill-cracking-down-on-cannabis-product-inversion/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:377647964709",
+   "id": "rss:235286480506",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2851,32 +2801,7 @@
    "breaking": true
   },
   {
-   "id": "rss:108490169092",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "New York Judge Tosses Lawsuit Challenging State Cannabis Regulations",
-   "url": "https://ganjapreneur.com/new-york-judge-tosses-lawsuit-challenging-state-cannabis-regulations/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 05:25:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/new-york-judge-tosses-lawsuit-challenging-state-cannabis-regulations/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:345071569336",
+   "id": "rss:215311349384",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2900,7 +2825,7 @@
    "breaking": true
   },
   {
-   "id": "rss:882893289180",
+   "id": "rss:417217655685",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2924,31 +2849,7 @@
    "breaking": true
   },
   {
-   "id": "rss:183887888757",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "ACTIVE Appoints Ari Turgel as VP of Signature Design",
-   "url": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:23:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:595706323396",
+   "id": "rss:668140198675",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2982,7 +2883,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 818,
+   "views": 920,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2996,7 +2897,7 @@
    "breaking": true
   },
   {
-   "id": "rss:184383778922",
+   "id": "rss:139497515213",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3020,7 +2921,7 @@
    "breaking": true
   },
   {
-   "id": "rss:408113451186",
+   "id": "rss:583373215795",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3044,7 +2945,7 @@
    "breaking": true
   },
   {
-   "id": "rss:733028702761",
+   "id": "rss:984556036098",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3078,7 +2979,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/xdAjL-64W-M",
    "thumbnail": "https://i1.ytimg.com/vi/xdAjL-64W-M/hqdefault.jpg",
    "published": "2026-12-15T19:39:37+00:00",
-   "views": 57,
+   "views": 66,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3092,6 +2993,29 @@
    "breaking": true
   },
   {
+   "id": "rss:302108206546",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Intriguing psychology research shows you probably underestimate how often things fail, even when the math is obvious",
+   "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 00:00:36 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:mZctWlzJ1PY",
    "platform": "youtube",
    "source": "High Times",
@@ -3102,7 +3026,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/mZctWlzJ1PY",
    "thumbnail": "https://i2.ytimg.com/vi/mZctWlzJ1PY/hqdefault.jpg",
    "published": "2026-12-14T23:30:31+00:00",
-   "views": 399,
+   "views": 587,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3116,7 +3040,53 @@
    "breaking": true
   },
   {
-   "id": "rss:90783738936",
+   "id": "rss:434463489702",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "One type of evening workout may interfere with the deep sleep tied to brain waste removal",
+   "url": "https://www.psypost.org/one-type-of-evening-workout-may-interfere-with-the-deep-sleep-tied-to-brain-waste-removal/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 23:00:59 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/one-type-of-evening-workout-may-interfere-with-the-deep-sleep-tied-to-brain-waste-removal/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:66600411553",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Newer blood thinners linked to slightly slower cognitive decline in people with Alzheimer’s and atrial fibrillation",
+   "url": "https://www.psypost.org/newer-blood-thinners-linked-to-slightly-slower-cognitive-decline-in-people-with-alzheimers-and-atrial-fibrillation/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 21:00:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/newer-blood-thinners-linked-to-slightly-slower-cognitive-decline-in-people-with-alzheimers-and-atrial-fibrillation/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:610018721541",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3140,7 +3110,30 @@
    "breaking": true
   },
   {
-   "id": "rss:223533620737",
+   "id": "rss:522196893543",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Two common viruses that lie dormant near the face or spine are tied to double the dementia risk after 65, new research suggests",
+   "url": "https://www.psypost.org/two-common-viruses-that-lie-dormant-near-the-face-or-spine-are-tied-to-double-the-dementia-risk-after-65-new-research-suggests/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 20:00:57 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/two-common-viruses-that-lie-dormant-near-the-face-or-spine-are-tied-to-double-the-dementia-risk-after-65-new-research-suggests/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:550929423991",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3163,53 +3156,7 @@
    "breaking": false
   },
   {
-   "id": "rss:939194733178",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "One everyday conversational tendency showed a stronger DNA link than any other habit in a massive new sibling study",
-   "url": "https://www.psypost.org/one-everyday-conversational-tendency-showed-a-stronger-dna-link-than-any-other-habit-in-a-massive-new-sibling-study/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 17:00:51 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/one-everyday-conversational-tendency-showed-a-stronger-dna-link-than-any-other-habit-in-a-massive-new-sibling-study/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:665620290631",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Opioid use disorder linked to disrupted white matter networks in the brain, with partial recovery after abstinence",
-   "url": "https://www.psypost.org/opioid-use-disorder-linked-to-disrupted-white-matter-networks-in-the-brain-with-partial-recovery-after-abstinence/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 16:00:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/opioid-use-disorder-linked-to-disrupted-white-matter-networks-in-the-brain-with-partial-recovery-after-abstinence/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:754900947351",
+   "id": "rss:927298460831",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3233,101 +3180,7 @@
    "breaking": true
   },
   {
-   "id": "rss:849627551365",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Saffron supplements might reduce self-reported symptoms of depression and anxiety, analysis finds",
-   "url": "https://www.psypost.org/saffron-supplements-reduce-self-reported-symptoms-of-depression-and-anxiety-anal/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:00:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/saffron-supplements-reduce-self-reported-symptoms-of-depression-and-anxiety-anal/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:537974762544",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Higher estrogen over the menstrual cycle is linked to sharper working memory, though one genetic group breaks the pattern, neuroscientists find",
-   "url": "https://www.psypost.org/higher-estrogen-over-the-menstrual-cycle-is-linked-to-sharper-working-memory-though-one-genetic-group-breaks-the-pattern-neuroscientists-find/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 14:00:02 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/higher-estrogen-over-the-menstrual-cycle-is-linked-to-sharper-working-memory-though-one-genetic-group-breaks-the-pattern-neuroscientists-find/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:588617883482",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "FinCEN No Longer Requires Banks to Report Suspicious Activity Solely for Cannabis Industry Involvement",
-   "url": "https://ganjapreneur.com/fincen-no-longer-requires-banks-to-report-suspicious-activity-solely-for-cannabis-industry-involvement/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 05:26:52 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/fincen-no-longer-requires-banks-to-report-suspicious-activity-solely-for-cannabis-industry-involvement/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:656090841735",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "UNLV Lifelong Learning and Green Flower Launch Cannabis Cultivation Certificate Program",
-   "url": "https://ganjapreneur.com/unlv-lifelong-learning-and-green-flower-launch-cannabis-cultivation-certificate-program/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 05:25:01 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/unlv-lifelong-learning-and-green-flower-launch-cannabis-cultivation-certificate-program/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:461595139055",
+   "id": "rss:924597697769",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -3351,7 +3204,7 @@
    "breaking": true
   },
   {
-   "id": "rss:88804272281",
+   "id": "rss:443459651375",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3385,7 +3238,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
    "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
    "published": "2026-12-13T22:00:25+00:00",
-   "views": 915,
+   "views": 922,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -3394,6 +3247,150 @@
    "lang": "en",
    "tags": [
     "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:710919540344",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "“Faces of Ecstasy” Is a History of Pressed Pills as Pop Art",
+   "url": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 13:33:30 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/faces-of-ecstasy-is-a-history-of-pressed-pills-as-pop-art/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:10D4bKoXCzI",
+   "platform": "youtube",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises...",
+   "url": "https://www.youtube.com/watch?v=10D4bKoXCzI",
+   "embed": "https://www.youtube-nocookie.com/embed/10D4bKoXCzI",
+   "thumbnail": "https://i2.ytimg.com/vi/10D4bKoXCzI/hqdefault.jpg",
+   "published": "2026-12-14T11:31:38+00:00",
+   "views": 19,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:386572682386",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
+   "url": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-14T11:27:39Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:378784142748",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "How to Make Ganja Gingerbread Christmas Cookies",
+   "url": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sun, 13 Dec 2026 12:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/ganja-gingerbread-christmas-cookies/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:fBrWMTaIR3Q",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
+   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
+   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
+   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
+   "published": "2026-12-12T14:00:19+00:00",
+   "views": 348,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:555557198418",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "African Union Adopts New Drug Strategy Behind Closed Doors",
+   "url": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 15 Dec 2026 01:28:26 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/african-union-adopts-new-drug-strategy-behind-closed-doors/",
+   "lang": "en",
+   "tags": [
+    "legalization",
     "breaking"
    ],
    "breaking": true
