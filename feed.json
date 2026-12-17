@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T12:59:32Z",
- "mode": "full",
+ "generated": "2026-12-17T18:05:46Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,22 +2010,22 @@
    "breaking": false
   },
   {
-   "id": "rss:37210913972",
+   "id": "rss:883295217303",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "DeSantis Says ‘My Guys Are Looking At’ Federal Hemp THC Ban But Won’t Commit To Acting In Florida Before Leaving Office",
-   "url": "https://www.marijuanamoment.net/desantis-says-my-guys-are-looking-at-federal-hemp-thc-ban-but-wont-commit-to-acting-in-florida-before-leaving-office/",
+   "title": "Florida Hemp Businesses Sue State Agriculture Officials Over Plan To Enforce Federal THC Product Ban",
+   "url": "https://www.marijuanamoment.net/florida-hemp-businesses-sue-state-agriculture-officials-over-plan-to-enforce-federal-thc-product-ban/",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 16:04:25 +0000",
+   "published": "Thu, 17 Dec 2026 16:38:03 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/desantis-says-my-guys-are-looking-at-federal-hemp-thc-ban-but-wont-commit-to-acting-in-florida-before-leaving-office/",
+   "permalink": "https://www.marijuanamoment.net/florida-hemp-businesses-sue-state-agriculture-officials-over-plan-to-enforce-federal-thc-product-ban/",
    "lang": "en",
    "tags": [
     "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:298033090911",
+   "id": "rss:218757247443",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2063,7 +2063,7 @@
    "breaking": true
   },
   {
-   "id": "rss:38246139832",
+   "id": "rss:281242917934",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2089,7 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:685828198402",
+   "id": "rss:263877034819",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2115,33 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:288829158470",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Anti-Cannabis Congressman Says Adults Who Want THC Should Buy ‘Highly Regulated’ Marijuana Instead Of Hemp",
-   "url": "https://www.marijuanamoment.net/anti-cannabis-congressman-says-adults-who-want-thc-should-buy-highly-regulated-marijuana-instead-of-hemp/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 13:29:27 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/anti-cannabis-congressman-says-adults-who-want-thc-should-buy-highly-regulated-marijuana-instead-of-hemp/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:704164524230",
+   "id": "rss:574195026892",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2167,7 +2141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:876662870949",
+   "id": "rss:805196835159",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2193,7 +2167,7 @@
    "breaking": true
   },
   {
-   "id": "rss:837559160175",
+   "id": "rss:305479523300",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2219,22 +2193,22 @@
    "breaking": true
   },
   {
-   "id": "rss:29180539948",
+   "id": "rss:19744432142",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "South Carolina GOP Senator Files Medical Marijuana Bill For 2027, Citing State Officials’ Inaction Following Federal Rescheduling",
-   "url": "https://www.marijuanamoment.net/south-carolina-gop-senator-files-medical-marijuana-bill-for-2027-citing-state-officials-inaction-following-federal-rescheduling/",
+   "title": "New North Carolina House Speaker Wants Marijuana Industry Open To All Farmers, Saying Legalization Bill Could Come Next Summer",
+   "url": "https://www.marijuanamoment.net/new-north-carolina-house-speaker-wants-marijuana-industry-open-to-all-farmers-saying-legalization-bill-could-come-next-summer/",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:09:35 +0000",
+   "published": "Thu, 17 Dec 2026 16:08:41 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/south-carolina-gop-senator-files-medical-marijuana-bill-for-2027-citing-state-officials-inaction-following-federal-rescheduling/",
+   "permalink": "https://www.marijuanamoment.net/new-north-carolina-house-speaker-wants-marijuana-industry-open-to-all-farmers-saying-legalization-bill-could-come-next-summer/",
    "lang": "en",
    "tags": [
     "legalization",
@@ -2245,59 +2219,33 @@
    "breaking": true
   },
   {
-   "id": "rss:256932859016",
+   "id": "rss:258680861303",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Top Iowa GOP Lawmakers Are Skeptical Of New Democratic Governor’s Marijuana Legalization Plan",
-   "url": "https://www.marijuanamoment.net/top-iowa-gop-lawmakers-are-skeptical-of-new-democratic-governors-marijuana-legalization-plan/",
+   "title": "Indiana Attorney General Says He Won’t Let Governor ‘Sell Out Our Kids’ Over Hemp Products, Leaving Door Open To Primary Challenge",
+   "url": "https://www.marijuanamoment.net/indiana-attorney-general-says-he-wont-let-governor-sell-out-our-kids-over-hemp-products-leaving-door-open-to-primary-challenge/",
    "embed": "",
    "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 14:03:51 +0000",
+   "published": "Thu, 17 Dec 2026 13:35:28 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/top-iowa-gop-lawmakers-are-skeptical-of-new-democratic-governors-marijuana-legalization-plan/",
+   "permalink": "https://www.marijuanamoment.net/indiana-attorney-general-says-he-wont-let-governor-sell-out-our-kids-over-hemp-products-leaving-door-open-to-primary-challenge/",
    "lang": "en",
    "tags": [
     "legalization",
-    "cannabis",
+    "hemp",
     "red_states",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:851445874321",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "North Carolina Governor Says State Can’t Keep ‘Putting Our Heads In The Sand’ On Marijuana As Council Finalizes Legalization Plan",
-   "url": "https://www.marijuanamoment.net/north-carolina-governor-says-state-cant-keep-putting-our-heads-in-the-sand-on-marijuana-as-council-finalizes-legalization-plan/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 12:41:04 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/north-carolina-governor-says-state-cant-keep-putting-our-heads-in-the-sand-on-marijuana-as-council-finalizes-legalization-plan/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:220172918361",
+   "id": "rss:783631618257",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2323,7 +2271,7 @@
    "breaking": true
   },
   {
-   "id": "rss:139950493687",
+   "id": "rss:729418911264",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2349,7 +2297,7 @@
    "breaking": true
   },
   {
-   "id": "rss:46111827484",
+   "id": "rss:850339254943",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2375,7 +2323,32 @@
    "breaking": true
   },
   {
-   "id": "rss:439425990071",
+   "id": "rss:511372475674",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Feds Banned Hemp THC. What Happens If Everyone Just Ignores Them?",
+   "url": "https://hightimes.com/opinion/feds-banned-hemp-thc-states-ignore-civil-disobedience/?utm_source=rss&utm_medium=rss&utm_campaign=feds-banned-hemp-thc-states-ignore-civil-disobedience",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 17:17:26 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/opinion/feds-banned-hemp-thc-states-ignore-civil-disobedience/?utm_source=rss&utm_medium=rss&utm_campaign=feds-banned-hemp-thc-states-ignore-civil-disobedience",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:117295944647",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2400,7 +2373,58 @@
    "breaking": true
   },
   {
-   "id": "rss:173116133062",
+   "id": "rss:904637195740",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Michigan Lawmakers Pass Bill To Create Marijuana Testing Reference Lab",
+   "url": "https://www.marijuanamoment.net/michigan-lawmakers-pass-bill-to-create-marijuana-testing-reference-lab/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 15:21:56 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/michigan-lawmakers-pass-bill-to-create-marijuana-testing-reference-lab/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:792780123553",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Legalizing Marijuana Doesn’t Increase Asthma Diagnoses But Is Tied To Fewer Prescriptions For Drugs To It, Federally Funded Study Shows",
+   "url": "https://www.marijuanamoment.net/legalizing-marijuana-doesnt-increase-asthma-diagnoses-but-is-tied-to-fewer-prescriptions-for-drugs-to-it-federally-funded-study-shows/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 15:07:16 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/legalizing-marijuana-doesnt-increase-asthma-diagnoses-but-is-tied-to-fewer-prescriptions-for-drugs-to-it-federally-funded-study-shows/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:768222898597",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2425,31 +2449,7 @@
    "breaking": true
   },
   {
-   "id": "rss:19419640469",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Researchers test the psychological effects of consumer-level CBD doses",
-   "url": "https://www.psypost.org/a-200-milligram-dose-of-cbd-produces-mild-pleasant-effects-in-healthy-adults/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 01:00:58 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/a-200-milligram-dose-of-cbd-produces-mild-pleasant-effects-in-healthy-adults/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "cannabis"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:190434397630",
+   "id": "rss:528551437407",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2474,7 +2474,7 @@
    "breaking": true
   },
   {
-   "id": "rss:675244133868",
+   "id": "rss:821397456745",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2499,32 +2499,7 @@
    "breaking": true
   },
   {
-   "id": "rss:792647940225",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Is the Hemp THC You Already Bought Illegal Now? Here’s What a Lawyer Says",
-   "url": "https://hightimes.com/news/hemp-thc-bought-before-ban-legal-hoban/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-thc-bought-before-ban-legal-hoban",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 19:58:05 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/hemp-thc-bought-before-ban-legal-hoban/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-thc-bought-before-ban-legal-hoban",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:688494522398",
+   "id": "rss:5361252212",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2549,7 +2524,7 @@
    "breaking": true
   },
   {
-   "id": "rss:827842303654",
+   "id": "rss:231757071122",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2574,7 +2549,7 @@
    "breaking": true
   },
   {
-   "id": "rss:460318508136",
+   "id": "rss:175952460275",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2599,7 +2574,7 @@
    "breaking": true
   },
   {
-   "id": "rss:155545741330",
+   "id": "rss:478091874402",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2624,7 +2599,7 @@
    "breaking": true
   },
   {
-   "id": "rss:924835345126",
+   "id": "rss:618756758455",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2649,7 +2624,7 @@
    "breaking": true
   },
   {
-   "id": "rss:259853952461",
+   "id": "rss:104561992088",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2665,6 +2640,106 @@
    "vertical": false,
    "author": "NORML News",
    "permalink": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:qLJYhUPyy34",
+   "platform": "youtube",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "What Is THC?",
+   "url": "https://www.youtube.com/watch?v=qLJYhUPyy34",
+   "embed": "https://www.youtube-nocookie.com/embed/qLJYhUPyy34",
+   "thumbnail": "https://i2.ytimg.com/vi/qLJYhUPyy34/hqdefault.jpg",
+   "published": "2023-12-23T00:05:24+00:00",
+   "views": 19,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:996069304682",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "Giving Tuesday: Twice the Impact for Cannabis Freedom in 2027",
+   "url": "https://norml.org/blog/2026/12/01/giving-tuesday-twice-the-impact-for-cannabis-freedom-in-2027/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Tue, 01 Dec 2026 05:00:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/12/01/giving-tuesday-twice-the-impact-for-cannabis-freedom-in-2027/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:490005116186",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "We’re Thankful for Everyone Who Keeps Marijuana Legalization Moving Forward",
+   "url": "https://norml.org/blog/2026/11/26/were-thankful-for-everyone-who-keeps-marijuana-legalization-moving-forward/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 26 Nov 2026 05:00:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/11/26/were-thankful-for-everyone-who-keeps-marijuana-legalization-moving-forward/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:482956254142",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "NORML Op-Ed: As More States Regulate Cannabis, Teen Use Has Never Been Lower",
+   "url": "https://norml.org/blog/2026/11/16/norml-op-ed-as-more-states-regulate-cannabis-teen-use-has-never-been-lower/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 16 Nov 2026 20:35:19 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/11/16/norml-op-ed-as-more-states-regulate-cannabis-teen-use-has-never-been-lower/",
    "lang": "en",
    "tags": [
     "legalization",
@@ -2699,107 +2774,7 @@
    "breaking": true
   },
   {
-   "id": "yt:qLJYhUPyy34",
-   "platform": "youtube",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "What Is THC?",
-   "url": "https://www.youtube.com/watch?v=qLJYhUPyy34",
-   "embed": "https://www.youtube-nocookie.com/embed/qLJYhUPyy34",
-   "thumbnail": "https://i2.ytimg.com/vi/qLJYhUPyy34/hqdefault.jpg",
-   "published": "2023-12-23T00:05:24+00:00",
-   "views": 19,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:627507523358",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "Giving Tuesday: Twice the Impact for Cannabis Freedom in 2027",
-   "url": "https://norml.org/blog/2026/12/01/giving-tuesday-twice-the-impact-for-cannabis-freedom-in-2027/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 01 Dec 2026 05:00:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/12/01/giving-tuesday-twice-the-impact-for-cannabis-freedom-in-2027/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:692553291740",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "We’re Thankful for Everyone Who Keeps Marijuana Legalization Moving Forward",
-   "url": "https://norml.org/blog/2026/11/26/were-thankful-for-everyone-who-keeps-marijuana-legalization-moving-forward/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 26 Nov 2026 05:00:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/11/26/were-thankful-for-everyone-who-keeps-marijuana-legalization-moving-forward/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:665305638463",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "NORML Op-Ed: As More States Regulate Cannabis, Teen Use Has Never Been Lower",
-   "url": "https://norml.org/blog/2026/11/16/norml-op-ed-as-more-states-regulate-cannabis-teen-use-has-never-been-lower/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 16 Nov 2026 20:35:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/11/16/norml-op-ed-as-more-states-regulate-cannabis-teen-use-has-never-been-lower/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:715719429359",
+   "id": "rss:88345637300",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2824,7 +2799,7 @@
    "breaking": true
   },
   {
-   "id": "rss:935730467654",
+   "id": "rss:469454088257",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2849,7 +2824,7 @@
    "breaking": true
   },
   {
-   "id": "rss:369083576991",
+   "id": "rss:348511694235",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2874,7 +2849,7 @@
    "breaking": true
   },
   {
-   "id": "rss:428552789062",
+   "id": "rss:484751051834",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2924,7 +2899,7 @@
    "breaking": true
   },
   {
-   "id": "rss:418893902842",
+   "id": "rss:105845021029",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2949,7 +2924,7 @@
    "breaking": true
   },
   {
-   "id": "rss:92284587351",
+   "id": "rss:200274569278",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2974,7 +2949,103 @@
    "breaking": true
   },
   {
-   "id": "rss:404015517901",
+   "id": "rss:163033493640",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Spain Is Flooded With Cocaine: Narco-Subs and a Wholesale Price Collapse",
+   "url": "https://hightimes.com/news/world/spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse/?utm_source=rss&utm_medium=rss&utm_campaign=spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 17:26:30 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/world/spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse/?utm_source=rss&utm_medium=rss&utm_campaign=spain-is-flooded-with-cocaine-narco-subs-and-a-wholesale-price-collapse",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:532049373439",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "DeSantis Just Made the Best Case for Legal Weed. He Didn’t Mean To.",
+   "url": "https://hightimes.com/opinion/desantis-hemp-ban-legal-weed-hirsh-jain/?utm_source=rss&utm_medium=rss&utm_campaign=desantis-hemp-ban-legal-weed-hirsh-jain",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 15:26:46 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/opinion/desantis-hemp-ban-legal-weed-hirsh-jain/?utm_source=rss&utm_medium=rss&utm_campaign=desantis-hemp-ban-legal-weed-hirsh-jain",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:328643939127",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Weed Got Cheaper on the East Coast in 2026, Exclusive High Times Data Shows: Here’s Where Prices Fell Most",
+   "url": "https://hightimes.com/business/weed-prices-east-coast-2026-htmq/?utm_source=rss&utm_medium=rss&utm_campaign=weed-prices-east-coast-2026-htmq",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/business/weed-prices-east-coast-2026-htmq/?utm_source=rss&utm_medium=rss&utm_campaign=weed-prices-east-coast-2026-htmq",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:100297849152",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Jeeter’s in the Mother F*#@%!& House",
+   "url": "https://cannabisnow.com/jeeter-live-mjbizcon/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 18:02:49 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/jeeter-live-mjbizcon/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:270042269544",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2998,7 +3069,7 @@
    "breaking": true
   },
   {
-   "id": "rss:383749293580",
+   "id": "rss:635114602339",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3022,7 +3093,7 @@
    "breaking": true
   },
   {
-   "id": "rss:215140563585",
+   "id": "rss:427295392553",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3046,7 +3117,7 @@
    "breaking": true
   },
   {
-   "id": "rss:165601651839",
+   "id": "rss:36767119735",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3070,7 +3141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:296466597163",
+   "id": "rss:335536866708",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3104,7 +3175,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 1025,
+   "views": 1055,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3118,7 +3189,30 @@
    "breaking": true
   },
   {
-   "id": "rss:654567441554",
+   "id": "rss:832562630129",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Fear conditioning damage reversed by psilocybin in animal model",
+   "url": "https://www.psypost.org/psilocybin-reduces-fear-memory-in-mice-by-altering-brain-structure/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 18:00:56 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psilocybin-reduces-fear-memory-in-mice-by-altering-brain-structure/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:581597669858",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3142,7 +3236,7 @@
    "breaking": true
   },
   {
-   "id": "rss:803032726431",
+   "id": "rss:869342449526",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3166,46 +3260,22 @@
    "breaking": true
   },
   {
-   "id": "rss:523452557893",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Latino Power 100: The Growers, Founders, Doctors and Activists Shaping Cannabis Around the World",
-   "url": "https://hightimes.com/culture/latino-power-100-cannabis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=latino-power-100-cannabis-2026",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 14:09:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/latino-power-100-cannabis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=latino-power-100-cannabis-2026",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:110056619040",
+   "id": "rss:437164799492",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
    "own": false,
-   "title": "Nudging a shy child past their comfort zone isn’t automatically harmful — psychology says the real divide between encouragement and pressure comes down to choice and warmth",
-   "url": "https://www.psypost.org/nudging-a-shy-child-past-their-comfort-zone-isnt-automatically-harmful-psychology-says-the-real-divide-between-encouragement-and-pressure-comes-down-to-choice-and-warmth/",
+   "title": "Does Donald Trump have dementia?",
+   "url": "https://www.psypost.org/does-donald-trump-have-dementia/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 12:00:58 +0000",
+   "published": "Thu, 17 Dec 2026 17:00:37 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "PsyPost",
-   "permalink": "https://www.psypost.org/nudging-a-shy-child-past-their-comfort-zone-isnt-automatically-harmful-psychology-says-the-real-divide-between-encouragement-and-pressure-comes-down-to-choice-and-warmth/",
+   "permalink": "https://www.psypost.org/does-donald-trump-have-dementia/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -3213,22 +3283,68 @@
    "breaking": false
   },
   {
-   "id": "rss:809506242512",
+   "id": "rss:314876931597",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
    "own": false,
-   "title": "Childhood sadness isn’t always a phase kids simply outgrow—it’s linked to less satisfying adult romance, psychologists find",
-   "url": "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
+   "title": "Teens who play music lean slightly further left as adults, and psychologists point to a specific personality trait",
+   "url": "https://www.psypost.org/teens-who-play-music-lean-slightly-further-left-as-adults-and-psychologists-point-to-a-specific-personality-trait/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 11:00:58 +0000",
+   "published": "Thu, 17 Dec 2026 16:00:12 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "PsyPost",
-   "permalink": "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
+   "permalink": "https://www.psypost.org/teens-who-play-music-lean-slightly-further-left-as-adults-and-psychologists-point-to-a-specific-personality-trait/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:289506229580",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Even one caffeinated drink a week linked to subtle brain structure differences in 9- to 11-year-olds",
+   "url": "https://www.psypost.org/even-one-caffeinated-drink-a-week-linked-to-subtle-brain-structure-differences-in-9-to-11-year-olds/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 15:00:06 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/even-one-caffeinated-drink-a-week-linked-to-subtle-brain-structure-differences-in-9-to-11-year-olds/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:110261223725",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says when parents tell kids to clean their plates, it isn’t harmless coaxing — it tends to dull the signal that matters most",
+   "url": "https://www.psypost.org/psychology-says-when-parents-tell-kids-to-clean-their-plates-it-isnt-harmless-coaxing-it-tends-to-dull-the-signal-that-matters-most/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 14:00:04 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-when-parents-tell-kids-to-clean-their-plates-it-isnt-harmless-coaxing-it-tends-to-dull-the-signal-that-matters-most/",
    "lang": "en",
    "tags": [
     "psychedelics"
@@ -3246,7 +3362,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/xdAjL-64W-M",
    "thumbnail": "https://i1.ytimg.com/vi/xdAjL-64W-M/hqdefault.jpg",
    "published": "2026-12-15T19:39:37+00:00",
-   "views": 96,
+   "views": 98,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3260,29 +3376,6 @@
    "breaking": true
   },
   {
-   "id": "rss:276884479607",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Intriguing psychology research shows you probably underestimate how often things fail, even when the math is obvious",
-   "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 00:00:36 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:mZctWlzJ1PY",
    "platform": "youtube",
    "source": "High Times",
@@ -3293,107 +3386,12 @@
    "embed": "https://www.youtube-nocookie.com/embed/mZctWlzJ1PY",
    "thumbnail": "https://i2.ytimg.com/vi/mZctWlzJ1PY/hqdefault.jpg",
    "published": "2026-12-14T23:30:31+00:00",
-   "views": 678,
+   "views": 685,
    "score": null,
    "comments": null,
    "vertical": true,
    "author": "High Times",
    "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:30955337908",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "One type of evening workout may interfere with the deep sleep tied to brain waste removal",
-   "url": "https://www.psypost.org/one-type-of-evening-workout-may-interfere-with-the-deep-sleep-tied-to-brain-waste-removal/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 23:00:59 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/one-type-of-evening-workout-may-interfere-with-the-deep-sleep-tied-to-brain-waste-removal/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:217833246656",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Smoked Weed and Drank Beer? You Might Be a Mosquito Magnet",
-   "url": "https://hightimes.com/health/smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet/?utm_source=rss&utm_medium=rss&utm_campaign=smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 20:42:38 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/health/smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet/?utm_source=rss&utm_medium=rss&utm_campaign=smoked-weed-and-drank-beer-you-might-be-a-mosquito-magnet",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:123032046904",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The First Black Hippie? The Wild Life of White Panther Hiawatha Bailey",
-   "url": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 15:25:25 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/culture/hiawatha-bailey-first-black-hippie-white-panther/?utm_source=rss&utm_medium=rss&utm_campaign=hiawatha-bailey-first-black-hippie-white-panther",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:439900369034",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Broadway’s ‘Wanted’ Teams Up With Times Square Dispensary The Daily Green",
-   "url": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Mon, 14 Dec 2026 16:42:51 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
    "lang": "en",
    "tags": [
     "cannabis",
