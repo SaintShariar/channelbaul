@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T05:49:21Z",
- "mode": "full",
+ "generated": "2026-12-17T11:17:31Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:606497386860",
+   "id": "rss:529396340166",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,34 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:235850565487",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Missouri Ban On Hemp THC Drinks Takes Effect, But New Bill Would Legalize And Regulate Them Like Alcohol",
-   "url": "https://www.marijuanamoment.net/missouri-ban-on-hemp-thc-drinks-takes-effect-but-new-bill-would-legalize-and-regulate-them-like-alcohol/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 21:52:59 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/missouri-ban-on-hemp-thc-drinks-takes-effect-but-new-bill-would-legalize-and-regulate-them-like-alcohol/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:722644144334",
+   "id": "rss:740815295618",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2090,7 +2063,7 @@
    "breaking": true
   },
   {
-   "id": "rss:546135221893",
+   "id": "rss:609387089278",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2116,7 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:610032430534",
+   "id": "rss:388661071599",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2142,7 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:906099836276",
+   "id": "rss:590792898798",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2168,7 +2141,7 @@
    "breaking": true
   },
   {
-   "id": "rss:99496017012",
+   "id": "rss:848237829308",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2194,7 +2167,7 @@
    "breaking": true
   },
   {
-   "id": "rss:824919739487",
+   "id": "rss:511943222671",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2220,7 +2193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:348518429977",
+   "id": "rss:259605996036",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2246,7 +2219,7 @@
    "breaking": true
   },
   {
-   "id": "rss:684682606427",
+   "id": "rss:83180224658",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2272,7 +2245,7 @@
    "breaking": true
   },
   {
-   "id": "rss:736596579834",
+   "id": "rss:238573276561",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2298,7 +2271,7 @@
    "breaking": true
   },
   {
-   "id": "rss:358911822402",
+   "id": "rss:634960999800",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2324,7 +2297,7 @@
    "breaking": true
   },
   {
-   "id": "rss:642905391198",
+   "id": "rss:557219936083",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2350,7 +2323,32 @@
    "breaking": true
   },
   {
-   "id": "rss:294330718983",
+   "id": "rss:244825784088",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Anti-cannabis congressman talks benefits of legal regulation (Newsletter: December 17, 2026)",
+   "url": "https://www.marijuanamoment.net/anti-cannabis-congressman-talks-benefits-of-legal-regulation-newsletter-december-17-2026/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 11:10:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/anti-cannabis-congressman-talks-benefits-of-legal-regulation-newsletter-december-17-2026/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:923955903162",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2374,7 +2372,7 @@
    "breaking": false
   },
   {
-   "id": "rss:288092277219",
+   "id": "rss:628824660937",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2399,7 +2397,32 @@
    "breaking": true
   },
   {
-   "id": "rss:159051647652",
+   "id": "rss:274735585668",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Prop 215 Turns 30",
+   "url": "https://cannabisnow.com/happy-30th-to-californias-prop-215/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 09:16:13 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/happy-30th-to-californias-prop-215/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:584554484996",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2424,7 +2447,7 @@
    "breaking": true
   },
   {
-   "id": "rss:15003526975",
+   "id": "rss:494141645325",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2449,7 +2472,7 @@
    "breaking": true
   },
   {
-   "id": "rss:886706590761",
+   "id": "rss:821690260070",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2474,7 +2497,7 @@
    "breaking": true
   },
   {
-   "id": "rss:470154920732",
+   "id": "rss:559712959935",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2499,7 +2522,7 @@
    "breaking": true
   },
   {
-   "id": "rss:183687704281",
+   "id": "rss:319400308168",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2524,7 +2547,7 @@
    "breaking": true
   },
   {
-   "id": "rss:881188714959",
+   "id": "rss:531592277799",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2544,6 +2567,31 @@
    "tags": [
     "legalization",
     "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:uWQBqpIOKZk",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Chile’s Medical Cannabis Crisis: What Javier Hasse Saw Coming",
+   "url": "https://www.youtube.com/shorts/uWQBqpIOKZk",
+   "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
+   "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
+   "published": "2026-12-07T22:00:27+00:00",
+   "views": 1286,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
     "breaking"
    ],
    "breaking": true
@@ -2574,7 +2622,7 @@
    "breaking": true
   },
   {
-   "id": "rss:761942246462",
+   "id": "rss:371915380630",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2599,7 +2647,7 @@
    "breaking": true
   },
   {
-   "id": "rss:582547501922",
+   "id": "rss:38824633079",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2624,7 +2672,7 @@
    "breaking": true
   },
   {
-   "id": "rss:884019037035",
+   "id": "rss:624186651643",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2649,7 +2697,7 @@
    "breaking": true
   },
   {
-   "id": "rss:342418916663",
+   "id": "rss:27647241426",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2674,7 +2722,57 @@
    "breaking": true
   },
   {
-   "id": "rss:293506177278",
+   "id": "rss:941196471334",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Missouri Awards New Seed-to-Sale Contract to GrowerIQ",
+   "url": "https://ganjapreneur.com/missouri-awards-new-seed-to-sale-contract-to-groweriq/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 05:55:04 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/missouri-awards-new-seed-to-sale-contract-to-groweriq/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:871548363709",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Nebraska AG Approves Cannabis Regulatory Changes",
+   "url": "https://ganjapreneur.com/nebraska-ag-approves-cannabis-regulatory-changes/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 05:54:05 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/nebraska-ag-approves-cannabis-regulatory-changes/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:125384179160",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2724,7 +2822,7 @@
    "breaking": true
   },
   {
-   "id": "rss:442818686037",
+   "id": "rss:525998448751",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2749,7 +2847,7 @@
    "breaking": true
   },
   {
-   "id": "rss:902257853089",
+   "id": "rss:660743600776",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2774,32 +2872,31 @@
    "breaking": true
   },
   {
-   "id": "rss:731053505464",
+   "id": "rss:174914249773",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
    "own": false,
-   "title": "New York Judge Tosses Lawsuit Challenging State Cannabis Regulations",
-   "url": "https://ganjapreneur.com/new-york-judge-tosses-lawsuit-challenging-state-cannabis-regulations/",
+   "title": "Former NCAA Basketball Player Released from Indonesian Custody after 2025 Arrest for Cannabis Gummies",
+   "url": "https://ganjapreneur.com/former-ncaa-basketball-player-released-from-indonesian-custody-after-2025-arrest-for-cannabis-gummies/",
    "embed": "",
    "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 05:25:12 +0000",
+   "published": "Thu, 17 Dec 2026 05:50:47 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/new-york-judge-tosses-lawsuit-challenging-state-cannabis-regulations/",
+   "permalink": "https://ganjapreneur.com/former-ncaa-basketball-player-released-from-indonesian-custody-after-2025-arrest-for-cannabis-gummies/",
    "lang": "en",
    "tags": [
     "cannabis",
-    "usa",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:959757841556",
+   "id": "rss:265312965705",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2823,6 +2920,53 @@
    "breaking": true
   },
   {
+   "id": "yt:p5q89FI8zew",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Hurricane Wisdom Faces the Ultimate Cannabis Dilemma | Spitfire with Shirley Ju",
+   "url": "https://www.youtube.com/watch?v=p5q89FI8zew",
+   "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
+   "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
+   "published": "2026-12-15T21:00:01+00:00",
+   "views": 1014,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:85935387478",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Childhood sadness isn’t always a phase kids simply outgrow—it’s linked to less satisfying adult romance, psychologists find",
+   "url": "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 11:00:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
    "id": "yt:xdAjL-64W-M",
    "platform": "youtube",
    "source": "The Cannabist",
@@ -2833,7 +2977,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/xdAjL-64W-M",
    "thumbnail": "https://i1.ytimg.com/vi/xdAjL-64W-M/hqdefault.jpg",
    "published": "2026-12-15T19:39:37+00:00",
-   "views": 86,
+   "views": 96,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2847,7 +2991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:348632335901",
+   "id": "rss:534511245208",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2870,7 +3014,31 @@
    "breaking": false
   },
   {
-   "id": "rss:507507155639",
+   "id": "yt:mZctWlzJ1PY",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "What Was Cannabis Legalization Really About?",
+   "url": "https://www.youtube.com/shorts/mZctWlzJ1PY",
+   "embed": "https://www.youtube-nocookie.com/embed/mZctWlzJ1PY",
+   "thumbnail": "https://i2.ytimg.com/vi/mZctWlzJ1PY/hqdefault.jpg",
+   "published": "2026-12-14T23:30:31+00:00",
+   "views": 678,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:167805971115",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2893,7 +3061,7 @@
    "breaking": false
   },
   {
-   "id": "rss:108886470130",
+   "id": "rss:11655627329",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -2916,78 +3084,7 @@
    "breaking": false
   },
   {
-   "id": "rss:716179029413",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Two common viruses that lie dormant near the face or spine are tied to double the dementia risk after 65, new research suggests",
-   "url": "https://www.psypost.org/two-common-viruses-that-lie-dormant-near-the-face-or-spine-are-tied-to-double-the-dementia-risk-after-65-new-research-suggests/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 20:00:57 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/two-common-viruses-that-lie-dormant-near-the-face-or-spine-are-tied-to-double-the-dementia-risk-after-65-new-research-suggests/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:90089710494",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "FinCEN No Longer Requires Banks to Report Suspicious Activity Solely for Cannabis Industry Involvement",
-   "url": "https://ganjapreneur.com/fincen-no-longer-requires-banks-to-report-suspicious-activity-solely-for-cannabis-industry-involvement/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 05:26:52 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/fincen-no-longer-requires-banks-to-report-suspicious-activity-solely-for-cannabis-industry-involvement/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:641358173030",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "UNLV Lifelong Learning and Green Flower Launch Cannabis Cultivation Certificate Program",
-   "url": "https://ganjapreneur.com/unlv-lifelong-learning-and-green-flower-launch-cannabis-cultivation-certificate-program/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 05:25:01 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/unlv-lifelong-learning-and-green-flower-launch-cannabis-cultivation-certificate-program/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:270046585981",
+   "id": "rss:598821706629",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -3011,7 +3108,7 @@
    "breaking": true
   },
   {
-   "id": "rss:386699069925",
+   "id": "rss:233175936254",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3027,6 +3124,55 @@
    "vertical": false,
    "author": "Cannabis Now",
    "permalink": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:570239775063",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "Drugs and Disability in the US: Locked Out of Support",
+   "url": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 01:50:40 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "usa",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:RUf-2OJAJq0",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Role of Mindset in Cannabis Cultivation",
+   "url": "https://www.youtube.com/shorts/RUf-2OJAJq0",
+   "embed": "https://www.youtube-nocookie.com/embed/RUf-2OJAJq0",
+   "thumbnail": "https://i3.ytimg.com/vi/RUf-2OJAJq0/hqdefault.jpg",
+   "published": "2026-12-13T22:00:25+00:00",
+   "views": 959,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
    "lang": "en",
    "tags": [
     "cannabis",
@@ -3059,7 +3205,7 @@
    "breaking": true
   },
   {
-   "id": "rss:438474446593",
+   "id": "rss:667910044991",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3083,7 +3229,7 @@
    "breaking": true
   },
   {
-   "id": "rss:188102172445",
+   "id": "rss:703318240025",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3107,7 +3253,31 @@
    "breaking": true
   },
   {
-   "id": "rss:804902628423",
+   "id": "yt:fBrWMTaIR3Q",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Cannabis Club, New Office? — Mavi at The Keeper 🌿 | Cloud Atlas Ep. 17 — Barcelona",
+   "url": "https://www.youtube.com/shorts/fBrWMTaIR3Q",
+   "embed": "https://www.youtube-nocookie.com/embed/fBrWMTaIR3Q",
+   "thumbnail": "https://i3.ytimg.com/vi/fBrWMTaIR3Q/hqdefault.jpg",
+   "published": "2026-12-12T14:00:19+00:00",
+   "views": 351,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:611343355554",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -3131,7 +3301,7 @@
    "breaking": true
   },
   {
-   "id": "rss:608598112112",
+   "id": "rss:342467108433",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3155,7 +3325,55 @@
    "breaking": true
   },
   {
-   "id": "rss:105914642401",
+   "id": "yt:G3aqqPDMivU",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "You Know You Want One 😉🎄 | Limited-Edition Cannabis Christmas Tree",
+   "url": "https://www.youtube.com/shorts/G3aqqPDMivU",
+   "embed": "https://www.youtube-nocookie.com/embed/G3aqqPDMivU",
+   "thumbnail": "https://i4.ytimg.com/vi/G3aqqPDMivU/hqdefault.jpg",
+   "published": "2026-12-11T14:00:25+00:00",
+   "views": 744,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "yt:50veao4h7GQ",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Tommy Chong — From Cannabis Comedy to Criminalization | Planted with Sara Payan",
+   "url": "https://www.youtube.com/watch?v=50veao4h7GQ",
+   "embed": "https://www.youtube-nocookie.com/embed/50veao4h7GQ",
+   "thumbnail": "https://i2.ytimg.com/vi/50veao4h7GQ/hqdefault.jpg",
+   "published": "2026-12-10T21:00:22+00:00",
+   "views": 1663,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:827793811763",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3171,227 +3389,6 @@
    "vertical": false,
    "author": "Cannabis Now",
    "permalink": "https://cannabisnow.com/igniteit-dc-cannabis-policy-summit-2026/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:43479264586",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Q2 2026: Oregon Psilocybin Services Update",
-   "url": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-12-10T14:01:52Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:545867274171",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The 2026 Cannabis Now Holiday Gift Guide",
-   "url": "https://cannabisnow.com/cannabis-holiday-gift-guide-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 09 Dec 2026 23:40:06 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/cannabis-holiday-gift-guide-2026/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:Dj8UUWWsV70",
-   "platform": "youtube",
-   "source": "Third Wave",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "How Close Are We to Legal Psychedelic Therapy? w Lynn Marie Morski, MD| Psychedelic Medicine Podcast",
-   "url": "https://www.youtube.com/watch?v=Dj8UUWWsV70",
-   "embed": "https://www.youtube-nocookie.com/embed/Dj8UUWWsV70",
-   "thumbnail": "https://i1.ytimg.com/vi/Dj8UUWWsV70/hqdefault.jpg",
-   "published": "2026-12-10T08:00:30+00:00",
-   "views": 88,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Third Wave",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:LnpUtFxuHus",
-   "platform": "youtube",
-   "source": "The Cannabist",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Broncos dominate Dolphins + Jamar Cain's legacy and AFC playoff picture",
-   "url": "https://www.youtube.com/watch?v=LnpUtFxuHus",
-   "embed": "https://www.youtube-nocookie.com/embed/LnpUtFxuHus",
-   "thumbnail": "https://i1.ytimg.com/vi/LnpUtFxuHus/hqdefault.jpg",
-   "published": "2026-12-09T19:18:05+00:00",
-   "views": 83,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "The Cannabist",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:J5a8MpyEek8",
-   "platform": "youtube",
-   "source": "The Cannabist",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Colorado Rapid Response Network volunteers' home raided",
-   "url": "https://www.youtube.com/watch?v=J5a8MpyEek8",
-   "embed": "https://www.youtube-nocookie.com/embed/J5a8MpyEek8",
-   "thumbnail": "https://i3.ytimg.com/vi/J5a8MpyEek8/hqdefault.jpg",
-   "published": "2026-12-08T19:14:11+00:00",
-   "views": 6953,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "The Cannabist",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:937075974640",
-   "platform": "article",
-   "source": "Talking Drugs",
-   "topic": "legalization",
-   "own": false,
-   "title": "Strangling NGOs In Malaysia Will Not Win The War on Drugs",
-   "url": "https://www.talkingdrugs.org/strangling-ngos-in-malaysia-will-not-win-the-war-on-drugs/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 01:40:40 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Talking Drugs",
-   "permalink": "https://www.talkingdrugs.org/strangling-ngos-in-malaysia-will-not-win-the-war-on-drugs/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:624500353931",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Podcast: Usona’s Psilocybin Program Comes Under Fire, Helus Shares First Phase 3 Readout, Is Canada Outpacing the U.S. on Ibogaine?",
-   "url": "https://psychedelicalpha.com/news/podcast-usonas-psilocybin-program-comes-under-fire-helus-shares-first-phase-3-readout-is-canada-outpacing-the-u-s-on-ibogaine/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-11-30T13:10:29Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/podcast-usonas-psilocybin-program-comes-under-fire-helus-shares-first-phase-3-readout-is-canada-outpacing-the-u-s-on-ibogaine/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "usa",
-    "canada",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:lSqMZwEEeEI",
-   "platform": "youtube",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Usona’s Psilocybin Program Comes Under Fire, Helus Shares First Phase 3 Readout, Is Canada Outpac...",
-   "url": "https://www.youtube.com/watch?v=lSqMZwEEeEI",
-   "embed": "https://www.youtube-nocookie.com/embed/lSqMZwEEeEI",
-   "thumbnail": "https://i1.ytimg.com/vi/lSqMZwEEeEI/hqdefault.jpg",
-   "published": "2026-11-30T13:09:44+00:00",
-   "views": 68,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "canada",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:GF34Os1pt80",
-   "platform": "youtube",
-   "source": "The Cannabist",
-   "topic": "cannabis",
-   "own": false,
-   "title": "ICE mistakenly detains social worker in Denver",
-   "url": "https://www.youtube.com/watch?v=GF34Os1pt80",
-   "embed": "https://www.youtube-nocookie.com/embed/GF34Os1pt80",
-   "thumbnail": "https://i4.ytimg.com/vi/GF34Os1pt80/hqdefault.jpg",
-   "published": "2026-12-08T02:02:34+00:00",
-   "views": 2875,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "The Cannabist",
-   "permalink": null,
    "lang": "en",
    "tags": [
     "cannabis",
