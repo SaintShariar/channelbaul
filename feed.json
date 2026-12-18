@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T17:43:06Z",
- "mode": "full",
+ "generated": "2026-12-18T20:50:55Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,34 +2010,33 @@
    "breaking": false
   },
   {
-   "id": "rss:346802994761",
+   "id": "rss:725658469415",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Florida Hemp Businesses Sue State Agriculture Officials Over Plan To Enforce Federal THC Product Ban",
-   "url": "https://www.marijuanamoment.net/florida-hemp-businesses-sue-state-agriculture-officials-over-plan-to-enforce-federal-thc-product-ban/",
+   "title": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
+   "url": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 16:38:03 +0000",
+   "published": "Fri, 18 Dec 2026 20:12:26 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/florida-hemp-businesses-sue-state-agriculture-officials-over-plan-to-enforce-federal-thc-product-ban/",
+   "permalink": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/",
    "lang": "en",
    "tags": [
     "legalization",
     "cannabis",
     "hemp",
-    "red_states",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:1027169810",
+   "id": "rss:911290715159",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2063,59 +2062,33 @@
    "breaking": true
   },
   {
-   "id": "rss:60289600884",
+   "id": "rss:987048612460",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "One Plant, One Bill: How Hemp And Marijuana Reform Can Get To 60 Votes In The Senate (Op-Ed)",
-   "url": "https://www.marijuanamoment.net/one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-votes-in-the-senate-op-ed/",
+   "title": "Texas Bill Would Expand Medical Marijuana Program By Legalizing Smokable Flower And Letting Patients Get It For Any Condition",
+   "url": "https://www.marijuanamoment.net/texas-bill-would-expand-medical-marijuana-program-by-legalizing-smokable-flower-and-letting-patients-get-it-for-any-condition/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 18:55:37 +0000",
+   "published": "Fri, 18 Dec 2026 17:48:35 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-votes-in-the-senate-op-ed/",
+   "permalink": "https://www.marijuanamoment.net/texas-bill-would-expand-medical-marijuana-program-by-legalizing-smokable-flower-and-letting-patients-get-it-for-any-condition/",
    "lang": "en",
    "tags": [
     "legalization",
     "cannabis",
-    "hemp",
+    "red_states",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:642395472591",
-   "platform": "article",
-   "source": "Cannabis Now",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Federal Hemp THC Ban Takes Effect: Here’s What It Means",
-   "url": "https://cannabisnow.com/hemp-thc-ban-takes-effect/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 23:20:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Cannabis Now",
-   "permalink": "https://cannabisnow.com/hemp-thc-ban-takes-effect/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "breaking",
-    "legalization"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:1194519601",
+   "id": "rss:420806898469",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2141,7 +2114,7 @@
    "breaking": true
   },
   {
-   "id": "rss:268363135549",
+   "id": "rss:236674379362",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2167,7 +2140,7 @@
    "breaking": true
   },
   {
-   "id": "rss:566689183249",
+   "id": "rss:617688257505",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2193,7 +2166,7 @@
    "breaking": true
   },
   {
-   "id": "rss:17939191211",
+   "id": "rss:100568274247",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2219,7 +2192,7 @@
    "breaking": true
   },
   {
-   "id": "rss:141826627747",
+   "id": "rss:788362723125",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2245,7 +2218,7 @@
    "breaking": true
   },
   {
-   "id": "rss:922118808048",
+   "id": "rss:414264356198",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2271,7 +2244,82 @@
    "breaking": true
   },
   {
-   "id": "rss:460649577679",
+   "id": "rss:381931560560",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "IRS Issues Marijuana Tax Guidance Under Rescheduling, Giving Medical Businesses Relief For All Of 2026 But Not Past Years",
+   "url": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 19:44:25 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:904653339183",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I",
+   "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 18:28:04 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:597487560212",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Hemp Pre-Roll Tubes: Buffalo Hemp Co. Takes on Plastic",
+   "url": "https://cannabisnow.com/hemp-pre-roll-tubes-buffalo-hemp-co-takes-on-plastic/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 19:02:57 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/hemp-pre-roll-tubes-buffalo-hemp-co-takes-on-plastic/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:708447358780",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2296,7 +2344,32 @@
    "breaking": true
   },
   {
-   "id": "rss:75100246961",
+   "id": "rss:401669624911",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "DEA Judge Says Your Recreational Weed Belongs in Schedule I, Right Next to Heroin",
+   "url": "https://hightimes.com/news/politics/dea-judge-recreational-marijuana-schedule-i/?utm_source=rss&utm_medium=rss&utm_campaign=dea-judge-recreational-marijuana-schedule-i",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 19:23:10 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/politics/dea-judge-recreational-marijuana-schedule-i/?utm_source=rss&utm_medium=rss&utm_campaign=dea-judge-recreational-marijuana-schedule-i",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking",
+    "legalization"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:905380945427",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2321,32 +2394,7 @@
    "breaking": true
   },
   {
-   "id": "rss:717570878283",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Full Federal Appeals Court Rejects Medical Marijuana Companies’ Emergency Bid To Halt DEA Supply Chain Restrictions",
-   "url": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 22:33:24 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:903948669957",
+   "id": "rss:421922920161",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2371,7 +2419,7 @@
    "breaking": true
   },
   {
-   "id": "rss:801128735632",
+   "id": "rss:771791714901",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2396,7 +2444,7 @@
    "breaking": true
   },
   {
-   "id": "rss:765785894925",
+   "id": "rss:340227814449",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2422,7 +2470,7 @@
    "breaking": true
   },
   {
-   "id": "rss:652160709348",
+   "id": "rss:785991956344",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2447,7 +2495,7 @@
    "breaking": true
   },
   {
-   "id": "rss:144240987666",
+   "id": "rss:755685373212",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2472,7 +2520,7 @@
    "breaking": true
   },
   {
-   "id": "rss:481881853232",
+   "id": "rss:680875996896",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2497,32 +2545,7 @@
    "breaking": true
   },
   {
-   "id": "rss:48056917982",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Farm Bill Headed Toward Trump’s Desk Contains Apparent Hemp Drafting Error That Writes Key Farmer Protection Backwards",
-   "url": "https://www.marijuanamoment.net/farm-bill-headed-toward-trumps-desk-contains-apparent-hemp-drafting-error-that-writes-key-farmer-protection-backwards/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 00:57:20 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/farm-bill-headed-toward-trumps-desk-contains-apparent-hemp-drafting-error-that-writes-key-farmer-protection-backwards/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:348268821196",
+   "id": "rss:378349037098",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2547,7 +2570,7 @@
    "breaking": true
   },
   {
-   "id": "rss:379345408497",
+   "id": "rss:556919285155",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2572,7 +2595,7 @@
    "breaking": true
   },
   {
-   "id": "rss:545646982247",
+   "id": "rss:518111179457",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2597,7 +2620,7 @@
    "breaking": true
   },
   {
-   "id": "rss:384661220289",
+   "id": "rss:875490945579",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2622,7 +2645,7 @@
    "breaking": true
   },
   {
-   "id": "rss:754091677275",
+   "id": "rss:761056107200",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2672,7 +2695,7 @@
    "breaking": true
   },
   {
-   "id": "rss:596574596389",
+   "id": "rss:284290394972",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2697,7 +2720,7 @@
    "breaking": true
   },
   {
-   "id": "rss:195504279444",
+   "id": "rss:803781743724",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2722,7 +2745,7 @@
    "breaking": true
   },
   {
-   "id": "rss:814346442102",
+   "id": "rss:96198568274",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2747,7 +2770,7 @@
    "breaking": true
   },
   {
-   "id": "rss:511035990967",
+   "id": "rss:251767838929",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2782,7 +2805,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1289,
+   "views": 1291,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2797,7 +2820,7 @@
    "breaking": true
   },
   {
-   "id": "rss:637936152141",
+   "id": "rss:362125240807",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2822,7 +2845,7 @@
    "breaking": true
   },
   {
-   "id": "rss:91373717979",
+   "id": "rss:562280996904",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2847,7 +2870,7 @@
    "breaking": true
   },
   {
-   "id": "rss:843602614854",
+   "id": "rss:266413277870",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2897,7 +2920,31 @@
    "breaking": true
   },
   {
-   "id": "rss:902609385091",
+   "id": "rss:860193306437",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Snoop Dogg Dropped a Christmas Album Called ‘Oh Christmas Trees!’ Of Course He Did.",
+   "url": "https://hightimes.com/culture/snoop-dogg-oh-christmas-trees-death-row/?utm_source=rss&utm_medium=rss&utm_campaign=snoop-dogg-oh-christmas-trees-death-row",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 18:00:25 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/snoop-dogg-oh-christmas-trees-death-row/?utm_source=rss&utm_medium=rss&utm_campaign=snoop-dogg-oh-christmas-trees-death-row",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:931682185439",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2921,7 +2968,31 @@
    "breaking": true
   },
   {
-   "id": "rss:2452478280",
+   "id": "yt:Gd5REL-d30k",
+   "platform": "youtube",
+   "source": "The Cannabist",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Broncos vs. Raiders preview: Bo Nix takes on Fernando Mendoza in rivalry rematch",
+   "url": "https://www.youtube.com/watch?v=Gd5REL-d30k",
+   "embed": "https://www.youtube-nocookie.com/embed/Gd5REL-d30k",
+   "thumbnail": "https://i4.ytimg.com/vi/Gd5REL-d30k/hqdefault.jpg",
+   "published": "2026-12-18T18:43:34+00:00",
+   "views": 26,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "The Cannabist",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:578206863663",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2956,7 +3027,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/8QPvgqDc2lE",
    "thumbnail": "https://i1.ytimg.com/vi/8QPvgqDc2lE/hqdefault.jpg",
    "published": "2026-12-17T21:00:23+00:00",
-   "views": 627,
+   "views": 684,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2970,7 +3041,7 @@
    "breaking": true
   },
   {
-   "id": "rss:801087386745",
+   "id": "rss:346630334077",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2994,7 +3065,7 @@
    "breaking": true
   },
   {
-   "id": "rss:661519309443",
+   "id": "rss:984654027389",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3018,7 +3089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:355344440989",
+   "id": "rss:476449082597",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3042,7 +3113,7 @@
    "breaking": true
   },
   {
-   "id": "rss:594725578202",
+   "id": "rss:142581215498",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3066,7 +3137,7 @@
    "breaking": true
   },
   {
-   "id": "rss:340565288044",
+   "id": "rss:422480448016",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3090,7 +3161,53 @@
    "breaking": true
   },
   {
-   "id": "rss:232267803473",
+   "id": "rss:184756058786",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Ketamine is a confusingly effective “miracle drug” for depression – a neuroscientist explains its curious biochemistry",
+   "url": "https://www.psypost.org/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 20:00:08 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:448172578055",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Custom video games improve mental sharpness in both young and older adults",
+   "url": "https://www.psypost.org/custom-video-games-improve-mental-sharpness-in-both-young-and-older-adults/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 19:00:03 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/custom-video-games-improve-mental-sharpness-in-both-young-and-older-adults/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:581492116410",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3114,7 +3231,7 @@
    "breaking": true
   },
   {
-   "id": "rss:472567307622",
+   "id": "rss:343188724662",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3138,7 +3255,30 @@
    "breaking": true
   },
   {
-   "id": "rss:427407811072",
+   "id": "rss:129233453773",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Study of 18,000 students links psychological resilience to better grades and life satisfaction, but not higher test scores",
+   "url": "https://www.psypost.org/study-of-18000-students-links-psychological-resilience-to-better-grades-and-life-satisfaction-but-not-higher-test-scores/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 18:00:52 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/study-of-18000-students-links-psychological-resilience-to-better-grades-and-life-satisfaction-but-not-higher-test-scores/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:326505565411",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3161,7 +3301,7 @@
    "breaking": false
   },
   {
-   "id": "rss:222486576604",
+   "id": "rss:469355369528",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3184,7 +3324,7 @@
    "breaking": false
   },
   {
-   "id": "rss:602558595505",
+   "id": "rss:336477750444",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3208,53 +3348,7 @@
    "breaking": true
   },
   {
-   "id": "rss:263807107415",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Study of 29 million people points to a growing “partnership squeeze” for men across the Western world",
-   "url": "https://www.psypost.org/study-of-29-million-people-points-to-a-growing-partnership-squeeze-for-men-across-the-western-world/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 15:00:47 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/study-of-29-million-people-points-to-a-growing-partnership-squeeze-for-men-across-the-western-world/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:411582966342",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychologists analyzed 38,467 songs from 230 iconic artists and found a surprising shift in lyrics over time",
-   "url": "https://www.psypost.org/psychologists-analyzed-38467-songs-from-230-iconic-artists-and-found-a-surprising-shift-in-lyrics-over-time/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 14:00:47 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychologists-analyzed-38467-songs-from-230-iconic-artists-and-found-a-surprising-shift-in-lyrics-over-time/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:592870102634",
+   "id": "rss:543633263529",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3278,30 +3372,7 @@
    "breaking": true
   },
   {
-   "id": "rss:898206848904",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Older adults are far more likely to think AI faces are real—and brain scans help explain why",
-   "url": "https://www.psypost.org/older-adults-are-far-more-likely-to-think-ai-faces-are-real-and-brain-scans-help-explain-why/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 13:00:45 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/older-adults-are-far-more-likely-to-think-ai-faces-are-real-and-brain-scans-help-explain-why/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:893911166724",
+   "id": "rss:123138535409",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3317,78 +3388,6 @@
    "vertical": false,
    "author": "High Times",
    "permalink": "https://hightimes.com/news/jarred-shaw-indonesia-release-coming-home/?utm_source=rss&utm_medium=rss&utm_campaign=jarred-shaw-indonesia-release-coming-home",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:77280670849",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "ACTIVE Appoints Ari Turgel as VP of Signature Design",
-   "url": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:23:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:205448476577",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "The Cannabis Industry Is Innovating. Who Is It Innovating For?",
-   "url": "https://hightimes.com/analysis/who-is-the-cannabis-industry-innovating-for/?utm_source=rss&utm_medium=rss&utm_campaign=who-is-the-cannabis-industry-innovating-for",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 22:41:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/analysis/who-is-the-cannabis-industry-innovating-for/?utm_source=rss&utm_medium=rss&utm_campaign=who-is-the-cannabis-industry-innovating-for",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:p5q89FI8zew",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Hurricane Wisdom Faces the Ultimate Cannabis Dilemma | Spitfire with Shirley Ju",
-   "url": "https://www.youtube.com/watch?v=p5q89FI8zew",
-   "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
-   "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
-   "published": "2026-12-15T21:00:01+00:00",
-   "views": 1127,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
    "lang": "en",
    "tags": [
     "cannabis",
