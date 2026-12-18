@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T09:32:37Z",
- "mode": "full",
+ "generated": "2026-12-18T15:23:33Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:116022889303",
+   "id": "rss:926916323692",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,33 +2037,33 @@
    "breaking": true
   },
   {
-   "id": "rss:982291640952",
+   "id": "rss:207744811709",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Congress Pushes VA To Study Medical Marijuana As Opioid Alternative For Veterans And Prioritize Psychedelic Research",
-   "url": "https://www.marijuanamoment.net/congress-pushes-va-to-study-medical-marijuana-as-opioid-alternative-for-veterans-and-prioritize-psychedelic-research/",
+   "title": "Hemp Businesses Ask Judge To Reconsider Federal THC Ban Ruling, Releasing Emails Showing Agencies Giving Industry A ‘Bureaucratic Runaround’",
+   "url": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 12:45:45 +0000",
+   "published": "Fri, 18 Dec 2026 12:38:00 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/congress-pushes-va-to-study-medical-marijuana-as-opioid-alternative-for-veterans-and-prioritize-psychedelic-research/",
+   "permalink": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
    "lang": "en",
    "tags": [
     "legalization",
     "cannabis",
-    "psychedelics",
+    "hemp",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:163781171613",
+   "id": "rss:156692178503",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2089,33 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:813398789838",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Big Weed Lobbied Against Hemp. The Week Hemp Got Banned, Medical Marijuana Got a Banking Break.",
-   "url": "https://hightimes.com/opinion/hemp-ban-medical-marijuana-banking-break-same-week/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-medical-marijuana-banking-break-same-week",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 17:34:19 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/opinion/hemp-ban-medical-marijuana-banking-break-same-week/?utm_source=rss&utm_medium=rss&utm_campaign=hemp-ban-medical-marijuana-banking-break-same-week",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "hemp",
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:890334536372",
+   "id": "rss:335815611135",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2141,7 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:454327797233",
+   "id": "rss:671845480836",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2167,7 +2141,33 @@
    "breaking": true
   },
   {
-   "id": "rss:103866102849",
+   "id": "rss:536391321821",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Indiana GOP Governor Pledges To Sign Medical Marijuana Bill As Democratic Senator Pitches Plan Not ‘Managed Through The Pharmaceutical Industry’",
+   "url": "https://www.marijuanamoment.net/indiana-gop-governor-pledges-to-sign-medical-marijuana-bill-as-democratic-senator-pitches-plan-not-managed-through-the-pharmaceutical-industry/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 13:39:12 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/indiana-gop-governor-pledges-to-sign-medical-marijuana-bill-as-democratic-senator-pitches-plan-not-managed-through-the-pharmaceutical-industry/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:332987004050",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2193,33 +2193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:109379391619",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Indiana Attorney General Says He Won’t Let Governor ‘Sell Out Our Kids’ Over Hemp Products, Leaving Door Open To Primary Challenge",
-   "url": "https://www.marijuanamoment.net/indiana-attorney-general-says-he-wont-let-governor-sell-out-our-kids-over-hemp-products-leaving-door-open-to-primary-challenge/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 13:35:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/indiana-attorney-general-says-he-wont-let-governor-sell-out-our-kids-over-hemp-products-leaving-door-open-to-primary-challenge/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:696105535392",
+   "id": "rss:173099407220",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2245,7 +2219,7 @@
    "breaking": true
   },
   {
-   "id": "rss:417204622201",
+   "id": "rss:2735287468",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2271,7 +2245,7 @@
    "breaking": true
   },
   {
-   "id": "rss:916946668838",
+   "id": "rss:573442634376",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2297,7 +2271,32 @@
    "breaking": true
   },
   {
-   "id": "rss:133023229336",
+   "id": "rss:923726909120",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "One Year After Trump’s Marijuana Rescheduling Order, Medical Cannabis Is In Schedule III But DEA’s Rollout Is Mired In Lawsuits And Controversy",
+   "url": "https://www.marijuanamoment.net/one-year-after-trumps-marijuana-rescheduling-order-medical-cannabis-is-in-schedule-iii-but-deas-rollout-is-mired-in-lawsuits-and-controversy/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 13:03:17 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/one-year-after-trumps-marijuana-rescheduling-order-medical-cannabis-is-in-schedule-iii-but-deas-rollout-is-mired-in-lawsuits-and-controversy/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:940284818457",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2322,31 +2321,7 @@
    "breaking": true
   },
   {
-   "id": "rss:715107783555",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Chronic cannabis use linked to weaker brain connections in middle-aged adults",
-   "url": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 23:00:40 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "cannabis"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:942169713641",
+   "id": "rss:158181427375",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2371,7 +2346,7 @@
    "breaking": true
   },
   {
-   "id": "rss:691282242828",
+   "id": "rss:319022533702",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2396,7 +2371,7 @@
    "breaking": true
   },
   {
-   "id": "rss:939584034191",
+   "id": "rss:646867472659",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2422,57 +2397,32 @@
    "breaking": true
   },
   {
-   "id": "rss:313071122495",
+   "id": "rss:298324736019",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
    "own": false,
-   "title": "Legalizing Marijuana Doesn’t Increase Asthma Diagnoses But Is Tied To Fewer Prescriptions For Drugs To It, Federally Funded Study Shows",
-   "url": "https://www.marijuanamoment.net/legalizing-marijuana-doesnt-increase-asthma-diagnoses-but-is-tied-to-fewer-prescriptions-for-drugs-to-it-federally-funded-study-shows/",
+   "title": "Farm Bill’s hemp drafting error undermines crop protections (Newsletter: December 18, 2026)",
+   "url": "https://www.marijuanamoment.net/farm-bills-hemp-dratfing-error-undermines-crop-protections-newsletter-december-18-2026/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 15:07:16 +0000",
+   "published": "Fri, 18 Dec 2026 11:10:00 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
    "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/legalizing-marijuana-doesnt-increase-asthma-diagnoses-but-is-tied-to-fewer-prescriptions-for-drugs-to-it-federally-funded-study-shows/",
+   "permalink": "https://www.marijuanamoment.net/farm-bills-hemp-dratfing-error-undermines-crop-protections-newsletter-december-18-2026/",
    "lang": "en",
    "tags": [
     "legalization",
-    "cannabis",
+    "hemp",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:779141889520",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Anti-cannabis congressman talks benefits of legal regulation (Newsletter: December 17, 2026)",
-   "url": "https://www.marijuanamoment.net/anti-cannabis-congressman-talks-benefits-of-legal-regulation-newsletter-december-17-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 11:10:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/anti-cannabis-congressman-talks-benefits-of-legal-regulation-newsletter-december-17-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:338781569034",
+   "id": "rss:841152036841",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2497,7 +2447,7 @@
    "breaking": true
   },
   {
-   "id": "rss:54791083136",
+   "id": "rss:742740480775",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2522,7 +2472,7 @@
    "breaking": true
   },
   {
-   "id": "rss:675059133981",
+   "id": "rss:217812746469",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2547,7 +2497,7 @@
    "breaking": true
   },
   {
-   "id": "rss:586560662669",
+   "id": "rss:650536318257",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2572,7 +2522,7 @@
    "breaking": true
   },
   {
-   "id": "rss:936923152914",
+   "id": "rss:810748720281",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2597,32 +2547,7 @@
    "breaking": true
   },
   {
-   "id": "rss:325062693788",
-   "platform": "article",
-   "source": "NORML News",
-   "topic": "legalization",
-   "own": false,
-   "title": "Congress Fails To Take Action Ahead of Deadline Banning Hemp-Derived Cannabinoid Products",
-   "url": "https://norml.org/blog/2026/12/11/congress-fails-to-take-action-ahead-of-deadline-banning-hemp-derived-cannabinoid-products/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 11 Dec 2026 12:55:03 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "NORML News",
-   "permalink": "https://norml.org/blog/2026/12/11/congress-fails-to-take-action-ahead-of-deadline-banning-hemp-derived-cannabinoid-products/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:636794673058",
+   "id": "rss:701736122941",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2642,6 +2567,31 @@
    "tags": [
     "psychedelics",
     "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:970383044078",
+   "platform": "article",
+   "source": "NORML News",
+   "topic": "legalization",
+   "own": false,
+   "title": "Congress Fails To Take Action Ahead of Deadline Banning Hemp-Derived Cannabinoid Products",
+   "url": "https://norml.org/blog/2026/12/11/congress-fails-to-take-action-ahead-of-deadline-banning-hemp-derived-cannabinoid-products/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 11 Dec 2026 12:55:03 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "NORML News",
+   "permalink": "https://norml.org/blog/2026/12/11/congress-fails-to-take-action-ahead-of-deadline-banning-hemp-derived-cannabinoid-products/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "hemp",
     "breaking"
    ],
    "breaking": true
@@ -2672,7 +2622,7 @@
    "breaking": true
   },
   {
-   "id": "rss:59542718066",
+   "id": "rss:697023618227",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2697,7 +2647,7 @@
    "breaking": true
   },
   {
-   "id": "rss:647064588027",
+   "id": "rss:872831698762",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2722,7 +2672,7 @@
    "breaking": true
   },
   {
-   "id": "rss:910404429252",
+   "id": "rss:72330939754",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2747,7 +2697,7 @@
    "breaking": true
   },
   {
-   "id": "rss:728045533400",
+   "id": "rss:719508996405",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2782,7 +2732,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
    "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
    "published": "2026-12-07T22:00:27+00:00",
-   "views": 1287,
+   "views": 1289,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2797,7 +2747,7 @@
    "breaking": true
   },
   {
-   "id": "rss:831149123637",
+   "id": "rss:554799041369",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2822,7 +2772,7 @@
    "breaking": true
   },
   {
-   "id": "rss:166436534322",
+   "id": "rss:55797913664",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2847,7 +2797,7 @@
    "breaking": true
   },
   {
-   "id": "rss:477718094345",
+   "id": "rss:230117325888",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2872,7 +2822,7 @@
    "breaking": true
   },
   {
-   "id": "rss:118247791884",
+   "id": "rss:635153156310",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2922,7 +2872,7 @@
    "breaking": true
   },
   {
-   "id": "rss:823025125422",
+   "id": "rss:502419354450",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2947,7 +2897,31 @@
    "breaking": true
   },
   {
-   "id": "rss:550384564676",
+   "id": "rss:609733333925",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "‘You’re a Cop? Then I’m a Movie Star’: The ‘Super Troopers’ Guys Made Cannabis PSAs With Real Cops",
+   "url": "https://hightimes.com/culture/super-troopers-broken-lizard-leap-cannabis-psa/?utm_source=rss&utm_medium=rss&utm_campaign=super-troopers-broken-lizard-leap-cannabis-psa",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 14:09:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/culture/super-troopers-broken-lizard-leap-cannabis-psa/?utm_source=rss&utm_medium=rss&utm_campaign=super-troopers-broken-lizard-leap-cannabis-psa",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:420609793743",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2982,7 +2956,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/8QPvgqDc2lE",
    "thumbnail": "https://i1.ytimg.com/vi/8QPvgqDc2lE/hqdefault.jpg",
    "published": "2026-12-17T21:00:23+00:00",
-   "views": 549,
+   "views": 593,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2996,7 +2970,31 @@
    "breaking": true
   },
   {
-   "id": "rss:5252174396",
+   "id": "rss:601901799727",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Ayana Iyi, Dennis McKenna & Claudia Ford on Being a Psychedelic Elder",
+   "url": "https://doubleblindmag.com/ayana-iyi-dennis-mckenna-claudia-ford-on-being-a-psychedelic-elder/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 13:33:58 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/ayana-iyi-dennis-mckenna-claudia-ford-on-being-a-psychedelic-elder/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:17720098239",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3020,7 +3018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:900455621791",
+   "id": "rss:568977325327",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3044,7 +3042,7 @@
    "breaking": true
   },
   {
-   "id": "rss:89279455950",
+   "id": "rss:304791250861",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3068,12 +3066,12 @@
    "breaking": true
   },
   {
-   "id": "rss:28416317752",
+   "id": "rss:371236141440",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
    "own": false,
-   "title": "Jeeter’s in the Mother F*#@%!& House",
+   "title": "Jeeter’s in the F*#@%!& House",
    "url": "https://cannabisnow.com/jeeter-live-mjbizcon/",
    "embed": "",
    "thumbnail": "",
@@ -3092,7 +3090,7 @@
    "breaking": true
   },
   {
-   "id": "rss:817662669070",
+   "id": "rss:665810942831",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3116,7 +3114,7 @@
    "breaking": true
   },
   {
-   "id": "rss:351726262858",
+   "id": "rss:483942939502",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3140,7 +3138,77 @@
    "breaking": true
   },
   {
-   "id": "rss:273525274934",
+   "id": "rss:452674330846",
+   "platform": "article",
+   "source": "Psychedelic Alpha",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Pα+ Psychedelic Bulletin #236: AbbVie’s Bretisilocin Phase 3 Design; EMA’s Top Doc Talks Psychedelics; Does Psychedelic Experience Undermine Blinding?",
+   "url": "https://psychedelicalpha.com/news/p%ce%b1-psychedelic-bulletin-236-abbvies-bretisilocin-phase-3-design-emas-top-doc-talks-psychedelics-does-psychedelic-experience-undermine-blinding/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "2026-12-17T15:02:12Z",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Psychedelic Alpha",
+   "permalink": "https://psychedelicalpha.com/news/p%ce%b1-psychedelic-bulletin-236-abbvies-bretisilocin-phase-3-design-emas-top-doc-talks-psychedelics-does-psychedelic-experience-undermine-blinding/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:509490817745",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Study of 29 million people points to a growing “partnership squeeze” for men across the Western world",
+   "url": "https://www.psypost.org/study-of-29-million-people-points-to-a-growing-partnership-squeeze-for-men-across-the-western-world/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 15:00:47 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/study-of-29-million-people-points-to-a-growing-partnership-squeeze-for-men-across-the-western-world/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:446573887470",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychologists analyzed 38,467 songs from 230 iconic artists and found a surprising shift in lyrics over time",
+   "url": "https://www.psypost.org/psychologists-analyzed-38467-songs-from-230-iconic-artists-and-found-a-surprising-shift-in-lyrics-over-time/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 14:00:47 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychologists-analyzed-38467-songs-from-230-iconic-artists-and-found-a-surprising-shift-in-lyrics-over-time/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:8498002063",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3164,7 +3232,76 @@
    "breaking": true
   },
   {
-   "id": "rss:267692976678",
+   "id": "rss:723025459730",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Older adults are far more likely to think AI faces are real—and brain scans help explain why",
+   "url": "https://www.psypost.org/older-adults-are-far-more-likely-to-think-ai-faces-are-real-and-brain-scans-help-explain-why/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 13:00:45 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/older-adults-are-far-more-likely-to-think-ai-faces-are-real-and-brain-scans-help-explain-why/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:396882334526",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology researchers found the strongest predictor of breadcrumbing behavior among young adults was having previously been breadcrumbed",
+   "url": "https://www.psypost.org/psychology-researchers-found-the-strongest-predictor-of-breadcrumbing-behavior-among-young-adults-was-having-previously-been-breadcrumbed/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 12:30:09 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-researchers-found-the-strongest-predictor-of-breadcrumbing-behavior-among-young-adults-was-having-previously-been-breadcrumbed/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:626924235238",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Scientists pitted mood-matched music against pink noise, and listeners’ feelings and biology did not agree",
+   "url": "https://www.psypost.org/scientists-pitted-mood-matched-music-against-pink-noise-and-listeners-feelings-and-biology-did-not-agree/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 11:00:11 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/scientists-pitted-mood-matched-music-against-pink-noise-and-listeners-feelings-and-biology-did-not-agree/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:175009357335",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3188,7 +3325,7 @@
    "breaking": true
   },
   {
-   "id": "rss:937993857397",
+   "id": "rss:72854448741",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3212,7 +3349,7 @@
    "breaking": true
   },
   {
-   "id": "rss:797366203041",
+   "id": "rss:19329970247",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3236,29 +3373,6 @@
    "breaking": true
   },
   {
-   "id": "rss:629342314452",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "A new report shows 24 of the 25 priciest celebrity divorces share one striking trait",
-   "url": "https://www.psypost.org/a-new-report-shows-24-of-the-25-priciest-celebrity-divorces-share-one-striking-trait/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 22:00:13 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/a-new-report-shows-24-of-the-25-priciest-celebrity-divorces-share-one-striking-trait/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:p5q89FI8zew",
    "platform": "youtube",
    "source": "High Times",
@@ -3269,7 +3383,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 1111,
+   "views": 1117,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3278,123 +3392,6 @@
    "lang": "en",
    "tags": [
     "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:791972979173",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says keeping unworn clothes isn’t just about waste — it often protects something more personal",
-   "url": "https://www.psypost.org/psychology-says-keeping-unworn-clothes-isnt-just-about-waste-it-often-protects-something-more-personal/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 21:00:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-keeping-unworn-clothes-isnt-just-about-waste-it-often-protects-something-more-personal/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:194415638390",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Bruce Willis has frontotemporal dementia – here’s what we know about the disease",
-   "url": "https://www.psypost.org/bruce-willis-has-frontotemporal-dementia-heres-what-we-know-about-the-disease/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 20:00:12 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/bruce-willis-has-frontotemporal-dementia-heres-what-we-know-about-the-disease/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:633904910969",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Elite basketball players’ brains show a distinct pattern at rest that scientists link to more efficient thinking",
-   "url": "https://www.psypost.org/elite-basketball-players-brains-show-a-distinct-pattern-at-rest-that-scientists-link-to-more-efficient-thinking/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 19:00:11 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/elite-basketball-players-brains-show-a-distinct-pattern-at-rest-that-scientists-link-to-more-efficient-thinking/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:355496657090",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Grandma’s CBD Balm Could Technically Be a Federal Crime Now. Thank Mitch McConnell.",
-   "url": "https://hightimes.com/news/politics/grandma-cbd-balm-hemp-ban/?utm_source=rss&utm_medium=rss&utm_campaign=grandma-cbd-balm-hemp-ban",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Tue, 15 Dec 2026 17:47:30 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/politics/grandma-cbd-balm-hemp-ban/?utm_source=rss&utm_medium=rss&utm_campaign=grandma-cbd-balm-hemp-ban",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:467924565443",
-   "platform": "article",
-   "source": "DoubleBlind",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Learning From the Rise, Fall, and Resale of Haight-Ashbury",
-   "url": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 13:33:28 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "DoubleBlind",
-   "permalink": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
     "breaking"
    ],
    "breaking": true
