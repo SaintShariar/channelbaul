@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T15:23:33Z",
- "mode": "breaking",
+ "generated": "2026-12-18T17:43:06Z",
+ "mode": "full",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -273,7 +273,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/9YcYgB4VCww",
    "thumbnail": "https://i2.ytimg.com/vi/9YcYgB4VCww/hqdefault.jpg",
    "published": "2026-11-26T02:04:29+00:00",
-   "views": 431,
+   "views": 432,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:926916323692",
+   "id": "rss:346802994761",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2037,7 +2037,7 @@
    "breaking": true
   },
   {
-   "id": "rss:207744811709",
+   "id": "rss:1027169810",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2063,7 +2063,7 @@
    "breaking": true
   },
   {
-   "id": "rss:156692178503",
+   "id": "rss:60289600884",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2089,7 +2089,7 @@
    "breaking": true
   },
   {
-   "id": "rss:335815611135",
+   "id": "rss:642395472591",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2115,7 +2115,7 @@
    "breaking": true
   },
   {
-   "id": "rss:671845480836",
+   "id": "rss:1194519601",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2141,7 +2141,33 @@
    "breaking": true
   },
   {
-   "id": "rss:536391321821",
+   "id": "rss:268363135549",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "South Carolina Health Officials Dispute Senator’s Claim That State Law Requires Medical Marijuana Action Following Federal Rescheduling",
+   "url": "https://www.marijuanamoment.net/south-carolina-health-officials-dispute-senators-claim-that-state-law-requires-medical-marijuana-action-following-federal-rescheduling/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 17:17:11 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/south-carolina-health-officials-dispute-senators-claim-that-state-law-requires-medical-marijuana-action-following-federal-rescheduling/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "red_states",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:566689183249",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2167,33 +2193,7 @@
    "breaking": true
   },
   {
-   "id": "rss:332987004050",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "New North Carolina House Speaker Wants Marijuana Industry Open To All Farmers, Saying Legalization Bill Could Come Next Summer",
-   "url": "https://www.marijuanamoment.net/new-north-carolina-house-speaker-wants-marijuana-industry-open-to-all-farmers-saying-legalization-bill-could-come-next-summer/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 16:08:41 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/new-north-carolina-house-speaker-wants-marijuana-industry-open-to-all-farmers-saying-legalization-bill-could-come-next-summer/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:173099407220",
+   "id": "rss:17939191211",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2219,7 +2219,7 @@
    "breaking": true
   },
   {
-   "id": "rss:2735287468",
+   "id": "rss:141826627747",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2245,7 +2245,7 @@
    "breaking": true
   },
   {
-   "id": "rss:573442634376",
+   "id": "rss:922118808048",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2271,7 +2271,7 @@
    "breaking": true
   },
   {
-   "id": "rss:923726909120",
+   "id": "rss:460649577679",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2296,7 +2296,7 @@
    "breaking": true
   },
   {
-   "id": "rss:940284818457",
+   "id": "rss:75100246961",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2321,7 +2321,7 @@
    "breaking": true
   },
   {
-   "id": "rss:158181427375",
+   "id": "rss:717570878283",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2346,7 +2346,7 @@
    "breaking": true
   },
   {
-   "id": "rss:319022533702",
+   "id": "rss:903948669957",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2371,33 +2371,83 @@
    "breaking": true
   },
   {
-   "id": "rss:646867472659",
+   "id": "rss:801128735632",
    "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
    "own": false,
-   "title": "Michigan Lawmakers Pass Bill To Create Marijuana Testing Reference Lab",
-   "url": "https://www.marijuanamoment.net/michigan-lawmakers-pass-bill-to-create-marijuana-testing-reference-lab/",
+   "title": "Survey: 94% of Patients Using Medical Cannabis for Chronic Pain Experience Relief",
+   "url": "https://ganjapreneur.com/survey-94-of-patients-using-medical-cannabis-for-chronic-pain-experience-relief/",
    "embed": "",
    "thumbnail": "",
-   "published": "Thu, 17 Dec 2026 15:21:56 +0000",
+   "published": "Fri, 18 Dec 2026 16:26:22 +0000",
    "views": null,
    "score": null,
    "comments": null,
    "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/michigan-lawmakers-pass-bill-to-create-marijuana-testing-reference-lab/",
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/survey-94-of-patients-using-medical-cannabis-for-chronic-pain-experience-relief/",
    "lang": "en",
    "tags": [
-    "legalization",
     "cannabis",
+    "legalization",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:765785894925",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Massachusetts Cannabis Commission Approves Medical and Adult-Use Regulatory Overhaul",
+   "url": "https://ganjapreneur.com/massachusetts-cannabis-commission-approves-medical-and-adult-use-regulatory-overhaul/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 16:26:11 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/massachusetts-cannabis-commission-approves-medical-and-adult-use-regulatory-overhaul/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "legalization",
     "usa",
     "breaking"
    ],
    "breaking": true
   },
   {
-   "id": "rss:298324736019",
+   "id": "rss:652160709348",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Senate Sends Farm Bill Changing Hemp Crop Rules To Trump’s Desk—But It Has A Drafting Error Undermining Grower Protections",
+   "url": "https://www.marijuanamoment.net/senate-sends-farm-bill-changing-hemp-crop-rules-to-trumps-desk-but-it-has-a-drafting-error-undermining-grower-protections/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 15:52:56 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/senate-sends-farm-bill-changing-hemp-crop-rules-to-trumps-desk-but-it-has-a-drafting-error-undermining-grower-protections/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "hemp",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:144240987666",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2422,7 +2472,7 @@
    "breaking": true
   },
   {
-   "id": "rss:841152036841",
+   "id": "rss:481881853232",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2447,7 +2497,7 @@
    "breaking": true
   },
   {
-   "id": "rss:742740480775",
+   "id": "rss:48056917982",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2472,7 +2522,7 @@
    "breaking": true
   },
   {
-   "id": "rss:217812746469",
+   "id": "rss:348268821196",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2497,7 +2547,7 @@
    "breaking": true
   },
   {
-   "id": "rss:650536318257",
+   "id": "rss:379345408497",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2522,7 +2572,7 @@
    "breaking": true
   },
   {
-   "id": "rss:810748720281",
+   "id": "rss:545646982247",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2547,7 +2597,7 @@
    "breaking": true
   },
   {
-   "id": "rss:701736122941",
+   "id": "rss:384661220289",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2572,7 +2622,7 @@
    "breaking": true
   },
   {
-   "id": "rss:970383044078",
+   "id": "rss:754091677275",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2622,7 +2672,7 @@
    "breaking": true
   },
   {
-   "id": "rss:697023618227",
+   "id": "rss:596574596389",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2647,7 +2697,7 @@
    "breaking": true
   },
   {
-   "id": "rss:872831698762",
+   "id": "rss:195504279444",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2672,7 +2722,7 @@
    "breaking": true
   },
   {
-   "id": "rss:72330939754",
+   "id": "rss:814346442102",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2697,7 +2747,7 @@
    "breaking": true
   },
   {
-   "id": "rss:719508996405",
+   "id": "rss:511035990967",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2747,7 +2797,7 @@
    "breaking": true
   },
   {
-   "id": "rss:554799041369",
+   "id": "rss:637936152141",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2772,7 +2822,7 @@
    "breaking": true
   },
   {
-   "id": "rss:55797913664",
+   "id": "rss:91373717979",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2797,7 +2847,7 @@
    "breaking": true
   },
   {
-   "id": "rss:230117325888",
+   "id": "rss:843602614854",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2813,31 +2863,6 @@
    "vertical": false,
    "author": "Ganjapreneur",
    "permalink": "https://ganjapreneur.com/nebraska-ag-approves-cannabis-regulatory-changes/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:635153156310",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "North Carolina Gov.’s Council Approves Final Cannabis Legalization Recommendations",
-   "url": "https://ganjapreneur.com/north-carolina-gov-s-council-approves-final-cannabis-legalization-recommendations/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:22:54 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/north-carolina-gov-s-council-approves-final-cannabis-legalization-recommendations/",
    "lang": "en",
    "tags": [
     "cannabis",
@@ -2872,32 +2897,7 @@
    "breaking": true
   },
   {
-   "id": "rss:502419354450",
-   "platform": "article",
-   "source": "Ganjapreneur",
-   "topic": "cannabis",
-   "own": false,
-   "title": "New York Gov. Signs Bill Cracking Down on Cannabis Product Inversion",
-   "url": "https://ganjapreneur.com/new-york-gov-signs-bill-cracking-down-on-cannabis-product-inversion/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 15:23:08 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Ganjapreneur",
-   "permalink": "https://ganjapreneur.com/new-york-gov-signs-bill-cracking-down-on-cannabis-product-inversion/",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "usa",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:609733333925",
+   "id": "rss:902609385091",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2921,7 +2921,7 @@
    "breaking": true
   },
   {
-   "id": "rss:420609793743",
+   "id": "rss:2452478280",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2956,7 +2956,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/8QPvgqDc2lE",
    "thumbnail": "https://i1.ytimg.com/vi/8QPvgqDc2lE/hqdefault.jpg",
    "published": "2026-12-17T21:00:23+00:00",
-   "views": 593,
+   "views": 627,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -2970,7 +2970,7 @@
    "breaking": true
   },
   {
-   "id": "rss:601901799727",
+   "id": "rss:801087386745",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -2994,7 +2994,7 @@
    "breaking": true
   },
   {
-   "id": "rss:17720098239",
+   "id": "rss:661519309443",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3018,7 +3018,7 @@
    "breaking": true
   },
   {
-   "id": "rss:568977325327",
+   "id": "rss:355344440989",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3042,7 +3042,7 @@
    "breaking": true
   },
   {
-   "id": "rss:304791250861",
+   "id": "rss:594725578202",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3066,7 +3066,7 @@
    "breaking": true
   },
   {
-   "id": "rss:371236141440",
+   "id": "rss:340565288044",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3090,7 +3090,7 @@
    "breaking": true
   },
   {
-   "id": "rss:665810942831",
+   "id": "rss:232267803473",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3114,7 +3114,7 @@
    "breaking": true
   },
   {
-   "id": "rss:483942939502",
+   "id": "rss:472567307622",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3138,7 +3138,53 @@
    "breaking": true
   },
   {
-   "id": "rss:452674330846",
+   "id": "rss:427407811072",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "The brain’s “daydreaming” network holds early clues to how premature babies develop cognitively, new study suggests",
+   "url": "https://www.psypost.org/the-brains-daydreaming-network-holds-early-clues-to-how-premature-babies-develop-cognitively-new-study-suggests/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 17:00:23 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/the-brains-daydreaming-network-holds-early-clues-to-how-premature-babies-develop-cognitively-new-study-suggests/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:222486576604",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Psychology says having kids likely won’t lift your everyday mood. Researchers found the joy arrives differently.",
+   "url": "https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 16:00:52 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:602558595505",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3162,7 +3208,7 @@
    "breaking": true
   },
   {
-   "id": "rss:509490817745",
+   "id": "rss:263807107415",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3185,7 +3231,7 @@
    "breaking": false
   },
   {
-   "id": "rss:446573887470",
+   "id": "rss:411582966342",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3208,7 +3254,7 @@
    "breaking": false
   },
   {
-   "id": "rss:8498002063",
+   "id": "rss:592870102634",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3232,7 +3278,7 @@
    "breaking": true
   },
   {
-   "id": "rss:723025459730",
+   "id": "rss:898206848904",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3255,53 +3301,7 @@
    "breaking": false
   },
   {
-   "id": "rss:396882334526",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology researchers found the strongest predictor of breadcrumbing behavior among young adults was having previously been breadcrumbed",
-   "url": "https://www.psypost.org/psychology-researchers-found-the-strongest-predictor-of-breadcrumbing-behavior-among-young-adults-was-having-previously-been-breadcrumbed/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 12:30:09 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-researchers-found-the-strongest-predictor-of-breadcrumbing-behavior-among-young-adults-was-having-previously-been-breadcrumbed/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:626924235238",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Scientists pitted mood-matched music against pink noise, and listeners’ feelings and biology did not agree",
-   "url": "https://www.psypost.org/scientists-pitted-mood-matched-music-against-pink-noise-and-listeners-feelings-and-biology-did-not-agree/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 11:00:11 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/scientists-pitted-mood-matched-music-against-pink-noise-and-listeners-feelings-and-biology-did-not-agree/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:175009357335",
+   "id": "rss:893911166724",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3325,7 +3325,7 @@
    "breaking": true
   },
   {
-   "id": "rss:72854448741",
+   "id": "rss:77280670849",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3349,7 +3349,7 @@
    "breaking": true
   },
   {
-   "id": "rss:19329970247",
+   "id": "rss:205448476577",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3383,7 +3383,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/p5q89FI8zew",
    "thumbnail": "https://i1.ytimg.com/vi/p5q89FI8zew/hqdefault.jpg",
    "published": "2026-12-15T21:00:01+00:00",
-   "views": 1117,
+   "views": 1127,
    "score": null,
    "comments": null,
    "vertical": false,
