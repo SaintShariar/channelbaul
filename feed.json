@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T05:07:55Z",
- "mode": "full",
+ "generated": "2026-12-19T05:46:00Z",
+ "mode": "breaking",
  "items": [
   {
    "id": "yt:XL4H4h7aQTI",
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:310225830965",
+   "id": "rss:516902017963",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2036,7 +2036,7 @@
    "breaking": true
   },
   {
-   "id": "rss:796327839646",
+   "id": "rss:615811097284",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2062,7 +2062,7 @@
    "breaking": true
   },
   {
-   "id": "rss:587430781851",
+   "id": "rss:983730866907",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2088,7 +2088,7 @@
    "breaking": true
   },
   {
-   "id": "rss:876594482545",
+   "id": "rss:403921591471",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2114,7 +2114,7 @@
    "breaking": true
   },
   {
-   "id": "rss:375759867910",
+   "id": "rss:83113456308",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2140,7 +2140,7 @@
    "breaking": true
   },
   {
-   "id": "rss:105487324358",
+   "id": "rss:183884310456",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2166,7 +2166,7 @@
    "breaking": true
   },
   {
-   "id": "rss:941176264578",
+   "id": "rss:936141708729",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2192,7 +2192,7 @@
    "breaking": true
   },
   {
-   "id": "rss:151581956004",
+   "id": "rss:831842298831",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2218,7 +2218,7 @@
    "breaking": true
   },
   {
-   "id": "rss:932337775389",
+   "id": "rss:494458988106",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2243,7 +2243,7 @@
    "breaking": true
   },
   {
-   "id": "rss:300789503113",
+   "id": "rss:508756630933",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2268,7 +2268,7 @@
    "breaking": true
   },
   {
-   "id": "rss:200612810137",
+   "id": "rss:799875394201",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2293,7 +2293,7 @@
    "breaking": true
   },
   {
-   "id": "rss:429610358652",
+   "id": "rss:130562557497",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2318,7 +2318,7 @@
    "breaking": true
   },
   {
-   "id": "rss:44735566429",
+   "id": "rss:614787248866",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2343,7 +2343,7 @@
    "breaking": true
   },
   {
-   "id": "rss:565052266007",
+   "id": "rss:811486290060",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2368,7 +2368,7 @@
    "breaking": true
   },
   {
-   "id": "rss:138598794983",
+   "id": "rss:71409594243",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2393,7 +2393,7 @@
    "breaking": true
   },
   {
-   "id": "rss:705802392598",
+   "id": "rss:541065956167",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2418,7 +2418,7 @@
    "breaking": true
   },
   {
-   "id": "rss:607368051352",
+   "id": "rss:687047346736",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2443,7 +2443,7 @@
    "breaking": true
   },
   {
-   "id": "rss:759584630604",
+   "id": "rss:339718567286",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2468,7 +2468,7 @@
    "breaking": true
   },
   {
-   "id": "rss:988753053630",
+   "id": "rss:961296406778",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2493,7 +2493,7 @@
    "breaking": true
   },
   {
-   "id": "rss:155981642228",
+   "id": "rss:792846447389",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2519,7 +2519,7 @@
    "breaking": true
   },
   {
-   "id": "rss:51405913428",
+   "id": "rss:64914527001",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2544,7 +2544,7 @@
    "breaking": true
   },
   {
-   "id": "rss:479618547753",
+   "id": "rss:484649302586",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2569,7 +2569,7 @@
    "breaking": true
   },
   {
-   "id": "rss:36433695928",
+   "id": "rss:580076401896",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2594,7 +2594,7 @@
    "breaking": true
   },
   {
-   "id": "rss:132688344430",
+   "id": "rss:543557563775",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2619,7 +2619,7 @@
    "breaking": true
   },
   {
-   "id": "rss:495711129813",
+   "id": "rss:205970329339",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2644,7 +2644,7 @@
    "breaking": true
   },
   {
-   "id": "rss:913392071657",
+   "id": "rss:639113229581",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2669,7 +2669,7 @@
    "breaking": true
   },
   {
-   "id": "rss:205641999840",
+   "id": "rss:46835448367",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2694,32 +2694,7 @@
    "breaking": true
   },
   {
-   "id": "yt:qLJYhUPyy34",
-   "platform": "youtube",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "What Is THC?",
-   "url": "https://www.youtube.com/watch?v=qLJYhUPyy34",
-   "embed": "https://www.youtube-nocookie.com/embed/qLJYhUPyy34",
-   "thumbnail": "https://i2.ytimg.com/vi/qLJYhUPyy34/hqdefault.jpg",
-   "published": "2023-12-23T00:05:24+00:00",
-   "views": 19,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:706968905600",
+   "id": "rss:80779866866",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2744,7 +2719,7 @@
    "breaking": true
   },
   {
-   "id": "rss:5721765099",
+   "id": "rss:61813597030",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2769,7 +2744,7 @@
    "breaking": true
   },
   {
-   "id": "rss:458188946752",
+   "id": "rss:987526577854",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2794,7 +2769,7 @@
    "breaking": true
   },
   {
-   "id": "rss:643610265883",
+   "id": "rss:378914465850",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2819,7 +2794,7 @@
    "breaking": true
   },
   {
-   "id": "rss:526719053865",
+   "id": "rss:42039733853",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2844,7 +2819,7 @@
    "breaking": true
   },
   {
-   "id": "rss:220571608962",
+   "id": "rss:119189448142",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2869,7 +2844,7 @@
    "breaking": true
   },
   {
-   "id": "rss:472220661544",
+   "id": "rss:587789652467",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2894,56 +2869,7 @@
    "breaking": true
   },
   {
-   "id": "yt:Zpqv8YIi95s",
-   "platform": "youtube",
-   "source": "HempToday",
-   "topic": "hemp",
-   "own": false,
-   "title": "Patrick Brown on Hemp Advocacy and Regulation in North Carolina",
-   "url": "https://www.youtube.com/watch?v=Zpqv8YIi95s",
-   "embed": "https://www.youtube-nocookie.com/embed/Zpqv8YIi95s",
-   "thumbnail": "https://i3.ytimg.com/vi/Zpqv8YIi95s/hqdefault.jpg",
-   "published": "2025-09-15T13:30:35+00:00",
-   "views": 18,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "HempToday",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "hemp",
-    "red_states",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "yt:AqAXZEHUZX0",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Who needs a regular tree when you can have this one? 🤩",
-   "url": "https://www.youtube.com/shorts/AqAXZEHUZX0",
-   "embed": "https://www.youtube-nocookie.com/embed/AqAXZEHUZX0",
-   "thumbnail": "https://i2.ytimg.com/vi/AqAXZEHUZX0/hqdefault.jpg",
-   "published": "2026-12-19T00:00:26+00:00",
-   "views": 103,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:155752463846",
+   "id": "rss:434014120386",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2967,7 +2893,7 @@
    "breaking": true
   },
   {
-   "id": "rss:194228414652",
+   "id": "rss:800352818872",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2991,31 +2917,7 @@
    "breaking": true
   },
   {
-   "id": "yt:Gd5REL-d30k",
-   "platform": "youtube",
-   "source": "The Cannabist",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Broncos vs. Raiders preview: Bo Nix takes on Fernando Mendoza in rivalry rematch",
-   "url": "https://www.youtube.com/watch?v=Gd5REL-d30k",
-   "embed": "https://www.youtube-nocookie.com/embed/Gd5REL-d30k",
-   "thumbnail": "https://i4.ytimg.com/vi/Gd5REL-d30k/hqdefault.jpg",
-   "published": "2026-12-18T18:43:34+00:00",
-   "views": 68,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "The Cannabist",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:229574467022",
+   "id": "rss:484674331974",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3040,31 +2942,7 @@
    "breaking": true
   },
   {
-   "id": "yt:8QPvgqDc2lE",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Dale Sky Jones — Is Weed Really Stronger Today? | Planted with Sara Payan",
-   "url": "https://www.youtube.com/watch?v=8QPvgqDc2lE",
-   "embed": "https://www.youtube-nocookie.com/embed/8QPvgqDc2lE",
-   "thumbnail": "https://i1.ytimg.com/vi/8QPvgqDc2lE/hqdefault.jpg",
-   "published": "2026-12-17T21:00:23+00:00",
-   "views": 785,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:743120730844",
+   "id": "rss:185651931625",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3088,7 +2966,7 @@
    "breaking": true
   },
   {
-   "id": "rss:52487408435",
+   "id": "rss:554208158137",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3112,7 +2990,7 @@
    "breaking": true
   },
   {
-   "id": "rss:765407166609",
+   "id": "rss:294800783251",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3136,7 +3014,7 @@
    "breaking": true
   },
   {
-   "id": "rss:736567883779",
+   "id": "rss:351490677618",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3160,7 +3038,7 @@
    "breaking": true
   },
   {
-   "id": "rss:170856864721",
+   "id": "rss:864802306421",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3184,7 +3062,7 @@
    "breaking": true
   },
   {
-   "id": "rss:725370249704",
+   "id": "rss:118628943652",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3207,7 +3085,7 @@
    "breaking": false
   },
   {
-   "id": "rss:563929734102",
+   "id": "rss:397880482281",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3230,7 +3108,7 @@
    "breaking": false
   },
   {
-   "id": "rss:617824998771",
+   "id": "rss:180137336003",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3253,7 +3131,7 @@
    "breaking": false
   },
   {
-   "id": "rss:282778089589",
+   "id": "rss:594210287431",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3276,7 +3154,7 @@
    "breaking": false
   },
   {
-   "id": "rss:703810749396",
+   "id": "rss:551510923838",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3300,7 +3178,7 @@
    "breaking": true
   },
   {
-   "id": "rss:223210496862",
+   "id": "rss:574016898478",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3324,7 +3202,7 @@
    "breaking": true
   },
   {
-   "id": "rss:314045659007",
+   "id": "rss:317929224392",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3347,7 +3225,7 @@
    "breaking": false
   },
   {
-   "id": "rss:209369618855",
+   "id": "rss:169777673319",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3371,7 +3249,7 @@
    "breaking": true
   },
   {
-   "id": "rss:973189658713",
+   "id": "rss:249205981779",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -3390,6 +3268,127 @@
    "lang": "en",
    "tags": [
     "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:886080947950",
+   "platform": "article",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "American Basketball Player Who Faced a Possible Death Sentence Over Cannabis Gummies Is Finally Home",
+   "url": "https://hightimes.com/news/jarred-shaw-indonesia-release-coming-home/?utm_source=rss&utm_medium=rss&utm_campaign=jarred-shaw-indonesia-release-coming-home",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 02:20:00 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "High Times",
+   "permalink": "https://hightimes.com/news/jarred-shaw-indonesia-release-coming-home/?utm_source=rss&utm_medium=rss&utm_campaign=jarred-shaw-indonesia-release-coming-home",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:30639720316",
+   "platform": "article",
+   "source": "Ganjapreneur",
+   "topic": "cannabis",
+   "own": false,
+   "title": "ACTIVE Appoints Ari Turgel as VP of Signature Design",
+   "url": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 15:23:19 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Ganjapreneur",
+   "permalink": "https://ganjapreneur.com/active-appoints-ari-turgel-as-vp-of-signature-design/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:162442987305",
+   "platform": "article",
+   "source": "DoubleBlind",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Learning From the Rise, Fall, and Resale of Haight-Ashbury",
+   "url": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Wed, 16 Dec 2026 13:33:28 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "DoubleBlind",
+   "permalink": "https://doubleblindmag.com/learning-from-the-rise-fall-and-resale-of-haight-ashbury/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:548308037804",
+   "platform": "article",
+   "source": "Cannabis Now",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Broadway’s ‘Wanted’ Teams Up With Times Square Dispensary The Daily Green",
+   "url": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Mon, 14 Dec 2026 16:42:51 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Cannabis Now",
+   "permalink": "https://cannabisnow.com/broadway-cannabis-partnership-wanted-daily-green/",
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:315772077670",
+   "platform": "article",
+   "source": "Talking Drugs",
+   "topic": "legalization",
+   "own": false,
+   "title": "Drugs and Disability in the US: Locked Out of Support",
+   "url": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Thu, 17 Dec 2026 01:50:40 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Talking Drugs",
+   "permalink": "https://www.talkingdrugs.org/drugs-and-disability-in-the-us-locked-out-of-support/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "usa",
     "breaking"
    ],
    "breaking": true
