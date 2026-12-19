@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:57:55Z",
+ "generated": "2026-12-19T05:07:55Z",
  "mode": "full",
  "items": [
   {
@@ -2010,7 +2010,7 @@
    "breaking": false
   },
   {
-   "id": "rss:815336078678",
+   "id": "rss:310225830965",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2036,33 +2036,7 @@
    "breaking": true
   },
   {
-   "id": "rss:461337998426",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Hemp Businesses Ask Judge To Reconsider Federal THC Ban Ruling, Releasing Emails Showing Agencies Giving Industry A ‘Bureaucratic Runaround’",
-   "url": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 12:38:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "cannabis",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:123387697438",
+   "id": "rss:796327839646",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2088,7 +2062,7 @@
    "breaking": true
   },
   {
-   "id": "rss:725304501978",
+   "id": "rss:587430781851",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2114,7 +2088,7 @@
    "breaking": true
   },
   {
-   "id": "rss:1771701900",
+   "id": "rss:876594482545",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2140,7 +2114,7 @@
    "breaking": true
   },
   {
-   "id": "rss:552597826689",
+   "id": "rss:375759867910",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2166,7 +2140,7 @@
    "breaking": true
   },
   {
-   "id": "rss:652016314489",
+   "id": "rss:105487324358",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2192,7 +2166,7 @@
    "breaking": true
   },
   {
-   "id": "rss:883935721389",
+   "id": "rss:941176264578",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2218,7 +2192,7 @@
    "breaking": true
   },
   {
-   "id": "rss:732673286345",
+   "id": "rss:151581956004",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2244,7 +2218,57 @@
    "breaking": true
   },
   {
-   "id": "rss:224129299888",
+   "id": "rss:932337775389",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Trump’s Position On Cannabis Is ‘Abundantly Clear,’ White House Says As DEA Judge Recommends Keeping Non-Medical Marijuana In Schedule I",
+   "url": "https://www.marijuanamoment.net/trumps-position-on-cannabis-is-abundantly-clear-white-house-says-as-dea-judge-recommends-keeping-non-medical-marijuana-in-schedule-i/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 19 Dec 2026 02:53:24 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/trumps-position-on-cannabis-is-abundantly-clear-white-house-says-as-dea-judge-recommends-keeping-non-medical-marijuana-in-schedule-i/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:300789503113",
+   "platform": "article",
+   "source": "Marijuana Moment",
+   "topic": "legalization",
+   "own": false,
+   "title": "Federal Appeals Court Agrees To Fast-Track Medical Marijuana Companies’ Lawsuit Over DEA Supply Chain Restrictions",
+   "url": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 22:22:43 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Marijuana Moment",
+   "permalink": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/",
+   "lang": "en",
+   "tags": [
+    "legalization",
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:200612810137",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2269,7 +2293,7 @@
    "breaking": true
   },
   {
-   "id": "rss:657138194693",
+   "id": "rss:429610358652",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2294,7 +2318,7 @@
    "breaking": true
   },
   {
-   "id": "rss:586939101078",
+   "id": "rss:44735566429",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2319,7 +2343,7 @@
    "breaking": true
   },
   {
-   "id": "rss:164655425556",
+   "id": "rss:565052266007",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2344,7 +2368,7 @@
    "breaking": true
   },
   {
-   "id": "rss:865843313342",
+   "id": "rss:138598794983",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2369,7 +2393,7 @@
    "breaking": true
   },
   {
-   "id": "rss:942463135054",
+   "id": "rss:705802392598",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2394,7 +2418,7 @@
    "breaking": true
   },
   {
-   "id": "rss:755058035761",
+   "id": "rss:607368051352",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2419,7 +2443,7 @@
    "breaking": true
   },
   {
-   "id": "rss:131489355363",
+   "id": "rss:759584630604",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2444,7 +2468,7 @@
    "breaking": true
   },
   {
-   "id": "rss:361807571355",
+   "id": "rss:988753053630",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2469,7 +2493,7 @@
    "breaking": true
   },
   {
-   "id": "rss:740954403913",
+   "id": "rss:155981642228",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2495,7 +2519,7 @@
    "breaking": true
   },
   {
-   "id": "rss:214824055768",
+   "id": "rss:51405913428",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2520,32 +2544,7 @@
    "breaking": true
   },
   {
-   "id": "rss:633420962173",
-   "platform": "article",
-   "source": "Marijuana Moment",
-   "topic": "legalization",
-   "own": false,
-   "title": "Farm Bill’s hemp drafting error undermines crop protections (Newsletter: December 18, 2026)",
-   "url": "https://www.marijuanamoment.net/farm-bills-hemp-dratfing-error-undermines-crop-protections-newsletter-december-18-2026/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 11:10:00 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Marijuana Moment",
-   "permalink": "https://www.marijuanamoment.net/farm-bills-hemp-dratfing-error-undermines-crop-protections-newsletter-december-18-2026/",
-   "lang": "en",
-   "tags": [
-    "legalization",
-    "hemp",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:139382331908",
+   "id": "rss:479618547753",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2570,7 +2569,7 @@
    "breaking": true
   },
   {
-   "id": "rss:661509874571",
+   "id": "rss:36433695928",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2595,7 +2594,7 @@
    "breaking": true
   },
   {
-   "id": "rss:275261971038",
+   "id": "rss:132688344430",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2620,7 +2619,7 @@
    "breaking": true
   },
   {
-   "id": "rss:642090040082",
+   "id": "rss:495711129813",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2645,7 +2644,7 @@
    "breaking": true
   },
   {
-   "id": "rss:887728504120",
+   "id": "rss:913392071657",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2670,7 +2669,7 @@
    "breaking": true
   },
   {
-   "id": "rss:151973603392",
+   "id": "rss:205641999840",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2720,7 +2719,7 @@
    "breaking": true
   },
   {
-   "id": "rss:855620055361",
+   "id": "rss:706968905600",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2745,7 +2744,7 @@
    "breaking": true
   },
   {
-   "id": "rss:40142132204",
+   "id": "rss:5721765099",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2770,7 +2769,7 @@
    "breaking": true
   },
   {
-   "id": "rss:239807031981",
+   "id": "rss:458188946752",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2795,7 +2794,7 @@
    "breaking": true
   },
   {
-   "id": "rss:632906232806",
+   "id": "rss:643610265883",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2820,32 +2819,7 @@
    "breaking": true
   },
   {
-   "id": "yt:uWQBqpIOKZk",
-   "platform": "youtube",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Chile’s Medical Cannabis Crisis: What Javier Hasse Saw Coming",
-   "url": "https://www.youtube.com/shorts/uWQBqpIOKZk",
-   "embed": "https://www.youtube-nocookie.com/embed/uWQBqpIOKZk",
-   "thumbnail": "https://i2.ytimg.com/vi/uWQBqpIOKZk/hqdefault.jpg",
-   "published": "2026-12-07T22:00:27+00:00",
-   "views": 1289,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "High Times",
-   "permalink": null,
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "legalization",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:838862971111",
+   "id": "rss:526719053865",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2870,7 +2844,7 @@
    "breaking": true
   },
   {
-   "id": "rss:471779288787",
+   "id": "rss:220571608962",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2895,7 +2869,7 @@
    "breaking": true
   },
   {
-   "id": "rss:839026975878",
+   "id": "rss:472220661544",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2945,7 +2919,31 @@
    "breaking": true
   },
   {
-   "id": "rss:141721592159",
+   "id": "yt:AqAXZEHUZX0",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "Who needs a regular tree when you can have this one? 🤩",
+   "url": "https://www.youtube.com/shorts/AqAXZEHUZX0",
+   "embed": "https://www.youtube-nocookie.com/embed/AqAXZEHUZX0",
+   "thumbnail": "https://i2.ytimg.com/vi/AqAXZEHUZX0/hqdefault.jpg",
+   "published": "2026-12-19T00:00:26+00:00",
+   "views": 103,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:155752463846",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2969,7 +2967,7 @@
    "breaking": true
   },
   {
-   "id": "rss:56128214678",
+   "id": "rss:194228414652",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3003,7 +3001,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/Gd5REL-d30k",
    "thumbnail": "https://i4.ytimg.com/vi/Gd5REL-d30k/hqdefault.jpg",
    "published": "2026-12-18T18:43:34+00:00",
-   "views": 38,
+   "views": 68,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3017,7 +3015,7 @@
    "breaking": true
   },
   {
-   "id": "rss:947946423614",
+   "id": "rss:229574467022",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3052,7 +3050,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/8QPvgqDc2lE",
    "thumbnail": "https://i1.ytimg.com/vi/8QPvgqDc2lE/hqdefault.jpg",
    "published": "2026-12-17T21:00:23+00:00",
-   "views": 684,
+   "views": 785,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3066,7 +3064,7 @@
    "breaking": true
   },
   {
-   "id": "rss:766167315685",
+   "id": "rss:743120730844",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3090,7 +3088,7 @@
    "breaking": true
   },
   {
-   "id": "rss:350580919831",
+   "id": "rss:52487408435",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3114,7 +3112,7 @@
    "breaking": true
   },
   {
-   "id": "rss:868159431592",
+   "id": "rss:765407166609",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3138,7 +3136,7 @@
    "breaking": true
   },
   {
-   "id": "rss:526247920535",
+   "id": "rss:736567883779",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3162,7 +3160,7 @@
    "breaking": true
   },
   {
-   "id": "rss:252104390780",
+   "id": "rss:170856864721",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3186,7 +3184,30 @@
    "breaking": true
   },
   {
-   "id": "rss:428082891037",
+   "id": "rss:725370249704",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Why war survivors sometimes stop believing their own vivid memories",
+   "url": "https://www.psypost.org/why-war-survivors-sometimes-stop-believing-their-own-vivid-memories/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Fri, 18 Dec 2026 23:00:18 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/why-war-survivors-sometimes-stop-believing-their-own-vivid-memories/",
+   "lang": "en",
+   "tags": [
+    "psychedelics"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:563929734102",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3209,7 +3230,7 @@
    "breaking": false
   },
   {
-   "id": "rss:933474401092",
+   "id": "rss:617824998771",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3232,7 +3253,7 @@
    "breaking": false
   },
   {
-   "id": "rss:952058529610",
+   "id": "rss:282778089589",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3255,7 +3276,7 @@
    "breaking": false
   },
   {
-   "id": "rss:204049364969",
+   "id": "rss:703810749396",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3279,7 +3300,7 @@
    "breaking": true
   },
   {
-   "id": "rss:523349382482",
+   "id": "rss:223210496862",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3303,7 +3324,7 @@
    "breaking": true
   },
   {
-   "id": "rss:793884731254",
+   "id": "rss:314045659007",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3326,30 +3347,7 @@
    "breaking": false
   },
   {
-   "id": "rss:810998650390",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "The brain’s “daydreaming” network holds early clues to how premature babies develop cognitively, new study suggests",
-   "url": "https://www.psypost.org/the-brains-daydreaming-network-holds-early-clues-to-how-premature-babies-develop-cognitively-new-study-suggests/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 17:00:23 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/the-brains-daydreaming-network-holds-early-clues-to-how-premature-babies-develop-cognitively-new-study-suggests/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:546197943219",
+   "id": "rss:209369618855",
    "platform": "article",
    "source": "Psychedelic Alpha",
    "topic": "psychedelics",
@@ -3373,7 +3371,7 @@
    "breaking": true
   },
   {
-   "id": "rss:744920226462",
+   "id": "rss:973189658713",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
