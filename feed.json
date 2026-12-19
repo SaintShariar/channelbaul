@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-19T14:43:27Z",
- "mode": "breaking",
+ "generated": "2026-12-19T17:01:07Z",
+ "mode": "full",
  "items": [
+  {
+   "id": "yt:A9lu4Ls2CCA",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "Indian Celebrity Arav Khan angry at Journalist, he will get his village gang to beat up journalist",
+   "url": "https://www.youtube.com/watch?v=A9lu4Ls2CCA",
+   "embed": "https://www.youtube-nocookie.com/embed/A9lu4Ls2CCA",
+   "thumbnail": "https://i2.ytimg.com/vi/A9lu4Ls2CCA/hqdefault.jpg",
+   "published": "2026-12-19T16:58:54+00:00",
+   "views": 0,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
   {
    "id": "yt:XL4H4h7aQTI",
    "platform": "youtube",
@@ -334,29 +357,6 @@
    "breaking": false
   },
   {
-   "id": "yt:gsIz9jNVf7w",
-   "platform": "youtube",
-   "source": "Channel Baul",
-   "topic": "own",
-   "own": true,
-   "title": "রাতভর হোটেল ঘেরাও",
-   "url": "https://www.youtube.com/shorts/gsIz9jNVf7w",
-   "embed": "https://www.youtube-nocookie.com/embed/gsIz9jNVf7w",
-   "thumbnail": "https://i4.ytimg.com/vi/gsIz9jNVf7w/hqdefault.jpg",
-   "published": "2026-11-25T21:31:54+00:00",
-   "views": 5,
-   "score": null,
-   "comments": null,
-   "vertical": true,
-   "author": "Channel Baul",
-   "permalink": null,
-   "lang": "bn",
-   "tags": [
-    "own"
-   ],
-   "breaking": false
-  },
-  {
    "id": "yt:R5ykRxfs2bQ",
    "platform": "youtube",
    "source": "Channel Baul",
@@ -663,6 +663,29 @@
    "author": "Channel Baul",
    "permalink": null,
    "lang": "en",
+   "tags": [
+    "own"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "yt:gsIz9jNVf7w",
+   "platform": "youtube",
+   "source": "Channel Baul",
+   "topic": "own",
+   "own": true,
+   "title": "রাতভর হোটেল ঘেরাও",
+   "url": "https://www.youtube.com/shorts/gsIz9jNVf7w",
+   "embed": "https://www.youtube-nocookie.com/embed/gsIz9jNVf7w",
+   "thumbnail": "https://i.ytimg.com/vi/gsIz9jNVf7w/hqdefault.jpg",
+   "published": "",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "Channel Baul",
+   "permalink": null,
+   "lang": "bn",
    "tags": [
     "own"
    ],
@@ -2010,7 +2033,7 @@
    "breaking": false
   },
   {
-   "id": "rss:124148314169",
+   "id": "rss:52982228577",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2036,7 +2059,7 @@
    "breaking": true
   },
   {
-   "id": "rss:454662122981",
+   "id": "rss:626534736075",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2062,7 +2085,7 @@
    "breaking": true
   },
   {
-   "id": "rss:803978149059",
+   "id": "rss:863158413593",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2088,7 +2111,7 @@
    "breaking": true
   },
   {
-   "id": "rss:843000005768",
+   "id": "rss:495482631769",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2114,7 +2137,7 @@
    "breaking": true
   },
   {
-   "id": "rss:255180630869",
+   "id": "rss:559151351425",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2140,7 +2163,7 @@
    "breaking": true
   },
   {
-   "id": "rss:857001202726",
+   "id": "rss:370175480298",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2166,7 +2189,7 @@
    "breaking": true
   },
   {
-   "id": "rss:54147175871",
+   "id": "rss:360985603556",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2192,7 +2215,7 @@
    "breaking": true
   },
   {
-   "id": "rss:802832513839",
+   "id": "rss:451093665019",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2218,7 +2241,56 @@
    "breaking": true
   },
   {
-   "id": "rss:401183666454",
+   "id": "yt:QyCD18PgI1M",
+   "platform": "youtube",
+   "source": "High Times",
+   "topic": "cannabis",
+   "own": false,
+   "title": "The Unconventional Origins of a Psychedelic Entrepreneur",
+   "url": "https://www.youtube.com/shorts/QyCD18PgI1M",
+   "embed": "https://www.youtube-nocookie.com/embed/QyCD18PgI1M",
+   "thumbnail": "https://i2.ytimg.com/vi/QyCD18PgI1M/hqdefault.jpg",
+   "published": "2026-12-19T15:00:36+00:00",
+   "views": 124,
+   "score": null,
+   "comments": null,
+   "vertical": true,
+   "author": "High Times",
+   "permalink": null,
+   "lang": "en",
+   "tags": [
+    "cannabis",
+    "psychedelics",
+    "breaking"
+   ],
+   "breaking": true
+  },
+  {
+   "id": "rss:182949279624",
+   "platform": "article",
+   "source": "PsyPost",
+   "topic": "psychedelics",
+   "own": false,
+   "title": "Cannabis use and cannabis use disorder are linked to separate brain networks and white matter wiring, genetic study suggests",
+   "url": "https://www.psypost.org/cannabis-use-and-cannabis-use-disorder-are-linked-to-separate-brain-networks-and-white-matter-wiring-genetic-study-suggests/",
+   "embed": "",
+   "thumbnail": "",
+   "published": "Sat, 19 Dec 2026 15:00:47 +0000",
+   "views": null,
+   "score": null,
+   "comments": null,
+   "vertical": false,
+   "author": "PsyPost",
+   "permalink": "https://www.psypost.org/cannabis-use-and-cannabis-use-disorder-are-linked-to-separate-brain-networks-and-white-matter-wiring-genetic-study-suggests/",
+   "lang": "en",
+   "tags": [
+    "psychedelics",
+    "cannabis"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "rss:95306346801",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2243,7 +2315,7 @@
    "breaking": true
   },
   {
-   "id": "rss:230570102635",
+   "id": "rss:564600782432",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2268,7 +2340,7 @@
    "breaking": true
   },
   {
-   "id": "rss:882493712488",
+   "id": "rss:351026820716",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2293,7 +2365,7 @@
    "breaking": true
   },
   {
-   "id": "rss:749482113521",
+   "id": "rss:187662627813",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2318,7 +2390,7 @@
    "breaking": true
   },
   {
-   "id": "rss:541367188842",
+   "id": "rss:572968148587",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2343,7 +2415,7 @@
    "breaking": true
   },
   {
-   "id": "rss:424265567173",
+   "id": "rss:92191792773",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2368,7 +2440,7 @@
    "breaking": true
   },
   {
-   "id": "rss:550600242950",
+   "id": "rss:58817483124",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2393,7 +2465,7 @@
    "breaking": true
   },
   {
-   "id": "rss:477538196837",
+   "id": "rss:53114002579",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2418,7 +2490,7 @@
    "breaking": true
   },
   {
-   "id": "rss:80516168245",
+   "id": "rss:383289747468",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2443,7 +2515,7 @@
    "breaking": true
   },
   {
-   "id": "rss:638767997246",
+   "id": "rss:185093052581",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2468,7 +2540,7 @@
    "breaking": true
   },
   {
-   "id": "rss:602434701000",
+   "id": "rss:87812609649",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2493,7 +2565,7 @@
    "breaking": true
   },
   {
-   "id": "rss:510139984871",
+   "id": "rss:848455494041",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2519,7 +2591,7 @@
    "breaking": true
   },
   {
-   "id": "rss:994220924904",
+   "id": "rss:581638240826",
    "platform": "article",
    "source": "Marijuana Moment",
    "topic": "legalization",
@@ -2544,7 +2616,7 @@
    "breaking": true
   },
   {
-   "id": "rss:401955684608",
+   "id": "rss:730642797822",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2569,7 +2641,7 @@
    "breaking": true
   },
   {
-   "id": "rss:563919687570",
+   "id": "rss:393840824388",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2594,7 +2666,7 @@
    "breaking": true
   },
   {
-   "id": "rss:356068557226",
+   "id": "rss:508848597925",
    "platform": "article",
    "source": "Talking Drugs",
    "topic": "legalization",
@@ -2619,7 +2691,7 @@
    "breaking": true
   },
   {
-   "id": "rss:866978675176",
+   "id": "rss:286431488369",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2644,7 +2716,7 @@
    "breaking": true
   },
   {
-   "id": "rss:396718622717",
+   "id": "rss:739572346866",
    "platform": "article",
    "source": "MAPS News",
    "topic": "psychedelics",
@@ -2669,7 +2741,7 @@
    "breaking": true
   },
   {
-   "id": "rss:725079003351",
+   "id": "rss:977830368732",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2719,7 +2791,7 @@
    "breaking": true
   },
   {
-   "id": "rss:315573232787",
+   "id": "rss:673289831310",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2744,7 +2816,7 @@
    "breaking": true
   },
   {
-   "id": "rss:764075739933",
+   "id": "rss:422038049151",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2769,7 +2841,7 @@
    "breaking": true
   },
   {
-   "id": "rss:159811414157",
+   "id": "rss:774654546613",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2794,7 +2866,7 @@
    "breaking": true
   },
   {
-   "id": "rss:647414254721",
+   "id": "rss:719397422794",
    "platform": "article",
    "source": "NORML News",
    "topic": "legalization",
@@ -2819,7 +2891,7 @@
    "breaking": true
   },
   {
-   "id": "rss:555672784159",
+   "id": "rss:884361334683",
    "platform": "article",
    "source": "Filter Mag",
    "topic": "legalization",
@@ -2844,7 +2916,7 @@
    "breaking": true
   },
   {
-   "id": "rss:380614118378",
+   "id": "rss:319580090862",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2869,7 +2941,7 @@
    "breaking": true
   },
   {
-   "id": "rss:324195742032",
+   "id": "rss:152122668807",
    "platform": "article",
    "source": "Ganjapreneur",
    "topic": "cannabis",
@@ -2919,7 +2991,7 @@
    "breaking": true
   },
   {
-   "id": "rss:735560165709",
+   "id": "rss:544504752663",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -2944,7 +3016,7 @@
    "breaking": true
   },
   {
-   "id": "rss:2711841874",
+   "id": "rss:999452940653",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -2978,7 +3050,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/AqAXZEHUZX0",
    "thumbnail": "https://i2.ytimg.com/vi/AqAXZEHUZX0/hqdefault.jpg",
    "published": "2026-12-19T00:00:26+00:00",
-   "views": 184,
+   "views": 198,
    "score": null,
    "comments": null,
    "vertical": true,
@@ -2992,7 +3064,7 @@
    "breaking": true
   },
   {
-   "id": "rss:971643249503",
+   "id": "rss:912394667465",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3016,7 +3088,7 @@
    "breaking": true
   },
   {
-   "id": "rss:729224661939",
+   "id": "rss:512245736070",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3050,7 +3122,7 @@
    "embed": "https://www.youtube-nocookie.com/embed/Gd5REL-d30k",
    "thumbnail": "https://i4.ytimg.com/vi/Gd5REL-d30k/hqdefault.jpg",
    "published": "2026-12-18T18:43:34+00:00",
-   "views": 81,
+   "views": 83,
    "score": null,
    "comments": null,
    "vertical": false,
@@ -3064,7 +3136,7 @@
    "breaking": true
   },
   {
-   "id": "rss:475179724650",
+   "id": "rss:774106918654",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3113,7 +3185,7 @@
    "breaking": true
   },
   {
-   "id": "rss:151458615744",
+   "id": "rss:3063810664",
    "platform": "article",
    "source": "DoubleBlind",
    "topic": "psychedelics",
@@ -3137,7 +3209,7 @@
    "breaking": true
   },
   {
-   "id": "rss:781264216100",
+   "id": "rss:32509057176",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3161,7 +3233,7 @@
    "breaking": true
   },
   {
-   "id": "rss:234999534972",
+   "id": "rss:226212250371",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3185,7 +3257,7 @@
    "breaking": true
   },
   {
-   "id": "rss:732263894156",
+   "id": "rss:383986592297",
    "platform": "article",
    "source": "High Times",
    "topic": "cannabis",
@@ -3209,7 +3281,7 @@
    "breaking": true
   },
   {
-   "id": "rss:280076991388",
+   "id": "rss:45716247528",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3232,7 +3304,7 @@
    "breaking": false
   },
   {
-   "id": "rss:15723660708",
+   "id": "rss:75503208207",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3255,7 +3327,7 @@
    "breaking": false
   },
   {
-   "id": "rss:655790743615",
+   "id": "rss:776423771109",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3278,7 +3350,7 @@
    "breaking": false
   },
   {
-   "id": "rss:312447468836",
+   "id": "rss:955872249897",
    "platform": "article",
    "source": "Cannabis Now",
    "topic": "cannabis",
@@ -3302,7 +3374,7 @@
    "breaking": true
   },
   {
-   "id": "rss:173663968354",
+   "id": "rss:596821031065",
    "platform": "article",
    "source": "PsyPost",
    "topic": "psychedelics",
@@ -3323,77 +3395,6 @@
     "psychedelics"
    ],
    "breaking": false
-  },
-  {
-   "id": "rss:652961127372",
-   "platform": "article",
-   "source": "PsyPost",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Psychology says exaggerating when you don’t know the facts isn’t an outright lie, yet your body may still let slip a subtle signal",
-   "url": "https://www.psypost.org/psychology-says-exaggerating-when-you-dont-know-the-facts-isnt-an-outright-lie-yet-your-body-may-still-let-slip-a-subtle-signal/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Fri, 18 Dec 2026 21:00:09 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "PsyPost",
-   "permalink": "https://www.psypost.org/psychology-says-exaggerating-when-you-dont-know-the-facts-isnt-an-outright-lie-yet-your-body-may-still-let-slip-a-subtle-signal/",
-   "lang": "en",
-   "tags": [
-    "psychedelics"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "rss:313148950901",
-   "platform": "article",
-   "source": "High Times",
-   "topic": "cannabis",
-   "own": false,
-   "title": "Legalize All Drugs? Trump Says He’s ‘Very in the Middle.’ He Also Wants the Death Penalty for Traffickers.",
-   "url": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
-   "embed": "",
-   "thumbnail": "",
-   "published": "Wed, 16 Dec 2026 18:31:43 +0000",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "High Times",
-   "permalink": "https://hightimes.com/news/politics/trump-legalize-all-drugs-very-in-the-middle/?utm_source=rss&utm_medium=rss&utm_campaign=trump-legalize-all-drugs-very-in-the-middle",
-   "lang": "en",
-   "tags": [
-    "cannabis",
-    "breaking"
-   ],
-   "breaking": true
-  },
-  {
-   "id": "rss:973290570882",
-   "platform": "article",
-   "source": "Psychedelic Alpha",
-   "topic": "psychedelics",
-   "own": false,
-   "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
-   "url": "https://psychedelicalpha.com/news/breaking-arpa-h-seeks-to-fund-phase-3-psychedelic-trials-for-addiction-with-cost-plus-pricing-strings-attached/",
-   "embed": "",
-   "thumbnail": "",
-   "published": "2026-12-17T18:07:25Z",
-   "views": null,
-   "score": null,
-   "comments": null,
-   "vertical": false,
-   "author": "Psychedelic Alpha",
-   "permalink": "https://psychedelicalpha.com/news/breaking-arpa-h-seeks-to-fund-phase-3-psychedelic-trials-for-addiction-with-cost-plus-pricing-strings-attached/",
-   "lang": "en",
-   "tags": [
-    "psychedelics",
-    "breaking"
-   ],
-   "breaking": true
   }
  ]
 }
